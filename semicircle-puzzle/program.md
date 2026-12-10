@@ -1,0 +1,27 @@
+# MiniMax M4 AutoResearch Program
+
+This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. The official harness and two starting candidates are already present; no original solver run has begun.
+
+## Objective and fixed evaluator
+
+Minimize the radius returned by the pinned organizer scorer for exactly 15 unit semicircles. The primary metric is the best **officially valid** radius of the serialized six-decimal JSON. The pinned scorer lives in `vendor/official/`; the adapter is `semipack validate FILE`. Record strict geometric status separately. Never rank invalid candidates by a surrogate objective.
+
+Known controls:
+
+- `vendor/official/solution.json`: official baseline, radius `3.5`.
+- `solutions/published_rorz.json`: attributed public witness, radius `2.948526950912552`; use as a seed or comparison only. Its exact geometric status still needs an independent audit.
+
+## One research round
+
+1. Read the previous ledger and report. Declare up to four falsifiable hypotheses, each with a method, starting candidate, seed list, expected observation, and fixed resource budget.
+2. Use one process and a five-minute wall-clock budget per pilot experiment unless the round manifest explicitly sets another common budget. Keep method comparisons on the same hardware and seed set. Record actual wall and CPU time.
+3. Save a run manifest before execution. Use a unique `experiments/runs/<run_id>/` directory. Save logs, checkpoints, config, code revision or source hash, and every valid incumbent. Do not overwrite another run.
+4. Score each retained JSON with the frozen official judge after six-decimal rounding. Log validity, unrounded radius, MEC center, candidate SHA-256, and strict-shape audit status. Failed and timed-out experiments get ledger rows too.
+5. Keep a solver change if it improves the verified radius or adds a genuinely distinct promising topology; prefer a simpler method at equal performance. Rerun tiny improvements to rule out chance or rounding artifacts.
+6. **Report the round to the user**: table of every hypothesis and best valid radius, the best candidate's provenance and validation, compute used, lessons, and a concrete next-round proposal. Then continue with the next round unless the user stops you.
+
+Begin round 1 by reproducing the baseline and public witness, auditing the published contact/overlap geometry, and comparing a small set of distinct seed/topology or local-improvement strategies. Avoid repeating the public fork's documented searches without a new hypothesis. Later rounds may use remove/reinsert, pair-breaking, contact changes, local constrained polishing, and six-decimal lattice refinement. The [research plan](RESEARCH_PLAN.md) gives the full strategy menu and paper requirements.
+
+## Final gate
+
+When gains plateau across two rounds or the declared compute budget is exhausted, independently revalidate the best original candidate from a clean environment, create a plot, complete the English paper, and submit automatically if the conditions in `AGENTS.md` are met. Report the exact API outcome. If no original valid candidate is found, report that result and do not submit the attributed public witness as your own work.

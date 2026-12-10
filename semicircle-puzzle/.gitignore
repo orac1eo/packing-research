@@ -1,0 +1,32 @@
+# Local Python environments and caches
+.venv/
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build and editor outputs
+build/
+dist/
+.coverage
+htmlcov/
+.DS_Store
+.idea/
+.vscode/
+
+# Credentials and local agent state
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.minimax/
+.mcode/
+
+# Disposable experiment scratch; durable runs and logs stay trackable
+experiments/tmp/
+*.tmp
+*.swp

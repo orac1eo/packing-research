@@ -1,0 +1,1 @@
+run_id	timestamp_utc	hypothesis	method	solver_revision	scorer_commit	config_sha256	seed	budget_s	wall_s	cpu_s	best_official_radius	valid	strict_shape_status	candidate_sha256	status	notes
