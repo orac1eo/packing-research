@@ -1,0 +1,34 @@
+[
+  {
+    "rank": 0,
+    "group": 0,
+    "proxy_radius": 2.9486148852417764,
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0000.json",
+    "state": "state_00000.json",
+    "state_sha256": "13c16c7122d49669c983199891c1e139efdf6eaea4c68c68896ea21ca5506167"
+  },
+  {
+    "rank": 1,
+    "group": 0,
+    "proxy_radius": 2.948658289457777,
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0001.json",
+    "state": "state_00001.json",
+    "state_sha256": "c6e1934c182787ce732ee41d4bc62d5cb2fc5d8250b68fc872dc5587f4017fce"
+  },
+  {
+    "rank": 2,
+    "group": 0,
+    "proxy_radius": 2.948666442584339,
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0002.json",
+    "state": "state_00002.json",
+    "state_sha256": "5301b00f37ddd694f200423abce2df354a56f6adc6b88d1ec019f70af628c9f0"
+  },
+  {
+    "rank": 3,
+    "group": 0,
+    "proxy_radius": 2.948666765704489,
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0003.json",
+    "state": "state_00003.json",
+    "state_sha256": "3839f7b5f44d67158a5c46f1c97b7299e1350718ccd67a40b66df5c6f9ce26f3"
+  }
+]

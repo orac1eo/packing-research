@@ -18,6 +18,10 @@ This workspace is for MiniMax M4 research on the 15-semicircle packing problem. 
 - Favor small typed modules, deterministic seeds, explicit units, reproducible commands, and simple interfaces. Keep optimizer code separate from the frozen judge adapter. Add tests for real geometric or scoring risks.
 - Before accepting a candidate, serialize the exact 15-object JSON, score that file with `semipack validate`, and keep the unrounded returned radius and file hash. Run the independent geometric audit described in the plan.
 - Run the project and upstream tests plus lint before finalizing a code change. Record any unavailable check.
+- Use low-cost subagents for independent experiments and ordinary local processes
+  for enumeration. Reserve Astra for fundamental research questions.
+- Commit verified research milestones locally, scoped to this puzzle. Obtain the
+  user's confirmation before pushing commits to GitHub.
 
 ## Submission and paper
 

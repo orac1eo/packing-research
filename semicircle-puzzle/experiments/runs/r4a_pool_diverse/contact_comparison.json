@@ -1,0 +1,94 @@
+{
+  "command": "env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1 .venv/bin/python experiments/runs/r4a_pool_diverse/diagnose.py",
+  "files": {
+    "rank_6": "experiments/runs/r4a_pool_diverse/candidate_00006.json",
+    "round_1": "solutions/round1_strict.json",
+    "public_witness": "solutions/published_rorz.json"
+  },
+  "results": [
+    {
+      "tolerance": 0.0001,
+      "edges": {
+        "rank_6": 30,
+        "round_1": 30,
+        "public_witness": 30
+      },
+      "pairs": [
+        {
+          "a": "rank_6",
+          "b": "round_1",
+          "isomorphic_labelled": false,
+          "isomorphic_unlabelled": false
+        },
+        {
+          "a": "rank_6",
+          "b": "public_witness",
+          "isomorphic_labelled": true,
+          "isomorphic_unlabelled": true
+        },
+        {
+          "a": "round_1",
+          "b": "public_witness",
+          "isomorphic_labelled": false,
+          "isomorphic_unlabelled": false
+        }
+      ]
+    },
+    {
+      "tolerance": 0.001,
+      "edges": {
+        "rank_6": 30,
+        "round_1": 30,
+        "public_witness": 30
+      },
+      "pairs": [
+        {
+          "a": "rank_6",
+          "b": "round_1",
+          "isomorphic_labelled": false,
+          "isomorphic_unlabelled": false
+        },
+        {
+          "a": "rank_6",
+          "b": "public_witness",
+          "isomorphic_labelled": true,
+          "isomorphic_unlabelled": true
+        },
+        {
+          "a": "round_1",
+          "b": "public_witness",
+          "isomorphic_labelled": false,
+          "isomorphic_unlabelled": false
+        }
+      ]
+    },
+    {
+      "tolerance": 0.002,
+      "edges": {
+        "rank_6": 30,
+        "round_1": 30,
+        "public_witness": 30
+      },
+      "pairs": [
+        {
+          "a": "rank_6",
+          "b": "round_1",
+          "isomorphic_labelled": false,
+          "isomorphic_unlabelled": false
+        },
+        {
+          "a": "rank_6",
+          "b": "public_witness",
+          "isomorphic_labelled": true,
+          "isomorphic_unlabelled": true
+        },
+        {
+          "a": "round_1",
+          "b": "public_witness",
+          "isomorphic_labelled": false,
+          "isomorphic_unlabelled": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+Rank 0: experiments/runs/r2_pool_s43/pool/pool_0000.json (input group 0)
+tolerance round  0  radius 2.948712556  rounded valid 2.948712512  overlapping 0  max area 0.000e+00  best 2.948712512
+tolerance round  1  radius 2.948703303  rounded valid 2.948703580  overlapping 5  max area 3.422e-08  best 2.948703580
+tolerance round  2  radius 2.948673208  rounded valid 2.948673604  overlapping 29  max area 1.683e-07  best 2.948673604
+tolerance round  3  radius 2.948660537  rounded valid 2.948660732  overlapping 29  max area 2.794e-07  best 2.948660732
+tolerance round  4  radius 2.948642387  rounded valid 2.948642783  overlapping 29  max area 4.632e-07  best 2.948642783
+tolerance round  5  radius 2.948616609  rounded invalid  overlapping 29  max area 3.400e-05  best 2.948642783
+tolerance round  6  radius 2.948594944  rounded invalid  overlapping 30  max area 2.380e-05  best 2.948642783
+tolerance round  7  radius 2.948590410  rounded invalid  overlapping 30  max area 1.657e-05  best 2.948642783
+tolerance round  8  radius 2.948586772  rounded invalid  overlapping 30  max area 1.160e-05  best 2.948642783
+tolerance round  9  radius 2.948582423  rounded invalid  overlapping 30  max area 8.148e-06  best 2.948642783
+Rank 1: experiments/runs/r2_pool_s43/pool/pool_0001.json (input group 0)
+tolerance round  0  radius 2.948704932  rounded valid 2.948705175  overlapping 0  max area 0.000e+00  best 2.948705175
+tolerance round  1  radius 2.948695689  rounded valid 2.948696140  overlapping 3  max area 4.857e-09  best 2.948696140
+tolerance round  2  radius 2.948664125  rounded valid 2.948664362  overlapping 29  max area 1.684e-07  best 2.948664362
+tolerance round  3  radius 2.948649777  rounded invalid  overlapping 29  max area 3.379e-05  best 2.948664362
+tolerance round  4  radius 2.948630556  rounded invalid  overlapping 30  max area 2.362e-05  best 2.948664362
+tolerance round  5  radius 2.948607222  rounded invalid  overlapping 30  max area 1.639e-05  best 2.948664362
+tolerance round  6  radius 2.948587427  rounded invalid  overlapping 30  max area 1.139e-05  best 2.948664362
+tolerance round  7  radius 2.948584789  rounded invalid  overlapping 30  max area 8.104e-06  best 2.948664362
+tolerance round  8  radius 2.948582366  rounded invalid  overlapping 30  max area 5.631e-06  best 2.948664362
+tolerance round  9  radius 2.948578923  rounded invalid  overlapping 30  max area 4.099e-06  best 2.948664362
+Rank 2: experiments/runs/r2_pool_s43/pool/pool_0002.json (input group 0)
+tolerance round  0  radius 2.948728119  rounded valid 2.948728191  overlapping 0  max area 0.000e+00  best 2.948728191
+tolerance round  1  radius 2.948718812  rounded invalid  overlapping 1  max area 1.047e-12  best 2.948728191
+tolerance round  2  radius 2.948683621  rounded invalid  overlapping 29  max area 3.329e-05  best 2.948728191
+tolerance round  3  radius 2.948670327  rounded invalid  overlapping 30  max area 2.329e-05  best 2.948728191
+tolerance round  4  radius 2.948652877  rounded invalid  overlapping 30  max area 1.627e-05  best 2.948728191
+tolerance round  5  radius 2.948627702  rounded invalid  overlapping 30  max area 1.141e-05  best 2.948728191
+tolerance round  6  radius 2.948606654  rounded invalid  overlapping 30  max area 7.976e-06  best 2.948728191
+tolerance round  7  radius 2.948603156  rounded invalid  overlapping 30  max area 6.006e-06  best 2.948728191
+tolerance round  8  radius 2.948600950  rounded invalid  overlapping 30  max area 4.533e-06  best 2.948728191
+tolerance round  9  radius 2.948596824  rounded invalid  overlapping 30  max area 3.086e-06  best 2.948728191
+Rank 3: experiments/runs/r2_pool_s43/pool/pool_0003.json (input group 0)
+tolerance round  0  radius 2.948719791  rounded valid 2.948719952  overlapping 0  max area 0.000e+00  best 2.948719952
+tolerance round  1  radius 2.948710511  rounded valid 2.948710802  overlapping 1  max area 1.993e-08  best 2.948710802
+tolerance round  2  radius 2.948675502  rounded invalid  overlapping 30  max area 3.343e-05  best 2.948710802
+tolerance round  3  radius 2.948662687  rounded invalid  overlapping 30  max area 2.337e-05  best 2.948710802
+tolerance round  4  radius 2.948644556  rounded invalid  overlapping 30  max area 1.667e-05  best 2.948710802
+tolerance round  5  radius 2.948618440  rounded invalid  overlapping 30  max area 1.173e-05  best 2.948710802
+tolerance round  6  radius 2.948598016  rounded invalid  overlapping 30  max area 8.240e-06  best 2.948710802
+tolerance round  7  radius 2.948594835  rounded invalid  overlapping 30  max area 5.786e-06  best 2.948710802
+tolerance round  8  radius 2.948592349  rounded invalid  overlapping 30  max area 4.084e-06  best 2.948710802
+tolerance round  9  radius 2.948588752  rounded invalid  overlapping 30  max area 2.870e-06  best 2.948710802
+{
+  "members": [
+    {
+      "rank": 0,
+      "group": 0,
+      "proxy_radius": 2.9486148852417764,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0000.json",
+      "state": "state_00000.json",
+      "state_sha256": "13c16c7122d49669c983199891c1e139efdf6eaea4c68c68896ea21ca5506167",
+      "score": 2.9486427827228057,
+      "valid": true,
+      "last_radius": 2.9485824227628976,
+      "mec": [
+        -6.541642949916925e-08,
+        -6.669393688773757e-08,
+        2.9486427827228057
+      ],
+      "errors": [],
+      "candidate": "candidate_00000.json",
+      "candidate_sha256": "673041687b906a97d61894ec8a26ed10e335559e86a7bb3e737b7ff5f56ca533",
+      "polished_group": 0,
+      "matches_round1": true,
+      "minimum_clearance": -4.0206008880883104e-05,
+      "strict_shape_status": "overlapping",
+      "wall_s": 7.8286131889908575
+    },
+    {
+      "rank": 1,
+      "group": 0,
+      "proxy_radius": 2.948658289457777,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0001.json",
+      "state": "state_00001.json",
+      "state_sha256": "c6e1934c182787ce732ee41d4bc62d5cb2fc5d8250b68fc872dc5587f4017fce",
+      "score": 2.9486643615600343,
+      "valid": true,
+      "last_radius": 2.9485789231870796,
+      "mec": [
+        3.824447593460486e-08,
+        3.0759615867837287e-07,
+        2.9486643615600343
+      ],
+      "errors": [],
+      "candidate": "candidate_00001.json",
+      "candidate_sha256": "0b39fdd845a463e51c1d1247118aebf305d6a00799b163f58b36d7f4d18ca025",
+      "polished_group": 0,
+      "matches_round1": true,
+      "minimum_clearance": -2.117128533085655e-05,
+      "strict_shape_status": "overlapping",
+      "wall_s": 7.918185386995901
+    },
+    {
+      "rank": 2,
+      "group": 0,
+      "proxy_radius": 2.948666442584339,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0002.json",
+      "state": "state_00002.json",
+      "state_sha256": "5301b00f37ddd694f200423abce2df354a56f6adc6b88d1ec019f70af628c9f0",
+      "score": 2.948728190598548,
+      "valid": true,
+      "last_radius": 2.9485968239933724,
+      "mec": [
+        -2.478308290819055e-07,
+        -4.493043926756833e-08,
+        2.948728190598548
+      ],
+      "errors": [],
+      "candidate": "candidate_00002.json",
+      "candidate_sha256": "9e4bb3adafb2b93a3b75df3707a65b8b98ba31ac54fe1506b0e8b415f02af369",
+      "polished_group": 0,
+      "matches_round1": true,
+      "minimum_clearance": 3.902941112685578e-06,
+      "strict_shape_status": "strict",
+      "wall_s": 8.641000853996957
+    },
+    {
+      "rank": 3,
+      "group": 0,
+      "proxy_radius": 2.948666765704489,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0003.json",
+      "state": "state_00003.json",
+      "state_sha256": "3839f7b5f44d67158a5c46f1c97b7299e1350718ccd67a40b66df5c6f9ce26f3",
+      "score": 2.9487108021250994,
+      "valid": true,
+      "last_radius": 2.9485887518345297,
+      "mec": [
+        -1.3725320259727621e-07,
+        -1.8591275356722417e-07,
+        2.9487108021250994
+      ],
+      "errors": [],
+      "candidate": "candidate_00003.json",
+      "candidate_sha256": "1ec2bd9c99c23e4509d170bbe5e1200a7b41d3b5f46351c91786b48d7906bb19",
+      "polished_group": 0,
+      "matches_round1": true,
+      "minimum_clearance": -7.196927669235511e-07,
+      "strict_shape_status": "overlapping",
+      "wall_s": 10.555999938005698
+    }
+  ],
+  "starting_groups": [
+    0
+  ],
+  "polished_groups": [
+    0
+  ],
+  "reference": {
+    "file": "solutions/round1_strict.json",
+    "sha256": "4eb5e2db055c0aaff6e9d643b110607374d472256f62486664d5cebd1a39e33b"
+  },
+  "best": {
+    "rank": 0,
+    "group": 0,
+    "proxy_radius": 2.9486148852417764,
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0000.json",
+    "state": "state_00000.json",
+    "state_sha256": "13c16c7122d49669c983199891c1e139efdf6eaea4c68c68896ea21ca5506167",
+    "score": 2.9486427827228057,
+    "valid": true,
+    "last_radius": 2.9485824227628976,
+    "mec": [
+      -6.541642949916925e-08,
+      -6.669393688773757e-08,
+      2.9486427827228057
+    ],
+    "errors": [],
+    "candidate": "candidate_00000.json",
+    "candidate_sha256": "673041687b906a97d61894ec8a26ed10e335559e86a7bb3e737b7ff5f56ca533",
+    "polished_group": 0,
+    "matches_round1": true,
+    "minimum_clearance": -4.0206008880883104e-05,
+    "strict_shape_status": "overlapping",
+    "wall_s": 7.8286131889908575
+  },
+  "wall_s": 38.470479909010464,
+  "cpu_s": 40.7367377
+}

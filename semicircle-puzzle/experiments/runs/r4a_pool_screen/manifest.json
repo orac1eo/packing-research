@@ -1,0 +1,40 @@
+{
+  "run_id": "r4a_pool_screen",
+  "created_utc": "2026-12-11T11:35:50+00:00",
+  "hypothesis": "A: a graph-diverse shortlist yields a lower verified radius than proxy alone",
+  "method": "screen",
+  "command": "env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1 timeout 300s .venv/bin/python experiments/r4_pool.py screen --stem r4a_pool",
+  "config": {
+    "mode": "screen",
+    "archived_seeds": [
+      43,
+      44
+    ],
+    "target": 9.6e-07,
+    "rounds_per_member": 10,
+    "shortlist_size": 4,
+    "tolerance": 0.001,
+    "sort": "(proxy_radius, path)",
+    "grouping": "exact isomorphism of undirected near-contact edges labeled by feature pair",
+    "fill": "first proxy for each group, then next unused proxies if needed",
+    "budget_wall_s": 300,
+    "processes": 1,
+    "numerical_threads": 1,
+    "random_seed": null
+  },
+  "config_sha256": "64dd4b527cf40c355ee64823ff1e93de8a68d3a1a97c8101be8dda4366e3a5ff",
+  "solver_revision": "f042664+8735e3f6c8e5",
+  "solver_sha256": "24a2d413a61d1e965f1231a8a2c134ba199307af5d98ff65e8241d8f3ae058b6",
+  "runner_sha256": "8735e3f6c8e55e92d44c442ad7ae5fb295451d234a3373a507afcaa0f0e7944e",
+  "isomorphism_sha256": "53340ae0825148a9107d3966bd98e7e1508cf716acd7cd4fe4daaa991cb10621",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c",
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "cpu": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz"
+  },
+  "inputs": {
+    "experiments/runs/r2_pool_s43/pool/index.json": "e0939ff5da0dab1356ad0cf0ad998197f40ca6b04070b365536293e16c3a507c",
+    "experiments/runs/r2_pool_s44/pool/index.json": "d6da12e3d1fa46a0adaa31ec4220f207921871eacce616603693fc4648ce32c3"
+  }
+}

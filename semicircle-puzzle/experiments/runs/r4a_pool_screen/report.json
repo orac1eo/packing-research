@@ -1,0 +1,306 @@
+{
+  "members": 11524,
+  "groups": [
+    {
+      "rank": 0,
+      "group": 0,
+      "proxy_radius": 2.9486148852417764,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0000.json",
+      "size": 1261
+    },
+    {
+      "rank": 4,
+      "group": 1,
+      "proxy_radius": 2.9486724520327785,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0004.json",
+      "size": 73
+    },
+    {
+      "rank": 6,
+      "group": 2,
+      "proxy_radius": 2.948674072495053,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_0000.json",
+      "size": 2009
+    },
+    {
+      "rank": 9,
+      "group": 3,
+      "proxy_radius": 2.9486769159191963,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0008.json",
+      "size": 1714
+    },
+    {
+      "rank": 13,
+      "group": 4,
+      "proxy_radius": 2.9486820893582353,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0012.json",
+      "size": 22
+    },
+    {
+      "rank": 14,
+      "group": 5,
+      "proxy_radius": 2.9486822224383906,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_0001.json",
+      "size": 2310
+    },
+    {
+      "rank": 30,
+      "group": 6,
+      "proxy_radius": 2.948695666037921,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_0003.json",
+      "size": 18
+    },
+    {
+      "rank": 31,
+      "group": 7,
+      "proxy_radius": 2.948696579721621,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0027.json",
+      "size": 292
+    },
+    {
+      "rank": 42,
+      "group": 8,
+      "proxy_radius": 2.948702514260884,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0037.json",
+      "size": 98
+    },
+    {
+      "rank": 95,
+      "group": 9,
+      "proxy_radius": 2.948718549064169,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_0011.json",
+      "size": 10
+    },
+    {
+      "rank": 101,
+      "group": 10,
+      "proxy_radius": 2.948720790887951,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_0012.json",
+      "size": 2
+    },
+    {
+      "rank": 108,
+      "group": 11,
+      "proxy_radius": 2.9487217620404986,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0093.json",
+      "size": 1405
+    },
+    {
+      "rank": 409,
+      "group": 12,
+      "proxy_radius": 2.948755671168669,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_0090.json",
+      "size": 2164
+    },
+    {
+      "rank": 557,
+      "group": 13,
+      "proxy_radius": 2.948767857065181,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0430.json",
+      "size": 3
+    },
+    {
+      "rank": 656,
+      "group": 14,
+      "proxy_radius": 2.9487741545995863,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_0157.json",
+      "size": 3
+    },
+    {
+      "rank": 927,
+      "group": 15,
+      "proxy_radius": 2.9487900187771845,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_0245.json",
+      "size": 3
+    },
+    {
+      "rank": 976,
+      "group": 16,
+      "proxy_radius": 2.9487934299936076,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0714.json",
+      "size": 45
+    },
+    {
+      "rank": 1101,
+      "group": 17,
+      "proxy_radius": 2.9488012665873824,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0801.json",
+      "size": 1
+    },
+    {
+      "rank": 1102,
+      "group": 18,
+      "proxy_radius": 2.948801455375226,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0802.json",
+      "size": 1
+    },
+    {
+      "rank": 1646,
+      "group": 19,
+      "proxy_radius": 2.948827733905537,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_0530.json",
+      "size": 7
+    },
+    {
+      "rank": 1880,
+      "group": 20,
+      "proxy_radius": 2.9488386059756904,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_1263.json",
+      "size": 1
+    },
+    {
+      "rank": 2102,
+      "group": 21,
+      "proxy_radius": 2.94884918713273,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_1392.json",
+      "size": 1
+    },
+    {
+      "rank": 2501,
+      "group": 22,
+      "proxy_radius": 2.948865999333987,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_1630.json",
+      "size": 2
+    },
+    {
+      "rank": 2865,
+      "group": 23,
+      "proxy_radius": 2.948880515379763,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_1040.json",
+      "size": 15
+    },
+    {
+      "rank": 3142,
+      "group": 24,
+      "proxy_radius": 2.948891386456227,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_1973.json",
+      "size": 13
+    },
+    {
+      "rank": 3219,
+      "group": 25,
+      "proxy_radius": 2.948894721822623,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_2015.json",
+      "size": 2
+    },
+    {
+      "rank": 3329,
+      "group": 26,
+      "proxy_radius": 2.948899566447861,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_1257.json",
+      "size": 11
+    },
+    {
+      "rank": 4176,
+      "group": 27,
+      "proxy_radius": 2.9489338233487725,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_2480.json",
+      "size": 4
+    },
+    {
+      "rank": 4370,
+      "group": 28,
+      "proxy_radius": 2.948941609757913,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_2577.json",
+      "size": 11
+    },
+    {
+      "rank": 4663,
+      "group": 29,
+      "proxy_radius": 2.948953239194866,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_1940.json",
+      "size": 18
+    },
+    {
+      "rank": 5203,
+      "group": 30,
+      "proxy_radius": 2.9489751512979785,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_2230.json",
+      "size": 1
+    },
+    {
+      "rank": 8340,
+      "group": 31,
+      "proxy_radius": 2.949141683831208,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_4399.json",
+      "size": 1
+    },
+    {
+      "rank": 10034,
+      "group": 32,
+      "proxy_radius": 2.949293002030032,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_4766.json",
+      "size": 1
+    },
+    {
+      "rank": 10071,
+      "group": 33,
+      "proxy_radius": 2.949295725401868,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_5286.json",
+      "size": 1
+    },
+    {
+      "rank": 10841,
+      "group": 34,
+      "proxy_radius": 2.9493827986067376,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_5146.json",
+      "size": 1
+    }
+  ],
+  "shortlists": {
+    "diverse": [
+      {
+        "rank": 0,
+        "group": 0,
+        "proxy_radius": 2.9486148852417764,
+        "source": "experiments/runs/r2_pool_s43/pool/pool_0000.json"
+      },
+      {
+        "rank": 4,
+        "group": 1,
+        "proxy_radius": 2.9486724520327785,
+        "source": "experiments/runs/r2_pool_s43/pool/pool_0004.json"
+      },
+      {
+        "rank": 6,
+        "group": 2,
+        "proxy_radius": 2.948674072495053,
+        "source": "experiments/runs/r2_pool_s44/pool/pool_0000.json"
+      },
+      {
+        "rank": 9,
+        "group": 3,
+        "proxy_radius": 2.9486769159191963,
+        "source": "experiments/runs/r2_pool_s43/pool/pool_0008.json"
+      }
+    ],
+    "proxy": [
+      {
+        "rank": 0,
+        "group": 0,
+        "proxy_radius": 2.9486148852417764,
+        "source": "experiments/runs/r2_pool_s43/pool/pool_0000.json"
+      },
+      {
+        "rank": 1,
+        "group": 0,
+        "proxy_radius": 2.948658289457777,
+        "source": "experiments/runs/r2_pool_s43/pool/pool_0001.json"
+      },
+      {
+        "rank": 2,
+        "group": 0,
+        "proxy_radius": 2.948666442584339,
+        "source": "experiments/runs/r2_pool_s43/pool/pool_0002.json"
+      },
+      {
+        "rank": 3,
+        "group": 0,
+        "proxy_radius": 2.948666765704489,
+        "source": "experiments/runs/r2_pool_s43/pool/pool_0003.json"
+      }
+    ]
+  },
+  "wall_s": 24.793676987013896,
+  "cpu_s": 18.0380882
+}

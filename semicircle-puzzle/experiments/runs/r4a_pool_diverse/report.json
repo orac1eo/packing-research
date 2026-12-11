@@ -1,0 +1,140 @@
+{
+  "members": [
+    {
+      "rank": 0,
+      "group": 0,
+      "proxy_radius": 2.9486148852417764,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0000.json",
+      "state": "state_00000.json",
+      "state_sha256": "13c16c7122d49669c983199891c1e139efdf6eaea4c68c68896ea21ca5506167",
+      "score": 2.9486427827228057,
+      "valid": true,
+      "last_radius": 2.9485824227628976,
+      "mec": [
+        -6.541642949916925e-08,
+        -6.669393688773757e-08,
+        2.9486427827228057
+      ],
+      "errors": [],
+      "candidate": "candidate_00000.json",
+      "candidate_sha256": "673041687b906a97d61894ec8a26ed10e335559e86a7bb3e737b7ff5f56ca533",
+      "polished_group": 0,
+      "matches_round1": true,
+      "minimum_clearance": -4.0206008880883104e-05,
+      "strict_shape_status": "overlapping",
+      "wall_s": 10.454794630990364
+    },
+    {
+      "rank": 4,
+      "group": 1,
+      "proxy_radius": 2.9486724520327785,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0004.json",
+      "state": "state_00004.json",
+      "state_sha256": "c7f2ea0241b2a33272d7229d4b58683284752221250a22b9182c59e1182794c9",
+      "score": 2.948694225111705,
+      "valid": true,
+      "last_radius": 2.948599250115866,
+      "mec": [
+        8.605857961390073e-08,
+        6.762406212055302e-08,
+        2.948694225111705
+      ],
+      "errors": [],
+      "candidate": "candidate_00004.json",
+      "candidate_sha256": "d85918d5f9f33d3ef8d7c2653fc06049eecec38e13571ce676a626184706ff11",
+      "polished_group": 0,
+      "matches_round1": true,
+      "minimum_clearance": -2.1027103401016767e-05,
+      "strict_shape_status": "overlapping",
+      "wall_s": 10.627076613003737
+    },
+    {
+      "rank": 6,
+      "group": 2,
+      "proxy_radius": 2.948674072495053,
+      "source": "experiments/runs/r2_pool_s44/pool/pool_0000.json",
+      "state": "state_00006.json",
+      "state_sha256": "f7fff6b309e63c06943a6e9d7fe3aaee4c28ce7079a1c491f71ba0f3aed8693f",
+      "score": 2.948658055437148,
+      "valid": true,
+      "last_radius": 2.948569177887832,
+      "mec": [
+        -1.945700901828211e-07,
+        -3.632215516386974e-07,
+        2.948658055437148
+      ],
+      "errors": [],
+      "candidate": "candidate_00006.json",
+      "candidate_sha256": "cd9f37e75f1f2e9891c21e9ff97f59785fd4c7a27d5ff79c0f8d30714e34d404",
+      "polished_group": 1,
+      "matches_round1": false,
+      "minimum_clearance": -2.0910170201671185e-05,
+      "strict_shape_status": "overlapping",
+      "wall_s": 10.178390693006804
+    },
+    {
+      "rank": 9,
+      "group": 3,
+      "proxy_radius": 2.9486769159191963,
+      "source": "experiments/runs/r2_pool_s43/pool/pool_0008.json",
+      "state": "state_00009.json",
+      "state_sha256": "3e069021da815cf27f65855adeaa6129a6d8be7c9412c45e10eed2265e56e925",
+      "score": 2.948682507540427,
+      "valid": true,
+      "last_radius": 2.9485930317987243,
+      "mec": [
+        2.3052808987316975e-07,
+        3.55484909189296e-08,
+        2.948682507540427
+      ],
+      "errors": [],
+      "candidate": "candidate_00009.json",
+      "candidate_sha256": "27d8c01f29e3a78159c1c6efc42469b7952f1c84fbb84516e2dc9fdc5e90da82",
+      "polished_group": 0,
+      "matches_round1": true,
+      "minimum_clearance": -2.1101270315737608e-05,
+      "strict_shape_status": "overlapping",
+      "wall_s": 10.55365498799074
+    }
+  ],
+  "starting_groups": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "polished_groups": [
+    0,
+    1
+  ],
+  "reference": {
+    "file": "solutions/round1_strict.json",
+    "sha256": "4eb5e2db055c0aaff6e9d643b110607374d472256f62486664d5cebd1a39e33b"
+  },
+  "best": {
+    "rank": 0,
+    "group": 0,
+    "proxy_radius": 2.9486148852417764,
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0000.json",
+    "state": "state_00000.json",
+    "state_sha256": "13c16c7122d49669c983199891c1e139efdf6eaea4c68c68896ea21ca5506167",
+    "score": 2.9486427827228057,
+    "valid": true,
+    "last_radius": 2.9485824227628976,
+    "mec": [
+      -6.541642949916925e-08,
+      -6.669393688773757e-08,
+      2.9486427827228057
+    ],
+    "errors": [],
+    "candidate": "candidate_00000.json",
+    "candidate_sha256": "673041687b906a97d61894ec8a26ed10e335559e86a7bb3e737b7ff5f56ca533",
+    "polished_group": 0,
+    "matches_round1": true,
+    "minimum_clearance": -4.0206008880883104e-05,
+    "strict_shape_status": "overlapping",
+    "wall_s": 10.454794630990364
+  },
+  "wall_s": 44.18522642100288,
+  "cpu_s": 47.148231100000004
+}
