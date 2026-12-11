@@ -1,0 +1,15 @@
+[16:53:44] source solutions/round1_official.json
+[16:54:29] trial    0  proxy 2.948531166  official 2.948682007  t 44.1s
+[16:55:56] trial   10  cur 2.948534236  best proxy 2.948531166  official 2.948682007  accepted 1  t 127.7s
+[16:57:30] trial   20  cur 2.948534000  best proxy 2.948531166  official 2.948682007  accepted 4  t 217.1s
+[16:58:57] trial   30  cur 2.948539598  best proxy 2.948531166  official 2.948682007  accepted 5  t 300.9s
+[17:00:30] trial   40  cur 2.948535737  best proxy 2.948531166  official 2.948682007  accepted 10  t 389.7s
+[17:02:34] trial   50  cur 2.948563266  best proxy 2.948531166  official 2.948682007  accepted 17  t 506.8s
+[17:04:22] trial   60  cur 2.948547490  best proxy 2.948531166  official 2.948682007  accepted 19  t 609.7s
+[17:06:33] trial   70  cur 2.948534797  best proxy 2.948531166  official 2.948682007  accepted 20  t 733.9s
+[17:08:48] trial   80  cur 2.948538410  best proxy 2.948531166  official 2.948682007  accepted 23  t 860.1s
+[17:10:47] trial   90  cur 2.948533690  best proxy 2.948531166  official 2.948682007  accepted 25  t 974.7s
+[17:12:09] trial  100  cur 2.948538242  best proxy 2.948531166  official 2.948682007  accepted 28  t 1053.8s
+[17:13:23] trial  110  cur 2.948609013  best proxy 2.948531166  official 2.948682007  accepted 31  t 1125.5s
+[17:14:32] trial  120  cur 2.948542995  best proxy 2.948531166  official 2.948682007  accepted 36  t 1191.0s
+[17:14:44] end status=keep

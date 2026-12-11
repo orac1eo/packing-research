@@ -1,0 +1,23 @@
+{
+  "run_id": "r2_push_repair",
+  "created_utc": "2026-12-11T08:51:27+00:00",
+  "hypothesis": "H7: using the full tolerance target with more rounds and a longer lattice refinement lowers the official radius by at least 2e-6",
+  "method": "full-tolerance polish and official lattice refinement",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_tolerance_push.py --run-id r2_push_repair --source solutions/round1_official.json --target 0.99e-6 --rounds 60 --sweeps 300 --continue-depths",
+  "config": {
+    "run_id": "r2_push_repair",
+    "source": "solutions/round1_official.json",
+    "target": 9.9e-07,
+    "rounds": 60,
+    "sweeps": 300,
+    "continue_depths": true,
+    "hypothesis": "H7: using the full tolerance target with more rounds and a longer lattice refinement lowers the official radius by at least 2e-6"
+  },
+  "config_sha256": "2998ad179237050dee3a4ff3a0c27f493e18e7d1bd95af9b2fec0b753ce8647b",
+  "source": "solutions/round1_official.json",
+  "source_sha256": "6fef598da6faf19f6b3d22bb586fc4a175927fd09aea4ab0c9064778e0fe5c26",
+  "solver_revision": "uncommitted:9540fdaf851a",
+  "solver_sha256": "9540fdaf851af6e67621ee67aa74595d2d3b73634972d7e10bf0f1a24da95aad",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c"
+}

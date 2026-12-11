@@ -22,6 +22,7 @@ from semipack.geometry import PairTable
 from semipack.io import sha256_file
 from semipack.model import N_SHAPES
 from semipack.official_search import ToleranceHopConfig, state_from_candidate, tolerance_hop
+from semipack.tolerance import DEFAULT_TARGET
 
 SCORER_COMMIT = "78a78626f098cd236f3a09bb2cb242f72951599d"
 LEDGER = ROOT / "experiments" / "results.tsv"
@@ -42,16 +43,21 @@ def main() -> None:
     ap.add_argument("--source", required=True)
     ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--budget", type=float, default=480.0)
+    ap.add_argument("--target", type=float, default=DEFAULT_TARGET)
+    ap.add_argument(
+        "--hypothesis",
+        default="H5 (post hoc, not predeclared): hopping in the official-tolerance landscape finds a lower officially valid radius than a single tolerance polish",
+    )
     args = ap.parse_args()
 
     out = ROOT / "experiments" / "runs" / args.run_id
     out.mkdir(parents=True, exist_ok=True)
-    cfg = ToleranceHopConfig(seed=args.seed, budget_s=args.budget)
+    cfg = ToleranceHopConfig(seed=args.seed, budget_s=args.budget, target=args.target)
     digest = solver_digest()
     manifest = {
         "run_id": args.run_id,
         "created_utc": datetime.now(UTC).isoformat(timespec="seconds"),
-        "hypothesis": "H5 (post hoc, not predeclared): hopping in the official-tolerance landscape finds a lower officially valid radius than a single tolerance polish",
+        "hypothesis": args.hypothesis,
         "method": "tolerance-landscape basin hopping with small kicks",
         "command": " ".join([sys.executable, *sys.argv]),
         "config": cfg.__dict__,

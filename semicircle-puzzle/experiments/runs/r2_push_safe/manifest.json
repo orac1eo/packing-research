@@ -1,0 +1,26 @@
+{
+  "run_id": "r2_push_safe",
+  "created_utc": "2026-12-11T09:35:48+00:00",
+  "hypothesis": "H7 variant (post hoc): the same push with a 0.99e-6 area budget, after the server rejected the candidate at the local limit",
+  "method": "full-tolerance polish and official lattice refinement",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_tolerance_push.py --run-id r2_push_safe --source solutions/round1_official.json --target 0.985e-6 --rounds 60 --sweeps 300 --continue-depths --area-tol 0.99e-6 --hypothesis H7 variant (post hoc): the same push with a 0.99e-6 area budget, after the server rejected the candidate at the local limit",
+  "config": {
+    "run_id": "r2_push_safe",
+    "source": "solutions/round1_official.json",
+    "target": 9.85e-07,
+    "rounds": 60,
+    "sweeps": 300,
+    "penalty": 1000000.0,
+    "area_tol": 9.9e-07,
+    "rounding_aware": false,
+    "continue_depths": true,
+    "hypothesis": "H7 variant (post hoc): the same push with a 0.99e-6 area budget, after the server rejected the candidate at the local limit"
+  },
+  "config_sha256": "4c2b32ed6f414bc9bdd6467feadc12f7956f62894392c632165bcd8a2bca55cb",
+  "source": "solutions/round1_official.json",
+  "source_sha256": "6fef598da6faf19f6b3d22bb586fc4a175927fd09aea4ab0c9064778e0fe5c26",
+  "solver_revision": "uncommitted:a18442ab82d0",
+  "solver_sha256": "a18442ab82d0132eb39b6cce67c500ecf9291328bf60328c3f9cbee5aac28b3c",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c"
+}

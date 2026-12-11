@@ -14,7 +14,7 @@
 - Source commit: `d27ef1e3b9cbaeeb998c25fc8b76ae1d54ec3a79`
 - Local file SHA-256: `cefac3368caae7f9dea0c4cdc0e87d869f3a9bd76ba75292b1cd4b7fff7c8fb9`
 - Pinned official local score: `2.948526950912552` (see `experiments/published_rorz_score.json`)
-- Attribution: this is a public prior result, not an original result of this workspace. The source repository reports that it was API-verified on 2026-11-04 and records a then-first-place radius of `2.9485269238856113`; both are historical claims, not a fresh leaderboard read.
+- Attribution: this is a public prior result, not an original result of this workspace. The source repository is a public fork of the challenge repository with no LICENSE file of its own (the upstream declares MIT in its `pyproject.toml`). Its README reports that this packing was API-verified on 2026-11-04, that the author's own submitted entry is `2.948526966725367`, that the leaderboard's first place at the time was `2.9485269238856113` (a different entry, whose coordinates are not public), and that this improved packing has not been submitted. These are historical claims, not a fresh leaderboard read.
 - Strict geometric nonoverlap: **not independently established here**. The official scorer's positive overlap-area tolerance must not be confused with a proof of disjoint interiors.
 
 Before claiming a new packing, compare against this witness up to permutation, translation, rotation, and reflection, and cite any use of it as an initialization.
@@ -36,3 +36,25 @@ Before claiming a new packing, compare against this witness up to permutation, t
 - Pinned local official score: `2.9485307190661834`; server score: identical
 - Strict geometric nonoverlap: **no**. All thirty contacts overlap; the largest true intersection area is at most `9.968e-7` and the largest official polygon area is `9.877e-7` (audit `experiments/audits/round1_official.audit.json`). This is an official-score result, not a strictly feasible packing.
 - Submission: `fa75872a-8753-401d-9240-c439331d8528`
+
+## Round 2 official-tolerance candidate
+
+- File: `solutions/round2_official.json`
+- Provenance: the round-1 official-tolerance candidate polished again by run `r2_push_safe4`
+  (area target `0.985e-6`, continuing from the incumbent's penetration depths, a six-decimal grid
+  repair and an official-criterion lattice descent, with the largest official area of the final
+  candidate capped at `0.996e-6`).  The basin is the one found in round 1 from a random initial
+  state; the public witness was not used as a seed.
+- SHA-256: `422e35b392e420c10181890bc0ffc0527ac0b7b3700bb6bba235a88e4d8ecd31`
+- Pinned local official score: `2.948529100731733`
+- Strict geometric nonoverlap: **no**.  The largest official polygon area is `9.95618e-7`
+  (audit `experiments/audits/round2_official.audit.json`).  This is an official-score result, not a
+  strictly feasible packing.
+- A locally better variant, `experiments/runs/r2_push_t985/candidate.json` at
+  `2.948528936333996`, sits at the local tolerance limit (`9.99998e-7`) and the server's validation
+  endpoint rejected it: the server's intersection areas differ from the pinned local scorer's by a
+  few `1e-9`, pair by pair.  The delivered file is therefore capped just below the largest area the
+  server accepted in round 1 (`9.95662e-7`).
+- Submission: `a054a394-62f6-4dbf-a9da-314738dd65e9`, server score `2.948529100731733`
+  (identical to the pinned local score), rank 15 of 49 on the leaderboard read at 2026-12-11 17:46.
+  Record: `experiments/submissions/submission_20261211T094416Z_422e35b392e4.json`.

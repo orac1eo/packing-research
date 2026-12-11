@@ -1,0 +1,27 @@
+[16:51:23] pools ['experiments/runs/r2_pool_s41/pool', 'experiments/runs/r2_pool_s42/pool', 'experiments/runs/r2_pool_s43/pool', 'experiments/runs/r2_pool_s44/pool']; members 150; target 9.600e-07
+[16:51:27] screened 0/150  radius 2.948582423
+[16:52:06] screened 10/150  radius 2.948564616
+[16:52:44] screened 20/150  radius 2.948605774
+[16:53:22] screened 30/150  radius 2.948615716
+[16:54:10] screened 40/150  radius 2.948659386
+[16:55:05] screened 50/150  radius 2.948637041
+[16:55:59] screened 60/150  radius 2.948626700
+[16:56:58] screened 70/150  radius 2.948616230
+[16:58:09] screened 80/150  radius 2.948605160
+[16:59:08] screened 90/150  radius 2.948634873
+[17:00:20] screened 100/150  radius 2.948657215
+[17:01:46] screened 110/150  radius 2.948674030
+[17:03:13] screened 120/150  radius 2.948661634
+[17:04:25] screened 130/150  radius 2.948608507
+[17:06:00] screened 140/150  radius 2.948641625
+[17:08:13] verify rank 0  screened 2.948559759  score 2.948531491003093
+[17:09:19] verify rank 1  screened 2.948560571  score 2.9485341306178303
+[17:10:27] verify rank 2  screened 2.948560778  score 2.9485326950961444
+[17:11:20] verify rank 3  screened 2.948563287  score 2.948534692741554
+[17:12:05] verify rank 4  screened 2.948564616  score 2.9485362150301464
+[17:12:44] verify rank 5  screened 2.948567129  score 2.9485389810743055
+[17:13:25] verify rank 6  screened 2.948569178  score 2.948541110068401
+[17:14:03] verify rank 7  screened 2.948569256  score 2.948543632526311
+[17:14:40] verify rank 8  screened 2.948571567  score 2.9485373919664943
+[17:15:05] verify rank 9  screened 2.948571977  score 2.9485385240716484
+[17:15:05] end status=keep

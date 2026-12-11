@@ -22,6 +22,7 @@ from semipack.io import read_candidate
 CANDIDATES = {
     "strict": ROOT / "solutions" / "round1_strict.json",
     "official": ROOT / "solutions" / "round1_official.json",
+    "round2": ROOT / "solutions" / "round2_official.json",
 }
 STRATEGY_NAME = "basin hopping"
 RECORDS = ROOT / "experiments" / "submissions"

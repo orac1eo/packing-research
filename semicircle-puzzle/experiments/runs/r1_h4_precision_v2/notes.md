@@ -10,6 +10,7 @@
 
 - strict.json: officially valid True, radius 2.9486927369055542, strict status strict, smallest clearance 2.1461984411885737e-08, largest true overlap area 0.0
 - official.json: officially valid True, radius 2.948537662467462, strict status overlapping, smallest clearance -0.0009759341449648947, largest true overlap area 1.0005036809551362e-06
+- No candidate file and no search summary: see run.log for the outcome.
 
 ## Observations and failure modes
 

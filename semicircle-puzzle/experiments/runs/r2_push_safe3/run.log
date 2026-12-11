@@ -1,0 +1,68 @@
+[17:39:09] source solutions/round1_official.json target 9.850e-07 rounds 60 sweeps 300
+[17:39:09] continuing from 30 penetrating pairs
+[17:39:10] tolerance round  0  radius 2.948530310  rounded invalid  overlapping 30  max area 1.230e-06  best none
+[17:39:10] tolerance round  1  radius 2.948526544  rounded invalid  overlapping 30  max area 1.045e-06  best none
+[17:39:11] tolerance round  2  radius 2.948528833  rounded invalid  overlapping 30  max area 9.884e-07  best none
+[17:39:12] tolerance round  3  radius 2.948528831  rounded invalid  overlapping 30  max area 1.011e-06  best none
+[17:39:12] tolerance round  4  radius 2.948529153  rounded invalid  overlapping 30  max area 1.001e-06  best none
+[17:39:13] tolerance round  5  radius 2.948529132  rounded invalid  overlapping 30  max area 9.978e-07  best none
+[17:39:14] tolerance round  6  radius 2.948528881  rounded invalid  overlapping 30  max area 9.861e-07  best none
+[17:39:14] tolerance round  7  radius 2.948528829  rounded invalid  overlapping 30  max area 9.865e-07  best none
+[17:39:15] tolerance round  8  radius 2.948528795  rounded invalid  overlapping 30  max area 9.863e-07  best none
+[17:39:18] tolerance round  9  radius 2.948528997  rounded invalid  overlapping 30  max area 1.474e-06  best none
+[17:39:18] tolerance round 10  radius 2.948529023  rounded invalid  overlapping 30  max area 1.500e-06  best none
+[17:39:19] tolerance round 11  radius 2.948528832  rounded invalid  overlapping 30  max area 1.025e-06  best none
+[17:39:20] tolerance round 12  radius 2.948528928  rounded invalid  overlapping 30  max area 1.118e-06  best none
+[17:39:21] tolerance round 13  radius 2.948528780  rounded invalid  overlapping 30  max area 1.005e-06  best none
+[17:39:21] tolerance round 14  radius 2.948528833  rounded invalid  overlapping 30  max area 1.017e-06  best none
+[17:39:22] tolerance round 15  radius 2.948528805  rounded invalid  overlapping 30  max area 9.875e-07  best none
+[17:39:23] tolerance round 16  radius 2.948528855  rounded invalid  overlapping 30  max area 1.371e-06  best none
+[17:39:23] tolerance round 17  radius 2.948528835  rounded invalid  overlapping 30  max area 9.876e-07  best none
+[17:39:24] tolerance round 18  radius 2.948528792  rounded invalid  overlapping 30  max area 9.867e-07  best none
+[17:39:25] tolerance round 19  radius 2.948528822  rounded invalid  overlapping 30  max area 1.009e-06  best none
+[17:39:25] tolerance round 20  radius 2.948528821  rounded invalid  overlapping 30  max area 1.066e-06  best none
+[17:39:26] tolerance round 21  radius 2.948528807  rounded invalid  overlapping 30  max area 9.864e-07  best none
+[17:39:26] tolerance round 22  radius 2.948528822  rounded invalid  overlapping 30  max area 9.863e-07  best none
+[17:39:27] tolerance round 23  radius 2.948528831  rounded invalid  overlapping 30  max area 9.942e-07  best none
+[17:39:28] tolerance round 24  radius 2.948528814  rounded invalid  overlapping 30  max area 9.962e-07  best none
+[17:39:28] tolerance round 25  radius 2.948528806  rounded invalid  overlapping 30  max area 9.861e-07  best none
+[17:39:29] tolerance round 26  radius 2.948528864  rounded invalid  overlapping 30  max area 1.021e-06  best none
+[17:39:30] tolerance round 27  radius 2.948528797  rounded invalid  overlapping 30  max area 9.888e-07  best none
+[17:39:30] tolerance round 28  radius 2.948528818  rounded invalid  overlapping 30  max area 1.058e-06  best none
+[17:39:31] tolerance round 29  radius 2.948528859  rounded invalid  overlapping 30  max area 1.046e-06  best none
+[17:39:32] tolerance round 30  radius 2.948528840  rounded invalid  overlapping 30  max area 1.009e-06  best none
+[17:39:32] tolerance round 31  radius 2.948528795  rounded invalid  overlapping 30  max area 9.888e-07  best none
+[17:39:33] tolerance round 32  radius 2.948528778  rounded invalid  overlapping 30  max area 1.008e-06  best none
+[17:39:34] tolerance round 33  radius 2.948528828  rounded valid 2.948529297  overlapping 30  max area 1.028e-06  best none
+[17:39:34] tolerance round 34  radius 2.948528785  rounded invalid  overlapping 30  max area 1.089e-06  best none
+[17:39:35] tolerance round 35  radius 2.948528849  rounded invalid  overlapping 30  max area 9.868e-07  best none
+[17:39:36] tolerance round 36  radius 2.948528797  rounded invalid  overlapping 30  max area 9.886e-07  best none
+[17:39:36] tolerance round 37  radius 2.948528815  rounded invalid  overlapping 30  max area 1.004e-06  best none
+[17:39:37] tolerance round 38  radius 2.948529367  rounded invalid  overlapping 30  max area 1.882e-06  best none
+[17:39:37] tolerance round 39  radius 2.948528814  rounded invalid  overlapping 30  max area 1.207e-06  best none
+[17:39:38] tolerance round 40  radius 2.948528832  rounded invalid  overlapping 30  max area 9.977e-07  best none
+[17:39:39] tolerance round 41  radius 2.948528854  rounded invalid  overlapping 30  max area 9.868e-07  best none
+[17:39:39] tolerance round 42  radius 2.948528836  rounded invalid  overlapping 30  max area 9.864e-07  best none
+[17:39:40] tolerance round 43  radius 2.948528813  rounded invalid  overlapping 30  max area 1.008e-06  best none
+[17:39:41] tolerance round 44  radius 2.948528774  rounded invalid  overlapping 30  max area 1.043e-06  best none
+[17:39:41] tolerance round 45  radius 2.948528830  rounded invalid  overlapping 30  max area 1.008e-06  best none
+[17:39:42] tolerance round 46  radius 2.948529000  rounded invalid  overlapping 30  max area 1.841e-06  best none
+[17:39:43] tolerance round 47  radius 2.948528864  rounded invalid  overlapping 30  max area 1.267e-06  best none
+[17:39:43] tolerance round 48  radius 2.948528801  rounded invalid  overlapping 30  max area 1.012e-06  best none
+[17:39:44] tolerance round 49  radius 2.948528819  rounded invalid  overlapping 30  max area 1.026e-06  best none
+[17:39:44] tolerance round 50  radius 2.948528887  rounded invalid  overlapping 30  max area 9.938e-07  best none
+[17:39:45] tolerance round 51  radius 2.948528829  rounded invalid  overlapping 30  max area 1.027e-06  best none
+[17:39:46] tolerance round 52  radius 2.948528793  rounded invalid  overlapping 30  max area 9.867e-07  best none
+[17:39:46] tolerance round 53  radius 2.948528831  rounded invalid  overlapping 30  max area 1.000e-06  best none
+[17:39:47] tolerance round 54  radius 2.948528828  rounded invalid  overlapping 30  max area 9.864e-07  best none
+[17:39:48] tolerance round 55  radius 2.948528789  rounded invalid  overlapping 30  max area 1.035e-06  best none
+[17:39:49] tolerance round 56  radius 2.948529337  rounded invalid  overlapping 30  max area 1.045e-06  best none
+[17:39:49] tolerance round 57  radius 2.948528863  rounded invalid  overlapping 30  max area 1.053e-06  best none
+[17:39:52] tolerance round 58  radius 2.948528844  rounded invalid  overlapping 30  max area 9.907e-07  best none
+[17:39:53] tolerance round 59  radius 2.948528804  rounded invalid  overlapping 30  max area 1.030e-06  best none
+[17:39:53] no officially valid state after the polish; trying the grid repair
+[17:39:57] repair {'start_max_area': 1.6597017815214182e-06, 'max_official_area': 9.9561788286031e-07, 'sweeps': 3}
+[17:39:59] lattice {'start_radius': 2.948529251778543, 'radius': 2.948529251778543, 'max_official_area': 9.95617882860309e-07, 'sweeps': 1}
+[17:40:00] penalised descent {'start_radius': 2.948529251778543, 'radius': 2.948529251778543, 'max_official_area': 9.95617882860309e-07, 'sweeps': 1}
+[17:40:01] grid result valid=True score=2.9485292517781594
+[17:40:01] end status=invalid

@@ -1,0 +1,34 @@
+{
+  "run_id": "r2_hop_full_s51",
+  "created_utc": "2026-12-11T08:53:44+00:00",
+  "hypothesis": "H8: a longer tolerance-landscape hop from our best official candidate at the full tolerance target reaches an official radius below 2.9485290",
+  "method": "tolerance-landscape basin hopping with small kicks",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_tolerance_hop.py --run-id r2_hop_full_s51 --source solutions/round1_official.json --seed 51 --budget 1200 --target 0.99e-6 --hypothesis H8: a longer tolerance-landscape hop from our best official candidate at the full tolerance target reaches an official radius below 2.9485290",
+  "config": {
+    "seed": 51,
+    "budget_s": 1200.0,
+    "rounds": 14,
+    "verify_rounds": 26,
+    "temperature": 1e-05,
+    "kick_sigma": 0.2,
+    "kick_angle": 0.5,
+    "kick_max_shapes": 2,
+    "target": 9.9e-07,
+    "repair_sweeps": 12,
+    "refine_sweeps": 20,
+    "log_every": 10
+  },
+  "source": "solutions/round1_official.json",
+  "source_sha256": "6fef598da6faf19f6b3d22bb586fc4a175927fd09aea4ab0c9064778e0fe5c26",
+  "solver_revision": "uncommitted:34443f04e51d",
+  "solver_sha256": "34443f04e51dca933bf3be3bf4fb298c47f3ae9287b6f5bfbd8412ea6bb0ec02",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c",
+  "hardware": {
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+  },
+  "budget": {
+    "wall_s": 1200.0,
+    "processes": 1
+  }
+}

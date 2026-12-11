@@ -1,0 +1,361 @@
+[16:35:13] start /home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_pilot.py --run-id r2_pool_s44 --hypothesis H6: ranking distinct local minima by their official-tolerance radius beats the public record --method kick-only --seed 44 --budget 600 --schedule 1,10,100,1000 --move-weights 1,0,0,0 --pool-threshold 2.9495 --pool-max 200
+[16:35:14] step     0  proxy 3.108976  official 3.087602370  (initial)
+[16:35:16] step     1  proxy 3.100821  official 3.087198336  move kick  t 2.5s
+[16:35:17] step     3  proxy 3.038564  official 3.028188565  move kick  t 3.8s
+[16:35:20] step     4  proxy 3.030783  official 3.027936888  move kick  t 5.4s
+[16:35:23] step    11  proxy 3.021515  official 3.017271438  move kick  t 8.7s
+[16:35:25] step    14  proxy 3.003551  official 2.998616404  move kick  t 10.6s
+[16:35:26] step    15  proxy 3.000450  official 2.998613879  move kick  t 11.9s
+[16:35:28] step    23  proxy 2.975369  official 2.974375623  move kick  t 13.9s
+[16:35:30] step    30  proxy 2.974769  official 2.974311517  move kick  t 15.2s
+[16:35:33] step    72  proxy 2.974371  official 2.974298108  move kick  t 18.8s
+[16:35:34] step   100  cur 2.974482  best proxy 2.974371  official 2.974298108  accepted 60  t 19.5s
+[16:35:37] step   200  cur 2.974463  best proxy 2.974350  official 2.974298108  accepted 113  t 22.4s
+[16:35:40] step   300  cur 2.975138  best proxy 2.974328  official 2.974298108  accepted 163  t 25.9s
+[16:35:43] step   400  cur 2.980681  best proxy 2.974328  official 2.974298108  accepted 217  t 28.2s
+[16:35:45] step   500  cur 2.974449  best proxy 2.974328  official 2.974298108  accepted 268  t 30.6s
+[16:35:46] step   541  restart from best proxy 2.974328
+[16:35:47] step   600  cur 2.974525  best proxy 2.974328  official 2.974298108  accepted 328  t 32.8s
+[16:35:50] step   700  cur 2.984585  best proxy 2.974327  official 2.974298108  accepted 383  t 35.4s
+[16:35:52] step   800  cur 2.974479  best proxy 2.974327  official 2.974298108  accepted 441  t 37.9s
+[16:35:55] step   900  cur 2.974401  best proxy 2.974327  official 2.974298108  accepted 500  t 40.3s
+[16:35:56] step   966  restart from best proxy 2.974327
+[16:35:57] step  1000  cur 2.996567  best proxy 2.974327  official 2.974298108  accepted 560  t 42.6s
+[16:35:59] step  1100  cur 3.024645  best proxy 2.974327  official 2.974298108  accepted 619  t 44.7s
+[16:36:01] step  1200  cur 2.990907  best proxy 2.974327  official 2.974298108  accepted 671  t 46.9s
+[16:36:03] step  1266  restart from best proxy 2.974327
+[16:36:03] step  1300  cur 2.979050  best proxy 2.974327  official 2.974298108  accepted 723  t 49.0s
+[16:36:06] step  1400  cur 2.979331  best proxy 2.974327  official 2.974298108  accepted 778  t 51.5s
+[16:36:08] step  1500  cur 2.979118  best proxy 2.974327  official 2.974298108  accepted 824  t 54.0s
+[16:36:10] step  1566  restart from best proxy 2.974327
+[16:36:11] step  1600  cur 2.974475  best proxy 2.974327  official 2.974298108  accepted 873  t 56.6s
+[16:36:13] step  1700  cur 2.982164  best proxy 2.974327  official 2.974298108  accepted 923  t 58.9s
+[16:36:16] step  1800  cur 2.978986  best proxy 2.974327  official 2.974298108  accepted 986  t 61.2s
+[16:36:17] step  1866  restart from best proxy 2.974327
+[16:36:18] step  1900  cur 2.974542  best proxy 2.974327  official 2.974298108  accepted 1045  t 63.8s
+[16:36:20] step  2000  cur 2.984598  best proxy 2.974327  official 2.974298108  accepted 1096  t 66.0s
+[16:36:23] step  2100  cur 2.975193  best proxy 2.974327  official 2.974298108  accepted 1145  t 68.1s
+[16:36:24] step  2166  restart from best proxy 2.974327
+[16:36:25] step  2200  cur 2.978094  best proxy 2.974327  official 2.974298108  accepted 1193  t 70.1s
+[16:36:27] step  2300  cur 2.974566  best proxy 2.974327  official 2.974298108  accepted 1239  t 72.1s
+[16:36:29] step  2400  cur 2.974525  best proxy 2.974327  official 2.974298108  accepted 1286  t 74.1s
+[16:36:30] step  2466  restart from best proxy 2.974327
+[16:36:31] step  2500  cur 2.974443  best proxy 2.974327  official 2.974298108  accepted 1340  t 76.3s
+[16:36:33] step  2600  cur 2.978112  best proxy 2.974327  official 2.974298108  accepted 1393  t 78.8s
+[16:36:35] step  2700  cur 2.975695  best proxy 2.974327  official 2.974298108  accepted 1439  t 80.8s
+[16:36:37] step  2766  restart from best proxy 2.974327
+[16:36:37] step  2800  cur 2.978973  best proxy 2.974327  official 2.974298108  accepted 1493  t 82.8s
+[16:36:39] step  2900  cur 2.982065  best proxy 2.974327  official 2.974298108  accepted 1554  t 85.0s
+[16:36:41] step  3000  cur 2.985844  best proxy 2.974327  official 2.974298108  accepted 1611  t 87.0s
+[16:36:43] step  3066  restart from best proxy 2.974327
+[16:36:44] step  3100  cur 2.974396  best proxy 2.974327  official 2.974298108  accepted 1664  t 89.2s
+[16:36:46] step  3200  cur 2.974571  best proxy 2.974327  official 2.974298108  accepted 1716  t 91.3s
+[16:36:48] step  3300  cur 2.974504  best proxy 2.974327  official 2.974298108  accepted 1764  t 93.4s
+[16:36:49] step  3366  restart from best proxy 2.974327
+[16:36:50] step  3400  cur 2.975025  best proxy 2.974327  official 2.974298108  accepted 1809  t 95.4s
+[16:36:52] step  3500  cur 2.992790  best proxy 2.974327  official 2.974298108  accepted 1865  t 97.5s
+[16:36:54] step  3600  cur 3.001651  best proxy 2.974327  official 2.974298108  accepted 1915  t 99.5s
+[16:36:55] step  3666  restart from best proxy 2.974327
+[16:36:57] step  3693  proxy 2.972006  official 2.972000385  move kick  t 102.3s
+[16:36:58] step  3695  proxy 2.960701  official 2.956711257  move kick  t 103.4s
+[16:36:59] step  3696  proxy 2.960240  official 2.956566737  move kick  t 104.3s
+[16:37:00] step  3699  proxy 2.959201  official 2.956519731  move kick  t 105.5s
+[16:37:00] step  3700  cur 2.960484  best proxy 2.959201  official 2.956519731  accepted 1967  t 105.6s
+[16:37:01] step  3701  proxy 2.957777  official 2.956487466  move kick  t 106.6s
+[16:37:04] step  3800  cur 2.959048  best proxy 2.957643  official 2.956487466  accepted 2013  t 109.6s
+[16:37:06] step  3848  proxy 2.952573  official 2.952544715  move kick  t 111.9s
+[16:37:07] step  3850  proxy 2.952410  official 2.952356644  move kick  t 112.9s
+[16:37:08] step  3900  cur 2.967067  best proxy 2.952410  official 2.952356644  accepted 2063  t 113.9s
+[16:37:10] step  3939  proxy 2.949470  official 2.949077265  move kick  t 116.1s
+[16:37:12] step  3942  proxy 2.948790  official 2.948781582  move kick  t 117.6s
+[16:37:13] step  4000  cur 2.948792  best proxy 2.948790  official 2.948781582  accepted 2113  t 118.9s
+[16:37:15] step  4012  proxy 2.948787  official 2.948729033  move kick  t 120.2s
+[16:37:17] step  4100  cur 2.949043  best proxy 2.948787  official 2.948729033  accepted 2176  t 122.3s
+[16:37:19] step  4200  cur 2.949097  best proxy 2.948767  official 2.948729033  accepted 2235  t 125.0s
+[16:37:23] step  4300  cur 2.948844  best proxy 2.948737  official 2.948729033  accepted 2297  t 127.2s
+[16:37:25] step  4400  cur 2.954098  best proxy 2.948737  official 2.948729033  accepted 2358  t 129.4s
+[16:37:27] step  4500  cur 2.955877  best proxy 2.948737  official 2.948729033  accepted 2407  t 131.5s
+[16:37:28] step  4556  restart from best proxy 2.948737
+[16:37:29] step  4600  cur 2.952586  best proxy 2.948737  official 2.948729033  accepted 2459  t 133.6s
+[16:37:31] step  4700  cur 2.952661  best proxy 2.948737  official 2.948729033  accepted 2517  t 135.6s
+[16:37:33] step  4800  cur 2.948828  best proxy 2.948737  official 2.948729033  accepted 2573  t 137.5s
+[16:37:34] step  4856  restart from best proxy 2.948737
+[16:37:35] step  4900  cur 2.949529  best proxy 2.948737  official 2.948729033  accepted 2630  t 139.7s
+[16:37:37] step  5000  cur 2.949680  best proxy 2.948737  official 2.948729033  accepted 2690  t 141.7s
+[16:37:39] step  5100  cur 2.949034  best proxy 2.948737  official 2.948729033  accepted 2739  t 143.8s
+[16:37:41] step  5156  restart from best proxy 2.948737
+[16:37:42] step  5200  cur 2.948899  best proxy 2.948737  official 2.948729033  accepted 2790  t 146.0s
+[16:37:44] step  5300  cur 2.956062  best proxy 2.948737  official 2.948729033  accepted 2838  t 148.2s
+[16:37:46] step  5400  cur 2.953059  best proxy 2.948737  official 2.948729033  accepted 2888  t 150.4s
+[16:37:47] step  5456  restart from best proxy 2.948737
+[16:37:48] step  5500  cur 2.953051  best proxy 2.948737  official 2.948729033  accepted 2938  t 152.8s
+[16:37:50] step  5600  cur 2.949018  best proxy 2.948737  official 2.948729033  accepted 2992  t 154.9s
+[16:37:52] step  5700  cur 2.952526  best proxy 2.948737  official 2.948729033  accepted 3045  t 156.8s
+[16:37:54] step  5756  restart from best proxy 2.948737
+[16:37:55] step  5800  cur 2.948917  best proxy 2.948737  official 2.948729033  accepted 3098  t 159.6s
+[16:37:56] step  5807  proxy 2.948725  official 2.948705039  move kick  t 160.8s
+[16:37:58] step  5900  cur 2.948783  best proxy 2.948725  official 2.948705039  accepted 3151  t 162.7s
+[16:38:00] step  6000  cur 2.948826  best proxy 2.948725  official 2.948705039  accepted 3205  t 164.9s
+[16:38:03] step  6100  cur 2.949705  best proxy 2.948725  official 2.948705039  accepted 3251  t 167.4s
+[16:38:03] step  6107  restart from best proxy 2.948725
+[16:38:05] step  6163  proxy 2.948699  official 2.948693041  move kick  t 169.6s
+[16:38:06] step  6200  cur 2.948957  best proxy 2.948699  official 2.948693041  accepted 3306  t 170.3s
+[16:38:08] step  6300  cur 2.958717  best proxy 2.948699  official 2.948693041  accepted 3364  t 172.4s
+[16:38:10] step  6400  cur 2.958455  best proxy 2.948699  official 2.948693041  accepted 3418  t 174.6s
+[16:38:11] step  6463  restart from best proxy 2.948699
+[16:38:12] step  6500  cur 2.949733  best proxy 2.948699  official 2.948693041  accepted 3465  t 176.7s
+[16:38:14] step  6600  cur 2.949604  best proxy 2.948699  official 2.948693041  accepted 3516  t 178.8s
+[16:38:17] step  6700  cur 2.958559  best proxy 2.948699  official 2.948693041  accepted 3568  t 180.9s
+[16:38:18] step  6763  restart from best proxy 2.948699
+[16:38:19] step  6800  cur 2.952464  best proxy 2.948699  official 2.948693041  accepted 3614  t 183.1s
+[16:38:21] step  6900  cur 2.948826  best proxy 2.948699  official 2.948693041  accepted 3673  t 185.4s
+[16:38:23] step  7000  cur 2.952480  best proxy 2.948699  official 2.948693041  accepted 3737  t 187.8s
+[16:38:25] step  7063  restart from best proxy 2.948699
+[16:38:25] step  7100  cur 2.949004  best proxy 2.948699  official 2.948693041  accepted 3791  t 189.8s
+[16:38:29] step  7200  cur 2.949304  best proxy 2.948699  official 2.948693041  accepted 3845  t 192.1s
+[16:38:31] step  7300  cur 2.952812  best proxy 2.948699  official 2.948693041  accepted 3893  t 194.1s
+[16:38:32] step  7363  restart from best proxy 2.948699
+[16:38:33] step  7400  cur 2.952613  best proxy 2.948699  official 2.948693041  accepted 3945  t 196.2s
+[16:38:35] step  7500  cur 2.949020  best proxy 2.948699  official 2.948693041  accepted 4002  t 198.3s
+[16:38:37] step  7600  cur 2.949046  best proxy 2.948699  official 2.948693041  accepted 4052  t 200.5s
+[16:38:39] step  7663  restart from best proxy 2.948699
+[16:38:39] step  7700  cur 2.949004  best proxy 2.948699  official 2.948693041  accepted 4112  t 202.7s
+[16:38:42] step  7800  cur 2.948858  best proxy 2.948699  official 2.948693041  accepted 4168  t 204.8s
+[16:38:44] step  7900  cur 2.949113  best proxy 2.948699  official 2.948693041  accepted 4225  t 206.8s
+[16:38:45] step  7963  restart from best proxy 2.948699
+[16:38:45] step  8000  cur 2.948791  best proxy 2.948699  official 2.948693041  accepted 4276  t 208.6s
+[16:38:47] step  8100  cur 2.948897  best proxy 2.948699  official 2.948693041  accepted 4335  t 210.6s
+[16:38:49] step  8200  cur 2.948959  best proxy 2.948699  official 2.948693041  accepted 4390  t 212.5s
+[16:38:51] step  8263  restart from best proxy 2.948699
+[16:38:51] step  8300  cur 2.952655  best proxy 2.948699  official 2.948693041  accepted 4448  t 214.5s
+[16:38:53] step  8400  cur 2.968975  best proxy 2.948699  official 2.948693041  accepted 4512  t 216.5s
+[16:38:56] step  8500  cur 2.970215  best proxy 2.948699  official 2.948693041  accepted 4573  t 218.8s
+[16:38:57] step  8563  restart from best proxy 2.948699
+[16:38:58] step  8600  cur 2.949075  best proxy 2.948699  official 2.948693041  accepted 4625  t 221.0s
+[16:39:01] step  8700  cur 2.952996  best proxy 2.948699  official 2.948693041  accepted 4688  t 223.3s
+[16:39:03] step  8800  cur 2.949525  best proxy 2.948699  official 2.948693041  accepted 4740  t 225.3s
+[16:39:05] step  8863  restart from best proxy 2.948699
+[16:39:06] step  8900  cur 2.949151  best proxy 2.948699  official 2.948693041  accepted 4793  t 227.4s
+[16:39:08] step  9000  cur 2.952548  best proxy 2.948699  official 2.948693041  accepted 4850  t 229.5s
+[16:39:10] step  9100  cur 2.952524  best proxy 2.948699  official 2.948693041  accepted 4900  t 231.5s
+[16:39:11] step  9163  restart from best proxy 2.948699
+[16:39:12] step  9200  cur 2.959003  best proxy 2.948699  official 2.948693041  accepted 4957  t 233.5s
+[16:39:14] step  9300  cur 2.952889  best proxy 2.948699  official 2.948693041  accepted 4997  t 235.5s
+[16:39:16] step  9400  cur 2.955653  best proxy 2.948699  official 2.948693041  accepted 5044  t 237.7s
+[16:39:18] step  9463  restart from best proxy 2.948699
+[16:39:18] step  9500  cur 2.949013  best proxy 2.948699  official 2.948693041  accepted 5093  t 240.3s
+[16:39:21] step  9600  cur 2.952602  best proxy 2.948699  official 2.948693041  accepted 5149  t 242.4s
+[16:39:23] step  9700  cur 2.948924  best proxy 2.948699  official 2.948693041  accepted 5206  t 244.7s
+[16:39:24] step  9763  restart from best proxy 2.948699
+[16:39:25] step  9800  cur 2.948912  best proxy 2.948699  official 2.948693041  accepted 5264  t 246.9s
+[16:39:27] step  9900  cur 2.948770  best proxy 2.948699  official 2.948693041  accepted 5317  t 249.0s
+[16:39:29] step 10000  cur 2.949540  best proxy 2.948699  official 2.948693041  accepted 5375  t 251.2s
+[16:39:31] step 10063  restart from best proxy 2.948699
+[16:39:32] step 10100  cur 2.952222  best proxy 2.948699  official 2.948693041  accepted 5429  t 253.4s
+[16:39:35] step 10200  cur 2.949030  best proxy 2.948699  official 2.948693041  accepted 5478  t 255.9s
+[16:39:37] step 10300  cur 2.948917  best proxy 2.948699  official 2.948693041  accepted 5535  t 258.2s
+[16:39:39] step 10363  restart from best proxy 2.948699
+[16:39:39] step 10400  cur 2.948822  best proxy 2.948699  official 2.948693041  accepted 5582  t 260.4s
+[16:39:41] step 10500  cur 2.954199  best proxy 2.948699  official 2.948693041  accepted 5637  t 262.5s
+[16:39:44] step 10600  cur 2.958653  best proxy 2.948699  official 2.948693041  accepted 5691  t 264.5s
+[16:39:45] step 10663  restart from best proxy 2.948699
+[16:39:46] step 10700  cur 2.948730  best proxy 2.948699  official 2.948693041  accepted 5731  t 266.5s
+[16:39:48] step 10800  cur 2.953119  best proxy 2.948699  official 2.948693041  accepted 5790  t 268.9s
+[16:39:51] step 10900  cur 2.949017  best proxy 2.948699  official 2.948693041  accepted 5844  t 271.7s
+[16:39:52] step 10963  restart from best proxy 2.948699
+[16:39:53] step 11000  cur 2.948947  best proxy 2.948699  official 2.948693041  accepted 5898  t 274.3s
+[16:39:56] step 11100  cur 2.952518  best proxy 2.948699  official 2.948693041  accepted 5950  t 276.7s
+[16:39:59] step 11200  cur 2.948818  best proxy 2.948699  official 2.948693041  accepted 6006  t 279.8s
+[16:40:00] step 11263  restart from best proxy 2.948699
+[16:40:01] step 11300  cur 2.953442  best proxy 2.948699  official 2.948693041  accepted 6056  t 282.0s
+[16:40:03] step 11400  cur 2.948908  best proxy 2.948699  official 2.948693041  accepted 6113  t 284.4s
+[16:40:06] step 11500  cur 2.948988  best proxy 2.948699  official 2.948693041  accepted 6166  t 287.2s
+[16:40:09] step 11563  restart from best proxy 2.948699
+[16:40:10] step 11600  cur 2.948909  best proxy 2.948699  official 2.948693041  accepted 6213  t 289.4s
+[16:40:12] step 11700  cur 2.948949  best proxy 2.948699  official 2.948693041  accepted 6261  t 291.6s
+[16:40:14] step 11800  cur 2.949170  best proxy 2.948699  official 2.948693041  accepted 6308  t 293.6s
+[16:40:15] step 11863  restart from best proxy 2.948699
+[16:40:16] step 11900  cur 2.948976  best proxy 2.948699  official 2.948693041  accepted 6371  t 295.8s
+[16:40:18] step 12000  cur 2.957822  best proxy 2.948699  official 2.948693041  accepted 6424  t 298.0s
+[16:40:20] step 12100  cur 2.969261  best proxy 2.948699  official 2.948693041  accepted 6471  t 300.0s
+[16:40:22] step 12163  restart from best proxy 2.948699
+[16:40:22] step 12200  cur 2.950011  best proxy 2.948699  official 2.948693041  accepted 6523  t 302.1s
+[16:40:24] step 12300  cur 2.952818  best proxy 2.948699  official 2.948693041  accepted 6563  t 304.1s
+[16:40:27] step 12400  cur 2.949412  best proxy 2.948699  official 2.948693041  accepted 6616  t 306.2s
+[16:40:28] step 12463  restart from best proxy 2.948699
+[16:40:29] step 12500  cur 2.949261  best proxy 2.948699  official 2.948693041  accepted 6674  t 308.4s
+[16:40:31] step 12600  cur 2.949078  best proxy 2.948699  official 2.948693041  accepted 6726  t 310.5s
+[16:40:33] step 12700  cur 2.948899  best proxy 2.948699  official 2.948693041  accepted 6788  t 312.7s
+[16:40:35] step 12763  restart from best proxy 2.948699
+[16:40:36] step 12800  cur 2.949988  best proxy 2.948699  official 2.948693041  accepted 6842  t 315.1s
+[16:40:38] step 12900  cur 2.952799  best proxy 2.948699  official 2.948693041  accepted 6892  t 317.5s
+[16:40:40] step 13000  cur 2.952697  best proxy 2.948699  official 2.948693041  accepted 6946  t 319.8s
+[16:40:43] step 13063  restart from best proxy 2.948699
+[16:40:44] step 13100  cur 2.948928  best proxy 2.948699  official 2.948693041  accepted 7006  t 321.9s
+[16:40:46] step 13200  cur 2.949227  best proxy 2.948699  official 2.948693041  accepted 7064  t 324.3s
+[16:40:48] step 13300  cur 2.952505  best proxy 2.948699  official 2.948693041  accepted 7117  t 326.4s
+[16:40:49] step 13363  restart from best proxy 2.948699
+[16:40:50] step 13400  cur 2.952852  best proxy 2.948699  official 2.948693041  accepted 7173  t 328.5s
+[16:40:53] step 13500  cur 2.949517  best proxy 2.948699  official 2.948693041  accepted 7238  t 330.8s
+[16:40:55] step 13600  cur 2.949231  best proxy 2.948699  official 2.948693041  accepted 7296  t 333.0s
+[16:40:56] step 13663  restart from best proxy 2.948699
+[16:40:57] step 13700  cur 2.949114  best proxy 2.948699  official 2.948693041  accepted 7359  t 335.3s
+[16:40:59] step 13800  cur 2.949245  best proxy 2.948699  official 2.948693041  accepted 7411  t 337.3s
+[16:41:02] step 13900  cur 2.949417  best proxy 2.948699  official 2.948693041  accepted 7477  t 339.8s
+[16:41:03] step 13963  restart from best proxy 2.948699
+[16:41:04] step 14000  cur 2.949062  best proxy 2.948699  official 2.948693041  accepted 7533  t 342.0s
+[16:41:06] step 14100  cur 2.952535  best proxy 2.948699  official 2.948693041  accepted 7597  t 344.3s
+[16:41:08] step 14200  cur 2.952495  best proxy 2.948699  official 2.948693041  accepted 7656  t 346.6s
+[16:41:10] step 14263  restart from best proxy 2.948699
+[16:41:11] step 14300  cur 2.949191  best proxy 2.948699  official 2.948693041  accepted 7706  t 348.8s
+[16:41:13] step 14400  cur 2.956716  best proxy 2.948699  official 2.948693041  accepted 7747  t 351.1s
+[16:41:16] step 14500  cur 2.960580  best proxy 2.948699  official 2.948693041  accepted 7804  t 353.3s
+[16:41:18] step 14563  restart from best proxy 2.948699
+[16:41:19] step 14600  cur 2.948956  best proxy 2.948699  official 2.948693041  accepted 7862  t 356.0s
+[16:41:22] step 14700  cur 2.961872  best proxy 2.948699  official 2.948693041  accepted 7906  t 358.5s
+[16:41:24] step 14800  cur 2.948973  best proxy 2.948699  official 2.948693041  accepted 7960  t 360.5s
+[16:41:25] step 14863  restart from best proxy 2.948699
+[16:41:26] step 14900  cur 2.948869  best proxy 2.948699  official 2.948693041  accepted 8012  t 362.8s
+[16:41:28] step 15000  cur 2.952809  best proxy 2.948699  official 2.948693041  accepted 8074  t 365.3s
+[16:41:31] step 15100  cur 2.950400  best proxy 2.948699  official 2.948693041  accepted 8124  t 367.7s
+[16:41:32] step 15163  restart from best proxy 2.948699
+[16:41:33] step 15200  cur 2.949169  best proxy 2.948699  official 2.948693041  accepted 8181  t 370.3s
+[16:41:36] step 15300  cur 2.949589  best proxy 2.948699  official 2.948693041  accepted 8232  t 372.9s
+[16:41:38] step 15400  cur 2.962923  best proxy 2.948699  official 2.948693041  accepted 8284  t 375.0s
+[16:41:39] step 15463  restart from best proxy 2.948699
+[16:41:40] step 15500  cur 2.948946  best proxy 2.948699  official 2.948693041  accepted 8333  t 377.2s
+[16:41:43] step 15600  cur 2.948891  best proxy 2.948699  official 2.948693041  accepted 8395  t 379.6s
+[16:41:45] step 15700  cur 2.952783  best proxy 2.948699  official 2.948693041  accepted 8447  t 381.9s
+[16:41:46] step 15763  restart from best proxy 2.948699
+[16:41:47] step 15800  cur 2.952515  best proxy 2.948699  official 2.948693041  accepted 8507  t 384.1s
+[16:41:51] step 15900  cur 2.952703  best proxy 2.948699  official 2.948693041  accepted 8555  t 386.7s
+[16:41:53] step 16000  cur 2.952735  best proxy 2.948699  official 2.948693041  accepted 8613  t 388.9s
+[16:41:55] step 16063  restart from best proxy 2.948699
+[16:41:56] step 16100  cur 2.948887  best proxy 2.948699  official 2.948693041  accepted 8668  t 391.0s
+[16:41:58] step 16200  cur 2.949315  best proxy 2.948699  official 2.948693041  accepted 8731  t 393.4s
+[16:42:00] step 16300  cur 2.949437  best proxy 2.948699  official 2.948693041  accepted 8787  t 395.8s
+[16:42:02] step 16363  restart from best proxy 2.948699
+[16:42:03] step 16400  cur 2.950318  best proxy 2.948699  official 2.948693041  accepted 8837  t 398.4s
+[16:42:06] step 16500  cur 2.949590  best proxy 2.948682  official 2.948693041  accepted 8880  t 401.7s
+[16:42:08] step 16600  cur 2.952687  best proxy 2.948682  official 2.948693041  accepted 8934  t 404.0s
+[16:42:11] step 16700  cur 2.948909  best proxy 2.948682  official 2.948693041  accepted 8992  t 406.3s
+[16:42:12] step 16773  restart from best proxy 2.948682
+[16:42:13] step 16800  cur 2.952536  best proxy 2.948682  official 2.948693041  accepted 9042  t 408.5s
+[16:42:15] step 16900  cur 2.948772  best proxy 2.948682  official 2.948693041  accepted 9098  t 410.6s
+[16:42:17] step 17000  cur 2.949019  best proxy 2.948682  official 2.948693041  accepted 9150  t 413.0s
+[16:42:19] step 17073  restart from best proxy 2.948682
+[16:42:20] step 17100  cur 2.958014  best proxy 2.948682  official 2.948693041  accepted 9197  t 415.2s
+[16:42:23] step 17200  cur 2.954189  best proxy 2.948682  official 2.948693041  accepted 9253  t 417.5s
+[16:42:26] step 17300  cur 2.951137  best proxy 2.948682  official 2.948693041  accepted 9313  t 419.8s
+[16:42:27] step 17373  restart from best proxy 2.948682
+[16:42:28] step 17400  cur 2.949399  best proxy 2.948682  official 2.948693041  accepted 9356  t 421.9s
+[16:42:30] step 17500  cur 2.949166  best proxy 2.948682  official 2.948693041  accepted 9417  t 424.1s
+[16:42:32] step 17600  cur 2.948983  best proxy 2.948682  official 2.948693041  accepted 9476  t 426.2s
+[16:42:34] step 17673  restart from best proxy 2.948682
+[16:42:35] step 17700  cur 2.948931  best proxy 2.948682  official 2.948693041  accepted 9532  t 428.6s
+[16:42:37] step 17800  cur 2.952676  best proxy 2.948682  official 2.948693041  accepted 9594  t 430.8s
+[16:42:39] step 17900  cur 2.952541  best proxy 2.948682  official 2.948693041  accepted 9647  t 433.0s
+[16:42:41] step 17973  restart from best proxy 2.948682
+[16:42:41] step 18000  cur 2.948844  best proxy 2.948682  official 2.948693041  accepted 9718  t 435.3s
+[16:42:44] step 18100  cur 2.949606  best proxy 2.948682  official 2.948693041  accepted 9769  t 437.5s
+[16:42:46] step 18200  cur 2.960384  best proxy 2.948682  official 2.948693041  accepted 9817  t 439.6s
+[16:42:47] step 18273  restart from best proxy 2.948682
+[16:42:48] step 18300  cur 2.949119  best proxy 2.948682  official 2.948693041  accepted 9860  t 441.9s
+[16:42:50] step 18400  cur 2.949063  best proxy 2.948682  official 2.948693041  accepted 9917  t 444.2s
+[16:42:52] step 18500  cur 2.948880  best proxy 2.948682  official 2.948693041  accepted 9975  t 446.4s
+[16:42:54] step 18573  restart from best proxy 2.948682
+[16:42:55] step 18600  cur 2.949790  best proxy 2.948682  official 2.948693041  accepted 10030  t 448.7s
+[16:42:59] step 18700  cur 2.949135  best proxy 2.948682  official 2.948693041  accepted 10086  t 451.2s
+[16:43:01] step 18800  cur 2.949288  best proxy 2.948682  official 2.948693041  accepted 10135  t 453.2s
+[16:43:02] step 18873  restart from best proxy 2.948682
+[16:43:03] step 18900  cur 2.949322  best proxy 2.948682  official 2.948693041  accepted 10192  t 455.2s
+[16:43:05] step 19000  cur 2.949633  best proxy 2.948682  official 2.948693041  accepted 10241  t 457.0s
+[16:43:07] step 19100  cur 2.952690  best proxy 2.948682  official 2.948693041  accepted 10292  t 459.1s
+[16:43:08] step 19173  restart from best proxy 2.948682
+[16:43:09] step 19200  cur 2.948984  best proxy 2.948682  official 2.948693041  accepted 10355  t 461.2s
+[16:43:11] step 19300  cur 2.948806  best proxy 2.948682  official 2.948693041  accepted 10415  t 463.1s
+[16:43:13] step 19400  cur 2.948831  best proxy 2.948682  official 2.948693041  accepted 10469  t 465.3s
+[16:43:15] step 19473  restart from best proxy 2.948682
+[16:43:15] step 19500  cur 2.949040  best proxy 2.948682  official 2.948693041  accepted 10520  t 467.8s
+[16:43:17] step 19600  cur 2.949384  best proxy 2.948674  official 2.948693041  accepted 10575  t 469.9s
+[16:43:19] step 19700  cur 2.949152  best proxy 2.948674  official 2.948693041  accepted 10623  t 471.7s
+[16:43:21] step 19800  cur 2.948753  best proxy 2.948674  official 2.948693041  accepted 10673  t 473.8s
+[16:43:21] step 19810  restart from best proxy 2.948674
+[16:43:23] step 19900  cur 2.948976  best proxy 2.948674  official 2.948693041  accepted 10727  t 475.8s
+[16:43:25] step 20000  cur 2.949148  best proxy 2.948674  official 2.948693041  accepted 10783  t 477.8s
+[16:43:27] step 20100  cur 2.952853  best proxy 2.948674  official 2.948693041  accepted 10836  t 479.6s
+[16:43:27] step 20110  restart from best proxy 2.948674
+[16:43:29] step 20200  cur 2.948969  best proxy 2.948674  official 2.948693041  accepted 10902  t 481.6s
+[16:43:33] step 20300  cur 2.949162  best proxy 2.948674  official 2.948693041  accepted 10956  t 483.8s
+[16:43:34] step 20400  cur 2.952487  best proxy 2.948674  official 2.948693041  accepted 11013  t 485.6s
+[16:43:35] step 20410  restart from best proxy 2.948674
+[16:43:36] step 20500  cur 2.949457  best proxy 2.948674  official 2.948693041  accepted 11063  t 487.4s
+[16:43:38] step 20600  cur 2.949470  best proxy 2.948674  official 2.948693041  accepted 11113  t 489.5s
+[16:43:40] step 20700  cur 2.948754  best proxy 2.948674  official 2.948693041  accepted 11165  t 491.5s
+[16:43:41] step 20710  restart from best proxy 2.948674
+[16:43:42] step 20800  cur 2.948992  best proxy 2.948674  official 2.948693041  accepted 11217  t 493.6s
+[16:43:44] step 20900  cur 2.949820  best proxy 2.948674  official 2.948693041  accepted 11269  t 495.5s
+[16:43:46] step 21000  cur 2.949216  best proxy 2.948674  official 2.948693041  accepted 11322  t 497.6s
+[16:43:47] step 21010  restart from best proxy 2.948674
+[16:43:49] step 21100  cur 2.949547  best proxy 2.948674  official 2.948693041  accepted 11375  t 499.7s
+[16:43:50] step 21200  cur 2.952592  best proxy 2.948674  official 2.948693041  accepted 11430  t 501.5s
+[16:43:52] step 21300  cur 2.952517  best proxy 2.948674  official 2.948693041  accepted 11488  t 503.4s
+[16:43:52] step 21310  restart from best proxy 2.948674
+[16:43:54] step 21400  cur 2.953016  best proxy 2.948674  official 2.948693041  accepted 11536  t 505.4s
+[16:43:57] step 21500  cur 2.949051  best proxy 2.948674  official 2.948693041  accepted 11592  t 507.7s
+[16:43:58] step 21600  cur 2.949053  best proxy 2.948674  official 2.948693041  accepted 11643  t 509.6s
+[16:43:59] step 21610  restart from best proxy 2.948674
+[16:44:00] step 21700  cur 2.948841  best proxy 2.948674  official 2.948693041  accepted 11694  t 511.5s
+[16:44:03] step 21800  cur 2.949280  best proxy 2.948674  official 2.948693041  accepted 11751  t 513.8s
+[16:44:06] step 21900  cur 2.949550  best proxy 2.948674  official 2.948693041  accepted 11812  t 515.9s
+[16:44:06] step 21910  restart from best proxy 2.948674
+[16:44:08] step 22000  cur 2.950267  best proxy 2.948674  official 2.948693041  accepted 11862  t 518.2s
+[16:44:11] step 22100  cur 2.949016  best proxy 2.948674  official 2.948693041  accepted 11913  t 520.6s
+[16:44:14] step 22200  cur 2.948991  best proxy 2.948674  official 2.948693041  accepted 11958  t 523.4s
+[16:44:14] step 22210  restart from best proxy 2.948674
+[16:44:16] step 22300  cur 2.949279  best proxy 2.948674  official 2.948693041  accepted 12012  t 525.3s
+[16:44:18] step 22400  cur 2.949251  best proxy 2.948674  official 2.948693041  accepted 12074  t 527.4s
+[16:44:20] step 22500  cur 2.948928  best proxy 2.948674  official 2.948693041  accepted 12124  t 529.4s
+[16:44:20] step 22510  restart from best proxy 2.948674
+[16:44:22] step 22600  cur 2.948997  best proxy 2.948674  official 2.948693041  accepted 12196  t 531.7s
+[16:44:24] step 22700  cur 2.949246  best proxy 2.948674  official 2.948693041  accepted 12252  t 534.0s
+[16:44:26] step 22800  cur 2.949483  best proxy 2.948674  official 2.948693041  accepted 12308  t 536.1s
+[16:44:27] step 22810  restart from best proxy 2.948674
+[16:44:29] step 22900  cur 2.949955  best proxy 2.948674  official 2.948693041  accepted 12361  t 538.5s
+[16:44:31] step 23000  cur 2.949604  best proxy 2.948674  official 2.948693041  accepted 12418  t 540.8s
+[16:44:33] step 23100  cur 2.949267  best proxy 2.948674  official 2.948693041  accepted 12474  t 543.0s
+[16:44:34] step 23110  restart from best proxy 2.948674
+[16:44:36] step 23200  cur 2.948924  best proxy 2.948674  official 2.948693041  accepted 12531  t 545.4s
+[16:44:39] step 23300  cur 2.948808  best proxy 2.948674  official 2.948693041  accepted 12595  t 547.7s
+[16:44:42] step 23400  cur 2.958953  best proxy 2.948674  official 2.948693041  accepted 12652  t 550.0s
+[16:44:42] step 23410  restart from best proxy 2.948674
+[16:44:44] step 23500  cur 2.961766  best proxy 2.948674  official 2.948693041  accepted 12706  t 552.5s
+[16:44:47] step 23600  cur 2.960431  best proxy 2.948674  official 2.948693041  accepted 12751  t 555.2s
+[16:44:49] step 23700  cur 2.953002  best proxy 2.948674  official 2.948693041  accepted 12810  t 557.4s
+[16:44:49] step 23710  restart from best proxy 2.948674
+[16:44:51] step 23800  cur 2.948839  best proxy 2.948674  official 2.948693041  accepted 12872  t 559.7s
+[16:44:54] step 23900  cur 2.948900  best proxy 2.948674  official 2.948693041  accepted 12917  t 562.1s
+[16:44:57] step 24000  cur 2.949086  best proxy 2.948674  official 2.948693041  accepted 12975  t 564.8s
+[16:44:57] step 24010  restart from best proxy 2.948674
+[16:44:59] step 24100  cur 2.952623  best proxy 2.948674  official 2.948693041  accepted 13026  t 567.4s
+[16:45:02] step 24200  cur 2.948811  best proxy 2.948674  official 2.948693041  accepted 13085  t 570.1s
+[16:45:04] step 24300  cur 2.949046  best proxy 2.948674  official 2.948693041  accepted 13136  t 572.7s
+[16:45:05] step 24310  restart from best proxy 2.948674
+[16:45:07] step 24400  cur 2.948954  best proxy 2.948674  official 2.948693041  accepted 13189  t 575.0s
+[16:45:09] step 24500  cur 2.948786  best proxy 2.948674  official 2.948693041  accepted 13244  t 577.5s
+[16:45:13] step 24600  cur 2.949020  best proxy 2.948674  official 2.948693041  accepted 13302  t 579.8s
+[16:45:13] step 24610  restart from best proxy 2.948674
+[16:45:15] step 24700  cur 2.948782  best proxy 2.948674  official 2.948693041  accepted 13357  t 582.0s
+[16:45:17] step 24800  cur 2.949025  best proxy 2.948674  official 2.948693041  accepted 13406  t 584.1s
+[16:45:20] step 24900  cur 2.964848  best proxy 2.948674  official 2.948693041  accepted 13463  t 586.5s
+[16:45:20] step 24910  restart from best proxy 2.948674
+[16:45:22] step 25000  cur 2.949044  best proxy 2.948674  official 2.948693041  accepted 13513  t 588.4s
+[16:45:23] step 25100  cur 2.948893  best proxy 2.948674  official 2.948693041  accepted 13574  t 590.2s
+[16:45:25] step 25200  cur 2.949705  best proxy 2.948674  official 2.948693041  accepted 13625  t 592.0s
+[16:45:25] step 25210  restart from best proxy 2.948674
+[16:45:27] step 25300  cur 2.948836  best proxy 2.948674  official 2.948693041  accepted 13687  t 593.7s
+[16:45:28] step 25400  cur 2.948995  best proxy 2.948674  official 2.948693041  accepted 13748  t 595.1s
+[16:45:30] step 25500  cur 2.958197  best proxy 2.948674  official 2.948693041  accepted 13802  t 596.7s
+[16:45:30] step 25510  restart from best proxy 2.948674
+[16:45:32] step 25600  cur 2.953066  best proxy 2.948674  official 2.948693041  accepted 13865  t 598.6s
+[16:45:34] end status=keep

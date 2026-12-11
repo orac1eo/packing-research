@@ -1,0 +1,23 @@
+{
+  "run_id": "r2_push_t98",
+  "created_utc": "2026-12-11T08:51:31+00:00",
+  "hypothesis": "H7 variant (post hoc): the same push at a 0.98e-6 target keeps a valid rounded state",
+  "method": "full-tolerance polish and official lattice refinement",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_tolerance_push.py --run-id r2_push_t98 --source solutions/round1_official.json --target 0.98e-6 --rounds 60 --sweeps 300 --continue-depths --hypothesis H7 variant (post hoc): the same push at a 0.98e-6 target keeps a valid rounded state",
+  "config": {
+    "run_id": "r2_push_t98",
+    "source": "solutions/round1_official.json",
+    "target": 9.8e-07,
+    "rounds": 60,
+    "sweeps": 300,
+    "continue_depths": true,
+    "hypothesis": "H7 variant (post hoc): the same push at a 0.98e-6 target keeps a valid rounded state"
+  },
+  "config_sha256": "e003d23d9b77c36b1f3f148457345e6fcb72a70ee2423b2988bd53777661df01",
+  "source": "solutions/round1_official.json",
+  "source_sha256": "6fef598da6faf19f6b3d22bb586fc4a175927fd09aea4ab0c9064778e0fe5c26",
+  "solver_revision": "uncommitted:9540fdaf851a",
+  "solver_sha256": "9540fdaf851af6e67621ee67aa74595d2d3b73634972d7e10bf0f1a24da95aad",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c"
+}

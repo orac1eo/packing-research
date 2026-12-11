@@ -84,9 +84,30 @@ def tolerance_polish(
     seed_allowance: float = 2e-5,
     verify: bool = True,
     log: Callable[[str], None] | None = None,
+    margins: np.ndarray | None = None,
+    rounding_aware: bool = False,
+    area_budget: float | None = None,
 ) -> ToleranceResult:
-    """Polish a state under the official area tolerance."""
-    margins = np.full(pairs.count, 5e-6)
+    """Polish a state under the official area tolerance.
+
+    `margins` sets the initial per-pair clearance margins.  The default starts
+    from strict feasibility; passing the penetration depths of an existing
+    tolerance-exploiting state continues that state instead of resetting it.
+
+    With `rounding_aware` the per-pair area target adapts to the areas of the
+    *rounded* state: a pair whose rounded area approaches the tolerance gets a
+    lower target, a pair with slack a higher one.  Six-decimal rounding changes
+    the area of a flat-edge contact by more than the tolerance itself, so a
+    uniform target has to leave slack that a per-pair target does not.
+
+    `area_budget` restricts which verified states are kept: only a state whose
+    *rounded* largest official area is within the budget becomes the incumbent.
+    The server's area computation differs from the pinned local one by a few
+    1e-9, so a candidate that sits exactly at the local limit can be rejected.
+    """
+    if margins is None:
+        margins = np.full(pairs.count, 5e-6)
+    pair_target = np.full(pairs.count, float(target))
     xp = x
     best: list[dict[str, float]] | None = None
     best_score = math.inf
@@ -107,8 +128,19 @@ def tolerance_polish(
             placements = round_placements(to_placements(xp))
             result = official_score(placements)
             valid = bool(result.valid) and result.score is not None
-            if valid and float(result.score) < best_score:  # type: ignore[arg-type]
+            rounded_areas = None
+            if rounding_aware or area_budget is not None:
+                Pr = np.array([[p["x"], p["y"]] for p in placements], dtype=float)
+                THr = np.array([p["theta"] for p in placements], dtype=float)
+                rounded_areas = official_pair_areas(Pr, THr, pairs)
+            within_budget = area_budget is None or float(rounded_areas.max()) <= area_budget
+            if valid and within_budget and float(result.score) < best_score:  # type: ignore[arg-type]
                 best, best_score, best_areas = placements, float(result.score), areas.copy()  # type: ignore[arg-type]
+            if rounding_aware and rounded_areas is not None:
+                pair_target = np.where(rounded_areas > 0.985 * AREA_TOL, pair_target * 0.95, pair_target)
+                pair_target = np.where(
+                    rounded_areas < 0.90 * AREA_TOL, np.minimum(pair_target * 1.02, float(target)), pair_target
+                )
             if log is not None:
                 verdict = f"valid {result.score:.9f}" if valid else "invalid"
                 found = f"{best_score:.9f}" if best is not None else "none"
@@ -127,7 +159,7 @@ def tolerance_polish(
 
         overlapping = areas > 1e-12
         touching = sd < 2e-6
-        scale = np.clip((target / np.where(overlapping, areas, target)) ** (1.0 / exponent), 0.7, 1.4)
+        scale = np.clip((pair_target / np.where(overlapping, areas, pair_target)) ** (1.0 / exponent), 0.7, 1.4)
         new_depth = np.where(overlapping, depth * scale, 0.0)
         new_depth[touching & ~overlapping] = seed_allowance
         prev_area, prev_depth = areas, depth

@@ -1,0 +1,25 @@
+{
+  "run_id": "r3_anneal_test",
+  "created_utc": "2026-12-11T10:44:15+00:00",
+  "hypothesis": "Round 3: a rounding search that accepts uphill moves recovers the slack between the continuous optimum and the best six-decimal state",
+  "method": "simulated annealing over the six-decimal rounding",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_round_search.py --run-id r3_anneal_test --source solutions/round2_official.json --label ours-smoke --seconds 30 --seed 1",
+  "config": {
+    "run_id": "r3_anneal_test",
+    "source": "solutions/round2_official.json",
+    "label": "ours-smoke",
+    "area_tol": 9.96e-07,
+    "seconds": 30.0,
+    "seed": 1,
+    "penalty": 100.0,
+    "t_start": 2e-06,
+    "t_end": 2e-08,
+    "hypothesis": "Round 3: a rounding search that accepts uphill moves recovers the slack between the continuous optimum and the best six-decimal state"
+  },
+  "config_sha256": "e7a39bec25fd41cd7c03690c874ee0b45d905608ba0c57cf5c7c0728631c1c19",
+  "source": "solutions/round2_official.json",
+  "source_sha256": "422e35b392e420c10181890bc0ffc0527ac0b7b3700bb6bba235a88e4d8ecd31",
+  "solver_revision": "uncommitted:56f5eb078182",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c"
+}

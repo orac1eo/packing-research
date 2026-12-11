@@ -1,0 +1,19 @@
+{
+  "run_id": "r3_ceiling_ours",
+  "created_utc": "2026-12-11T10:17:15+00:00",
+  "method": "per-contact tolerance ceiling",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_tolerance_ceiling.py --run-id r3_ceiling_ours --source solutions/round1_strict.json --label ours --achieved 2.948529100731733 --margin 1e-9",
+  "config": {
+    "run_id": "r3_ceiling_ours",
+    "source": "solutions/round1_strict.json",
+    "label": "ours",
+    "achieved": 2.948529100731733,
+    "margin": 1e-09
+  },
+  "config_sha256": "7d3b7b946fffb6faed77e4ae0ec403a9793992fa96b3d2fca6b814b19f6e5b57",
+  "source": "solutions/round1_strict.json",
+  "source_sha256": "4eb5e2db055c0aaff6e9d643b110607374d472256f62486664d5cebd1a39e33b",
+  "solver_revision": "uncommitted:fd34da64d4c3",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c"
+}

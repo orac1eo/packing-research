@@ -10,6 +10,10 @@ six-decimal rounding.  Predeclaration: `experiments/round1.md`.  Ledger: `experi
   strictly feasible: 30 overlapping contacts, deepest penetration `9.94e-4`, largest true
   intersection area `1.0014e-6` (the official polygons are slightly smaller, so the judge accepts it).
 - Polishing the witness's basin to strict feasibility gives `2.948719`.
+  **Corrected on 2026-12-11 (round 3):** that figure came from a polish at margin `2e-6` without
+  lattice refinement.  Under the same polish and lattice refinement as our candidate the witness
+  basin reaches `2.948684800`, which is `8.6e-6` *smaller* than our `2.948693367`.  Our basin is
+  therefore not strictly better than the witness basin; see `experiments/round3_ceiling.md`.
 
 ## Pilots (300 s each, one process, seeds 11-13, eight concurrent)
 

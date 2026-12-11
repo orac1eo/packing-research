@@ -1,0 +1,142 @@
+{
+  "tolerance": 0.001,
+  "candidates": [
+    {
+      "path": "experiments/runs/r1_kickonly_s11/candidate.json",
+      "edges": 30,
+      "kinds": {
+        "flat-flat": 4,
+        "arc-flat": 20,
+        "arc-arc": 6
+      }
+    },
+    {
+      "path": "experiments/runs/r1_kickonly_s12/candidate.json",
+      "edges": 30,
+      "kinds": {
+        "arc-arc": 6,
+        "arc-flat": 20,
+        "flat-flat": 4
+      }
+    },
+    {
+      "path": "experiments/runs/r1_confirm_s21/candidate.json",
+      "edges": 30,
+      "kinds": {
+        "flat-flat": 4,
+        "arc-flat": 20,
+        "arc-arc": 6
+      }
+    },
+    {
+      "path": "solutions/round1_strict.json",
+      "edges": 30,
+      "kinds": {
+        "flat-flat": 4,
+        "arc-flat": 20,
+        "arc-arc": 6
+      }
+    },
+    {
+      "path": "solutions/published_rorz.json",
+      "edges": 30,
+      "kinds": {
+        "arc-arc": 6,
+        "arc-flat": 20,
+        "flat-flat": 4
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "a": "experiments/runs/r1_kickonly_s11/candidate.json",
+      "b": "experiments/runs/r1_kickonly_s12/candidate.json",
+      "edges": [
+        30,
+        30
+      ],
+      "isomorphic": true
+    },
+    {
+      "a": "experiments/runs/r1_kickonly_s11/candidate.json",
+      "b": "experiments/runs/r1_confirm_s21/candidate.json",
+      "edges": [
+        30,
+        30
+      ],
+      "isomorphic": true
+    },
+    {
+      "a": "experiments/runs/r1_kickonly_s11/candidate.json",
+      "b": "solutions/round1_strict.json",
+      "edges": [
+        30,
+        30
+      ],
+      "isomorphic": true
+    },
+    {
+      "a": "experiments/runs/r1_kickonly_s11/candidate.json",
+      "b": "solutions/published_rorz.json",
+      "edges": [
+        30,
+        30
+      ],
+      "isomorphic": false
+    },
+    {
+      "a": "experiments/runs/r1_kickonly_s12/candidate.json",
+      "b": "experiments/runs/r1_confirm_s21/candidate.json",
+      "edges": [
+        30,
+        30
+      ],
+      "isomorphic": true
+    },
+    {
+      "a": "experiments/runs/r1_kickonly_s12/candidate.json",
+      "b": "solutions/round1_strict.json",
+      "edges": [
+        30,
+        30
+      ],
+      "isomorphic": true
+    },
+    {
+      "a": "experiments/runs/r1_kickonly_s12/candidate.json",
+      "b": "solutions/published_rorz.json",
+      "edges": [
+        30,
+        30
+      ],
+      "isomorphic": false
+    },
+    {
+      "a": "experiments/runs/r1_confirm_s21/candidate.json",
+      "b": "solutions/round1_strict.json",
+      "edges": [
+        30,
+        30
+      ],
+      "isomorphic": true
+    },
+    {
+      "a": "experiments/runs/r1_confirm_s21/candidate.json",
+      "b": "solutions/published_rorz.json",
+      "edges": [
+        30,
+        30
+      ],
+      "isomorphic": false
+    },
+    {
+      "a": "solutions/round1_strict.json",
+      "b": "solutions/published_rorz.json",
+      "edges": [
+        30,
+        30
+      ],
+      "isomorphic": false
+    }
+  ]
+}

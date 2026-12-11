@@ -30,3 +30,9 @@ htmlcov/
 experiments/tmp/
 *.tmp
 *.swp
+
+# Pooled relaxed states: only the 150 the ranking consumed are tracked; the rest are
+# regenerable from the seeded run manifests (11,524 files, 48 MB).
+experiments/runs/*/pool/pool_*.json
+!experiments/runs/*/pool/pool_00[0-9][0-9].json
+!experiments/runs/*/pool/pool_01[0-4][0-9].json

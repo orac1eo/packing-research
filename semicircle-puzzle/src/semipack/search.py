@@ -9,6 +9,7 @@ official judge and checkpointed.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import time
@@ -50,6 +51,9 @@ class SearchConfig:
     polish_outer: int = 30
     polish_maxiter: int = 300
     init: str = "random"  # "random" or a path to a candidate JSON
+    pool_threshold: float | None = None  # pool distinct relaxed minima below this proxy radius
+    pool_max: int = 200  # maximum number of pooled states
+    pool_decimals: int = 2  # rounding of the distance fingerprint used to deduplicate pool members
     log_every: int = 100
 
 
@@ -230,6 +234,30 @@ def run_search(cfg: SearchConfig, out_dir: str | Path, log: Callable[[str], None
     rng = np.random.default_rng(cfg.seed)
     pairs = PairTable.upper(N_SHAPES)
     state = SearchState()
+    pool: dict[str, tuple[float, np.ndarray]] = {}
+
+    def pool_add(candidate: np.ndarray, radius: float) -> None:
+        """Store a relaxed local minimum that is not a duplicate of a pooled one."""
+        if cfg.pool_threshold is None or radius >= cfg.pool_threshold:
+            return
+        P, TH, _ = unpack(candidate)
+        iu = np.triu_indices(len(P), 1)
+        distances = np.hypot(P[iu[0], 0] - P[iu[1], 0], P[iu[0], 1] - P[iu[1], 1])
+        # Rotation-invariant orientation fingerprint: the angle of each shape relative to
+        # the direction from the centroid, so that a flipped shape is not merged with its twin.
+        bearing = np.arctan2(P[:, 1] - P[:, 1].mean(), P[:, 0] - P[:, 0].mean())
+        relative = np.mod(TH - bearing, 2.0 * math.pi)
+        fingerprint = np.concatenate([np.sort(distances), np.sort(relative)])
+        key = hashlib.sha256(np.round(fingerprint, cfg.pool_decimals).tobytes()).hexdigest()[:16]
+        if key in pool:
+            return
+        if len(pool) >= cfg.pool_max:
+            worst = max(pool, key=lambda k: pool[k][0])
+            if radius >= pool[worst][0]:
+                return
+            del pool[worst]  # keep the pool at the configured size, best radii only
+        pool[key] = (float(radius), candidate.copy())
+
     t0 = time.perf_counter()
     cpu0 = time.process_time()
 
@@ -241,6 +269,7 @@ def run_search(cfg: SearchConfig, out_dir: str | Path, log: Callable[[str], None
     state.evaluations += nfev
     state.relaxations += 1
     cur = proxy_radius(x)
+    pool_add(x, cur)
     best_x = x.copy()
     state.best_proxy = cur
     stale = 0
@@ -254,6 +283,7 @@ def run_search(cfg: SearchConfig, out_dir: str | Path, log: Callable[[str], None
         state.evaluations += nfev
         state.relaxations += 1
         r = proxy_radius(trial)
+        pool_add(trial, r)
         if r < cur or rng.random() < math.exp((cur - r) / cfg.temperature):
             x = trial
             cur = r
@@ -281,6 +311,16 @@ def run_search(cfg: SearchConfig, out_dir: str | Path, log: Callable[[str], None
                 f"  official {official}  accepted {state.accepted}  t {time.perf_counter() - t0:.1f}s"
             )
 
+    pool_index: list[dict[str, object]] = []
+    if cfg.pool_threshold is not None:
+        pool_dir = out / "pool"
+        pool_dir.mkdir(parents=True, exist_ok=True)
+        for number, (radius, pooled) in enumerate(sorted(pool.values(), key=lambda item: item[0])):
+            name = f"pool_{number:04d}.json"
+            (pool_dir / name).write_text(json.dumps([float(v) for v in pooled]) + "\n", encoding="utf-8")
+            pool_index.append({"file": name, "proxy_radius": radius})
+        (pool_dir / "index.json").write_text(json.dumps(pool_index, indent=2) + "\n", encoding="utf-8")
+
     summary = {
         "config": asdict(cfg),
         "kernel": fast.kernel_name(),
@@ -289,6 +329,7 @@ def run_search(cfg: SearchConfig, out_dir: str | Path, log: Callable[[str], None
         "evaluations": state.evaluations,
         "accepted": state.accepted,
         "checkpoints": state.checkpoints,
+        "pool_size": len(pool_index),
         "best_proxy_radius": state.best_proxy,
         "best_official_radius": state.best_official if state.checkpoints else None,
         "best_candidate_sha256": state.best_sha256,

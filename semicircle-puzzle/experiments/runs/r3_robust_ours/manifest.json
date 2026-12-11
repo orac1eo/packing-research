@@ -1,0 +1,20 @@
+{
+  "run_id": "r3_robust_ours",
+  "created_utc": "2026-12-11T10:59:12+00:00",
+  "method": "rounding-robust tolerance ceiling",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_robust_ceiling.py --run-id r3_robust_ours --source solutions/round1_strict.json --label ours --area-target 1e-6 --robust-shift 1.5e-6 --save-rounded --polish-outer 200 --polish-maxiter 1000",
+  "config": {
+    "run_id": "r3_robust_ours",
+    "source": "solutions/round1_strict.json",
+    "label": "ours",
+    "area_target": 1e-06,
+    "robust_shift": 1.5e-06,
+    "sweeps": 300,
+    "polish_outer": 200,
+    "polish_maxiter": 1000,
+    "unusable_margin": 0.0,
+    "save_rounded": true
+  },
+  "source": "solutions/round1_strict.json",
+  "source_sha256": "4eb5e2db055c0aaff6e9d643b110607374d472256f62486664d5cebd1a39e33b"
+}

@@ -66,6 +66,8 @@ def main() -> None:
     ap.add_argument("--move-weights", default="0.3,0.4,0.15,0.15")
     ap.add_argument("--temperature", type=float, default=0.004)
     ap.add_argument("--init", default="random")
+    ap.add_argument("--pool-threshold", type=float, default=None)
+    ap.add_argument("--pool-max", type=int, default=200)
     ap.add_argument("--out-root", default=str(ROOT / "experiments" / "runs"))
     ap.add_argument("--no-ledger", action="store_true")
     args = ap.parse_args()
@@ -79,6 +81,8 @@ def main() -> None:
         move_weights=tuple(float(v) for v in args.move_weights.split(",")),
         temperature=args.temperature,
         init=args.init,
+        pool_threshold=args.pool_threshold,
+        pool_max=args.pool_max,
     )
     config = json.dumps(cfg.__dict__, sort_keys=True)
     digest = solver_digest()

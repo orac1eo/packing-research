@@ -1,0 +1,47 @@
+{
+  "config": {
+    "seed": 43,
+    "budget_s": 600.0,
+    "margin": 5e-06,
+    "schedule": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "maxiter": 100,
+    "temperature": 0.004,
+    "move_weights": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "kick_max_shapes": 3,
+    "kick_sigma": 0.35,
+    "kick_angle": 0.8,
+    "reinsert_candidates": 64,
+    "reinsert_orientations": 24,
+    "restart_after": 300,
+    "polish_mu": 100000.0,
+    "polish_outer": 30,
+    "polish_maxiter": 300,
+    "init": "random",
+    "pool_threshold": 2.9495,
+    "pool_max": 200,
+    "pool_decimals": 2,
+    "log_every": 100
+  },
+  "kernel": "c",
+  "steps": 25097,
+  "relaxations": 25098,
+  "evaluations": 15646544,
+  "accepted": 13590,
+  "checkpoints": 46,
+  "pool_size": 6007,
+  "best_proxy_radius": 2.9486148852417764,
+  "best_official_radius": 2.94870532277861,
+  "best_candidate_sha256": "a3b9587cfed61c629d9cfeca7b4b11e2616c369dd2c63d61ec5b6e31ce1f6cd0",
+  "wall_s": 601.2793563549931,
+  "cpu_s": 620.8483557000001
+}

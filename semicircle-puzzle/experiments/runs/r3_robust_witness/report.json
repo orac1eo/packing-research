@@ -1,0 +1,351 @@
+{
+  "label": "witness",
+  "strict_radius": 2.9486900439844903,
+  "robust_ceiling_radius": 2.9485203770076773,
+  "polish_converged": false,
+  "worst_margin_violation": 3.294258332422063e-08,
+  "violated_pairs": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      2,
+      13
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      12,
+      14
+    ]
+  ],
+  "robust_gain": 0.0001696669768129766,
+  "contacts": 30,
+  "contacts_without_usable_penetration": [],
+  "rounded_valid": false,
+  "rounded_score": null,
+  "rounded_max_area": 7.499607784455797e-06,
+  "repaired_max_area": 1.0421245639721647e-06,
+  "grid_score": null,
+  "grid_valid": false,
+  "best_score": null,
+  "rows": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "kind": "arc-arc",
+      "penetration": 8.763610198797968e-05,
+      "usable": 8.613610198797968e-05
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "kind": "arc-flat",
+      "penetration": 0.0002746646255901544,
+      "usable": 0.00027316462559015444
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.057289252392621e-05,
+      "usable": 6.907289252392622e-05
+    },
+    {
+      "pair": [
+        0,
+        7
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.053762585460622e-05,
+      "usable": 6.903762585460623e-05
+    },
+    {
+      "pair": [
+        0,
+        8
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.060770898887635e-05,
+      "usable": 6.910770898887636e-05
+    },
+    {
+      "pair": [
+        0,
+        9
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.056257207631322e-05,
+      "usable": 6.906257207631323e-05
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "kind": "arc-arc",
+      "penetration": 8.762669321367778e-05,
+      "usable": 8.612669321367778e-05
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "kind": "arc-arc",
+      "penetration": 8.763153030076775e-05,
+      "usable": 8.613153030076775e-05
+    },
+    {
+      "pair": [
+        1,
+        12
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.054244392444442e-05,
+      "usable": 6.904244392444443e-05
+    },
+    {
+      "pair": [
+        1,
+        13
+      ],
+      "kind": "arc-arc",
+      "penetration": 8.762243978864868e-05,
+      "usable": 8.612243978864868e-05
+    },
+    {
+      "pair": [
+        1,
+        14
+      ],
+      "kind": "flat-flat",
+      "penetration": 5.855543974313982e-06,
+      "usable": 4.355543974313982e-06
+    },
+    {
+      "pair": [
+        2,
+        7
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.051137709539909e-05,
+      "usable": 6.901137709539909e-05
+    },
+    {
+      "pair": [
+        2,
+        10
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.057622553645882e-05,
+      "usable": 6.907622553645883e-05
+    },
+    {
+      "pair": [
+        2,
+        11
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.058056351692612e-05,
+      "usable": 6.908056351692612e-05
+    },
+    {
+      "pair": [
+        2,
+        13
+      ],
+      "kind": "arc-flat",
+      "penetration": 0.0006940850815000835,
+      "usable": 0.0006925850815000835
+    },
+    {
+      "pair": [
+        3,
+        9
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.054923973290973e-05,
+      "usable": 6.904923973290973e-05
+    },
+    {
+      "pair": [
+        4,
+        5
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.055856686598273e-05,
+      "usable": 6.905856686598273e-05
+    },
+    {
+      "pair": [
+        4,
+        8
+      ],
+      "kind": "flat-flat",
+      "penetration": 5.586069563601192e-06,
+      "usable": 4.086069563601192e-06
+    },
+    {
+      "pair": [
+        4,
+        9
+      ],
+      "kind": "flat-flat",
+      "penetration": 0.0006875770428552642,
+      "usable": 0.0006860770428552643
+    },
+    {
+      "pair": [
+        5,
+        6
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.058987261334427e-05,
+      "usable": 6.908987261334427e-05
+    },
+    {
+      "pair": [
+        5,
+        7
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.053661467727948e-05,
+      "usable": 6.903661467727949e-05
+    },
+    {
+      "pair": [
+        5,
+        8
+      ],
+      "kind": "flat-flat",
+      "penetration": 0.0009996923345675368,
+      "usable": 0.0009981923345675368
+    },
+    {
+      "pair": [
+        6,
+        7
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.0570039221308e-05,
+      "usable": 6.9070039221308e-05
+    },
+    {
+      "pair": [
+        6,
+        10
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.058761173713802e-05,
+      "usable": 6.908761173713802e-05
+    },
+    {
+      "pair": [
+        7,
+        8
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.057198511075755e-05,
+      "usable": 6.907198511075755e-05
+    },
+    {
+      "pair": [
+        8,
+        9
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.057379359201745e-05,
+      "usable": 6.907379359201745e-05
+    },
+    {
+      "pair": [
+        10,
+        11
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.057972411575355e-05,
+      "usable": 6.907972411575356e-05
+    },
+    {
+      "pair": [
+        11,
+        13
+      ],
+      "kind": "arc-flat",
+      "penetration": 7.059417349824048e-05,
+      "usable": 6.909417349824049e-05
+    },
+    {
+      "pair": [
+        12,
+        13
+      ],
+      "kind": "arc-arc",
+      "penetration": 8.768830101341416e-05,
+      "usable": 8.618830101341417e-05
+    },
+    {
+      "pair": [
+        12,
+        14
+      ],
+      "kind": "arc-arc",
+      "penetration": 8.764840757341562e-05,
+      "usable": 8.614840757341563e-05
+    }
+  ]
+}

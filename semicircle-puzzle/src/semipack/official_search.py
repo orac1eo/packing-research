@@ -18,10 +18,11 @@ from pathlib import Path
 import numpy as np
 
 from .geometry import PairTable
-from .io import state_from_placements, write_candidate
+from .io import state_from_placements, to_placements, write_candidate
+from .lattice import refine_official, repair_official
 from .model import unpack
 from .search import SearchConfig, move_kick
-from .tolerance import tolerance_polish
+from .tolerance import AREA_TOL, DEFAULT_TARGET, official_score, tolerance_polish
 
 
 @dataclass(frozen=True)
@@ -36,6 +37,9 @@ class ToleranceHopConfig:
     kick_sigma: float = 0.2
     kick_angle: float = 0.5
     kick_max_shapes: int = 2
+    target: float = DEFAULT_TARGET  # official area target of every polish
+    repair_sweeps: int = 12  # grid repair of a state whose rounding broke the tolerance
+    refine_sweeps: int = 20  # grid descent after a successful repair
     log_every: int = 10
 
 
@@ -58,7 +62,7 @@ def tolerance_hop(
         kick_max_shapes=cfg.kick_max_shapes,
     )
     t0 = time.perf_counter()
-    res = tolerance_polish(x0, pairs, rounds=cfg.rounds, verify=False)
+    res = tolerance_polish(x0, pairs, target=cfg.target, rounds=cfg.rounds, verify=False)
     x = res.state
     cur = res.radius
     best_proxy = cur
@@ -70,18 +74,28 @@ def tolerance_hop(
 
     def checkpoint(state: np.ndarray) -> None:
         nonlocal best_official, best_sha, checkpoints
-        checked = tolerance_polish(state, pairs, rounds=cfg.verify_rounds, verify=True)
-        if checked.placements is None or checked.score >= best_official:
+        checked = tolerance_polish(state, pairs, target=cfg.target, rounds=cfg.verify_rounds, verify=True)
+        placements, score = checked.placements, checked.score
+        if placements is None:
+            # Six-decimal rounding pushed a pair over the tolerance: project the last polished
+            # state onto the grid and descend under the official criterion.
+            repaired, info = repair_official(to_placements(checked.state), max_sweeps=cfg.repair_sweeps, seed=0)
+            if float(info["max_official_area"]) <= AREA_TOL:
+                refined, _ = refine_official(repaired, max_sweeps=cfg.refine_sweeps, seed=0)
+                result = official_score(refined)
+                if result.valid and result.score is not None:
+                    placements, score = refined, float(result.score)
+        if placements is None or score >= best_official:
             return
         tmp = out / "candidate.tmp.json"
-        digest = write_candidate(tmp, checked.placements)
+        digest = write_candidate(tmp, placements)
         tmp.replace(out / "candidate.json")
-        best_official, best_sha, checkpoints = checked.score, digest, checkpoints + 1
+        best_official, best_sha, checkpoints = score, digest, checkpoints + 1
         (out / "score.json").write_text(
             json.dumps(
                 {
                     "valid": True,
-                    "score": checked.score,
+                    "score": score,
                     "candidate_sha256": digest,
                     "trial": trials,
                     "max_official_area": float(checked.areas.max()),

@@ -1,0 +1,28 @@
+{
+  "run_id": "r2_pool_rank",
+  "created_utc": "2026-12-11T08:51:23+00:00",
+  "hypothesis": "H6: ranking distinct local minima by their official-tolerance radius beats the public record",
+  "method": "official-tolerance ranking of pooled local minima",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_pool_rank.py --run-id r2_pool_rank --pools experiments/runs/r2_pool_s41/pool experiments/runs/r2_pool_s42/pool experiments/runs/r2_pool_s43/pool experiments/runs/r2_pool_s44/pool --max-members 150 --screen-rounds 10 --top 10 --verify-rounds 26",
+  "config": {
+    "run_id": "r2_pool_rank",
+    "pools": [
+      "experiments/runs/r2_pool_s41/pool",
+      "experiments/runs/r2_pool_s42/pool",
+      "experiments/runs/r2_pool_s43/pool",
+      "experiments/runs/r2_pool_s44/pool"
+    ],
+    "max_members": 150,
+    "screen_rounds": 10,
+    "top": 10,
+    "verify_rounds": 26,
+    "target": 9.6e-07,
+    "hypothesis": "H6: ranking distinct local minima by their official-tolerance radius beats the public record"
+  },
+  "config_sha256": "9a0e190b9100a4c20106cbb4a5ec9a96c44b1ffe50c57a9c969c18e108ff8d3f",
+  "solver_revision": "uncommitted:9540fdaf851a",
+  "solver_sha256": "9540fdaf851af6e67621ee67aa74595d2d3b73634972d7e10bf0f1a24da95aad",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c",
+  "members": 150
+}

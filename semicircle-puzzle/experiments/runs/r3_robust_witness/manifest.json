@@ -1,0 +1,20 @@
+{
+  "run_id": "r3_robust_witness",
+  "created_utc": "2026-12-11T11:00:02+00:00",
+  "method": "rounding-robust tolerance ceiling",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_robust_ceiling.py --run-id r3_robust_witness --source solutions/published_rorz.json --label witness --area-target 1e-6 --robust-shift 1.5e-6 --save-rounded --polish-outer 200 --polish-maxiter 1000",
+  "config": {
+    "run_id": "r3_robust_witness",
+    "source": "solutions/published_rorz.json",
+    "label": "witness",
+    "area_target": 1e-06,
+    "robust_shift": 1.5e-06,
+    "sweeps": 300,
+    "polish_outer": 200,
+    "polish_maxiter": 1000,
+    "unusable_margin": 0.0,
+    "save_rounded": true
+  },
+  "source": "solutions/published_rorz.json",
+  "source_sha256": "cefac3368caae7f9dea0c4cdc0e87d869f3a9bd76ba75292b1cd4b7fff7c8fb9"
+}

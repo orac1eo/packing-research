@@ -1,0 +1,1662 @@
+[
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0040.json",
+    "proxy_radius": 2.948703627020857,
+    "screened_radius": 2.948559759388379,
+    "max_area": 2.7295288863259013e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    },
+    "verified_score": 2.948531491003093
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0067.json",
+    "proxy_radius": 2.9487129780730346,
+    "screened_radius": 2.948560570673408,
+    "max_area": 5.58554567824305e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    },
+    "verified_score": 2.9485341306178303
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0017.json",
+    "proxy_radius": 2.948687910731441,
+    "screened_radius": 2.9485607778047713,
+    "max_area": 2.877754136861758e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    },
+    "verified_score": 2.9485326950961444
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0012.json",
+    "proxy_radius": 2.9486820893582353,
+    "screened_radius": 2.9485632866456615,
+    "max_area": 2.587295643841519e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    },
+    "verified_score": 2.948534692741554
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0009.json",
+    "proxy_radius": 2.9486772218781896,
+    "screened_radius": 2.9485646155489986,
+    "max_area": 2.700688909503692e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    },
+    "verified_score": 2.9485362150301464
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0001.json",
+    "proxy_radius": 2.9486822224383906,
+    "screened_radius": 2.9485671294772984,
+    "max_area": 8.131093234046267e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    },
+    "verified_score": 2.9485389810743055
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0000.json",
+    "proxy_radius": 2.948674072495053,
+    "screened_radius": 2.948569177887832,
+    "max_area": 3.987990824503651e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    },
+    "verified_score": 2.948541110068401
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0016.json",
+    "proxy_radius": 2.9486869430614573,
+    "screened_radius": 2.9485692555862024,
+    "max_area": 7.686511218247365e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    },
+    "verified_score": 2.948543632526311
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0019.json",
+    "proxy_radius": 2.948690194246921,
+    "screened_radius": 2.9485715672763093,
+    "max_area": 5.908437598982492e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    },
+    "verified_score": 2.9485373919664943
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0050.json",
+    "proxy_radius": 2.948707652280913,
+    "screened_radius": 2.9485719765964706,
+    "max_area": 3.871791184858255e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    },
+    "verified_score": 2.9485385240716484
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0010.json",
+    "proxy_radius": 2.948678414191126,
+    "screened_radius": 2.948572072686938,
+    "max_area": 7.962497411937783e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0072.json",
+    "proxy_radius": 2.948715356275237,
+    "screened_radius": 2.9485747163067058,
+    "max_area": 3.334662527519916e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0125.json",
+    "proxy_radius": 2.9487283749866284,
+    "screened_radius": 2.94857490067268,
+    "max_area": 2.7368100634388033e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0029.json",
+    "proxy_radius": 2.9486999298387895,
+    "screened_radius": 2.948574984575502,
+    "max_area": 1.7614571502270683e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0036.json",
+    "proxy_radius": 2.948702110129826,
+    "screened_radius": 2.9485760792651043,
+    "max_area": 9.664105438355025e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0079.json",
+    "proxy_radius": 2.9487170304352754,
+    "screened_radius": 2.948578711067339,
+    "max_area": 9.621445331623903e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0001.json",
+    "proxy_radius": 2.948658289457777,
+    "screened_radius": 2.9485789231870796,
+    "max_area": 4.099134347751104e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0013.json",
+    "proxy_radius": 2.948682708724624,
+    "screened_radius": 2.9485800370840587,
+    "max_area": 8.047896401131338e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0015.json",
+    "proxy_radius": 2.948684222854228,
+    "screened_radius": 2.9485819768913566,
+    "max_area": 5.180877471994965e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0013.json",
+    "proxy_radius": 2.9487210778889157,
+    "screened_radius": 2.948582258270377,
+    "max_area": 5.483606674405728e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0000.json",
+    "proxy_radius": 2.9486148852417764,
+    "screened_radius": 2.9485824227628976,
+    "max_area": 8.1479385752799e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0022.json",
+    "proxy_radius": 2.948692388021282,
+    "screened_radius": 2.948582523910725,
+    "max_area": 1.9795644147259195e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0006.json",
+    "proxy_radius": 2.948675368025982,
+    "screened_radius": 2.9485828842903645,
+    "max_area": 9.89305820993791e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0092.json",
+    "proxy_radius": 2.948721681519178,
+    "screened_radius": 2.9485865518888326,
+    "max_area": 3.925211496930034e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0019.json",
+    "proxy_radius": 2.948726505306503,
+    "screened_radius": 2.9485866320410605,
+    "max_area": 2.804557229896254e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0049.json",
+    "proxy_radius": 2.948707545509278,
+    "screened_radius": 2.9485876512971467,
+    "max_area": 2.8416819682495665e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0005.json",
+    "proxy_radius": 2.948673850230519,
+    "screened_radius": 2.9485880923710432,
+    "max_area": 5.63942887789725e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0003.json",
+    "proxy_radius": 2.948666765704489,
+    "screened_radius": 2.9485887518345297,
+    "max_area": 2.870385442964437e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0007.json",
+    "proxy_radius": 2.948709814049677,
+    "screened_radius": 2.948589978241467,
+    "max_area": 9.634649217013148e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0096.json",
+    "proxy_radius": 2.9487219261871322,
+    "screened_radius": 2.948590023268174,
+    "max_area": 1.0377909524218227e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0026.json",
+    "proxy_radius": 2.9486955845217526,
+    "screened_radius": 2.948590868274314,
+    "max_area": 2.7475972873308796e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0057.json",
+    "proxy_radius": 2.9487099516398554,
+    "screened_radius": 2.9485924955165603,
+    "max_area": 5.673017082346286e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0008.json",
+    "proxy_radius": 2.9486769159191963,
+    "screened_radius": 2.9485930317987243,
+    "max_area": 7.86574241668824e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0015.json",
+    "proxy_radius": 2.948722286894353,
+    "screened_radius": 2.9485931873858946,
+    "max_area": 2.7846895635865027e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0023.json",
+    "proxy_radius": 2.948693563099246,
+    "screened_radius": 2.948594771725212,
+    "max_area": 1.910090128128996e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0045.json",
+    "proxy_radius": 2.94870582876112,
+    "screened_radius": 2.948594903030821,
+    "max_area": 4.141088992017837e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0051.json",
+    "proxy_radius": 2.948707687922275,
+    "screened_radius": 2.9485955287392054,
+    "max_area": 8.65329955106437e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0048.json",
+    "proxy_radius": 2.9487075355265167,
+    "screened_radius": 2.948596478145145,
+    "max_area": 8.022523809351858e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0002.json",
+    "proxy_radius": 2.948666442584339,
+    "screened_radius": 2.9485968239933724,
+    "max_area": 3.0857604708057017e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0008.json",
+    "proxy_radius": 2.9487126656213722,
+    "screened_radius": 2.948597508845896,
+    "max_area": 2.0981318845092467e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0127.json",
+    "proxy_radius": 2.948728685914518,
+    "screened_radius": 2.9485978639670236,
+    "max_area": 7.870096424236191e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0007.json",
+    "proxy_radius": 2.9486758219648346,
+    "screened_radius": 2.9485978725357005,
+    "max_area": 5.570227585442172e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0081.json",
+    "proxy_radius": 2.9487179843424225,
+    "screened_radius": 2.9485987172581227,
+    "max_area": 1.9859575231364416e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0028.json",
+    "proxy_radius": 2.948699758304063,
+    "screened_radius": 2.948598999971657,
+    "max_area": 2.582536875038788e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0119.json",
+    "proxy_radius": 2.9487275548922742,
+    "screened_radius": 2.9485991615090454,
+    "max_area": 2.8418670210591673e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0004.json",
+    "proxy_radius": 2.9486724520327785,
+    "screened_radius": 2.948599250115866,
+    "max_area": 2.745784059423978e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0018.json",
+    "proxy_radius": 2.9487253415751637,
+    "screened_radius": 2.9486003818334363,
+    "max_area": 2.812316180988983e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0041.json",
+    "proxy_radius": 2.948703981060749,
+    "screened_radius": 2.9486010772494327,
+    "max_area": 2.7773812199312895e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0061.json",
+    "proxy_radius": 2.9487105028438934,
+    "screened_radius": 2.948601320687939,
+    "max_area": 3.2248846514122147e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0025.json",
+    "proxy_radius": 2.9486949472352215,
+    "screened_radius": 2.9486018489448895,
+    "max_area": 9.614279357384239e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0054.json",
+    "proxy_radius": 2.9487088009279825,
+    "screened_radius": 2.9486019217793915,
+    "max_area": 1.9002710734870472e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0031.json",
+    "proxy_radius": 2.9487006887258143,
+    "screened_radius": 2.9486030541203276,
+    "max_area": 2.6181424926607297e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0065.json",
+    "proxy_radius": 2.948711171945768,
+    "screened_radius": 2.9486031821366447,
+    "max_area": 5.679943107066041e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0016.json",
+    "proxy_radius": 2.9487228396560377,
+    "screened_radius": 2.9486034131146264,
+    "max_area": 2.7940317554597804e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0005.json",
+    "proxy_radius": 2.948702620801213,
+    "screened_radius": 2.9486036476175554,
+    "max_area": 2.741118434108726e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0064.json",
+    "proxy_radius": 2.9487108201119567,
+    "screened_radius": 2.9486038077983325,
+    "max_area": 2.6340685700213783e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0004.json",
+    "proxy_radius": 2.948699389224906,
+    "screened_radius": 2.9486045075777154,
+    "max_area": 9.965615243578974e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0071.json",
+    "proxy_radius": 2.948714523036708,
+    "screened_radius": 2.948605159919416,
+    "max_area": 5.505519869208702e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0047.json",
+    "proxy_radius": 2.9487074974052634,
+    "screened_radius": 2.9486052844883104,
+    "max_area": 8.21190830882655e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0043.json",
+    "proxy_radius": 2.9487044842135766,
+    "screened_radius": 2.9486053921527824,
+    "max_area": 2.9236776094636633e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0011.json",
+    "proxy_radius": 2.948718549064169,
+    "screened_radius": 2.9486054785974467,
+    "max_area": 2.8651647949224452e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0002.json",
+    "proxy_radius": 2.948689828560431,
+    "screened_radius": 2.9486057739901432,
+    "max_area": 1.8770189001426907e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0009.json",
+    "proxy_radius": 2.9487155248144914,
+    "screened_radius": 2.948605978615923,
+    "max_area": 9.617067623032467e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0063.json",
+    "proxy_radius": 2.94871070552263,
+    "screened_radius": 2.948606009787615,
+    "max_area": 2.3148759307415805e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0116.json",
+    "proxy_radius": 2.9487269369770663,
+    "screened_radius": 2.9486068178252722,
+    "max_area": 2.6802799932010125e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0021.json",
+    "proxy_radius": 2.9486918203663603,
+    "screened_radius": 2.948606850393571,
+    "max_area": 2.9089560787260264e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0014.json",
+    "proxy_radius": 2.94872161483513,
+    "screened_radius": 2.948607126711621,
+    "max_area": 9.65812766151597e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0017.json",
+    "proxy_radius": 2.948724590241907,
+    "screened_radius": 2.948608228959393,
+    "max_area": 2.9016345103830464e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0111.json",
+    "proxy_radius": 2.9487255167425994,
+    "screened_radius": 2.9486085070188586,
+    "max_area": 9.6137830282679e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0052.json",
+    "proxy_radius": 2.9487078553773407,
+    "screened_radius": 2.94860922572665,
+    "max_area": 4.126360083906214e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0014.json",
+    "proxy_radius": 2.9486839447289044,
+    "screened_radius": 2.948609402678361,
+    "max_area": 1.8675180240002262e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0100.json",
+    "proxy_radius": 2.948722275881136,
+    "screened_radius": 2.9486095841605766,
+    "max_area": 1.874850997428187e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0006.json",
+    "proxy_radius": 2.9487069630856166,
+    "screened_radius": 2.9486103434168505,
+    "max_area": 7.915972982830422e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0058.json",
+    "proxy_radius": 2.9487103105617067,
+    "screened_radius": 2.948611307655956,
+    "max_area": 1.5887274128579339e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0109.json",
+    "proxy_radius": 2.9487251551073106,
+    "screened_radius": 2.9486135055704588,
+    "max_area": 2.7970674324352507e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0032.json",
+    "proxy_radius": 2.9487012703478985,
+    "screened_radius": 2.9486146243860603,
+    "max_area": 2.7519097299072586e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0042.json",
+    "proxy_radius": 2.9487040199993753,
+    "screened_radius": 2.9486153037017826,
+    "max_area": 2.618814619490692e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0068.json",
+    "proxy_radius": 2.9487131040272074,
+    "screened_radius": 2.9486153470217307,
+    "max_area": 4.004218129549546e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0010.json",
+    "proxy_radius": 2.948718015225406,
+    "screened_radius": 2.9486153598391263,
+    "max_area": 1.0688656157892314e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0073.json",
+    "proxy_radius": 2.9487160472645817,
+    "screened_radius": 2.948615452557415,
+    "max_area": 5.552882177617862e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0003.json",
+    "proxy_radius": 2.948695666037921,
+    "screened_radius": 2.948615715591432,
+    "max_area": 1.1408022537985678e-05,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0066.json",
+    "proxy_radius": 2.9487119099678973,
+    "screened_radius": 2.9486162137285055,
+    "max_area": 2.292338346594636e-05,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0062.json",
+    "proxy_radius": 2.9487105705071817,
+    "screened_radius": 2.948616229742401,
+    "max_area": 2.7536815151433184e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0075.json",
+    "proxy_radius": 2.9487163083771097,
+    "screened_radius": 2.948616601033438,
+    "max_area": 3.816622383246905e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0076.json",
+    "proxy_radius": 2.948716607773377,
+    "screened_radius": 2.9486175840953073,
+    "max_area": 1.9814240795941987e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0129.json",
+    "proxy_radius": 2.9487288518041517,
+    "screened_radius": 2.948617652158955,
+    "max_area": 2.7533987891152553e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0030.json",
+    "proxy_radius": 2.9487005254409864,
+    "screened_radius": 2.9486188588747178,
+    "max_area": 2.7493317808253694e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0108.json",
+    "proxy_radius": 2.948725065872411,
+    "screened_radius": 2.9486191679913736,
+    "max_area": 1.881285412822284e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0106.json",
+    "proxy_radius": 2.9487240966025747,
+    "screened_radius": 2.948619772599721,
+    "max_area": 2.8126544681980335e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0115.json",
+    "proxy_radius": 2.9487267129911108,
+    "screened_radius": 2.9486200901755564,
+    "max_area": 2.690443637307591e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0020.json",
+    "proxy_radius": 2.948690204587739,
+    "screened_radius": 2.948620288687413,
+    "max_area": 2.7765353748000034e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0101.json",
+    "proxy_radius": 2.948722308160029,
+    "screened_radius": 2.9486209507403394,
+    "max_area": 2.780817161087756e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0069.json",
+    "proxy_radius": 2.94871372343773,
+    "screened_radius": 2.948621170968053,
+    "max_area": 2.987442461243895e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0097.json",
+    "proxy_radius": 2.9487219597238443,
+    "screened_radius": 2.948621650715413,
+    "max_area": 3.9804630995138664e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0114.json",
+    "proxy_radius": 2.9487262528593265,
+    "screened_radius": 2.9486217143593776,
+    "max_area": 9.925128488363244e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0091.json",
+    "proxy_radius": 2.9487214993062962,
+    "screened_radius": 2.9486217737137967,
+    "max_area": 5.6647664128270515e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0070.json",
+    "proxy_radius": 2.9487140299983174,
+    "screened_radius": 2.9486220940205734,
+    "max_area": 9.730390130116418e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0083.json",
+    "proxy_radius": 2.948718435987555,
+    "screened_radius": 2.948622182859065,
+    "max_area": 9.805993703833663e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0034.json",
+    "proxy_radius": 2.948701644532004,
+    "screened_radius": 2.9486229353136113,
+    "max_area": 2.7378517134115497e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0018.json",
+    "proxy_radius": 2.94869014751751,
+    "screened_radius": 2.9486235338122255,
+    "max_area": 2.5504605854620434e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0033.json",
+    "proxy_radius": 2.948701483909899,
+    "screened_radius": 2.948623636067566,
+    "max_area": 9.611829670717978e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0098.json",
+    "proxy_radius": 2.9487219606685198,
+    "screened_radius": 2.9486247451442527,
+    "max_area": 2.5914390140336185e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0089.json",
+    "proxy_radius": 2.9487208532404434,
+    "screened_radius": 2.9486248153207963,
+    "max_area": 5.528272947501439e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0128.json",
+    "proxy_radius": 2.9487288137452063,
+    "screened_radius": 2.948625296115002,
+    "max_area": 2.761931220782905e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0056.json",
+    "proxy_radius": 2.948709914041229,
+    "screened_radius": 2.9486255056075743,
+    "max_area": 3.071844002660578e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0093.json",
+    "proxy_radius": 2.9487217620404986,
+    "screened_radius": 2.948625604214587,
+    "max_area": 3.815121368394503e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0024.json",
+    "proxy_radius": 2.9486944655107172,
+    "screened_radius": 2.948625695409887,
+    "max_area": 8.037715998712747e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0053.json",
+    "proxy_radius": 2.9487085359975094,
+    "screened_radius": 2.9486267004658195,
+    "max_area": 1.8065650985317764e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0110.json",
+    "proxy_radius": 2.948725490300747,
+    "screened_radius": 2.94862784742899,
+    "max_area": 8.061438740860968e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0087.json",
+    "proxy_radius": 2.9487204371208944,
+    "screened_radius": 2.9486282931244467,
+    "max_area": 2.811199590139063e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0074.json",
+    "proxy_radius": 2.9487161347465167,
+    "screened_radius": 2.948629362609463,
+    "max_area": 2.8999272906805525e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0102.json",
+    "proxy_radius": 2.948722793430369,
+    "screened_radius": 2.9486311648698593,
+    "max_area": 8.143063637741593e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0027.json",
+    "proxy_radius": 2.948696579721621,
+    "screened_radius": 2.948631320799908,
+    "max_area": 5.669660511243749e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0122.json",
+    "proxy_radius": 2.9487281842775617,
+    "screened_radius": 2.94863142374318,
+    "max_area": 3.4627501703251048e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0118.json",
+    "proxy_radius": 2.9487273803397818,
+    "screened_radius": 2.9486320064830567,
+    "max_area": 2.7470851296709933e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0105.json",
+    "proxy_radius": 2.9487230736520327,
+    "screened_radius": 2.9486323278498414,
+    "max_area": 1.7119671732517375e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0046.json",
+    "proxy_radius": 2.9487061451865944,
+    "screened_radius": 2.9486333997653236,
+    "max_area": 1.9215170204746286e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0121.json",
+    "proxy_radius": 2.9487281745638163,
+    "screened_radius": 2.9486340380849767,
+    "max_area": 2.810369523310474e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0055.json",
+    "proxy_radius": 2.948709406581803,
+    "screened_radius": 2.9486343509960373,
+    "max_area": 2.7851492505150015e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0080.json",
+    "proxy_radius": 2.948717968701819,
+    "screened_radius": 2.948634872777881,
+    "max_area": 1.9236891416933424e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0060.json",
+    "proxy_radius": 2.9487104306481093,
+    "screened_radius": 2.948635206787214,
+    "max_area": 2.8275106332847678e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0124.json",
+    "proxy_radius": 2.9487283194862166,
+    "screened_radius": 2.9486357532173435,
+    "max_area": 5.5544337653971315e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0059.json",
+    "proxy_radius": 2.948710315131227,
+    "screened_radius": 2.9486358829378716,
+    "max_area": 1.7126774712958799e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0038.json",
+    "proxy_radius": 2.9487029357922223,
+    "screened_radius": 2.948636801585567,
+    "max_area": 2.77349178731464e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0044.json",
+    "proxy_radius": 2.948705043258083,
+    "screened_radius": 2.9486370408532476,
+    "max_area": 2.4575206887842007e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0085.json",
+    "proxy_radius": 2.948719818060159,
+    "screened_radius": 2.948638834023864,
+    "max_area": 1.1407183997571849e-05,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0078.json",
+    "proxy_radius": 2.9487167581459754,
+    "screened_radius": 2.9486389558687724,
+    "max_area": 3.6690708922430866e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0099.json",
+    "proxy_radius": 2.94872196156798,
+    "screened_radius": 2.948640808727688,
+    "max_area": 9.979965554881268e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0077.json",
+    "proxy_radius": 2.9487166565343195,
+    "screened_radius": 2.9486411651067717,
+    "max_area": 7.985179953332262e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0120.json",
+    "proxy_radius": 2.9487280468854977,
+    "screened_radius": 2.9486416254857044,
+    "max_area": 1.6058940197871483e-05,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0126.json",
+    "proxy_radius": 2.9487283777007853,
+    "screened_radius": 2.9486417455775094,
+    "max_area": 2.369034317885124e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0123.json",
+    "proxy_radius": 2.9487282752522592,
+    "screened_radius": 2.948642338402744,
+    "max_area": 1.6019835102989612e-05,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0094.json",
+    "proxy_radius": 2.9487218950094123,
+    "screened_radius": 2.948643022647138,
+    "max_area": 2.549327746478632e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0117.json",
+    "proxy_radius": 2.948727346940104,
+    "screened_radius": 2.948643639259506,
+    "max_area": 8.219479356878485e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0107.json",
+    "proxy_radius": 2.948724547364982,
+    "screened_radius": 2.9486538024208504,
+    "max_area": 1.8643153509328646e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0084.json",
+    "proxy_radius": 2.948718824945701,
+    "screened_radius": 2.9486541819695993,
+    "max_area": 9.934191435405506e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0088.json",
+    "proxy_radius": 2.9487205557091927,
+    "screened_radius": 2.9486572147656256,
+    "max_area": 9.804995895729291e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0082.json",
+    "proxy_radius": 2.9487182790250155,
+    "screened_radius": 2.9486591582408175,
+    "max_area": 1.919748274616457e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0035.json",
+    "proxy_radius": 2.9487019260838814,
+    "screened_radius": 2.9486593855902403,
+    "max_area": 1.9355547955882205e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0086.json",
+    "proxy_radius": 2.948720084530308,
+    "screened_radius": 2.948659902383545,
+    "max_area": 1.3031625435946455e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0103.json",
+    "proxy_radius": 2.9487228759164914,
+    "screened_radius": 2.9486616339932055,
+    "max_area": 8.200021678764238e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0104.json",
+    "proxy_radius": 2.9487229331029727,
+    "screened_radius": 2.9486617091737184,
+    "max_area": 2.043346851282755e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0090.json",
+    "proxy_radius": 2.9487212484546967,
+    "screened_radius": 2.948662230899141,
+    "max_area": 2.351260177330566e-05,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s44/pool/pool_0012.json",
+    "proxy_radius": 2.948720790887951,
+    "screened_radius": 2.948665488356368,
+    "max_area": 2.7813463042702935e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0112.json",
+    "proxy_radius": 2.9487255311247114,
+    "screened_radius": 2.948665574972544,
+    "max_area": 2.090041607730867e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0039.json",
+    "proxy_radius": 2.948703004549536,
+    "screened_radius": 2.948666242776783,
+    "max_area": 9.605878334610163e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0095.json",
+    "proxy_radius": 2.9487219104970066,
+    "screened_radius": 2.9486740296102276,
+    "max_area": 1.1405410733520361e-05,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0011.json",
+    "proxy_radius": 2.9486818721792765,
+    "screened_radius": 2.9486783164423476,
+    "max_area": 2.589699996269632e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0113.json",
+    "proxy_radius": 2.948725632593736,
+    "screened_radius": 2.948685013703941,
+    "max_area": 2.9876024043824454e-06,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  },
+  {
+    "source": "experiments/runs/r2_pool_s43/pool/pool_0037.json",
+    "proxy_radius": 2.948702514260884,
+    "screened_radius": 2.9487161373807056,
+    "max_area": 9.615504371664144e-07,
+    "contacts": {
+      "arc-arc": 6,
+      "arc-flat": 20,
+      "flat-flat": 4
+    }
+  }
+]

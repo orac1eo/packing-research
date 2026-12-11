@@ -1,0 +1,26 @@
+{
+  "run_id": "r3_push_witness",
+  "created_utc": "2026-12-11T10:45:37+00:00",
+  "hypothesis": "Round 3: the round-2 pipeline applied to the public witness basin, which has 6.34e-6 of slack above its robust ceiling",
+  "method": "full-tolerance polish and official lattice refinement",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_tolerance_push.py --run-id r3_push_witness --source solutions/published_rorz.json --target 0.985e-6 --rounds 60 --sweeps 300 --continue-depths --area-tol 0.996e-6 --hypothesis Round 3: the round-2 pipeline applied to the public witness basin, which has 6.34e-6 of slack above its robust ceiling",
+  "config": {
+    "run_id": "r3_push_witness",
+    "source": "solutions/published_rorz.json",
+    "target": 9.85e-07,
+    "rounds": 60,
+    "sweeps": 300,
+    "penalty": 1000000.0,
+    "area_tol": 9.96e-07,
+    "rounding_aware": false,
+    "continue_depths": true,
+    "hypothesis": "Round 3: the round-2 pipeline applied to the public witness basin, which has 6.34e-6 of slack above its robust ceiling"
+  },
+  "config_sha256": "afe08b40cdfdc901a55b75392512a2c2357104edb26d6e40e29bb1d2dae78ad6",
+  "source": "solutions/published_rorz.json",
+  "source_sha256": "cefac3368caae7f9dea0c4cdc0e87d869f3a9bd76ba75292b1cd4b7fff7c8fb9",
+  "solver_revision": "uncommitted:56f5eb078182",
+  "solver_sha256": "56f5eb07818228eb5d67e596ba57f4947d8bbf25b04d73997d7897ebc0adc115",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c"
+}

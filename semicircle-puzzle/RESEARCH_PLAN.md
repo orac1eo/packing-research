@@ -1,12 +1,12 @@
 # Research plan: packing 15 unit semicircles in a circle
 
-**Status:** research workspace ready, 2026-12-11. The official scorer is pinned, its baseline and a published candidate have been reproduced, and 33 project/upstream tests passed. No original search round, MiniMax Code run, or leaderboard submission has been performed in this workspace. The user will start MiniMax Code locally.
+**Status:** three research rounds executed on 2026-12-11 and two candidates submitted (see `solutions/SOURCES.md` and `experiments/round3_ceiling.md`); 64 project/upstream tests pass. The workspace is ready for handover: read `TOP1_BRIEF.md` for the current state of the problem.
 
 ## 1. Research question and success criteria
 
 Find a placement of 15 closed unit semicircles with disjoint interiors that minimizes the radius (R) of a containing circle. Produce an independently reproducible numerical construction, explain how it was found, and distinguish a best-known construction from a proof of global optimality. The competition-specific objective is the score returned by the pinned official harness after six-decimal rounding.
 
-The indexed [Optimization Arena page](https://www.optimizationarena.com/packing) displays `2.94853`, a five-decimal public reference rather than a verified exact or current record. The [published Rory McMeekin repository](https://github.com/rorz/shape-packing-challenge) reports a 2026-11-04 first-place radius of `2.9485269238856113`; that historical report must be refreshed before a record claim. This workspace has independently reproduced the public witness at `2.948526950912552` with the pinned local scorer. Recheck the live leaderboard at the start and end of solving. Compare exact scores and provenance, never just five-decimal display values. The official baseline is `3.50` in the [challenge repository](https://github.com/benedictbrady/shape-packing-challenge).
+The indexed [Optimization Arena page](https://www.optimizationarena.com/packing) displays `2.94853`, a five-decimal public reference rather than a verified exact or current record. The [published Rory McMeekin repository](https://github.com/rorz/shape-packing-challenge) reports that the leaderboard's first place on 2026-11-04 was `2.9485269238856113` (a different entry, whose coordinates are not public) and that its own submitted entry was `2.948526966725367`; those historical reports must be refreshed before a record claim. This workspace has independently reproduced the public witness at `2.948526950912552` with the pinned local scorer. Recheck the live leaderboard at the start and end of solving. Compare exact scores and provenance, never just five-decimal display values. The official baseline is `3.50` in the [challenge repository](https://github.com/benedictbrady/shape-packing-challenge).
 
 Deliverables at completion:
 

@@ -21,14 +21,21 @@ inscribed polygons is at most $10^{-6}$.  We therefore separate two standards: a
 feasible} packing, whose true semicircles have disjoint interiors, and an \emph{officially valid}
 one.  Starting from random seeds and without using any public solution as a seed, we obtain a
 strictly feasible construction of radius \StrictRadius{} and an officially valid construction of
-radius \OfficialRadius{}.  For comparison, the attributed public record has radius \WitnessRadius{}
+radius \OfficialRadius{}.  A second round continues the tolerance polish from that candidate's
+penetration depths and lowers the officially valid radius to \RoundTwoRadius{}.  For comparison,
+the attributed public record has radius \WitnessRadius{}
 but is not strictly feasible; polishing its basin to strict feasibility gives \WitnessStrictRadius{}.
 The area bound is $\sqrt{15/2}=2.73861\ldots$; no matching lower bound is known and we do not claim
 optimality.  The search uses an exact signed-clearance model derived from the support function of
 the half disk, a compiled kernel with an in-kernel L-BFGS, and basin hopping over soft-penalty local
 minima.  A predeclared round of eight five-minute pilots with two ablations shows that a soft-start
 penalty schedule is necessary and that a void-reinsertion move is not; a post-hoc experiment shows
-that the official-tolerance landscape has local minima of its own.
+that the official-tolerance landscape has local minima of its own.  A second round shows that the
+usable area target is limited by six-decimal rounding rather than by the continuous optimisation,
+and that a pooled search over near-optimal local minima does not find a better basin.  A final
+analysis compares the two basins under identical settings: the public basin is $8.6\times10^{-6}$
+smaller in the strict radius, our basin realises $5.8\times10^{-6}$ more tolerance gain, and a
+fixed-margin polish turns out not to give a usable ceiling.
 \end{abstract}
 
 \section{Introduction}
@@ -313,6 +320,116 @@ tolerance-landscape hops (seeds 31 and 32, 600\,s each, \HopTrials{} trials in t
 the latter to \OfficialRadius{}.  In the final candidate every true intersection area is at most
 \OfficialMaxArea{} and the largest official polygon area is $9.88\times10^{-7}$.
 
+\subsection{Round 2: how far the official tolerance can be pushed}\label{sec:round2}
+
+The leaderboard read at the start of round 2 showed the top fifteen entries inside a band of
+$3.1\times10^{-6}$, which is the scale of the tolerance exploitation rather than of the strict
+radius.  Round 2 therefore continued the tolerance polish from the incumbent's penetration
+depths at a raised area target, repaired the rounded state on the six-decimal grid and descended
+under the official criterion.  Table~\ref{tab:targets} shows the sweep.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lll}
+\toprule
+Area target & Official radius & Outcome \\
+\midrule
+$0.96\times10^{-6}$ & \OfficialRadius{} & round 1, submitted \\
+$0.98\times10^{-6}$ & 2.948529687 & valid \\
+$0.985\times10^{-6}$ & \RoundTwoLocalBest{} & locally valid, rejected by the server \\
+$0.985\times10^{-6}$, capped at $0.996\times10^{-6}$ & \RoundTwoRadius{} & valid, submitted \\
+$0.986\times10^{-6}$ & 2.948529447 & valid \\
+$0.987\times10^{-6}$ & 2.948529416 & valid \\
+$0.988\times10^{-6}$ & 2.948529200 & valid \\
+$0.99\times10^{-6}$ & --- & every rounded state invalid \\
+\bottomrule
+\end{tabular}
+\caption{Official-tolerance target against the resulting officially valid radius.  Every row
+continues the polish from the incumbent's penetration depths, then repairs and descends on the
+six-decimal grid.}
+\label{tab:targets}
+\end{table}
+
+The failure at $0.99\times10^{-6}$ is a rounding effect and not an optimisation failure: the
+unrounded states reach $2.9485283$, below the public record, but every one of them is invalid
+after six-decimal rounding.  A flat-edge contact of overlap length $L$ changes its intersection
+area by about $L\times10^{-6}$ per grid step, which is larger than the tolerance itself, so a
+uniform target above $0.985\times10^{-6}$ cannot survive rounding.  The grid repair that follows
+the polish works when the rounded state is only slightly over the tolerance and stalls at
+$1.0047\times10^{-6}$ otherwise: in a jammed packing one grid step cannot lower one contact's
+area without raising another.
+
+Three further arms were negative.  A pooled search over the distinct relaxed minima of four
+from-scratch runs, ranked by the official criterion, did not beat the incumbent: the best of 150
+pooled states verified at \PoolRankRadius{}.  All 150 share one contact census, so the pool is a
+sample of relaxed states of our own basin and not a set of basins.  A tolerance hop that restarts
+the polish from strict feasibility after every kick reached \HopT98Radius{} at a $0.98\times10^{-6}$
+target and \HopFullRadius{} at $0.99\times10^{-6}$, both worse than continuing from the incumbent's
+depths.  A rounding-aware per-pair target converged to a valid but conservative state at
+2.948531204.
+
+The server's validator turned out to be stricter than the pinned local scorer.  The locally best
+candidate of round 2, \RoundTwoLocalBest{}, sits at the local tolerance limit (largest official
+area $9.99998\times10^{-7}$) and the server rejected it, naming two pairs whose local areas are
+$9.99998\times10^{-7}$ and $9.98791\times10^{-7}$ while accepting a third at
+$9.99387\times10^{-7}$.  The server's areas therefore differ from the local ones by a few
+$10^{-9}$, pair by pair, which is invisible to the local score but decides validity.  Capping the
+largest official area at $0.996\times10^{-6}$, just below the largest area the server accepted in
+round 1, gives the submitted candidate \texttt{solutions/round2\_official.json} at
+\RoundTwoRadius{} with largest official area \RoundTwoMaxArea{} and largest true intersection area
+\RoundTwoMaxTrueArea{}; like the public record it is an official-score result and not a strictly
+feasible packing.
+
+\subsection{How much the tolerance can still buy}\label{sec:ceiling}
+
+The tolerance gain is a first-order effect.  Relaxing each of the thirty contacts of a strictly
+feasible packing alone, up to the penetration at which the official area reaches $10^{-6}$, and
+summing the thirty radius drops gives the same number as relaxing all contacts at once, to within
+0.3\% in both basins.  Table~\ref{tab:ceiling} collects the result.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lll}
+\toprule
+Quantity & Our basin & Public witness basin \\
+\midrule
+Strict radius, polished at margin $5\times10^{-6}$ & 2.948698237 & 2.948690058 \\
+Strict radius, same polish and lattice refinement & 2.948693367 & 2.948684800 \\
+Sum of single-contact gains & $1.7208\times10^{-4}$ & $1.7110\times10^{-4}$ \\
+All-contacts gain (margin polish, not feasible) & $1.7261\times10^{-4}$ & $1.7242\times10^{-4}$ \\
+Best officially valid radius & \RoundTwoRadius{} & \WitnessRadius{} \\
+Gain actually realised & $1.644\times10^{-4}$ & $1.578\times10^{-4}$ \\
+\bottomrule
+\end{tabular}
+\caption{The ceiling of the official-tolerance gain.  The ceiling is the radius of a polish in
+which every contact may penetrate up to the full $10^{-6}$ area.}
+\label{tab:ceiling}
+\end{table}
+
+The ceiling columns of Table~\ref{tab:ceiling} were withdrawn after the run: a polish with one
+fixed penetration margin per contact does not converge (14 of 30 contacts still violate their
+margin by up to $3.3\times10^{-8}$ after 200 outer iterations), and, more importantly, the
+allowed penetration is only valid for the geometry it was computed for.  A margin derived from a
+corner contact is far too generous once that contact has become flat-like, and the rounded states
+of both ceilings have a largest area of $7.5\times10^{-6}$ to $7.8\times10^{-6}$.  Annealing such
+a state back into the feasible set costs about $7.5\times10^{-6}$ of radius.  We therefore have no
+reliable estimate of how much tolerance gain is left in either basin.
+
+What survives is the comparison of the two basins under identical settings: the public witness
+basin is $8.6\times10^{-6}$ smaller in the strict radius (2.948684800 against 2.948693367) and
+realises $5.8\times10^{-6}$ less gain ($1.578\times10^{-4}$ against $1.644\times10^{-4}$), so the
+two end up $2.1\times10^{-6}$ apart.  A basin with the witness's strict radius and our gain would
+score about 2.9485204, which is $6.5\times10^{-6}$ below the record; that is the target for a new
+basin.
+
+The penetration allowed for a $10^{-6}$ area depends on the contact geometry: about $5\times10^{-7}$
+for a flat--flat contact, $6.5\times10^{-5}$ for an arc--flat contact, $8.3\times10^{-5}$ for an
+arc--arc contact, and $7\times10^{-4}$ to $10^{-3}$ for a corner contact, where the area grows like
+the square of the penetration.  The most valuable contacts of both basins are corner contacts;
+flat--flat contacts are worth almost nothing and are exactly the ones that rounding destroys.
+The quantity that decides a basin's rank is therefore its ceiling, the strict radius minus the
+tolerance gain, and not its strict radius.
+
 \subsection{Contact geometry}
 
 Our two constructions have isomorphic contact graphs: thirty contacts with the degree sequence
@@ -336,8 +453,9 @@ circle is drawn in red.}
 
 \subsection{Compute}
 
-The recorded runs used \TotalCompute{} of wall-clock time in single processes.  Development
-smoke tests, the kernel parity tests and the audits are not included in this figure.
+The recorded runs of round 1 used \TotalCompute{} of wall-clock time in single processes and
+those of round 2 \RoundTwoCompute{}.  Development smoke tests, the kernel parity tests and the
+audits are not included in these figures.
 
 \subsection{Submissions and the server scorer}
 
@@ -347,7 +465,9 @@ one after the ten-minute cooldown (submission \OfficialSubmissionId{}).  The ser
 endpoint scored the strict file at \ServerStrictScore{}, against \StrictRadius{} from the pinned
 local scorer, a difference of $1.19\times10^{-7}$; for the official file the two scores agree to
 all printed digits.  The discrepancy is therefore candidate-dependent and numerical rather than a
-different scorer version.  An enclosing circle computed from sampled boundary points alone does
+different scorer version.  The round-2 candidate was submitted as \RoundTwoSubmissionId{} after the
+server's validation endpoint accepted it, and the server score agrees with the local one to all
+printed digits.  An enclosing circle computed from sampled boundary points alone does
 not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Every radius in this
 paper is the local score.
 
@@ -358,10 +478,15 @@ infeasible.  Its deepest penetration is \WitnessMaxDepth{} and its largest true 
 is \WitnessMaxArea{}, slightly above the tolerance; the official polygon approximation is
 smaller, so the judge accepts the record.  All thirty
 of its contacts sit between 0.89 and 0.9996 of the tolerance.  Polishing its basin to strict feasibility
-gives \WitnessStrictRadius{}, so its tolerance exploitation is worth about
-$2\times10^{-4}$ in radius.  Our strictly feasible construction is smaller than that strict
-counterpart, and our officially valid construction is not as small as the public record; the two
-topologies rank differently under the two standards.
+gives \WitnessStrictRadius{} under the same polish and lattice refinement as ours, so its
+tolerance exploitation is worth about $1.7\times10^{-4}$ in radius.  Our basin is the worse
+basin: polished at the same margin and refined on the same lattice it is $8.6\times10^{-6}$
+larger.  Our officially valid construction is nevertheless within $2.2\times10^{-6}$ of the
+public record because it exploits its basin more efficiently (Section~\ref{sec:ceiling}).  Round 2 lowers our officially valid radius
+from \OfficialRadius{} to \RoundTwoRadius{} by using more of the tolerance, which leaves a gap of
+$2.0\times10^{-6}$ to the public record.  Both basins have six arc--arc, twenty arc--flat and four
+flat--flat contacts, so the contact-type census does not explain why the public basin gains
+$2.77\times10^{-5}$ more from the tolerance than ours.
 
 \textbf{No optimality claim.}  The constructions are numerical upper bounds.  The area bound
 $2.73861$ is far below every construction, and we know of no rigorous lower bound that would
@@ -374,7 +499,10 @@ four times the budget did reach it.  We did not study the basin structure beyond
 \textbf{Negative results.}  The void-reinsertion move did not help.  A stiff penalty schedule was
 worse per unit of wall-clock time.  An exact polygonal area model was not implemented; the
 tolerance polish relies on the judge's own polygons and on per-pair power-law estimates, and its
-areas oscillate by a few percent between rounds.
+areas oscillate by a few percent between rounds.  In round 2 the pooled search over near-optimal
+local minima, the tolerance hop and the rounding-aware per-pair target all failed to beat the
+incumbent, and the area target could not be raised above $0.985\times10^{-6}$ because of
+six-decimal rounding (Section~\ref{sec:round2}).
 
 \textbf{Concurrency.}  The pilots ran eight at a time on eight logical cores, which halved their
 throughput.  The arms are comparable to each other but the absolute radii are pessimistic

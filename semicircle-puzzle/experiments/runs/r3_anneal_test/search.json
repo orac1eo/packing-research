@@ -1,0 +1,10 @@
+{
+  "start_radius": 2.948529100731928,
+  "start_excess": 0.0,
+  "best_radius": 2.948529100731928,
+  "final_radius": 2.948533618735382,
+  "final_excess": 0.0,
+  "trials": 1869,
+  "accepted": 1065,
+  "seconds": 30.007544499007054
+}

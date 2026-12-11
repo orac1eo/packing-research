@@ -1,0 +1,24 @@
+{
+  "run_id": "r2_push_t985b",
+  "created_utc": "2026-12-11T08:59:52+00:00",
+  "hypothesis": "H7 variant (post hoc): iterating the push from the 0.98e-6 result at a 0.985e-6 target",
+  "method": "full-tolerance polish and official lattice refinement",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_tolerance_push.py --run-id r2_push_t985b --source experiments/runs/r2_push_t98/candidate.json --target 0.985e-6 --rounds 60 --sweeps 300 --continue-depths --hypothesis H7 variant (post hoc): iterating the push from the 0.98e-6 result at a 0.985e-6 target",
+  "config": {
+    "run_id": "r2_push_t985b",
+    "source": "experiments/runs/r2_push_t98/candidate.json",
+    "target": 9.85e-07,
+    "rounds": 60,
+    "sweeps": 300,
+    "penalty": 1000000.0,
+    "continue_depths": true,
+    "hypothesis": "H7 variant (post hoc): iterating the push from the 0.98e-6 result at a 0.985e-6 target"
+  },
+  "config_sha256": "f9eee895f1b18b5031f32510d7edf8ab02e5054a4be58fc20616825477b4b02a",
+  "source": "experiments/runs/r2_push_t98/candidate.json",
+  "source_sha256": "08209066d689c3d13187b779e237215f1cad37194979ba7d28608404f021ff07",
+  "solver_revision": "uncommitted:34443f04e51d",
+  "solver_sha256": "34443f04e51dca933bf3be3bf4fb298c47f3ae9287b6f5bfbd8412ea6bb0ec02",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c"
+}
