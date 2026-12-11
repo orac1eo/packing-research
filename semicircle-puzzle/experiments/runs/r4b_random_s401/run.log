@@ -1,0 +1,5 @@
+Start 2.948692736905554, 30 contact edges
+steps=100 elapsed=38.31 best_proxy=2.948692737 polished=38 competitive=38
+steps=200 elapsed=83.46 best_proxy=2.948692737 polished=82 competitive=82
+steps=288 official 2.948691550084134 novel graph False incumbent True file checkpoint_00288.json
+steps=300 elapsed=105.38 best_proxy=2.948692737 polished=109 competitive=109

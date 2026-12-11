@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import math
 import time
+from collections.abc import Callable
 
 import numpy as np
 
@@ -97,7 +98,7 @@ def _excess(areas: np.ndarray, area_tol: float) -> float:
 
 
 class OfficialAreaCache:
-    """Official polygon intersection areas of a grid state, updated one shape at a time."""
+    """Official polygon intersection areas of a grid state, updated at moved shapes."""
 
     def __init__(self, grid: np.ndarray, pairs: PairTable) -> None:
         self.pairs = pairs
@@ -128,6 +129,22 @@ class OfficialAreaCache:
         """Store the state after shape `i` has been moved to grid row `row`."""
         self.polys[i] = _polygon(row)
         self.areas = areas
+
+    def trial_pair(self, grid: np.ndarray, moved: tuple[int, int]) -> np.ndarray:
+        """Areas in a trial grid where both shapes in `moved` have been displaced."""
+        new_polys = {i: _polygon(grid[i]) for i in moved}
+        areas = self.areas.copy()
+        centres = _centres(grid)
+        for k, (i, j) in enumerate(zip(self.pairs.i, self.pairs.j, strict=True)):
+            if i not in new_polys and j not in new_polys:
+                continue
+            if float(np.hypot(*(centres[i] - centres[j]))) > REACH:
+                areas[k] = 0.0
+                continue
+            pi = new_polys.get(i, self.polys[i])
+            pj = new_polys.get(j, self.polys[j])
+            areas[k] = pi.intersection(pj).area
+        return areas
 
 
 def _descend(grid: np.ndarray, cache: OfficialAreaCache, objective, max_sweeps: int, seed: int):
@@ -163,6 +180,9 @@ def anneal_official(
     t_end: float = 2e-8,
     steps: tuple[int, ...] = (1, 2),
     pairs: PairTable | None = None,
+    *,
+    coordinated: bool = False,
+    on_incumbent: Callable[[list[dict[str, float]]], None] | None = None,
 ) -> tuple[list[dict[str, float]], dict[str, object]]:
     """Simulated annealing on the six-decimal grid under the official area constraint.
 
@@ -171,12 +191,19 @@ def anneal_official(
     can walk through invalid states and leave the point where the greedy descent stalls.
     The best state whose areas are all within `area_tol` is returned; when no such state
     is found the starting state is returned unchanged.
+
+    With `coordinated`, half the proposals translate two shapes in a contact of the
+    starting state by the same grid offset, preserving their relative placement.
     """
     pairs = pairs or PairTable.upper(N_SHAPES)
     rng = np.random.default_rng(seed)
     grid = to_grid(placements)
     n = len(grid)
     cache = OfficialAreaCache(grid, pairs)
+    contact_pairs = [
+        (int(pairs.i[k]), int(pairs.j[k])) for k in np.flatnonzero(cache.areas > 0.0)
+    ] if coordinated else []
+    translations = tuple(move for move in MOVES if move[2] == 0)
     start_radius = _radius_of(grid)
     start_excess = _excess(cache.areas, area_tol)
 
@@ -190,30 +217,46 @@ def anneal_official(
     best_radius = cur_r if cur_x <= 0.0 else math.inf
     trials = 0
     accepted = 0
+    coordinated_trials = 0
+    coordinated_accepted = 0
     began = time.perf_counter()
+    if best_grid is not None and on_incumbent is not None:
+        on_incumbent(from_grid(best_grid))
     while True:
         elapsed = time.perf_counter() - began
         if elapsed >= max_seconds:
             break
         temperature = t_start * (t_end / t_start) ** (elapsed / max_seconds)
-        i = int(rng.integers(n))
-        step = int(rng.choice(steps))
-        move = np.array(MOVES[int(rng.integers(len(MOVES)))], dtype=np.int64)
-        row = grid[i] + step * move
-        areas = cache.trial(grid, i, row)
         trial = grid.copy()
-        trial[i] = row
+        use_pair = bool(contact_pairs) and rng.random() < 0.5
+        if use_pair:
+            i, j = contact_pairs[int(rng.integers(len(contact_pairs)))]
+            move = np.array(translations[int(rng.integers(len(translations)))], dtype=np.int64)
+            trial[[i, j]] += int(rng.choice(steps)) * move
+            areas = cache.trial_pair(trial, (i, j))
+            coordinated_trials += 1
+        else:
+            i = int(rng.integers(n))
+            step = int(rng.choice(steps))
+            move = np.array(MOVES[int(rng.integers(len(MOVES)))], dtype=np.int64)
+            trial[i] += step * move
+            areas = cache.trial(grid, i, trial[i])
         f, r, x = evaluate(trial, areas)
         trials += 1
         if f <= cur_f or rng.random() < math.exp(-(f - cur_f) / max(temperature, 1e-30)):
             grid = trial
-            cache.accept(row, i, areas)
+            cache.accept(trial[i], i, areas)
+            if use_pair:
+                cache.accept(trial[j], j, areas)
+                coordinated_accepted += 1
             cur_f, cur_r, cur_x = f, r, x
             accepted += 1
             if x <= 0.0 and r < best_radius:
                 best_grid, best_radius = trial.copy(), r
+                if on_incumbent is not None:
+                    on_incumbent(from_grid(best_grid))
     out = from_grid(best_grid if best_grid is not None else to_grid(placements))
-    return out, {
+    report = {
         "start_radius": start_radius,
         "start_excess": start_excess,
         "best_radius": best_radius if best_grid is not None else None,
@@ -223,6 +266,13 @@ def anneal_official(
         "accepted": accepted,
         "seconds": time.perf_counter() - began,
     }
+    if coordinated:
+        report.update(
+            contact_pairs=len(contact_pairs),
+            coordinated_trials=coordinated_trials,
+            coordinated_accepted=coordinated_accepted,
+        )
+    return out, report
 
 
 def refine_strict(

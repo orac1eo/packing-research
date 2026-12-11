@@ -1,0 +1,22 @@
+{
+  "run_id": "r4c_coordinated",
+  "official": {
+    "valid": true,
+    "score": 2.9485289799533745,
+    "mec": [
+      3.856939937524928e-06,
+      3.1186970377023826e-06,
+      2.9485289799533745
+    ],
+    "errors": []
+  },
+  "source_official_radius": 2.9485289799533745,
+  "strict_shape_status": "overlapping",
+  "candidate_sha256": "3fffe51359bbe751d3f400886e5efe6307cf58fdcd2d23dc806a9015d49bd58d",
+  "within_cap": true,
+  "max_official_area": 9.956211958870374e-07,
+  "checkpoints": 1,
+  "run_status": "discard",
+  "search_wall_s": 120.24317825899925,
+  "search_cpu_s": 126.84965970000002
+}

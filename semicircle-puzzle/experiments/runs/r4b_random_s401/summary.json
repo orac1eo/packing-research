@@ -1,0 +1,42 @@
+{
+  "method": "random",
+  "steps": 337,
+  "accepted": 150,
+  "evaluations": 207582,
+  "polished": 127,
+  "strict_screened": 127,
+  "competitive_trials": 127,
+  "graphs": [
+    {
+      "path": "start.json",
+      "step": 0,
+      "score": 2.9486927369055542,
+      "kinds": {
+        "flat-flat": 4,
+        "arc-flat": 20,
+        "arc-arc": 6
+      }
+    }
+  ],
+  "distinct_competitive_graphs_including_start": 1,
+  "best_proxy_radius": 2.948692736905515,
+  "best_official_radius": 2.9486915500841335,
+  "best_from": "checkpoint_00288.json",
+  "best_score": {
+    "valid": true,
+    "score": 2.9486915500841335,
+    "mec": [
+      -1.2058002313622275e-08,
+      3.5373562032102113e-07,
+      2.9486915500841335
+    ],
+    "errors": [],
+    "candidate_sha256": "9b5dcd725a2bbeaf9614803d9effb95e2c2f0ee722667e52d1c3d9f4ac8e270e"
+  },
+  "wall_s": 120.87128442400717,
+  "cpu_s": 126.4716981,
+  "post_search_validation_wall_s": 2.9880020520067774,
+  "post_search_validation_cpu_s": 1.5992248000000018,
+  "strict_shape_status": "strict",
+  "config_sha256": "1eeb2d727160904035642e7ec98be4fbb7e0b2f42faf9c2a2cf07495a3194e61"
+}

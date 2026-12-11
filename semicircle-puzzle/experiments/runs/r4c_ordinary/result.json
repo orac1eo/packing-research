@@ -1,0 +1,22 @@
+{
+  "run_id": "r4c_ordinary",
+  "official": {
+    "valid": true,
+    "score": 2.9485287811255088,
+    "mec": [
+      4.602557022661267e-06,
+      2.3574667677533224e-06,
+      2.9485287811255088
+    ],
+    "errors": []
+  },
+  "source_official_radius": 2.9485289799533745,
+  "strict_shape_status": "overlapping",
+  "candidate_sha256": "ec7c810c1862b4dd074f3ab33a40d1b392025bdab3429777aa553d2370638a0f",
+  "within_cap": true,
+  "max_official_area": 9.956212724101576e-07,
+  "checkpoints": 6,
+  "run_status": "keep",
+  "search_wall_s": 120.13922422900214,
+  "search_cpu_s": 125.4452028
+}

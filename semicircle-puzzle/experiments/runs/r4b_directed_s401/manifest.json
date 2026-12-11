@@ -1,0 +1,67 @@
+{
+  "run_id": "r4b_directed_s401",
+  "created_utc": "2026-12-11T11:37:57+00:00",
+  "hypothesis": "Round 4B: contact-group kicks find more distinct competitive graphs than random kicks.",
+  "method": "directed",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1 /home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/r4_topology.py directed",
+  "config": {
+    "seed": 401,
+    "budget_s": 120.0,
+    "margin": 2e-06,
+    "schedule": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "maxiter": 100,
+    "temperature": 0.004,
+    "move_weights": [
+      0.3,
+      0.4,
+      0.15,
+      0.15
+    ],
+    "kick_max_shapes": 3,
+    "kick_sigma": 0.35,
+    "kick_angle": 0.8,
+    "reinsert_candidates": 64,
+    "reinsert_orientations": 24,
+    "restart_after": 300,
+    "polish_mu": 100000.0,
+    "polish_outer": 30,
+    "polish_maxiter": 300,
+    "init": "solutions/round1_strict.json",
+    "pool_threshold": null,
+    "pool_max": 200,
+    "pool_decimals": 2,
+    "log_every": 100,
+    "method": "directed",
+    "min_kick_shapes": 2,
+    "contact_cutoff": 0.001,
+    "directed_group_cutoff": 0.03,
+    "competitive_radius": 2.9495,
+    "proxy_screen": 2.9505,
+    "numerical_threads": 1
+  },
+  "config_sha256": "6984d9f8a54eb7f0252f0df619023b8d9742dfd9fcfa6dfb35263448799b8920",
+  "solver_revision": "f042664+a320a7d6da7c",
+  "solver_sha256": "24a2d413a61d1e965f1231a8a2c134ba199307af5d98ff65e8241d8f3ae058b6",
+  "script_sha256": "a320a7d6da7ca0be34f13e6527688abe852d8a5432bae7779b04a10bfa051878",
+  "support_sha256": {
+    "experiments/_ledger.py": "0bf8834a4e56fe2b3387a51e6c4ac6a13dba20d6e8fe74e99d8abb87580ab3e2",
+    "experiments/check_isomorphism.py": "53340ae0825148a9107d3966bd98e7e1508cf716acd7cd4fe4daaa991cb10621"
+  },
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "inputs": {
+    "solutions/round1_strict.json": "4eb5e2db055c0aaff6e9d643b110607374d472256f62486664d5cebd1a39e33b"
+  },
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu_count": 8,
+  "cpu_affinity_count": 8,
+  "budget": {
+    "wall_s": 120.0,
+    "processes": 1
+  },
+  "kernel": "c"
+}

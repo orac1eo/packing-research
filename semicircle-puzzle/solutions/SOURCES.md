@@ -58,3 +58,20 @@ Before claiming a new packing, compare against this witness up to permutation, t
 - Submission: `a054a394-62f6-4dbf-a9da-314738dd65e9`, server score `2.948529100731733`
   (identical to the pinned local score), rank 15 of 49 on the leaderboard read at 2026-12-11 17:46.
   Record: `experiments/submissions/submission_20261211T094416Z_422e35b392e4.json`.
+
+## Round 4 local candidates
+
+* `solutions/round4_official.json` scores `2.9485287811255088` under the
+  pinned scorer. Ordinary lattice annealing from the independently generated
+  round-3 file produced it in `r4c_ordinary` (seed 402). The largest official
+  polygon intersection is `9.956212724101576e-7`. The true semicircles
+  overlap. SHA-256: `ec7c810c1862b4dd074f3ab33a40d1b392025bdab3429777aa553d2370638a0f`.
+* `solutions/round4_strict.json` scores `2.9486915500841335` under the
+  pinned scorer. Run `r4b_random_s401` refined the independent round-1
+  strict file with random kicks and strict polishing. Its smallest pair
+  clearance is `1.3658821949036337e-6` in the independent numerical audit.
+  SHA-256: `9b5dcd725a2bbeaf9614803d9effb95e2c2f0ee722667e52d1c3d9f4ac8e270e`.
+
+Both exact JSON files were revalidated from a fresh locked environment.
+Neither file has a server score or submission ID. See the
+[round 4 report](../experiments/round4_report.md).

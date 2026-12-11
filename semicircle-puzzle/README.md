@@ -3,16 +3,22 @@
 Research workspace for the [Paradigm Shape Packing puzzle](https://www.optimizationarena.com/packing/about):
 place 15 freely oriented unit semicircles in the smallest enclosing circle.  The pinned official
 scorer, the reproducible Python environment, the validation command, the baseline and a clearly
-attributed public candidate are in place, and three research rounds have been executed.
+attributed public candidate are in place. The experiment ledger preserves each search round.
 
-**State on 2026-12-11.**  Two independently generated candidates have been submitted under the
-strategy name `basin hopping`: a strictly feasible one
-(`solutions/round1_strict.json`, radius `2.948692736906`) and an officially valid one
-(`solutions/round2_official.json`, radius `2.948529100731733`, rank 15 of 49 on the leaderboard read
-at 17:46).  Round 3 was analysis plus two search experiments; it withdrew the tolerance-ceiling
-estimate and corrected the comparison of the two known basins.  Read
-[TOP1_BRIEF.md](TOP1_BRIEF.md) first for the state of the problem, then
-[experiments/round3_ceiling.md](experiments/round3_ceiling.md) for the last round.
+**Competition standing on 2026-12-11 at 11:34 UTC.** The server has accepted
+three independently generated files under the strategy name `basin hopping`.
+The best submission, `solutions/round2_official.json`, ranked 15th of 49 with
+radius `2.948529100731733`. The first-place radius was `2.9485269238856113`.
+The strict construction, `solutions/round1_strict.json`, scores `2.9486927369055542`
+locally. See [candidate provenance](solutions/SOURCES.md) for all three submissions.
+The [round 3 correction](experiments/round3_ceiling.md) supersedes estimates in
+[TOP1_BRIEF.md](TOP1_BRIEF.md) of how much either known basin can still improve.
+
+**Round 4 local results.** The [parallel pilot](experiments/round4_report.md)
+produced an officially valid file at `2.9485287811255088` and a strictly
+feasible file at `2.9486915500841335`. Both await server verification.
+An independent archived random start also recovered the contact graph of
+the attributed public witness.
 
 ## Start here (for the next agent)
 

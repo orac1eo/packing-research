@@ -1,0 +1,47 @@
+{
+  "run_id": "r4c_ordinary",
+  "created_utc": "2026-12-11T11:36:02+00:00",
+  "hypothesis": "Contact-pair lattice translations beat ordinary grid annealing under the same cap.",
+  "method": "single-shape annealing",
+  "expected_observation": "The coordinated variant gives a lower pinned score in 120 s.",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/r4_grid.py",
+  "source": "experiments/runs/r3_anneal_ours/candidate.json",
+  "source_sha256": "3fffe51359bbe751d3f400886e5efe6307cf58fdcd2d23dc806a9015d49bd58d",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_files_sha256": {
+    "experiments/r4_grid.py": "693c8b4bf3b447dc457689a0b864dad480ee275884c682938d04d5d54df7a119",
+    "src/semipack/lattice.py": "500787c1d3b50677c95cfd65da1a2a5210c4235374835f63d3114d088795ee08"
+  },
+  "config": {
+    "max_seconds": 120.0,
+    "seed": 402,
+    "area_tol": 9.96e-07,
+    "penalty": 100.0,
+    "t_start": 2e-07,
+    "t_end": 1e-09,
+    "steps": [
+      1,
+      2
+    ],
+    "coordinated": false
+  },
+  "config_sha256": "1413df6aac3f521c3a87c7146c8afead968da184f91a25d0aaa519fc10d18ad4",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "machine": "x86_64",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "search_processes": 1
+}

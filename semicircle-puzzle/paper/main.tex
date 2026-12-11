@@ -430,6 +430,29 @@ flat--flat contacts are worth almost nothing and are exactly the ones that round
 The quantity that decides a basin's rank is therefore its ceiling, the strict radius minus the
 tolerance gain, and not its strict radius.
 
+\subsection{Independent archive screening and paired search pilot}
+
+A fourth round coordinated with Codex screened all 11,524 relaxed states from
+seeds 43 and 44. At a clearance cutoff of 0.001 the raw contact graphs formed
+35 isomorphism classes. The four best states by proxy radius belonged to one
+class. Selecting one representative from each of the four highest-ranked
+classes gave two contact graphs after polishing. Both selection rules
+obtained the same best valid radius, 2.9486427827228057. A seed-44
+representative independently recovered the public witness's contact graph at
+three cutoffs and scored 2.948658055437148. The public coordinates were used
+only for this comparison.
+
+In a paired 120-second pilot starting from the round-1 strict file, random
+kicks improved the verified strict radius to 2.9486915500841335. Kicking
+adjacent shapes retained the starting radius. Both arms reached one
+competitive contact graph. In a second pair, ordinary six-decimal grid
+annealing improved the round-3 local score to 2.9485287811255088. Mixing in
+translations of contacting pairs returned the starting score,
+2.9485289799533745. The former file has geometric overlap and a largest
+official polygon intersection of $9.956213\times10^{-7}$. Each comparison
+used one seed. The commands, hashes and validation reports are indexed in
+\texttt{experiments/round4\_report.md}. These results are local scores.
+
 \subsection{Contact geometry}
 
 Our two constructions have isomorphic contact graphs: thirty contacts with the degree sequence

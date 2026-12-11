@@ -1,0 +1,7 @@
+Start 2.948692736905554, 30 contact edges
+steps=100 elapsed=33.87 best_proxy=2.948692737 polished=30 competitive=30
+steps=200 elapsed=47.00 best_proxy=2.948692737 polished=42 competitive=42
+steps=300 elapsed=48.56 best_proxy=2.948692737 polished=42 competitive=42
+steps=400 elapsed=87.54 best_proxy=2.948692609 polished=85 competitive=85
+steps=479 strict polish failed, clearance -3.15e-06
+steps=500 elapsed=117.56 best_proxy=2.948692609 polished=123 competitive=122
