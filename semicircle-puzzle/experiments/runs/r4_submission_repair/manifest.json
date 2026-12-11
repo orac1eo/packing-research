@@ -1,0 +1,19 @@
+{
+  "hypothesis": "Reduce rejected contact area using one- and two-shape integer moves.",
+  "source": "solutions/round4_official.json",
+  "source_sha256": "ec7c810c1862b4dd074f3ab33a40d1b392025bdab3429777aa553d2370638a0f",
+  "seed": null,
+  "budget_s": 60,
+  "moves": "shapes 1 and 9, original MOVES times 1 or 2, including zero",
+  "area_cap": 9.96e-07,
+  "rejected_pair_cap": 9.9e-07,
+  "source_server_valid": false,
+  "server_rejected_pairs": [
+    [
+      1,
+      9
+    ]
+  ],
+  "code_sha256": "ebcf67212d6f1eb5b192b389978f5d9fa3a37652fb6c7177e0a0935753ad0ae5",
+  "command": ".venv/bin/python experiments/runs/r4_submission_repair/repair.py"
+}

@@ -75,3 +75,21 @@ Before claiming a new packing, compare against this witness up to permutation, t
 Both exact JSON files were revalidated from a fresh locked environment.
 Neither file has a server score or submission ID. See the
 [round 4 report](../experiments/round4_report.md).
+
+## Round 4 server repair and submission
+
+The server rejected `round4_official.json` because pair (1, 9) exceeded its
+overlap tolerance. A deterministic enumeration of 441 small lattice adjustments
+of those two shapes found the accepted file
+`experiments/runs/r4_submission_repair/candidate.json`.
+It derives entirely from our independent round-4 construction.
+
+* Local and server radius: `2.948528852472775`.
+* SHA-256: `29a055a9a246caccb403b870c54e7d8a62143f546069e70dfebd1016ade7260d`.
+* Strategy name: `Six-Decimal Grid Annealing`.
+* Submission ID: `0007a7cc-6d81-4a22-a742-74919c178505`.
+* Server rank after submission: 14 of 49.
+* Geometric status: overlapping, independently audited, officially accepted.
+
+The redacted submission record is
+`experiments/submissions/submission_20261211T123457Z_29a055a9a246.json`.

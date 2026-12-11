@@ -1,0 +1,19 @@
+{
+  "original": {
+    "sha256": "ec7c810c1862b4dd074f3ab33a40d1b392025bdab3429777aa553d2370638a0f",
+    "http_status": 200,
+    "valid": false,
+    "rejected_pairs": [
+      [
+        1,
+        9
+      ]
+    ]
+  },
+  "repaired": {
+    "sha256": "29a055a9a246caccb403b870c54e7d8a62143f546069e70dfebd1016ade7260d",
+    "http_status": 200,
+    "valid": true,
+    "score": 2.948528852472775
+  }
+}

@@ -20,6 +20,11 @@ feasible file at `2.9486915500841335`. Both await server verification.
 An independent archived random start also recovered the contact graph of
 the attributed public witness.
 
+**Submission update, 2026-12-11.** The server rejected the original round-4
+file at contact (1, 9). A bounded grid repair produced an accepted radius of
+`2.948528852472775` under `Six-Decimal Grid Annealing`, placing 14th of 49.
+See [provenance and submission ID](solutions/SOURCES.md).
+
 ## Start here (for the next agent)
 
 1. [AGENTS.md](AGENTS.md) -- workspace rules, the two standards (officially valid against strictly

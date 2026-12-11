@@ -1,0 +1,9 @@
+{
+  "trials": 441,
+  "feasible": 11,
+  "wall_s": 6.598912974004634,
+  "cpu_s": 6.9581238,
+  "candidate_sha256": "29a055a9a246caccb403b870c54e7d8a62143f546069e70dfebd1016ade7260d",
+  "valid": true,
+  "score": 2.948528852472775
+}

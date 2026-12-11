@@ -1,0 +1,110 @@
+{
+  "submitted_utc": "2026-12-11T12:34:57Z",
+  "endpoint": "https://www.paradigm.xyz/puzzles/api/v1/packing/run-stream",
+  "request": {
+    "name": "Six-Decimal Grid Annealing",
+    "semicircles": [
+      {
+        "x": -0.494548,
+        "y": -1.884721,
+        "theta": -2.664666
+      },
+      {
+        "x": 2.766012,
+        "y": 0.20743,
+        "theta": -3.066741
+      },
+      {
+        "x": -0.032795,
+        "y": 1.948255,
+        "theta": 0.391765
+      },
+      {
+        "x": -0.640695,
+        "y": -1.601881,
+        "theta": 0.476927
+      },
+      {
+        "x": -1.000576,
+        "y": 1.672008,
+        "theta": 1.241114
+      },
+      {
+        "x": -1.743786,
+        "y": 0.869461,
+        "theta": -4.219496
+      },
+      {
+        "x": 0.5842,
+        "y": -1.858889,
+        "theta": -0.852075
+      },
+      {
+        "x": -1.370838,
+        "y": -1.384755,
+        "theta": -3.526773
+      },
+      {
+        "x": 1.241482,
+        "y": 1.501834,
+        "theta": 0.343298
+      },
+      {
+        "x": 1.52859,
+        "y": 0.698556,
+        "theta": 3.484859
+      },
+      {
+        "x": -0.45291,
+        "y": 0.427761,
+        "theta": 1.272116
+      },
+      {
+        "x": 1.45158,
+        "y": -1.299879,
+        "theta": 0.322891
+      },
+      {
+        "x": -1.915399,
+        "y": -0.357756,
+        "theta": 2.593478
+      },
+      {
+        "x": -0.831805,
+        "y": -0.501838,
+        "theta": -5.001435
+      },
+      {
+        "x": 0.240321,
+        "y": -0.831161,
+        "theta": -6.111173
+      }
+    ],
+    "authorization": "Bearer [redacted]"
+  },
+  "candidate_file": "experiments/runs/r4_submission_repair/candidate.json",
+  "candidate_sha256": "29a055a9a246caccb403b870c54e7d8a62143f546069e70dfebd1016ade7260d",
+  "http_status": 200,
+  "events": [
+    {
+      "event": "message",
+      "fields": {}
+    },
+    {
+      "event": "message",
+      "fields": {}
+    },
+    {
+      "event": "message",
+      "fields": {
+        "id": "0007a7cc-6d81-4a22-a742-74919c178505",
+        "name": "Six-Decimal Grid Annealing",
+        "createdAt": "2026-12-11T12:34:57.769940Z",
+        "score": 2.948528852472775
+      }
+    }
+  ],
+  "submission_id": "0007a7cc-6d81-4a22-a742-74919c178505",
+  "score": 2.948528852472775,
+  "server_created_at": "2026-12-11T12:34:57.769940Z"
+}
