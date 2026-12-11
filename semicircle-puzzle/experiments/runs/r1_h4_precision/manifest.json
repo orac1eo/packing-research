@@ -1,0 +1,17 @@
+{
+  "run_id": "r1_h4_precision",
+  "created_utc": "2026-12-10T19:18:23+00:00",
+  "hypothesis": "H4: tolerance-aware polish and lattice refinement lower the official radius",
+  "method": "strict lattice refinement; official-tolerance polish with per-pair allowances; official lattice refinement",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_precision.py --run-id r1_h4_precision --source experiments/runs/r1_kickonly_s11/candidate.json --strict-out solutions/round1_strict.json --official-out solutions/round1_official.json",
+  "source": "experiments/runs/r1_kickonly_s11/candidate.json",
+  "source_sha256": "e8165c47297381ad3f52e3ff0b31c687710dc4a47187f1f7da323528f8aaee90",
+  "solver_revision": "uncommitted:37348504fbbf",
+  "solver_sha256": "37348504fbbfd4cd2d691ded67c7841f5dafa93c58f67299bf782b0f41090ff0",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c",
+  "budget": {
+    "wall_s": 600.0,
+    "processes": 1
+  }
+}

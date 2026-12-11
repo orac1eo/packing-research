@@ -1,0 +1,21 @@
+{
+  "config": {
+    "seed": 32,
+    "budget_s": 600.0,
+    "rounds": 14,
+    "verify_rounds": 26,
+    "temperature": 1e-05,
+    "kick_sigma": 0.2,
+    "kick_angle": 0.5,
+    "kick_max_shapes": 2,
+    "log_every": 10
+  },
+  "trials": 159,
+  "accepted": 37,
+  "checkpoints": 2,
+  "best_proxy_radius": 2.948533862689126,
+  "best_official_radius": 2.948531708890113,
+  "best_candidate_sha256": "62642a46fe8a4437e9da510dbf8b0fd01dee7ef85458dfd1d6dd5fbd29372219",
+  "wall_s": 601.8860449649983,
+  "cpu_s": 632.5323393
+}

@@ -1,0 +1,19 @@
+[03:20:08] source experiments/runs/r1_confirm_s21/candidate.json
+[03:20:30] trial    0  proxy 2.948551937  official 2.948543832  t 20.9s
+[03:21:22] trial   10  cur 2.948546973  best proxy 2.948546973  official 2.948543832  accepted 2  t 71.5s
+[03:21:48] trial   12  proxy 2.948533863  official 2.948531709  t 95.2s
+[03:22:18] trial   20  cur 2.948540529  best proxy 2.948533863  official 2.948531709  accepted 5  t 123.4s
+[03:22:54] trial   30  cur 2.948540356  best proxy 2.948533863  official 2.948531709  accepted 6  t 158.4s
+[03:23:30] trial   40  cur 2.948538307  best proxy 2.948533863  official 2.948531709  accepted 8  t 192.8s
+[03:24:05] trial   50  cur 2.948538307  best proxy 2.948533863  official 2.948531709  accepted 8  t 225.8s
+[03:24:43] trial   60  cur 2.948553673  best proxy 2.948533863  official 2.948531709  accepted 10  t 261.9s
+[03:25:17] trial   70  cur 2.948546549  best proxy 2.948533863  official 2.948531709  accepted 13  t 294.7s
+[03:25:55] trial   80  cur 2.948543953  best proxy 2.948533863  official 2.948531709  accepted 17  t 330.5s
+[03:26:30] trial   90  cur 2.948557610  best proxy 2.948533863  official 2.948531709  accepted 22  t 364.0s
+[03:27:04] trial  100  cur 2.948542733  best proxy 2.948533863  official 2.948531709  accepted 26  t 396.9s
+[03:27:43] trial  110  cur 2.948581235  best proxy 2.948533863  official 2.948531709  accepted 28  t 432.5s
+[03:28:20] trial  120  cur 2.948542328  best proxy 2.948533863  official 2.948531709  accepted 31  t 468.2s
+[03:28:57] trial  130  cur 2.948533921  best proxy 2.948533863  official 2.948531709  accepted 32  t 503.8s
+[03:29:35] trial  140  cur 2.948539040  best proxy 2.948533863  official 2.948531709  accepted 33  t 539.7s
+[03:30:10] trial  150  cur 2.948544852  best proxy 2.948533863  official 2.948531709  accepted 35  t 573.4s
+[03:30:40] end status=keep

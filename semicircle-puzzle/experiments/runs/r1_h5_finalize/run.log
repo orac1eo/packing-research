@@ -1,0 +1,5 @@
+[14:05:14] source experiments/runs/r1_h4_precision_v2/official.json: valid=True score=2.948537662467462
+[14:05:15] source experiments/runs/r1_h5_hop_s31/candidate.json: valid=True score=2.948531798242375
+[14:05:15] source experiments/runs/r1_h5_hop_s32/candidate.json: valid=True score=2.948531708890113
+[14:05:20] lattice refinement from candidate.json: {'start_radius': 2.9485317088904544, 'radius': 2.9485307190665537, 'max_official_area': 9.877171070276334e-07, 'sweeps': 5}; valid=True score=2.9485307190661834
+[14:05:20] end status=keep wall=5.9s

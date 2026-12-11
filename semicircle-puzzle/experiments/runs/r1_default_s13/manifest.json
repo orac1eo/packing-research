@@ -1,0 +1,55 @@
+{
+  "run_id": "r1_default_s13",
+  "created_utc": "2026-12-10T18:49:32+00:00",
+  "hypothesis": "H1: from-scratch basin hopping reaches a strictly feasible packing below 2.95",
+  "method": "default",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/run_pilot.py --run-id r1_default_s13 --hypothesis H1: from-scratch basin hopping reaches a strictly feasible packing below 2.95 --method default --seed 13 --budget 300 --schedule 1,10,100,1000 --move-weights 0.3,0.4,0.15,0.15",
+  "config": {
+    "seed": 13,
+    "budget_s": 300.0,
+    "margin": 5e-06,
+    "schedule": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "maxiter": 100,
+    "temperature": 0.004,
+    "move_weights": [
+      0.3,
+      0.4,
+      0.15,
+      0.15
+    ],
+    "kick_max_shapes": 3,
+    "kick_sigma": 0.35,
+    "kick_angle": 0.8,
+    "reinsert_candidates": 64,
+    "reinsert_orientations": 24,
+    "restart_after": 300,
+    "polish_mu": 100000.0,
+    "polish_outer": 30,
+    "polish_maxiter": 300,
+    "init": "random",
+    "log_every": 100
+  },
+  "config_sha256": "01d1213115b9fa7701531b0f806ad6aae5b5e39130ebe4874192f754a7a014e7",
+  "solver_revision": "uncommitted:9d3b7084351f",
+  "solver_sha256": "9d3b7084351f19392ce10da6af60f753c413701c41d2d21eacf2a2508e90154b",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c",
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+    "cores": 8,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39"
+  },
+  "inputs": {
+    "vendor/official/solution.json": "c7b7ceeb4b325baca26bddb4ef8284b95f1c0f0e9a2e066483090a16c43d6950",
+    "solutions/published_rorz.json": "cefac3368caae7f9dea0c4cdc0e87d869f3a9bd76ba75292b1cd4b7fff7c8fb9"
+  },
+  "budget": {
+    "wall_s": 300.0,
+    "processes": 1
+  }
+}

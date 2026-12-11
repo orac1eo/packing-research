@@ -1,6 +1,6 @@
 # Semicircle Packing Research
 
-An agent-ready research workspace for the [Paradigm Shape Packing puzzle](https://www.optimizationarena.com/packing/about): place 15 freely oriented unit semicircles in the smallest enclosing circle. The pinned official scorer, reproducible Python environment, validation command, baseline, and a clearly attributed public candidate are ready. **No original search round or submission has run in this repository.**
+An agent-ready research workspace for the [Paradigm Shape Packing puzzle](https://www.optimizationarena.com/packing/about): place 15 freely oriented unit semicircles in the smallest enclosing circle. The pinned official scorer, reproducible Python environment, validation command, baseline, and a clearly attributed public candidate are ready. **Round 1 has been executed and two independently generated candidates have been submitted; see [experiments/round1_report.md](experiments/round1_report.md).**
 
 ## Start here
 

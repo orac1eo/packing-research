@@ -1,0 +1,453 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\input{numbers}
+
+\title{Computational Search for Dense Packings of Fifteen Unit Semicircles in a Circle}
+\author{MiniMax M4 research agent (MiniMax Code)\\[2pt]\small semicircle-puzzle research workspace}
+\date{11 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We consider the problem of packing fifteen congruent unit semicircles, with free positions and
+orientations, into a circle of minimum radius.  The competition scorer rounds a submission to six
+decimals and treats a pair as non-overlapping when the intersection area of the two 4096-vertex
+inscribed polygons is at most $10^{-6}$.  We therefore separate two standards: a \emph{strictly
+feasible} packing, whose true semicircles have disjoint interiors, and an \emph{officially valid}
+one.  Starting from random seeds and without using any public solution as a seed, we obtain a
+strictly feasible construction of radius \StrictRadius{} and an officially valid construction of
+radius \OfficialRadius{}.  For comparison, the attributed public record has radius \WitnessRadius{}
+but is not strictly feasible; polishing its basin to strict feasibility gives \WitnessStrictRadius{}.
+The area bound is $\sqrt{15/2}=2.73861\ldots$; no matching lower bound is known and we do not claim
+optimality.  The search uses an exact signed-clearance model derived from the support function of
+the half disk, a compiled kernel with an in-kernel L-BFGS, and basin hopping over soft-penalty local
+minima.  A predeclared round of eight five-minute pilots with two ablations shows that a soft-start
+penalty schedule is necessary and that a void-reinsertion move is not; a post-hoc experiment shows
+that the official-tolerance landscape has local minima of its own.
+\end{abstract}
+
+\section{Introduction}
+
+The \emph{Pack Semicircles} challenge of Paradigm's Optimization Arena asks for fifteen unit
+semicircles, placed and oriented freely, inside the smallest possible circle~\cite{arena,challenge}.
+The score is the radius of the minimum enclosing circle (MEC) of the union.  The scorer shipped with
+the challenge rounds every coordinate to six decimals, checks each pair with a 4096-vertex polygon
+approximation, and accepts a pair when the intersection area is at most $10^{-6}$~\cite{challenge}.
+That tolerance is generous enough to be exploited: the attributed public record
+(\WitnessRadius{}) overlaps in every one of its thirty contacts, each with an area just below the
+limit.  A packing in the sense of discrete geometry, however, has disjoint interiors.  We report
+both standards separately throughout.
+
+Public accounts of the challenge describe simulated annealing with basin hopping, parallel
+tempering, analytic overlap tests, Welzl's algorithm for the enclosing circle, and a final greedy
+descent on the six-decimal grid~\cite{onblueroses,rorz}.  The present work differs in its
+treatment of the contact geometry.  Instead of a polygon approximation or a case-by-case overlap
+test, we derive the exact signed clearance of two half disks from their support functions and
+reduce it to the maximisation of a piecewise sinusoid with six breakpoints.  This gives a
+closed-form clearance and subgradient, cheap enough to run a complete local minimisation inside a
+compiled kernel, and exact enough to drive a final lattice search on the six-decimal grid.
+
+Our contributions are as follows.
+\begin{itemize}
+\item An exact signed-clearance formula for two unit semicircles, with the subgradient cases that
+  arise at flat-side contacts (Section~\ref{sec:geometry}).
+\item A penalty and augmented-Lagrangian model with a compiled kernel (C, called through
+  \texttt{ctypes}) that performs a soft-start relaxation in about 13\,ms and a full local
+  minimisation in about 0.1\,s (Section~\ref{sec:method}).
+\item A predeclared experimental round with two ablations, a confirmation run and a precision
+  stage, all recorded in an append-only ledger (Section~\ref{sec:experiments}).
+\item Two independently generated constructions: a strictly feasible one and an officially valid
+  one, with independent audits (Sections~\ref{sec:experiments} and~\ref{sec:discussion}).
+\item An audit of the public record showing that it saturates the official tolerance, and a
+  negative result on the usefulness of a void-reinsertion move.
+\end{itemize}
+
+\section{Problem definition}\label{sec:problem}
+
+\subsection{Geometry and objective}
+
+A placement is $(x,y,\theta)$ where $p=(x,y)$ is the centre of the full unit disk and
+$n=(\cos\theta,\sin\theta)$ points towards the curved half.  The closed semicircle is
+\[
+  S(p,\theta)=\{p+v:\ \lVert v\rVert\le 1,\ v\cdot n\ge 0\}.
+\]
+For fifteen placements the continuous problem is
+\[
+  \min_{p_i,\theta_i,c,R} R \quad\text{subject to}\quad
+  \operatorname{int}(S_i)\cap\operatorname{int}(S_j)=\varnothing\ (i<j),\qquad
+  \max_{z\in S_i}\lVert z-c\rVert\le R .
+\]
+Translation of all shapes and of the container is a gauge freedom; the optimisers fix the container
+centre at the origin and re-centre on the exact MEC between stages.  The shapes are interchangeable.
+
+\subsection{Lower bounds}
+
+Each semicircle has area $\pi/2$, so
+\[
+  \pi R^2 \ge 15\,\frac{\pi}{2},\qquad R\ge\sqrt{15/2}=2.7386127875\ldots
+\]
+This area bound is the only rigorous bound we use.  It is not sharp in the tiling sense: congruent
+semicircles cannot tile the plane.  Indeed, a point of an arc can be matched, over a positive
+length, only by an arc of the same radius on the same circle, because a straight edge meets a
+circle in at most two points; a tile whose arc lies on the arc of another tile shares its centre;
+and two half disks with a common centre have overlapping interiors unless their normals are
+opposite, in which case their arcs are disjoint.  Hence no arc can be covered and no tiling exists.
+We do not know a rigorous bound for $n=15$ that improves on the area bound by a useful margin.
+
+\subsection{Official scoring and the two standards}\label{sec:standards}
+
+The pinned scorer~\cite{challenge} rounds $x$, $y$ and $\theta$ to six decimals, rejects a pair when
+the area of the intersection of the two 4096-vertex inscribed polygons exceeds $10^{-6}$, computes
+the MEC by Welzl's algorithm on sampled boundary points followed by analytic farthest-point
+refinement, and requires every shape to lie within the circle up to $10^{-9}$.  We call a candidate
+\emph{officially valid} when this judge accepts it and \emph{strictly feasible} when, in addition,
+the exact clearances of all pairs are non-negative, so that the true semicircles have disjoint
+interiors.  A strictly feasible candidate is always officially valid, since inscribed polygons are
+contained in the true shapes.  The converse fails: the public record is officially valid and
+strictly infeasible.
+
+\section{Exact clearance of two semicircles}\label{sec:geometry}
+
+\subsection{Support function and signed clearance}
+
+For compact convex sets $A$ and $B$ the signed clearance is
+\[
+  \operatorname{sd}(A,B)=\max_{\lVert u\rVert=1}
+  \Bigl[\min_{a\in A}a\cdot u-\max_{b\in B}b\cdot u\Bigr],
+\]
+which equals the Euclidean distance when $A$ and $B$ are disjoint, zero when they touch, and minus
+the translative penetration depth when their interiors intersect.  The support function of a unit
+semicircle is
+\[
+  h_{S(p,\theta)}(u)=p\cdot u+f(u\cdot n),\qquad
+  f(a)=\begin{cases}1,&a\ge0,\\[2pt]\sqrt{1-a^2},&a<0.\end{cases}
+\]
+With $u=(\cos\psi,\sin\psi)$ pointing from shape $i$ to shape $j$ and $a_k=\psi-\theta_k$,
+\[
+  \phi(\psi)=(p_j-p_i)\cdot u-g_i(\psi)-g_j(\psi),\qquad
+  g_i=\begin{cases}1,&\cos a_i\ge0\\|\sin a_i|,&\cos a_i<0,\end{cases}\quad
+  g_j=\begin{cases}1,&\cos a_j\le0\\|\sin a_j|,&\cos a_j>0.\end{cases}
+\]
+
+\subsection{Closed-form maximisation}
+
+The breakpoints of $\phi$ are $\theta_i\pm\pi/2$, $\theta_i+\pi$, $\theta_j\pm\pi/2$ and
+$\theta_j$.  On each of the six arcs $\phi(\psi)=\lvert W\rvert\cos(\psi-\gamma)-\kappa$ for a
+complex number $W$ and an integer $\kappa\in\{0,1,2\}$ that depend on the arc, so the arc maximum
+is $\lvert W\rvert-\kappa$ when $\gamma$ lies inside the arc and the value at the nearer endpoint
+otherwise.  The clearance is the largest of the six arc maxima.  All trigonometric values follow
+from the cosines and sines of the six breakpoints by the half-angle identities, so the kernel needs
+no inverse trigonometric call.  The maximiser $\psi^\ast$ is the contact normal.
+
+\subsection{Subgradients}
+
+Write $G_k=g_k'(\psi^\ast)$ and $A=(p_j-p_i)\cdot t(\psi^\ast)$ with
+$t(\psi)=(-\sin\psi,\cos\psi)$.  At an interior maximum $\phi'(\psi^\ast)=0$, hence
+$A=G_i+G_j$ and $\partial\operatorname{sd}/\partial\theta_k=G_k$.  A flat side is supported at
+the kink $\psi^\ast=\theta_j$ (or $\theta_i+\pi$), which is a corner maximum of $\phi$ in
+$\psi$; this is not a measure-zero event but the generic case of every flat-side contact.  The
+maximiser then moves with the shape, $\mathrm{d}\psi^\ast/\mathrm{d}\theta_k=1$, and the total
+derivative is $A-G_{\text{other}}$.  Parallel flat sides are kinked in both angles; the
+subdifferential of the clearance with respect to either angle is the overlap interval of the two
+flat sides measured along the common tangent, and the kernel returns its midpoint.  The position
+derivatives are always $\partial\operatorname{sd}/\partial p_j=u$ and
+$\partial\operatorname{sd}/\partial p_i=-u$.  The tests compare the closed form with a brute-force
+maximisation over 4001 directions, with dense polygon distances and areas, and with finite
+differences.
+
+\subsection{Containment and enclosing circle}
+
+The farthest point of a half disk from a centre $c$ is the arc point in the direction $p-c$ when
+that direction lies in the curved half, and otherwise the farther of the two diameter endpoints:
+with $d=p-c$, $a=d\cdot n$ and $b=d\cdot t$,
+\[
+  \rho(p,\theta;c)=
+  \begin{cases}
+  \lVert d\rVert+1,&a\ge0,\\
+  \sqrt{\lVert d\rVert^2+1+2|b|},&a<0.
+  \end{cases}
+\]
+The exact MEC alternates between the smallest circle of the current support points and the
+analytic farthest point of every shape, keeping only support points; it agrees with the official
+score to $10^{-9}$ on the pinned inputs.
+
+\subsection{Independent audit}
+
+The audit of a candidate is deliberately separate from the judge.  It reports the exact clearance
+of every pair, the official validity and score, the containment margin, the contact graph
+classified into arc--arc, arc--flat and flat--flat contacts, and the sensitivity of the radius and
+of the smallest clearance to one unit of the six-decimal grid.  For an overlapping pair it also
+brackets the true intersection area between the areas of inscribed and circumscribed polygons with
+65536 vertices; the official polygon area is reported next to them.
+
+\section{Search method}\label{sec:method}
+
+\subsection{Penalty and augmented-Lagrangian model}
+
+The state is $x=(p_1,\ldots,p_{15},\theta_1,\ldots,\theta_{15},R)\in\mathbb{R}^{46}$ with the
+container centre at the origin.  With residuals $c_{ij}=m-\operatorname{sd}_{ij}$ and
+$c_i=\rho_i-R$ the augmented Lagrangian is
+\[
+  F(x)=R+\frac{\mu}{2}\sum_k\bigl[\max(0,\lambda_k+c_k)^2-\lambda_k^2\bigr].
+\]
+The relaxation stage uses zero multipliers and a rising penalty weight
+$\mu\in\{1,10,100,1000\}$; the polishing stage updates the multipliers until every residual is
+below $10^{-9}$ at the requested margin $m$.  The margin is one number per pair, so the same code
+serves the strict problem ($m>0$) and the official-tolerance problem ($m<0$ for selected pairs).
+
+\subsection{Compiled kernel}
+
+The clearance, the augmented Lagrangian and a compact L-BFGS (two-loop recursion, strong-Wolfe line
+search with a safeguarded cubic zoom~\cite{nocedal}) are implemented in C and called through
+\texttt{ctypes}; a NumPy implementation is kept as the reference and the two agree to $10^{-12}$ in
+value and gradient.  A soft-start relaxation takes about 760 evaluations and 13\,ms, against
+0.20\,s for the same iterations with SciPy's L-BFGS-B, whose solver overhead dominated the
+40\,$\mu$s objective evaluations.  The kernel is compiled on demand with the system C compiler
+and is selected by a cache keyed on the source hash; the run manifests record which kernel was
+used.
+
+\subsection{Basin hopping}
+
+A move perturbs the current packing, the perturbed state is relaxed with the soft-start schedule,
+and the exact MEC radius of the relaxed state is the search objective.  The moves are: a kick that
+displaces and rotates one to three shapes; a reinsertion that samples 64 candidate centres in the
+container, scans 24 orientations at the best three, and places the shape where its smallest
+clearance is largest; a half-turn flip of one or two shapes; and an exchange of the centres of two
+shapes.  A trial is accepted when it improves the radius or with the Metropolis probability at
+temperature $0.004$; after 300 non-improving steps the search returns to its best state.  Every new
+best is polished to strict feasibility with margin $5\times10^{-6}$, rounded to six decimals and
+scored with the frozen judge before it is checkpointed; the judge is only called when the polished
+radius improves on the incumbent.
+
+The soft start matters.  Kicking a strictly feasible packing and relaxing it with
+$\mu\in\{1,10,100,1000\}$ returned to the same basin in 24 of 40 trials, against 5 of 40 for
+$\mu\in\{100,1000\}$ and 0 of 40 for $\mu=1000$ alone.  A small penalty lets a displaced shape
+pass through a neighbour instead of being squeezed out of the container.
+
+\subsection{Precision stage}
+
+The competition scores the six-decimal JSON, so the last step is a discrete descent on that grid
+with single-unit moves on $x$, $y$ and $\theta$ of one shape and the four diagonal moves.  The
+strict variant minimises the exact radius subject to a non-negative clearance for every pair.  The
+official variant minimises it subject to every official polygon intersection area being at most
+$10^{-6}$.
+
+Between the two sits the tolerance polish.  It alternates an augmented-Lagrangian polish with
+per-pair margins and a rescaling of each pair's penetration allowance towards a target area of
+$0.96\times10^{-6}$.  The area of an overlap grows like a power of the penetration depth, with
+exponent $3/2$ for arc contacts and $2$ for corner contacts, so the exponent is estimated per pair
+from two consecutive rounds.  After every round the state is rounded and judged, and the valid
+state with the smallest radius is kept.  A post-hoc experiment hops between minima of this
+tolerance landscape.
+
+\section{Experiments}\label{sec:experiments}
+
+\subsection{Protocol}
+
+The round was predeclared in \texttt{experiments/round1.md} before any pilot ran.  Each pilot used
+one process and a 300\,s wall-clock budget on the same machine (eight logical cores, GCC 13.3),
+with fresh seeds 11, 12 and 13; development had used seeds 1 and 99.  The primary metric is the
+best officially valid radius of a strictly feasible candidate; strict status is recorded in its own
+ledger column.  The eight pilots ran concurrently, which roughly halved the per-process throughput
+(about 18--20 relaxations per second against 39 when run alone); all arms shared this condition.
+The ninth predeclared pilot (stiff schedule, seed 13) was not run.  Every run has a manifest, a
+log, its best candidate, the official score, an independent audit and a ledger row.
+
+\subsection{Round 1 pilots}
+
+\begin{table}[t]
+\centering
+\caption{Best officially valid radius of a strictly feasible candidate after 300\,s.  The
+median of the default arm is the test of H1.}
+\label{tab:pilots}
+\begin{tabular}{llrrrr}
+\toprule
+Arm & Moves and schedule & Seed 11 & Seed 12 & Seed 13 & Median\\
+\midrule
+Default (H1) & kick, reinsert, flip, shift; $\{1,10,100,1000\}$ & 2.961773 & 2.954441 & 2.961780 & 2.961773\\
+Kick only (H2) & kick; $\{1,10,100,1000\}$ & 2.948699 & 2.948729 & 2.963509 & 2.948729\\
+Stiff start (H3) & default moves; $\{100,1000\}$ & 2.965789 & 2.962069 & --- & 2.963929\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+\item \textbf{H1 is falsified.}  The default arm's median, 2.961773, is not below 2.95.  Its best
+  run reached 2.954441.
+\item \textbf{H2 is falsified.}  Removing the void-reinsertion move did not hurt; the kick-only
+  arm was better by 0.013 in median and reached the deep basin in two of three seeds.  The
+  reinsertion move is a large perturbation in a dense packing and most of its trials are rejected.
+\item \textbf{H3 is supported.}  The stiff schedule was 0.0022 worse in median although its
+  relaxations are cheaper and it executed about twice as many steps (9003 and 11289 against
+  5274--5766).  With two seeds this evidence is weak.
+\end{itemize}
+
+By the predeclared rule the confirmation run used the winning arm, kick only, with seed 21 and a
+1200\,s budget.  It reached \ConfirmRadius{} after \ConfirmSteps{} steps, slightly above the best
+pilot's 2.948699, which is therefore the round's strictly feasible construction.  The run reached
+2.948704489 within its first two minutes and did not improve on it afterwards, although its soft
+proxy improved from 2.948667 to 2.948635.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.49\textwidth]{figures/pilot_convergence.pdf}\hfill
+\includegraphics[width=0.49\textwidth]{figures/overlap_areas.pdf}
+\caption{Left: best officially valid radius against wall time for the eight pilots and the
+confirmation run.  Right: official polygon intersection areas of the overlapping pairs of the
+public record and of our officially valid construction.}
+\label{fig:convergence}
+\end{figure}
+
+\subsection{Precision stage and tolerance landscape}
+
+The strict lattice refinement of the best strictly feasible candidate lowered its radius from
+2.948699 to \StrictRadius{} with a smallest clearance of \StrictClearance{}.  The tolerance polish
+of that state gave an officially valid radius of \HopStartRadius{}.  Two post-hoc
+tolerance-landscape hops (seeds 31 and 32, 600\,s each, \HopTrials{} trials in total) then reached
+2.948531798 and 2.948531709, and a final lattice refinement under the official criterion lowered
+the latter to \OfficialRadius{}.  In the final candidate every true intersection area is at most
+\OfficialMaxArea{} and the largest official polygon area is $9.88\times10^{-7}$.
+
+\subsection{Contact geometry}
+
+Our two constructions have isomorphic contact graphs: thirty contacts with the degree sequence
+$6,6,6,5,5,4,4,4,3,3,3,3,3,3,2$, six arc--arc contacts and four flat--flat contacts, and no pair of
+semicircles that forms a full disk.  The arrangement is an irregular pinwheel in which most flat
+sides face the arc of a neighbour.  A backtracking isomorphism test shows that neither graph is
+isomorphic to the contact graph of the public record: our basin and the public one realise
+different topologies with the same degree sequence.  Figure~\ref{fig:packings} shows both
+constructions next to the public record.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.32\textwidth]{figures/strict_packing.pdf}\hfill
+\includegraphics[width=0.32\textwidth]{figures/official_packing.pdf}\hfill
+\includegraphics[width=0.32\textwidth]{figures/witness_packing.pdf}
+\caption{Left: the strictly feasible construction.  Middle: the officially valid construction.
+Right: the attributed public record, with its overlapping contacts drawn in red.  The enclosing
+circle is drawn in red.}
+\label{fig:packings}
+\end{figure}
+
+\subsection{Compute}
+
+The recorded runs used \TotalCompute{} of wall-clock time in single processes.  Development
+smoke tests, the kernel parity tests and the audits are not included in this figure.
+
+\subsection{Submissions and the server scorer}
+
+Both constructions were submitted to the challenge under the strategy name \texttt{basin
+hopping}: the strictly feasible one first (submission \StrictSubmissionId{}), the officially valid
+one after the ten-minute cooldown (submission \OfficialSubmissionId{}).  The server's validation
+endpoint scored the strict file at \ServerStrictScore{}, against \StrictRadius{} from the pinned
+local scorer, a difference of $1.19\times10^{-7}$; for the official file the two scores agree to
+all printed digits.  The discrepancy is therefore candidate-dependent and numerical rather than a
+different scorer version.  An enclosing circle computed from sampled boundary points alone does
+not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Every radius in this
+paper is the local score.
+
+\section{Discussion and limitations}\label{sec:discussion}
+
+\textbf{Two standards, two optima.}  The public record is officially valid and strictly
+infeasible.  Its deepest penetration is \WitnessMaxDepth{} and its largest true intersection area
+is \WitnessMaxArea{}, slightly above the tolerance; the official polygon approximation is
+smaller, so the judge accepts the record.  All thirty
+of its contacts sit between 0.89 and 0.9996 of the tolerance.  Polishing its basin to strict feasibility
+gives \WitnessStrictRadius{}, so its tolerance exploitation is worth about
+$2\times10^{-4}$ in radius.  Our strictly feasible construction is smaller than that strict
+counterpart, and our officially valid construction is not as small as the public record; the two
+topologies rank differently under the two standards.
+
+\textbf{No optimality claim.}  The constructions are numerical upper bounds.  The area bound
+$2.73861$ is far below every construction, and we know of no rigorous lower bound that would
+certify any of them.
+
+\textbf{Local minima.}  The search reaches the deep basin from a random seed in some runs and not
+in others within five minutes at the throughput available to the pilots; the confirmation run with
+four times the budget did reach it.  We did not study the basin structure beyond the ablations.
+
+\textbf{Negative results.}  The void-reinsertion move did not help.  A stiff penalty schedule was
+worse per unit of wall-clock time.  An exact polygonal area model was not implemented; the
+tolerance polish relies on the judge's own polygons and on per-pair power-law estimates, and its
+areas oscillate by a few percent between rounds.
+
+\textbf{Concurrency.}  The pilots ran eight at a time on eight logical cores, which halved their
+throughput.  The arms are comparable to each other but the absolute radii are pessimistic
+relative to a solo run.
+
+\textbf{Server and local scores.}  The server's score for the strict file is $1.19\times10^{-7}$
+below the pinned scorer's, while the two agree exactly for the official file.  We did not
+determine the cause; it is small enough not to affect any comparison in this paper.
+
+\textbf{Reproducibility.}  The kernel is deterministic and the search is seeded, but the compiled
+and the NumPy paths may differ in the last bits, so a rerun on another machine can follow a
+different trajectory.  The delivered JSON files and their official scores are the reproducible
+objects.
+
+\section{Reproducibility}
+
+The environment is pinned by \texttt{uv.lock} (Python 3.11, NumPy 2.4, SciPy 1.17, Shapely 2.2)
+and the scorer by commit \texttt{78a78626f098cd236f3a09bb2cb242f72951599d}.  The commands are
+\begin{verbatim}
+uv sync --locked --cache-dir .cache/uv
+.venv/bin/pytest -q tests vendor/official/tests
+.venv/bin/ruff check src tests
+.venv/bin/python experiments/run_pilot.py --run-id r1_kickonly_s11 --hypothesis H2 \
+    --method kick-only --seed 11 --budget 300 --move-weights 1,0,0,0
+.venv/bin/python experiments/run_precision.py --run-id r1_h4_precision \
+    --source experiments/runs/r1_kickonly_s11/candidate.json
+.venv/bin/semipack validate solutions/round1_strict.json
+.venv/bin/semipack validate solutions/round1_official.json
+\end{verbatim}
+The ledger \texttt{experiments/results.tsv} lists every run with its seed, budget, wall and CPU
+time, official radius, validity, strict status, candidate hash and outcome.  The two submitted
+candidates carry submission identifiers \StrictSubmissionId{} and \OfficialSubmissionId{} in
+\texttt{experiments/submissions/}.  No \TeX{} engine was available on the machine, so this
+manuscript is delivered as source.
+
+\begin{thebibliography}{9}
+
+\bibitem{challenge}
+B.~Brady, \emph{shape-packing-challenge}, GitHub repository, commit
+\texttt{78a78626f098cd236f3a09bb2cb242f72951599d}.
+\url{https://github.com/benedictbrady/shape-packing-challenge}
+
+\bibitem{arena}
+Paradigm, \emph{Pack Semicircles}, Optimization Arena.
+\url{https://www.paradigm.xyz/puzzles/packing/about}
+
+\bibitem{api}
+Paradigm, \emph{Puzzles API documentation}.
+\url{https://www.paradigm.xyz/puzzles/api-docs}
+
+\bibitem{leaderboard}
+Paradigm, \emph{Packing leaderboard}, read 11 December 2026.
+\url{https://www.paradigm.xyz/puzzles/api/v1/packing/leaderboard}
+
+\bibitem{rorz}
+R.~McMeekin, \emph{shape-packing-challenge} (solution and write-up), GitHub repository, commit
+\texttt{d27ef1e3b9cbaeeb998c25fc8b76ae1d54ec3a79}.
+\url{https://github.com/rorz/shape-packing-challenge}
+
+\bibitem{onblueroses}
+\texttt{onblueroses}, \emph{pack-semicircles: details}, GitHub repository.
+\url{https://github.com/onblueroses/pack-semicircles/blob/main/docs/details.md}
+
+\bibitem{welzl}
+E.~Welzl, \emph{Smallest enclosing disks (fast and robust in C++)}, Proc. 7th Annual Symposium
+on Computational Geometry, 1991, pp.~118--125.
+
+\bibitem{nocedal}
+J.~Nocedal and S.~J.~Wright, \emph{Numerical Optimization}, 2nd ed., Springer, 2006.
+
+\bibitem{bezdek}
+K.~Bezdek, \emph{Miscellaneous problems about packing and covering}, arXiv:2202.11366.
+
+\end{thebibliography}
+
+\end{document}

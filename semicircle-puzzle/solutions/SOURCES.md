@@ -18,3 +18,21 @@
 - Strict geometric nonoverlap: **not independently established here**. The official scorer's positive overlap-area tolerance must not be confused with a proof of disjoint interiors.
 
 Before claiming a new packing, compare against this witness up to permutation, translation, rotation, and reflection, and cite any use of it as an initialization.
+
+## Round 1 strict candidate
+
+- File: `solutions/round1_strict.json`
+- Provenance: generated in this workspace from a random initial state. The basin was found by run `r1_kickonly_s11` (seed 11, kick-only moves, 300 s) and refined on the six-decimal grid by `r1_h4_precision_v2`. The public witness was not used as a seed.
+- SHA-256: `4eb5e2db055c0aaff6e9d643b110607374d472256f62486664d5cebd1a39e33b`
+- Pinned local official score: `2.9486927369055542`; server score: `2.948692617913918`
+- Strict geometric nonoverlap: yes, smallest pair clearance `+2.15e-8` (audit `experiments/audits/round1_strict.audit.json`)
+- Submission: `1c9c292f-f99e-4d8a-915b-a8403659a75f`
+
+## Round 1 official-tolerance candidate
+
+- File: `solutions/round1_official.json`
+- Provenance: generated in this workspace from the strict candidate's basin by the tolerance polish (`r1_h4_precision_v2`), the tolerance-landscape hop `r1_h5_hop_s32` (seed 32) and the final official-criterion lattice refinement `r1_h5_finalize`.
+- SHA-256: `6fef598da6faf19f6b3d22bb586fc4a175927fd09aea4ab0c9064778e0fe5c26`
+- Pinned local official score: `2.9485307190661834`; server score: identical
+- Strict geometric nonoverlap: **no**. All thirty contacts overlap; the largest true intersection area is at most `9.968e-7` and the largest official polygon area is `9.877e-7` (audit `experiments/audits/round1_official.audit.json`). This is an official-score result, not a strictly feasible packing.
+- Submission: `fa75872a-8753-401d-9240-c439331d8528`

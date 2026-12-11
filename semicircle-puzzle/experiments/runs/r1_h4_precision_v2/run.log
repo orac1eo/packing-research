@@ -1,0 +1,37 @@
+[03:19:11] source experiments/runs/r1_kickonly_s11/candidate.json
+[03:19:14] strict lattice refinement {'start_radius': 2.948698728197301, 'radius': 2.948692736905515, 'min_clearance': 2.1461984411885737e-08, 'sweeps': 30} (3.3s)
+[03:19:15] tolerance round  0  radius 2.948698270  rounded valid 2.948698452  overlapping 0  max area 0.000e+00  best 2.948698452
+[03:19:16] tolerance round  1  radius 2.948688973  rounded valid 2.948689269  overlapping 2  max area 2.242e-08  best 2.948689269
+[03:19:16] tolerance round  2  radius 2.948655746  rounded valid 2.948656109  overlapping 30  max area 1.682e-07  best 2.948656109
+[03:19:17] tolerance round  3  radius 2.948642446  rounded valid 2.948642967  overlapping 30  max area 2.791e-07  best 2.948642967
+[03:19:17] tolerance round  4  radius 2.948624305  rounded valid 2.948624529  overlapping 28  max area 4.725e-07  best 2.948624529
+[03:19:18] tolerance round  5  radius 2.948593885  rounded invalid  overlapping 30  max area 3.351e-05  best 2.948624529
+[03:19:18] tolerance round  6  radius 2.948574484  rounded invalid  overlapping 30  max area 2.430e-05  best 2.948624529
+[03:19:19] tolerance round  7  radius 2.948571949  rounded invalid  overlapping 30  max area 1.697e-05  best 2.948624529
+[03:19:20] tolerance round  8  radius 2.948570026  rounded invalid  overlapping 30  max area 1.233e-05  best 2.948624529
+[03:19:20] tolerance round  9  radius 2.948567239  rounded invalid  overlapping 30  max area 8.464e-06  best 2.948624529
+[03:19:21] tolerance round 10  radius 2.948562158  rounded invalid  overlapping 30  max area 5.999e-06  best 2.948624529
+[03:19:21] tolerance round 11  radius 2.948556288  rounded invalid  overlapping 30  max area 4.208e-06  best 2.948624529
+[03:19:22] tolerance round 12  radius 2.948548170  rounded invalid  overlapping 30  max area 3.318e-06  best 2.948624529
+[03:19:23] tolerance round 13  radius 2.948541275  rounded invalid  overlapping 30  max area 2.352e-06  best 2.948624529
+[03:19:23] tolerance round 14  radius 2.948538694  rounded invalid  overlapping 30  max area 1.622e-06  best 2.948624529
+[03:19:24] tolerance round 15  radius 2.948538691  rounded invalid  overlapping 30  max area 1.169e-06  best 2.948624529
+[03:19:24] tolerance round 16  radius 2.948538701  rounded invalid  overlapping 30  max area 9.755e-07  best 2.948624529
+[03:19:25] tolerance round 17  radius 2.948538753  rounded valid 2.948539011  overlapping 30  max area 9.748e-07  best 2.948539011
+[03:19:26] tolerance round 18  radius 2.948538733  rounded valid 2.948539078  overlapping 30  max area 9.939e-07  best 2.948539011
+[03:19:26] tolerance round 19  radius 2.948539133  rounded valid 2.948539227  overlapping 30  max area 1.196e-06  best 2.948539011
+[03:19:27] tolerance round 20  radius 2.948538681  rounded valid 2.948538931  overlapping 30  max area 9.618e-07  best 2.948538931
+[03:19:27] tolerance round 21  radius 2.948538792  rounded valid 2.948538997  overlapping 30  max area 9.624e-07  best 2.948538931
+[03:19:28] tolerance round 22  radius 2.948538674  rounded invalid  overlapping 30  max area 9.778e-07  best 2.948538931
+[03:19:29] tolerance round 23  radius 2.948538740  rounded invalid  overlapping 30  max area 9.619e-07  best 2.948538931
+[03:19:29] tolerance round 24  radius 2.948538682  rounded invalid  overlapping 30  max area 9.629e-07  best 2.948538931
+[03:19:30] tolerance round 25  radius 2.948538707  rounded invalid  overlapping 30  max area 9.889e-07  best 2.948538931
+[03:19:30] tolerance round 26  radius 2.948538686  rounded invalid  overlapping 30  max area 9.613e-07  best 2.948538931
+[03:19:31] tolerance round 27  radius 2.948538724  rounded invalid  overlapping 30  max area 9.888e-07  best 2.948538931
+[03:19:31] tolerance round 28  radius 2.948538642  rounded invalid  overlapping 30  max area 9.898e-07  best 2.948538931
+[03:19:32] tolerance round 29  radius 2.948538722  rounded invalid  overlapping 30  max area 9.616e-07  best 2.948538931
+[03:19:32] tolerance polish best official score 2.948538931220056 max area 9.618e-07 (17.5s)
+[03:19:37] official lattice refinement {'start_radius': 2.9485389312200767, 'radius': 2.948537662467549, 'max_official_area': 9.829124825475802e-07, 'sweeps': 6} (5.0s)
+[03:19:37] strict-lattice: valid=True radius=2.948692736906 strict=strict
+[03:19:39] official-tolerance: valid=True radius=2.948537662467 strict=overlapping
+[03:19:39] end wall=25.8s

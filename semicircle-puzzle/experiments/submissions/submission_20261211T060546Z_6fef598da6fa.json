@@ -1,0 +1,110 @@
+{
+  "submitted_utc": "2026-12-11T06:05:46Z",
+  "endpoint": "https://www.paradigm.xyz/puzzles/api/v1/packing/run-stream",
+  "request": {
+    "name": "basin hopping",
+    "semicircles": [
+      {
+        "x": -0.494552,
+        "y": -1.884724,
+        "theta": -2.664671
+      },
+      {
+        "x": 2.766009,
+        "y": 0.207422,
+        "theta": -3.066743
+      },
+      {
+        "x": -0.032804,
+        "y": 1.948255,
+        "theta": 0.391777
+      },
+      {
+        "x": -0.640692,
+        "y": -1.601894,
+        "theta": 0.476922
+      },
+      {
+        "x": -1.000586,
+        "y": 1.672005,
+        "theta": 1.241114
+      },
+      {
+        "x": -1.743794,
+        "y": 0.869456,
+        "theta": -4.219497
+      },
+      {
+        "x": 0.584203,
+        "y": -1.858891,
+        "theta": -0.852064
+      },
+      {
+        "x": -1.370843,
+        "y": -1.38476,
+        "theta": -3.52677
+      },
+      {
+        "x": 1.241483,
+        "y": 1.50183,
+        "theta": 0.343266
+      },
+      {
+        "x": 1.528585,
+        "y": 0.698558,
+        "theta": 3.484858
+      },
+      {
+        "x": -0.452916,
+        "y": 0.427756,
+        "theta": 1.27212
+      },
+      {
+        "x": 1.451581,
+        "y": -1.299877,
+        "theta": 0.322896
+      },
+      {
+        "x": -1.915405,
+        "y": -0.35776,
+        "theta": 2.593481
+      },
+      {
+        "x": -0.831813,
+        "y": -0.501844,
+        "theta": -5.001442
+      },
+      {
+        "x": 0.240318,
+        "y": -0.831163,
+        "theta": -6.111164
+      }
+    ],
+    "authorization": "Bearer [redacted]"
+  },
+  "candidate_file": "/home/leo/packing-research/semicircle-puzzle/solutions/round1_official.json",
+  "candidate_sha256": "6fef598da6faf19f6b3d22bb586fc4a175927fd09aea4ab0c9064778e0fe5c26",
+  "http_status": 200,
+  "events": [
+    {
+      "event": "message",
+      "fields": {}
+    },
+    {
+      "event": "message",
+      "fields": {}
+    },
+    {
+      "event": "message",
+      "fields": {
+        "id": "fa75872a-8753-401d-9240-c439331d8528",
+        "name": "basin hopping",
+        "createdAt": "2026-12-11T06:05:46.558130Z",
+        "score": 2.9485307190661834
+      }
+    }
+  ],
+  "submission_id": "fa75872a-8753-401d-9240-c439331d8528",
+  "score": 2.9485307190661834,
+  "server_created_at": "2026-12-11T06:05:46.558130Z"
+}

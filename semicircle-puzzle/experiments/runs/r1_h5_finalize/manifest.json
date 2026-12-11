@@ -1,0 +1,16 @@
+{
+  "run_id": "r1_h5_finalize",
+  "created_utc": "2026-12-11T06:05:14+00:00",
+  "hypothesis": "H5 (post hoc): the best tolerance-hop candidate improves further on the six-decimal grid",
+  "method": "official-criterion lattice refinement of the best officially valid candidate",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/finalize_official.py --sources experiments/runs/r1_h4_precision_v2/official.json experiments/runs/r1_h5_hop_s31/candidate.json experiments/runs/r1_h5_hop_s32/candidate.json",
+  "sources": [
+    "experiments/runs/r1_h4_precision_v2/official.json",
+    "experiments/runs/r1_h5_hop_s31/candidate.json",
+    "experiments/runs/r1_h5_hop_s32/candidate.json"
+  ],
+  "solver_revision": "uncommitted:cee19a9c6b6b",
+  "solver_sha256": "cee19a9c6b6be1d702a9e8b44bf26d284872703ad6e63ab5efd4c72bffdbe364",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "kernel": "c"
+}

@@ -1,0 +1,217 @@
+{
+  "file": "/home/leo/packing-research/semicircle-puzzle/experiments/runs/r1_default_s12/candidate.json",
+  "n": 15,
+  "official": {
+    "valid": true,
+    "score": 2.9544406603778994,
+    "mec": [
+      2.359112446811697e-07,
+      3.3951413863006935e-07,
+      2.9544406603778994
+    ],
+    "errors": []
+  },
+  "exact": {
+    "mec_center": [
+      2.3591122258137145e-07,
+      3.3951412193674916e-07
+    ],
+    "mec_radius": 2.954440660377878,
+    "min_pair_clearance": 3.659698823321733e-06,
+    "strict_nonoverlap": true,
+    "max_overlap_area_lower_bound": 0.0,
+    "max_overlap_area_upper_bound": 0.0,
+    "containment_margin_min": -3.197442310920451e-14
+  },
+  "pairs_below_1e-4": [
+    {
+      "i": 2,
+      "j": 12,
+      "clearance": 3.659698823321733e-06
+    },
+    {
+      "i": 5,
+      "j": 11,
+      "clearance": 4.068996285244708e-06
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "clearance": 4.278279261082929e-06
+    },
+    {
+      "i": 1,
+      "j": 13,
+      "clearance": 4.547347330241536e-06
+    },
+    {
+      "i": 8,
+      "j": 10,
+      "clearance": 4.575197494860461e-06
+    },
+    {
+      "i": 4,
+      "j": 7,
+      "clearance": 4.576606749358654e-06
+    },
+    {
+      "i": 4,
+      "j": 10,
+      "clearance": 4.61240077043179e-06
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "clearance": 4.623402905856722e-06
+    },
+    {
+      "i": 0,
+      "j": 6,
+      "clearance": 4.625589256217185e-06
+    },
+    {
+      "i": 3,
+      "j": 12,
+      "clearance": 4.715307246438982e-06
+    },
+    {
+      "i": 4,
+      "j": 9,
+      "clearance": 4.744908354581989e-06
+    },
+    {
+      "i": 1,
+      "j": 6,
+      "clearance": 4.753169331905838e-06
+    },
+    {
+      "i": 2,
+      "j": 11,
+      "clearance": 4.796325805855872e-06
+    },
+    {
+      "i": 4,
+      "j": 11,
+      "clearance": 4.803109984186094e-06
+    },
+    {
+      "i": 12,
+      "j": 14,
+      "clearance": 4.818088867653003e-06
+    },
+    {
+      "i": 10,
+      "j": 11,
+      "clearance": 4.900367890137147e-06
+    },
+    {
+      "i": 7,
+      "j": 9,
+      "clearance": 4.966063855693648e-06
+    },
+    {
+      "i": 7,
+      "j": 14,
+      "clearance": 4.983373653288936e-06
+    },
+    {
+      "i": 8,
+      "j": 11,
+      "clearance": 5.020394644894566e-06
+    },
+    {
+      "i": 9,
+      "j": 10,
+      "clearance": 5.048613549545423e-06
+    },
+    {
+      "i": 2,
+      "j": 7,
+      "clearance": 5.058301152160993e-06
+    },
+    {
+      "i": 2,
+      "j": 13,
+      "clearance": 5.079886643111209e-06
+    },
+    {
+      "i": 3,
+      "j": 13,
+      "clearance": 5.088103616657236e-06
+    },
+    {
+      "i": 5,
+      "j": 8,
+      "clearance": 5.121292274479217e-06
+    },
+    {
+      "i": 9,
+      "j": 14,
+      "clearance": 5.15010383450587e-06
+    },
+    {
+      "i": 6,
+      "j": 11,
+      "clearance": 5.22092568555621e-06
+    },
+    {
+      "i": 6,
+      "j": 13,
+      "clearance": 5.250019359692715e-06
+    },
+    {
+      "i": 2,
+      "j": 14,
+      "clearance": 5.36435300624305e-06
+    },
+    {
+      "i": 5,
+      "j": 6,
+      "clearance": 5.493282956070544e-06
+    },
+    {
+      "i": 2,
+      "j": 6,
+      "clearance": 5.572106237750063e-06
+    }
+  ],
+  "worst_pair": {
+    "i": 2,
+    "j": 12,
+    "clearance": 3.659698823321733e-06
+  },
+  "contacts": {
+    "tolerance": 1e-06,
+    "count": 0,
+    "kinds": {
+      "arc-arc": 0,
+      "arc-flat": 0,
+      "flat-arc": 0,
+      "flat-flat": 0
+    },
+    "degree": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "flat_overlap_lengths": []
+  },
+  "grid_sensitivity": {
+    "step": 1e-06,
+    "max_radius_change": 3.5535658149399296e-07,
+    "max_min_clearance_change": 9.721074216706427e-07
+  },
+  "strict_shape_status": "strict"
+}
