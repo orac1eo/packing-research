@@ -1,0 +1,927 @@
+{"disposition": "starting_file", "score": 2.948528852472775, "mec": [4.784834168827867e-06, 2.383400003309042e-06, 2.948528852472775], "valid": true, "file": "experiments/runs/r6_area_slp/incumbents/0000.json", "sha256": "29a055a9a246caccb403b870c54e7d8a62143f546069e70dfebd1016ade7260d"}
+{"state": 0, "phase_index": -1, "max_area": 9.945862025363797e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288524732587}
+{"state": 0, "phase_index": 1300, "max_area": 9.967572912713674e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2041, "max_area": 9.965428107243127e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2396, "max_area": 9.96316153138953e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2767, "max_area": 9.98100846689158e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4188, "max_area": 9.94845358199959e-07, "disposition": "exact_radius_rejected", "radius": 2.948529104883008}
+{"state": 0, "phase_index": 4616, "max_area": 9.957214205485932e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288949361554}
+{"state": 0, "phase_index": 4730, "max_area": 9.942096849797424e-07, "disposition": "exact_radius_rejected", "radius": 2.948528949747446}
+{"state": 0, "phase_index": 5224, "max_area": 9.947878552801721e-07, "disposition": "exact_radius_rejected", "radius": 2.948528933346596}
+{"state": 0, "phase_index": 5559, "max_area": 9.961223977743257e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6069, "max_area": 9.968081009482437e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8201, "max_area": 9.96157886692343e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8507, "max_area": 9.962765742023024e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9402, "max_area": 9.956231604446686e-07, "disposition": "exact_radius_rejected", "radius": 2.9485291826605913}
+{"state": 0, "phase_index": 15798, "max_area": 9.958225894215824e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290701230866}
+{"state": 0, "phase_index": 15987, "max_area": 9.955757730220234e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288990145273}
+{"state": 0, "phase_index": 16004, "max_area": 9.96472194222922e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 16837, "max_area": 9.964148788607738e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 18153, "max_area": 9.968106406825798e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 18325, "max_area": 9.96797280854972e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 19909, "max_area": 9.967226274800108e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 25126, "max_area": 9.966640421577835e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 25577, "max_area": 9.962081551481437e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 27813, "max_area": 9.959752000603927e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289445916703}
+{"state": 0, "phase_index": 28505, "max_area": 9.969398101435949e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 28698, "max_area": 9.96725281696869e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 29104, "max_area": 9.953203860020154e-07, "disposition": "exact_radius_rejected", "radius": 2.948529080774465}
+{"state": 0, "phase_index": 29271, "max_area": 9.968632249176708e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 30042, "max_area": 9.963828903259737e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 30309, "max_area": 9.969163632029448e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 31813, "max_area": 9.963617976813625e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 32292, "max_area": 9.969378859541261e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 34577, "max_area": 9.963528738747844e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 34591, "max_area": 9.961734159660412e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 34931, "max_area": 9.951578217372156e-07, "disposition": "exact_radius_rejected", "radius": 2.948528936930198}
+{"state": 0, "phase_index": 35355, "max_area": 9.965609820629287e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 35468, "max_area": 9.953739061149862e-07, "disposition": "checkpoint", "score": 2.948528837136022, "valid": true, "mec": [4.648530877224836e-06, 2.91262702871954e-06, 2.948528837136022], "errors": [], "file": "experiments/runs/r6_area_slp/incumbents/0001.json", "sha256": "fd74b37e49b7ea367d00ade6eeef300d5a4518b34e340d9c75aeb6b79e15b6b3"}
+{"state": 0, "phase_index": 37729, "max_area": 9.959821492732459e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290776985336}
+{"state": 0, "phase_index": 38245, "max_area": 9.95364280727183e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289638813987}
+{"state": 0, "phase_index": 39430, "max_area": 9.955957047486822e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290231525476}
+{"state": 0, "phase_index": 39461, "max_area": 9.943146273236313e-07, "disposition": "exact_radius_rejected", "radius": 2.948529052990692}
+{"state": 0, "phase_index": 39561, "max_area": 9.968360573756762e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 40081, "max_area": 9.963731724876097e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 40885, "max_area": 9.945476988766545e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290819794536}
+{"state": 0, "phase_index": 40917, "max_area": 9.965167729018141e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 40979, "max_area": 9.960657590463044e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 41084, "max_area": 9.9599065444571e-07, "disposition": "checkpoint", "score": 2.9485288052926717, "valid": true, "mec": [4.410542056904017e-06, 2.5066799368016465e-06, 2.9485288052926717], "errors": [], "file": "experiments/runs/r6_area_slp/incumbents/0002.json", "sha256": "113683a5bc64ba40e625c4cbfe882e77e39eb7b497e71bc7e59c69e38a7d4608"}
+{"state": 0, "phase_index": 42905, "max_area": 9.967725227516435e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 44795, "max_area": 9.951592806967078e-07, "disposition": "exact_radius_rejected", "radius": 2.948528992843028}
+{"state": 0, "phase_index": 44830, "max_area": 9.968871524210814e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 45606, "max_area": 9.957565073620394e-07, "disposition": "exact_radius_rejected", "radius": 2.948528977084962}
+{"state": 0, "phase_index": 48962, "max_area": 9.9685480122942e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 49087, "max_area": 9.955939598052503e-07, "disposition": "exact_radius_rejected", "radius": 2.948529134938886}
+{"state": 0, "phase_index": 49309, "max_area": 9.966148066851233e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 49575, "max_area": 9.963276117889227e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 50872, "max_area": 9.966370326546633e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 50883, "max_area": 9.969890638907676e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 50893, "max_area": 9.957100710982603e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288563001197}
+{"state": 0, "phase_index": 51187, "max_area": 9.968250998891847e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 52548, "max_area": 9.959314532746457e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288152577325}
+{"state": 0, "phase_index": 53992, "max_area": 9.968641475205744e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 56673, "max_area": 9.96160647095503e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 60334, "max_area": 9.96596992370444e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 60869, "max_area": 9.96711578288234e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 62219, "max_area": 9.960374812018816e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 63206, "max_area": 9.959371974811937e-07, "disposition": "exact_radius_rejected", "radius": 2.948529149442311}
+{"state": 1, "phase_index": 65085, "max_area": 1.1093224861521133e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 65085, "max_area": 1.1093224861521133e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 65774, "max_area": 9.965511310465804e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 65981, "max_area": 9.951782493113884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288697824714}
+{"state": 0, "phase_index": 69049, "max_area": 9.961538569620223e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 69437, "max_area": 9.969159785407398e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 69582, "max_area": 9.9641690300359e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 69859, "max_area": 9.959567101007217e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289511095347}
+{"state": 0, "phase_index": 77629, "max_area": 9.95408705005211e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288785812624}
+{"state": 0, "phase_index": 77704, "max_area": 9.968367678037326e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 78978, "max_area": 9.968207019566593e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 79161, "max_area": 9.961535656000162e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 79357, "max_area": 9.95446294728191e-07, "disposition": "exact_radius_rejected", "radius": 2.948528978524352}
+{"state": 0, "phase_index": 82084, "max_area": 9.957739482951927e-07, "disposition": "exact_radius_rejected", "radius": 2.948528855494353}
+{"state": 0, "phase_index": 82500, "max_area": 9.966690192179709e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 85970, "max_area": 9.95227181407315e-07, "disposition": "exact_radius_rejected", "radius": 2.9485291387311285}
+{"state": 0, "phase_index": 86632, "max_area": 9.962765742027331e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 86845, "max_area": 9.963400917473718e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 87793, "max_area": 9.967518330673218e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 88056, "max_area": 9.950623304842807e-07, "disposition": "exact_radius_rejected", "radius": 2.948528955721768}
+{"state": 0, "phase_index": 88079, "max_area": 9.968141808139367e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 88313, "max_area": 9.963529874822092e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 88912, "max_area": 9.960365714902672e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 91277, "max_area": 9.957385486460455e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290506737045}
+{"state": 0, "phase_index": 91612, "max_area": 9.966542921741262e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 91999, "max_area": 9.966046595658339e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 92809, "max_area": 9.969163632029448e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 93403, "max_area": 9.967105692671286e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 95778, "max_area": 9.96937440100293e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 97073, "max_area": 9.96948669654112e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 97562, "max_area": 9.967383616724858e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 97583, "max_area": 9.966397166691331e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 97922, "max_area": 9.944218706111782e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289548021214}
+{"state": 1, "phase_index": 100897, "max_area": 9.96543190326786e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 100897, "max_area": 9.96543190326786e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 103240, "max_area": 9.954273062875374e-07, "disposition": "exact_radius_rejected", "radius": 2.948529151757226}
+{"state": 0, "phase_index": 103288, "max_area": 9.968087651290614e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 103466, "max_area": 9.968573810070662e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 103533, "max_area": 9.965269286089315e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 103535, "max_area": 9.969019911075883e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 103902, "max_area": 9.961894920012905e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 104007, "max_area": 9.959453075551094e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289627261726}
+{"state": 0, "phase_index": 104008, "max_area": 9.967390591796206e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 106322, "max_area": 9.968552223376791e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 106880, "max_area": 9.969426718195662e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 106894, "max_area": 9.950103498895237e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288905106684}
+{"state": 0, "phase_index": 106902, "max_area": 9.948844422329227e-07, "disposition": "exact_radius_rejected", "radius": 2.948529050673688}
+{"state": 0, "phase_index": 107107, "max_area": 9.96036363211093e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 109548, "max_area": 9.958225894215824e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290701230866}
+{"state": 0, "phase_index": 109586, "max_area": 9.969401524656505e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 111028, "max_area": 9.96021821144812e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 112105, "max_area": 9.95367234420971e-07, "disposition": "checkpoint", "score": 2.948528772129805, "valid": true, "mec": [5.100749938331834e-06, 2.42308233504521e-06, 2.948528772129805], "errors": [], "file": "experiments/runs/r6_area_slp/incumbents/0003.json", "sha256": "00d46e01764b4517bb51cc9e3f1f16e92ec58238b6c16ba7d7d143e27e97e978"}
+{"state": 0, "phase_index": 112425, "max_area": 9.956639165930728e-07, "disposition": "exact_radius_rejected", "radius": 2.948528985080582}
+{"state": 0, "phase_index": 112442, "max_area": 9.9673595367123e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 112931, "max_area": 9.958725333945618e-07, "disposition": "exact_radius_rejected", "radius": 2.948529119268849}
+{"state": 0, "phase_index": 113217, "max_area": 9.963893248370347e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 121134, "max_area": 9.956224701693082e-07, "disposition": "exact_radius_rejected", "radius": 2.948528805820465}
+{"state": 0, "phase_index": 127087, "max_area": 9.968548012256002e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 128035, "max_area": 9.952436468746042e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290285100385}
+{"state": 0, "phase_index": 128076, "max_area": 9.958381874296865e-07, "disposition": "exact_radius_rejected", "radius": 2.948528827767231}
+{"state": 0, "phase_index": 132157, "max_area": 9.953861415449374e-07, "disposition": "exact_radius_rejected", "radius": 2.9485291375810623}
+{"state": 0, "phase_index": 132934, "max_area": 9.96706351377957e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 133032, "max_area": 9.959593266785474e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290795221806}
+{"state": 0, "phase_index": 133601, "max_area": 9.968343320888202e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 141907, "max_area": 9.949521769472335e-07, "disposition": "exact_radius_rejected", "radius": 2.9485291442762733}
+{"state": 0, "phase_index": 142783, "max_area": 9.962300196611978e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 143025, "max_area": 9.963906469607747e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 143268, "max_area": 9.95883482229112e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289870798965}
+{"state": 0, "phase_index": 144032, "max_area": 9.951740809810082e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289154464174}
+{"state": 0, "phase_index": 144078, "max_area": 9.96513679019231e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 145872, "max_area": 9.959662218294062e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289167870765}
+{"state": 0, "phase_index": 147554, "max_area": 9.95964656237973e-07, "disposition": "exact_radius_rejected", "radius": 2.948529073906899}
+{"state": 0, "phase_index": 148154, "max_area": 9.965189439309372e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 148928, "max_area": 9.959806373897205e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290344910178}
+{"state": 0, "phase_index": 153152, "max_area": 9.96781143418587e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 153338, "max_area": 9.958914334370358e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288476263247}
+{"state": 0, "phase_index": 153777, "max_area": 9.962199777459114e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 156890, "max_area": 9.966393368215426e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 159301, "max_area": 9.965025774883488e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 160182, "max_area": 9.969305876055466e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 160268, "max_area": 9.957100710988973e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290148029453}
+{"state": 0, "phase_index": 160439, "max_area": 9.962652778781845e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 161593, "max_area": 9.966973096995328e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 163005, "max_area": 9.961464690201013e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 164985, "max_area": 9.96230546212941e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 166814, "max_area": 9.945580752179463e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290394967274}
+{"state": 0, "phase_index": 167187, "max_area": 9.956212724104683e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288077348124}
+{"state": 0, "phase_index": 167354, "max_area": 9.96117617685281e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 170758, "max_area": 9.966931457994131e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 171778, "max_area": 9.958593579365498e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288493083877}
+{"state": 0, "phase_index": 172088, "max_area": 9.969833722655094e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 174687, "max_area": 9.959534769873654e-07, "disposition": "checkpoint", "score": 2.948528742269833, "valid": true, "mec": [4.996180153605376e-06, 1.6956638097369394e-06, 2.948528742269833], "errors": [], "file": "experiments/runs/r6_area_slp/incumbents/0004.json", "sha256": "c2796714651eb56632e9387739d4407297cd05812db7dfcef19c5ed817075c24"}
+{"state": 2, "phase_index": 174687, "max_area": 9.959534769873654e-07, "disposition": "exact_radius_rejected", "radius": 2.948528742269998}
+{"state": 0, "phase_index": 174900, "max_area": 9.969051166941753e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 175613, "max_area": 9.969386491732937e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 176155, "max_area": 9.954625868676132e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288570106665}
+{"state": 0, "phase_index": 179300, "max_area": 9.951563491333265e-07, "disposition": "exact_radius_rejected", "radius": 2.948528982460534}
+{"state": 0, "phase_index": 179342, "max_area": 9.965289599424025e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 179635, "max_area": 9.957071565232798e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289583940224}
+{"state": 0, "phase_index": 185119, "max_area": 9.962533443553014e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 185753, "max_area": 9.964503904285148e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 191770, "max_area": 9.948727391797206e-07, "disposition": "checkpoint", "score": 2.9485287176572674, "valid": true, "mec": [4.491642227227619e-06, 2.452968178845604e-06, 2.9485287176572674], "errors": [], "file": "experiments/runs/r6_area_slp/incumbents/0005.json", "sha256": "fffba3a46c3940cbfd7bc034f44ad679508aadd510753ae0a312d30ebdd0610b"}
+{"state": 1, "phase_index": 194306, "max_area": 9.958863646938963e-07, "disposition": "exact_radius_rejected", "radius": 2.948528879058177}
+{"state": 2, "phase_index": 194306, "max_area": 9.958863646938963e-07, "disposition": "exact_radius_rejected", "radius": 2.948528879058177}
+{"state": 0, "phase_index": 196660, "max_area": 9.957515124068743e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288436657244}
+{"state": 0, "phase_index": 198522, "max_area": 9.96057362423067e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 206806, "max_area": 9.963209247602792e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 211288, "max_area": 9.951347489552194e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290435434632}
+{"state": 0, "phase_index": 212308, "max_area": 9.96195590911384e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 212389, "max_area": 9.952517393794758e-07, "disposition": "exact_radius_rejected", "radius": 2.948529368076332}
+{"state": 0, "phase_index": 214096, "max_area": 9.957179081179006e-07, "disposition": "exact_radius_rejected", "radius": 2.948529202834472}
+{"state": 0, "phase_index": 214579, "max_area": 9.961447231976268e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 216133, "max_area": 9.966600023850778e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 218379, "max_area": 9.947548391490265e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290152066215}
+{"state": 0, "phase_index": 219908, "max_area": 9.968171256297191e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 222256, "max_area": 9.968206097851903e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 222339, "max_area": 9.968070059621932e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 223279, "max_area": 9.964558601549711e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 229037, "max_area": 9.947356343982159e-07, "disposition": "exact_radius_rejected", "radius": 2.948528876377589}
+{"state": 0, "phase_index": 229804, "max_area": 9.962052854697262e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 234590, "max_area": 9.949615951128302e-07, "disposition": "exact_radius_rejected", "radius": 2.948528764968161}
+{"state": 0, "phase_index": 242505, "max_area": 9.963276430139825e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 243412, "max_area": 9.952818457577118e-07, "disposition": "exact_radius_rejected", "radius": 2.948528909599235}
+{"state": 0, "phase_index": 244160, "max_area": 9.963179676561631e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 245105, "max_area": 9.969091785134966e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 245105, "max_area": 9.969091785134966e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 247619, "max_area": 9.962533443553014e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 252434, "max_area": 9.961223977743058e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 253483, "max_area": 9.96928475023325e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 259425, "max_area": 9.969094662406683e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 266324, "max_area": 9.956972759525332e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289008774362}
+{"state": 0, "phase_index": 267072, "max_area": 9.964472251055143e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 272570, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 0, "phase_index": 275406, "max_area": 9.96532673334805e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 277565, "max_area": 9.970262528143302e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 277893, "max_area": 9.968665839510843e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 278213, "max_area": 9.966940856688847e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 286707, "max_area": 9.961008285741296e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 287199, "max_area": 9.964599718189227e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 287357, "max_area": 9.967157376233724e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 288367, "max_area": 9.968641475273854e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 291999, "max_area": 9.962612982112004e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 293166, "max_area": 9.962004054270507e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 293723, "max_area": 9.96462746259606e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 293832, "max_area": 9.9641566581507e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 297533, "max_area": 9.968137195856926e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 297533, "max_area": 9.968137195856926e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 303537, "max_area": 9.96563498702614e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 303631, "max_area": 9.960153692260981e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 304430, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 304430, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 307551, "max_area": 9.967871277732197e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 311146, "max_area": 9.96316153138953e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 312172, "max_area": 9.961884182441926e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 312203, "max_area": 9.967915275341515e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 312986, "max_area": 9.954276873831215e-07, "disposition": "exact_radius_rejected", "radius": 2.948529095904825}
+{"state": 0, "phase_index": 316783, "max_area": 9.966602273451847e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 317151, "max_area": 9.952397110789877e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288438756405}
+{"state": 0, "phase_index": 321007, "max_area": 9.962765742023024e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 321539, "max_area": 9.960840754161511e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 322583, "max_area": 9.961341256560047e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 324165, "max_area": 9.968510981506213e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 328298, "max_area": 9.953148532697444e-07, "disposition": "exact_radius_rejected", "radius": 2.948529096225996}
+{"state": 0, "phase_index": 332374, "max_area": 9.953599993361002e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290466063105}
+{"state": 0, "phase_index": 333968, "max_area": 9.967881978905702e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 334213, "max_area": 9.96915421732451e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 339506, "max_area": 9.965244681761616e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 346409, "max_area": 9.959302033567436e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290159206636}
+{"state": 0, "phase_index": 355509, "max_area": 9.956224701693082e-07, "disposition": "exact_radius_rejected", "radius": 2.948528805820465}
+{"state": 0, "phase_index": 356021, "max_area": 9.963480404666363e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 360387, "max_area": 9.95879202349921e-07, "disposition": "exact_radius_rejected", "radius": 2.948529125638368}
+{"state": 0, "phase_index": 365048, "max_area": 9.956139616966126e-07, "disposition": "exact_radius_rejected", "radius": 2.948528902262345}
+{"state": 0, "phase_index": 367719, "max_area": 9.968998166520245e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 370599, "max_area": 9.968951147565461e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 371708, "max_area": 9.958165014718214e-07, "disposition": "exact_radius_rejected", "radius": 2.94852899122259}
+{"state": 0, "phase_index": 372139, "max_area": 9.958566091900497e-07, "disposition": "exact_radius_rejected", "radius": 2.948528769023428}
+{"state": 0, "phase_index": 372166, "max_area": 9.966200434533014e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 374783, "max_area": 9.968770478843388e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 375708, "max_area": 9.95321824612993e-07, "disposition": "exact_radius_rejected", "radius": 2.9485291164312755}
+{"state": 0, "phase_index": 375850, "max_area": 9.948543726938153e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287902365136}
+{"state": 0, "phase_index": 376064, "max_area": 9.962652778776289e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 377211, "max_area": 9.967431833599492e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 378407, "max_area": 9.951740809810768e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289154464174}
+{"state": 0, "phase_index": 380912, "max_area": 9.964555132992845e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 381190, "max_area": 9.964960737971818e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 384063, "max_area": 9.959752000603927e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290108342905}
+{"state": 0, "phase_index": 386447, "max_area": 9.963167543875033e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 386747, "max_area": 9.968366169073105e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 387713, "max_area": 9.958914334370358e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288476263247}
+{"state": 0, "phase_index": 390466, "max_area": 9.968440220372129e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 392925, "max_area": 9.969339078501022e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 395136, "max_area": 9.966973255150414e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 396136, "max_area": 9.968624350259316e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 404700, "max_area": 9.967004444990744e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 405871, "max_area": 9.967619224766865e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 406813, "max_area": 9.963617976813625e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 408855, "max_area": 9.965693392146038e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 409305, "max_area": 9.956471293072466e-07, "disposition": "exact_radius_rejected", "radius": 2.948528951903248}
+{"state": 0, "phase_index": 409759, "max_area": 9.941488717668224e-07, "disposition": "exact_radius_rejected", "radius": 2.948529089522345}
+{"state": 0, "phase_index": 410062, "max_area": 9.967383616724858e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 415168, "max_area": 9.954707426431163e-07, "disposition": "exact_radius_rejected", "radius": 2.948528757190229}
+{"state": 0, "phase_index": 416045, "max_area": 9.967232902463444e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 419685, "max_area": 9.962324454173358e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 419889, "max_area": 9.960539948922167e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 424575, "max_area": 9.963276117889227e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 425198, "max_area": 9.954890953689152e-07, "disposition": "exact_radius_rejected", "radius": 2.948528816690856}
+{"state": 0, "phase_index": 444859, "max_area": 9.966760852143435e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 448163, "max_area": 9.96915940737351e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 453495, "max_area": 9.962627597134307e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 453495, "max_area": 9.962627597134307e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 456958, "max_area": 9.964310152279356e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 464261, "max_area": 9.966184796931344e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 471800, "max_area": 9.960591301859678e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 473589, "max_area": 9.969575201687739e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 474129, "max_area": 9.969014038646384e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 474129, "max_area": 9.969014038646384e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 478254, "max_area": 9.947855503648341e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287690757587}
+{"state": 0, "phase_index": 478288, "max_area": 9.968087651290614e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 478418, "max_area": 9.967518330657497e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 479274, "max_area": 9.969463472348613e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 483099, "max_area": 9.958458922764856e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287910408142}
+{"state": 0, "phase_index": 484885, "max_area": 9.958765752406106e-07, "disposition": "exact_radius_rejected", "radius": 2.948529007708734}
+{"state": 0, "phase_index": 492402, "max_area": 9.954726750263649e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288771207556}
+{"state": 0, "phase_index": 493289, "max_area": 9.968653259661423e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 493446, "max_area": 9.966350015340781e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 494841, "max_area": 9.967455823711905e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 504022, "max_area": 9.953032506339023e-07, "disposition": "exact_radius_rejected", "radius": 2.948528939551712}
+{"state": 0, "phase_index": 504471, "max_area": 9.968816274453327e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 505710, "max_area": 9.96875313634016e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 506945, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 1, "phase_index": 506909, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 506909, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 508756, "max_area": 9.968188916699433e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 509382, "max_area": 9.963467002792537e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 518077, "max_area": 9.96359921874521e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 519643, "max_area": 9.957100710982603e-07, "disposition": "exact_radius_rejected", "radius": 2.948528726130186}
+{"state": 0, "phase_index": 521462, "max_area": 9.953155324505093e-07, "disposition": "exact_radius_rejected", "radius": 2.948528943108177}
+{"state": 0, "phase_index": 523047, "max_area": 9.962307677779763e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 532408, "max_area": 9.968171256297191e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 532702, "max_area": 9.957511423960898e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289502133663}
+{"state": 0, "phase_index": 533737, "max_area": 9.966387020416407e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 534794, "max_area": 9.95868349300979e-07, "disposition": "exact_radius_rejected", "radius": 2.948528961677225}
+{"state": 0, "phase_index": 537615, "max_area": 9.96977779871923e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 538187, "max_area": 9.959045815623478e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288937985668}
+{"state": 0, "phase_index": 541999, "max_area": 9.962612982112004e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 543039, "max_area": 9.969629857240404e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 544322, "max_area": 9.964495736449546e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 545982, "max_area": 9.944759780984414e-07, "disposition": "exact_radius_rejected", "radius": 2.948529190354798}
+{"state": 0, "phase_index": 548107, "max_area": 9.962558430979976e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 555589, "max_area": 9.957739718296275e-07, "disposition": "exact_radius_rejected", "radius": 2.948528908742144}
+{"state": 0, "phase_index": 556665, "max_area": 9.958410836479697e-07, "disposition": "exact_radius_rejected", "radius": 2.94852898778938}
+{"state": 0, "phase_index": 556789, "max_area": 9.965869561512445e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 574225, "max_area": 9.961688091044687e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 578575, "max_area": 9.959399550333884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289664207994}
+{"state": 0, "phase_index": 580212, "max_area": 9.948835619809967e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290676051563}
+{"state": 0, "phase_index": 583932, "max_area": 9.960664793839174e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 585070, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 1, "phase_index": 585588, "max_area": 9.957935845641496e-07, "disposition": "checkpoint", "score": 2.9485285457719907, "valid": true, "mec": [3.8866655078378705e-06, 1.6935239520325833e-06, 2.9485285457719907], "errors": [], "file": "experiments/runs/r6_area_slp/incumbents/0006.json", "sha256": "7f0f91fac982bcb34a0960bebfb0727efaf117e2728be169d7855881c989e377"}
+{"state": 2, "phase_index": 585588, "max_area": 9.957935845641496e-07, "disposition": "exact_radius_rejected", "radius": 2.948528545772541}
+{"state": 1, "phase_index": 597836, "max_area": 1.059742201536286e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 597836, "max_area": 1.059742201536286e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 611436, "max_area": 9.967427243706012e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 636754, "max_area": 9.966603035119484e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 636754, "max_area": 9.966603035119484e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 652044, "max_area": 9.968533205715639e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 654841, "max_area": 9.970087482973517e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 686167, "max_area": 9.963938473604652e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 686167, "max_area": 9.963938473604652e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 707018, "max_area": 9.966527777662688e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 755656, "max_area": 9.953717980136218e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287803404256}
+{"state": 0, "phase_index": 756728, "max_area": 9.962999115062372e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 791930, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 791930, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 804022, "max_area": 9.96543190326786e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 804022, "max_area": 9.96543190326786e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 810368, "max_area": 9.962058224096946e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 833184, "max_area": 9.951466550351076e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287311481736}
+{"state": 1, "phase_index": 833252, "max_area": 9.956888000207357e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288072378943}
+{"state": 2, "phase_index": 833184, "max_area": 9.951466550351076e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287311481736}
+{"state": 2, "phase_index": 833252, "max_area": 9.956888000207357e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288072378943}
+{"state": 0, "phase_index": 884716, "max_area": 9.960710526355111e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 900739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 900739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 916576, "max_area": 9.962587904585715e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 916576, "max_area": 9.962587904585715e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 930558, "max_area": 9.963863627443715e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 930558, "max_area": 9.963863627443715e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 948230, "max_area": 9.969091785134966e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 948230, "max_area": 9.969091785134966e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 975659, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 975659, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 997139, "max_area": 9.958566091900497e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288362318074}
+{"state": 0, "phase_index": 1010420, "max_area": 9.964589240685573e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1029629, "max_area": 9.95446975383183e-07, "disposition": "exact_radius_rejected", "radius": 2.948528979632005}
+{"state": 0, "phase_index": 1080501, "max_area": 9.966936709502596e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1097682, "max_area": 9.969305876055466e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1113399, "max_area": 9.952610155796477e-07, "disposition": "exact_radius_rejected", "radius": 2.948528797312494}
+{"state": 0, "phase_index": 1117776, "max_area": 9.96912163349074e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1136738, "max_area": 9.959702142640786e-07, "disposition": "exact_radius_rejected", "radius": 2.9485286983625416}
+{"state": 1, "phase_index": 1139297, "max_area": 9.967727755067056e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1139297, "max_area": 9.967727755067056e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1144332, "max_area": 9.961487483562835e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 1160242, "max_area": 1.0167004388279496e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1160242, "max_area": 1.0167004388279496e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1210070, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 0, "phase_index": 1215292, "max_area": 9.968235191429332e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1216133, "max_area": 9.966600023866427e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1231226, "max_area": 9.958088478407821e-07, "disposition": "exact_radius_rejected", "radius": 2.948528975462465}
+{"state": 0, "phase_index": 1251123, "max_area": 9.960494516610027e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 1266362, "max_area": 9.96843761864931e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1266362, "max_area": 9.96843761864931e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1273704, "max_area": 9.962183309923797e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1278633, "max_area": 9.966600023850778e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 1280664, "max_area": 9.967917858830357e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1280664, "max_area": 9.967917858830357e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1306096, "max_area": 9.96748047129057e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 1311167, "max_area": 9.963938473604652e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1311167, "max_area": 9.963938473604652e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1318156, "max_area": 9.953717980136218e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287803404256}
+{"state": 0, "phase_index": 1347855, "max_area": 9.965609820629287e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1369583, "max_area": 9.965929356462114e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1372139, "max_area": 9.958566091900497e-07, "disposition": "exact_radius_rejected", "radius": 2.948529061432248}
+{"state": 0, "phase_index": 1386328, "max_area": 9.96283641243491e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 1400421, "max_area": 9.96818970300473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1400421, "max_area": 9.96818970300473e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1455186, "max_area": 9.967427243706012e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 1463013, "max_area": 9.968464528680337e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1463013, "max_area": 9.968464528680337e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1493874, "max_area": 9.968910049367343e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1510208, "max_area": 9.965929356464534e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1548157, "max_area": 9.949521769472335e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288391317774}
+{"state": 0, "phase_index": 1558361, "max_area": 9.969381135460891e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1561670, "max_area": 9.958638429247397e-07, "disposition": "exact_radius_rejected", "radius": 2.948528895605504}
+{"state": 0, "phase_index": 1576146, "max_area": 9.968632249171382e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1577679, "max_area": 9.953934267398489e-07, "disposition": "exact_radius_rejected", "radius": 2.948528968483268}
+{"state": 0, "phase_index": 1597073, "max_area": 9.96948669654112e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1599797, "max_area": 9.968376312191826e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1605509, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288431352976}
+{"state": 1, "phase_index": 1663493, "max_area": 9.969868823875392e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1663493, "max_area": 9.969868823875392e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1705186, "max_area": 9.967427243706012e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1719235, "max_area": 9.968287651100598e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1722682, "max_area": 9.969305876055466e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1726629, "max_area": 9.989890309184657e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 1823545, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.948528794834247}
+{"state": 2, "phase_index": 1823545, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.948528794834247}
+{"state": 1, "phase_index": 1838239, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1838239, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1844899, "max_area": 9.961866910463e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 1846991, "max_area": 9.965276486170313e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1846991, "max_area": 9.965276486170313e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 1914698, "max_area": 9.966540054756099e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1914698, "max_area": 9.966540054756099e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 1926540, "max_area": 9.98758594638676e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 1926540, "max_area": 9.98758594638676e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1938210, "max_area": 9.964573475675613e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1944162, "max_area": 9.96563498702614e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1976868, "max_area": 9.965868274424154e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 1978418, "max_area": 9.951035528404868e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288170335795}
+{"state": 0, "phase_index": 2045567, "max_area": 9.968309455076487e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2067371, "max_area": 9.951741075412367e-07, "disposition": "exact_radius_rejected", "radius": 2.948528981992345}
+{"state": 0, "phase_index": 2097256, "max_area": 9.968206097851903e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2113268, "max_area": 9.953637302547775e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289166919566}
+{"state": 1, "phase_index": 2138639, "max_area": 9.966425431383135e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2138639, "max_area": 9.966425431383135e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2138956, "max_area": 9.969526114251365e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2211204, "max_area": 9.962183309923797e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2216133, "max_area": 9.966600023850778e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 2229179, "max_area": 9.969083033693666e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2229179, "max_area": 9.969083033693666e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2234368, "max_area": 9.95802599426142e-07, "disposition": "exact_radius_rejected", "radius": 2.948528945860737}
+{"state": 0, "phase_index": 2275412, "max_area": 9.965634987026251e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2299605, "max_area": 9.95367234420971e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287721303273}
+{"state": 1, "phase_index": 2326792, "max_area": 9.963938473604957e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2326792, "max_area": 9.963938473604957e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 2335730, "max_area": 9.969091785134966e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2335730, "max_area": 9.969091785134966e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 2349129, "max_area": 9.969014038646384e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2349129, "max_area": 9.969014038646384e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2359529, "max_area": 9.965504243268197e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2360583, "max_area": 9.96199406791961e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 2386045, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.9485286384723643}
+{"state": 2, "phase_index": 2386045, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.9485286384723643}
+{"state": 0, "phase_index": 2402006, "max_area": 9.965244681761616e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2403389, "max_area": 9.958566091900497e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288362318074}
+{"state": 0, "phase_index": 2425980, "max_area": 9.96560982063674e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2430558, "max_area": 9.964924445038912e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2446591, "max_area": 9.963813024161084e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 2472836, "max_area": 1.059742201536286e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2472836, "max_area": 1.059742201536286e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2543009, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288431352976}
+{"state": 0, "phase_index": 2553241, "max_area": 9.962902379001082e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 2566492, "max_area": 1.0167004388279496e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2566492, "max_area": 1.0167004388279496e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2572920, "max_area": 9.964589240680487e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2605925, "max_area": 9.968558263209446e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 2608938, "max_area": 9.961860303407567e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2608938, "max_area": 9.961860303407567e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2611416, "max_area": 9.969874571650703e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2675198, "max_area": 9.96948669654112e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2689934, "max_area": 9.961223977743058e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2769343, "max_area": 9.943396534793242e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289560399353}
+{"state": 1, "phase_index": 2775739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2775739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2778633, "max_area": 9.966600023850778e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2779162, "max_area": 9.95649043148416e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288840140185}
+{"state": 1, "phase_index": 2785336, "max_area": 9.96953142794595e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2785336, "max_area": 9.96953142794595e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 2805558, "max_area": 9.963863627443715e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2805558, "max_area": 9.963863627443715e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 2812085, "max_area": 9.964205835704955e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2812085, "max_area": 9.964205835704955e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2835070, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 0, "phase_index": 2872139, "max_area": 9.958566091900497e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287690234276}
+{"state": 0, "phase_index": 2909573, "max_area": 9.96948669654112e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2924605, "max_area": 9.95367234420971e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287721303273}
+{"state": 0, "phase_index": 2938963, "max_area": 9.962235851447581e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2951003, "max_area": 9.96896457245895e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 2959645, "max_area": 9.952561487785836e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290254976118}
+{"state": 0, "phase_index": 2964611, "max_area": 9.969381135460891e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 2985873, "max_area": 9.967385682050216e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 2985873, "max_area": 9.967385682050216e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 3025951, "max_area": 9.96258790459848e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3025951, "max_area": 9.96258790459848e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3045521, "max_area": 9.96316153138953e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3060368, "max_area": 9.962058224096946e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3094899, "max_area": 9.961450489181223e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3123646, "max_area": 9.96316153138953e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3148210, "max_area": 9.969955721722249e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3168009, "max_area": 9.956224701693082e-07, "disposition": "exact_radius_rejected", "radius": 2.948528805820465}
+{"state": 0, "phase_index": 3226868, "max_area": 9.965868274404085e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3247319, "max_area": 9.965432600079519e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3278216, "max_area": 9.955827802332373e-07, "disposition": "exact_radius_rejected", "radius": 2.948528735648104}
+{"state": 0, "phase_index": 3320941, "max_area": 9.95079830868234e-07, "disposition": "exact_radius_rejected", "radius": 2.948528959603368}
+{"state": 1, "phase_index": 3351305, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3351305, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3368874, "max_area": 9.968910049367343e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 3397364, "max_area": 9.966280401561528e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3397364, "max_area": 9.966280401561528e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3423261, "max_area": 9.966973255174402e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 3429430, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3429430, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3437203, "max_area": 9.967915275341515e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3460070, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 1, "phase_index": 3478864, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3478864, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3515042, "max_area": 9.96562941873944e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 3543004, "max_area": 9.966603035119484e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3543004, "max_area": 9.966603035119484e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3602433, "max_area": 9.957288587834302e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288204069926}
+{"state": 0, "phase_index": 3603418, "max_area": 9.951035528404868e-07, "disposition": "exact_radius_rejected", "radius": 2.948528817033581}
+{"state": 0, "phase_index": 3619583, "max_area": 9.962996811368688e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 3631909, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3631909, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3639188, "max_area": 9.964148905036923e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3647910, "max_area": 9.962087282430406e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 3665369, "max_area": 9.966507066809093e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3665369, "max_area": 9.966507066809093e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3676064, "max_area": 9.94837754139817e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288463645802}
+{"state": 0, "phase_index": 3690538, "max_area": 9.959600771445032e-07, "disposition": "exact_radius_rejected", "radius": 2.948529115240563}
+{"state": 1, "phase_index": 3709489, "max_area": 9.965973065970889e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3709489, "max_area": 9.965973065970889e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3726213, "max_area": 9.965880959607294e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3730642, "max_area": 9.96194071858039e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3751895, "max_area": 9.961953549753086e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3785252, "max_area": 9.951642854837856e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288579468953}
+{"state": 0, "phase_index": 3800653, "max_area": 9.957380062263461e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289478867425}
+{"state": 0, "phase_index": 3830849, "max_area": 9.969600646309965e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3832269, "max_area": 9.951933407033876e-07, "disposition": "exact_radius_rejected", "radius": 2.948528872671049}
+{"state": 0, "phase_index": 3847073, "max_area": 9.96948669654112e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3849797, "max_area": 9.968376312191826e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3853240, "max_area": 9.968770924249133e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3892829, "max_area": 9.968399033480991e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 3894466, "max_area": 1.0181878697315997e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3894466, "max_area": 1.0181878697315997e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3920861, "max_area": 9.969381135460891e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 3927726, "max_area": 9.969077949738243e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 3927726, "max_area": 9.969077949738243e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3941248, "max_area": 9.958380203090623e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288102595844}
+{"state": 0, "phase_index": 3956864, "max_area": 9.950404355574597e-07, "disposition": "exact_radius_rejected", "radius": 2.948528976670982}
+{"state": 0, "phase_index": 3972256, "max_area": 9.968206097851903e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 3988268, "max_area": 9.953637302547775e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289166919566}
+{"state": 0, "phase_index": 4022570, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 1, "phase_index": 4037944, "max_area": 9.96933723758375e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4037944, "max_area": 9.96933723758375e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4053537, "max_area": 9.96563498702614e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4054430, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4054430, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4061167, "max_area": 9.963938473604652e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4061167, "max_area": 9.963938473604652e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4085070, "max_area": 9.96408262140273e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4085391, "max_area": 9.96590062414076e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4085391, "max_area": 9.96590062414076e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4093164, "max_area": 9.967917858830357e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4093164, "max_area": 9.967917858830357e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4097266, "max_area": 9.96711716484085e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4100659, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4100659, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4101712, "max_area": 9.96374875613992e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4105932, "max_area": 9.969008528790672e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4118596, "max_area": 9.96748047129057e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4134432, "max_area": 9.96817861806515e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4134432, "max_area": 9.96817861806515e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4187935, "max_area": 1.0664649595446347e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4187935, "max_area": 1.0664649595446347e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4193156, "max_area": 9.953717980136218e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287803404256}
+{"state": 1, "phase_index": 4201792, "max_area": 9.963938473604957e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4201792, "max_area": 9.963938473604957e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4203495, "max_area": 9.969921347062878e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4203495, "max_area": 9.969921347062878e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4228418, "max_area": 9.951035528404868e-07, "disposition": "exact_radius_rejected", "radius": 2.948528817033581}
+{"state": 0, "phase_index": 4253076, "max_area": 9.952612808173433e-07, "disposition": "exact_radius_rejected", "radius": 2.948528827767231}
+{"state": 0, "phase_index": 4260001, "max_area": 9.960672648213798e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4261712, "max_area": 9.96701712247772e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4305558, "max_area": 9.957288587834302e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288204069926}
+{"state": 0, "phase_index": 4306662, "max_area": 9.96563498702614e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4349088, "max_area": 9.967827141659258e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4349088, "max_area": 9.967827141659258e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4412297, "max_area": 9.960501496792075e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4418009, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288058204646}
+{"state": 0, "phase_index": 4434361, "max_area": 9.95719512673919e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288773363227}
+{"state": 0, "phase_index": 4477485, "max_area": 9.962305462115994e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4514847, "max_area": 9.96236517628592e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4564423, "max_area": 9.966320253317611e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4620105, "max_area": 9.96909178513632e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4620105, "max_area": 9.96909178513632e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4636045, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.948528794834247}
+{"state": 2, "phase_index": 4636045, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.948528794834247}
+{"state": 1, "phase_index": 4650739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4650739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4651449, "max_area": 9.968481837726003e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4652006, "max_area": 9.965244681761616e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4674129, "max_area": 9.969014038646384e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4674129, "max_area": 9.969014038646384e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4704120, "max_area": 9.952109820537947e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290119584158}
+{"state": 0, "phase_index": 4713217, "max_area": 9.9677411271521e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4756662, "max_area": 9.96563498702614e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4764292, "max_area": 9.963938473604957e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4764292, "max_area": 9.963938473604957e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4767791, "max_area": 9.957229253846678e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287951444765}
+{"state": 2, "phase_index": 4767791, "max_area": 9.957229253846678e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287951444765}
+{"state": 0, "phase_index": 4769730, "max_area": 9.96560982063674e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4789368, "max_area": 9.965868274424154e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4804338, "max_area": 9.957935845641496e-07, "disposition": "exact_radius_rejected", "radius": 2.948528545772541}
+{"state": 2, "phase_index": 4804338, "max_area": 9.957935845641496e-07, "disposition": "exact_radius_rejected", "radius": 2.948528545772541}
+{"state": 0, "phase_index": 4815891, "max_area": 9.964115924721972e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4849666, "max_area": 9.962655246713303e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4849666, "max_area": 9.962655246713303e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4880291, "max_area": 9.968102679746605e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4880291, "max_area": 9.968102679746605e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 4907854, "max_area": 9.956387005488448e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288865262285}
+{"state": 0, "phase_index": 4921292, "max_area": 9.96562941873944e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4952797, "max_area": 9.96834928629151e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4952797, "max_area": 9.96834928629151e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 4975444, "max_area": 9.96933723758375e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 4975444, "max_area": 9.96933723758375e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5023704, "max_area": 9.962183309923797e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5025739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5025739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5029737, "max_area": 9.95863261868361e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288073708578}
+{"state": 0, "phase_index": 5097855, "max_area": 9.965609820629287e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5099601, "max_area": 9.969077949738243e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5099601, "max_area": 9.969077949738243e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5103466, "max_area": 9.958492143643132e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288378266503}
+{"state": 0, "phase_index": 5105043, "max_area": 9.958082516910034e-07, "disposition": "exact_radius_rejected", "radius": 2.948528984740008}
+{"state": 0, "phase_index": 5115463, "max_area": 9.969154217352429e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5119583, "max_area": 9.965929356462114e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5121134, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288058204646}
+{"state": 0, "phase_index": 5172086, "max_area": 9.969401524656505e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5209489, "max_area": 9.965973065970889e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5209489, "max_area": 9.965973065970889e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5215658, "max_area": 9.964836771090865e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5219544, "max_area": 9.968296632228366e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5226305, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5226305, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5260208, "max_area": 9.96299681137167e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5285336, "max_area": 1.059742201536286e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5285336, "max_area": 1.059742201536286e-06, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5297533, "max_area": 9.968137195856926e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5297533, "max_area": 9.968137195856926e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5299079, "max_area": 9.968399033480991e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5300716, "max_area": 1.0181878697315997e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5300716, "max_area": 1.0181878697315997e-06, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5306862, "max_area": 9.966671880602337e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5306862, "max_area": 9.966671880602337e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5312203, "max_area": 9.967915275341515e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5335070, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 1, "phase_index": 5353864, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5353864, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5355509, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288058204646}
+{"state": 1, "phase_index": 5384202, "max_area": 9.968140658533582e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5384202, "max_area": 9.968140658533582e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5385420, "max_area": 9.964589240680487e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5430973, "max_area": 9.967388251432246e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5430973, "max_area": 9.967388251432246e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5456755, "max_area": 9.961464690201013e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5458600, "max_area": 9.954874191193754e-07, "disposition": "exact_radius_rejected", "radius": 2.948528816417278}
+{"state": 0, "phase_index": 5476629, "max_area": 9.989890309184657e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5488480, "max_area": 9.96560982063674e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5506945, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 1, "phase_index": 5514642, "max_area": 9.969423101934415e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5514642, "max_area": 9.969423101934415e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5524723, "max_area": 9.967388251432246e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5524723, "max_area": 9.967388251432246e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5525436, "max_area": 1.0556499938752464e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5525436, "max_area": 1.0556499938752464e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5551307, "max_area": 9.960047529482447e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5554219, "max_area": 9.960425955498952e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5556662, "max_area": 9.965634987026251e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5558544, "max_area": 9.958317012022301e-07, "disposition": "exact_radius_rejected", "radius": 2.948528703465987}
+{"state": 2, "phase_index": 5558544, "max_area": 9.958317012022301e-07, "disposition": "exact_radius_rejected", "radius": 2.948528703465987}
+{"state": 0, "phase_index": 5581309, "max_area": 9.957239863678046e-07, "disposition": "exact_radius_rejected", "radius": 2.948528860018784}
+{"state": 0, "phase_index": 5588333, "max_area": 9.965929356462114e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5588239, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5588239, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5589920, "max_area": 9.962612864025097e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5612943, "max_area": 9.960708914800092e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5619171, "max_area": 9.96818970300473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5619171, "max_area": 9.96818970300473e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5627961, "max_area": 9.96566324760036e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5637175, "max_area": 9.968558152674715e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5637175, "max_area": 9.968558152674715e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5694467, "max_area": 9.95723169842558e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289518237625}
+{"state": 0, "phase_index": 5722073, "max_area": 9.96948669654112e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5732046, "max_area": 9.965933893564522e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5751463, "max_area": 9.9672281484991e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5765042, "max_area": 9.96562941873944e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5793004, "max_area": 9.966603035119484e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5793004, "max_area": 9.966603035119484e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5816031, "max_area": 9.957851191636245e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287422608524}
+{"state": 0, "phase_index": 5838966, "max_area": 9.969095602987033e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5866492, "max_area": 1.0167004388279496e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5866492, "max_area": 1.0167004388279496e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5875485, "max_area": 9.968287651100598e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 5910677, "max_area": 9.967811876835678e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 5910677, "max_area": 9.967811876835678e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5918009, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288058204646}
+{"state": 0, "phase_index": 5960710, "max_area": 9.969955721722249e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5985586, "max_area": 9.960693038812122e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 5997139, "max_area": 9.958566091900497e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288362318074}
+{"state": 0, "phase_index": 6039368, "max_area": 9.961174272055496e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 6056989, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6056989, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6059819, "max_area": 9.965432600079519e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 6078495, "max_area": 9.962627597134307e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6078495, "max_area": 9.962627597134307e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6098589, "max_area": 9.969575201687739e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6103418, "max_area": 9.951035528404868e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289343787118}
+{"state": 0, "phase_index": 6128076, "max_area": 9.958381874296865e-07, "disposition": "exact_radius_rejected", "radius": 2.948528827767231}
+{"state": 0, "phase_index": 6136521, "max_area": 9.96464025550479e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 6177726, "max_area": 9.969077949738243e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6177726, "max_area": 9.969077949738243e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6188930, "max_area": 9.967870632617322e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6193278, "max_area": 9.96509681013392e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6206864, "max_area": 9.950404355574597e-07, "disposition": "exact_radius_rejected", "radius": 2.948528976670982}
+{"state": 0, "phase_index": 6210070, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 0, "phase_index": 6222256, "max_area": 9.968206097851903e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6232253, "max_area": 9.96896457245895e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6250122, "max_area": 9.95869446020398e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290231953925}
+{"state": 0, "phase_index": 6255501, "max_area": 9.966936709502596e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6284709, "max_area": 9.965968103270195e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6284968, "max_area": 9.954841374546534e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289560399353}
+{"state": 0, "phase_index": 6316234, "max_area": 9.969666059849662e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6326003, "max_area": 9.96896457245895e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6425198, "max_area": 9.96948669654112e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6435368, "max_area": 9.969876295471385e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 6444409, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6444409, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 6458184, "max_area": 9.951466550351076e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287311481736}
+{"state": 2, "phase_index": 6458184, "max_area": 9.951466550351076e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287311481736}
+{"state": 1, "phase_index": 6458252, "max_area": 9.956888000207357e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288072378943}
+{"state": 2, "phase_index": 6458252, "max_area": 9.956888000207357e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288072378943}
+{"state": 1, "phase_index": 6462921, "max_area": 9.96818970300473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6462921, "max_area": 9.96818970300473e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6486710, "max_area": 9.960154184187207e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6494162, "max_area": 9.965634987026251e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 6511045, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.948528794834247}
+{"state": 2, "phase_index": 6511045, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.948528794834247}
+{"state": 1, "phase_index": 6525739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6525739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6538713, "max_area": 9.965880959607294e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6543142, "max_area": 9.96194071858039e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6553395, "max_area": 9.96903876249623e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6597752, "max_area": 9.951642854837856e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288579468953}
+{"state": 1, "phase_index": 6623590, "max_area": 1.1131822921516705e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6623590, "max_area": 1.1131822921516705e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6630558, "max_area": 9.957288587834302e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288204069926}
+{"state": 0, "phase_index": 6648882, "max_area": 9.965459083637301e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6685053, "max_area": 9.954884002658137e-07, "disposition": "exact_radius_rejected", "radius": 2.948528825560751}
+{"state": 0, "phase_index": 6705186, "max_area": 9.967427243706012e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6722682, "max_area": 9.969305876055466e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6738480, "max_area": 9.96560982063674e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6743874, "max_area": 9.968910049367343e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6835070, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 1, "phase_index": 6837223, "max_area": 9.967388251432246e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6837223, "max_area": 9.967388251432246e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6841069, "max_area": 9.956610391343912e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289771025163}
+{"state": 0, "phase_index": 6847078, "max_area": 9.964576872846954e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6847256, "max_area": 9.968206097851903e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 6850444, "max_area": 9.96933723758375e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6850444, "max_area": 9.96933723758375e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6856226, "max_area": 9.957691509216641e-07, "disposition": "exact_radius_rejected", "radius": 2.948528975462465}
+{"state": 0, "phase_index": 6903633, "max_area": 9.966600023850778e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 6915167, "max_area": 9.965070741354225e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6915167, "max_area": 9.965070741354225e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 6926540, "max_area": 9.987585946287244e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6926540, "max_area": 9.987585946287244e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6932942, "max_area": 9.969746155148743e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 6936167, "max_area": 9.963938473604652e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 6936167, "max_area": 9.963938473604652e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6963217, "max_area": 9.9677411271521e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 6997139, "max_area": 9.958566091900497e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288362318074}
+{"state": 0, "phase_index": 6999486, "max_area": 9.955270264261622e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289488819233}
+{"state": 1, "phase_index": 7002585, "max_area": 9.964936018499185e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 7002585, "max_area": 9.964936018499185e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7011648, "max_area": 9.96498955864537e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7040918, "max_area": 9.951035528404868e-07, "disposition": "exact_radius_rejected", "radius": 2.948528934378795}
+{"state": 1, "phase_index": 7073545, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.948528875282127}
+{"state": 2, "phase_index": 7073545, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.948528875282127}
+{"state": 0, "phase_index": 7105642, "max_area": 9.96194071858039e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7129871, "max_area": 9.951741075412367e-07, "disposition": "exact_radius_rejected", "radius": 2.948528869958321}
+{"state": 0, "phase_index": 7138451, "max_area": 9.968499959718286e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7147570, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 0, "phase_index": 7210070, "max_area": 9.963819087185812e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7211204, "max_area": 9.962814291054164e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7230509, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288058204646}
+{"state": 0, "phase_index": 7240741, "max_area": 9.962902379001082e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7246556, "max_area": 9.956801628540924e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288632938245}
+{"state": 0, "phase_index": 7298916, "max_area": 9.969874571650703e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7323341, "max_area": 9.968466151252564e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7342396, "max_area": 9.96316153138953e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7353418, "max_area": 9.951035528404868e-07, "disposition": "exact_radius_rejected", "radius": 2.948528817033581}
+{"state": 0, "phase_index": 7353723, "max_area": 9.943218268453786e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290269576674}
+{"state": 0, "phase_index": 7362105, "max_area": 9.96238538555927e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7365463, "max_area": 9.969154217352429e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7369583, "max_area": 9.965929356462114e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7371134, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288058204646}
+{"state": 0, "phase_index": 7429219, "max_area": 9.960425955498952e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 7463239, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 7463239, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7470307, "max_area": 9.962004044044613e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7509750, "max_area": 9.969967209732552e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7515836, "max_area": 9.969401524656505e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7543850, "max_area": 9.944038203293053e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289789490285}
+{"state": 0, "phase_index": 7556096, "max_area": 9.96748047129057e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7588217, "max_area": 9.9677411271521e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7601868, "max_area": 9.965868274424154e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 7603505, "max_area": 9.969397437840239e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 7603505, "max_area": 9.969397437840239e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7620325, "max_area": 9.967004444956592e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7723882, "max_area": 9.965459083637301e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7756945, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 0, "phase_index": 7772910, "max_area": 9.962087282430406e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 7774723, "max_area": 9.967388251432246e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 7774723, "max_area": 9.967388251432246e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7832018, "max_area": 9.966527777662688e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7846873, "max_area": 9.952831912180072e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289297960047}
+{"state": 0, "phase_index": 7853240, "max_area": 9.968770924249133e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7876149, "max_area": 9.961024841983912e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7881728, "max_area": 9.968241537231512e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7900412, "max_area": 9.965634987026251e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7924605, "max_area": 9.95367234420971e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287721303273}
+{"state": 0, "phase_index": 7925198, "max_area": 9.96948669654112e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7932083, "max_area": 9.965929356462114e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7934819, "max_area": 9.964645718208885e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 7959645, "max_area": 9.96903876249623e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 8006909, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 8006909, "max_area": 9.9678048981473e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8030472, "max_area": 9.96236517629899e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 8052726, "max_area": 9.969077949738243e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 8052726, "max_area": 9.969077949738243e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8081864, "max_area": 9.950404355574597e-07, "disposition": "exact_radius_rejected", "radius": 2.948528976670982}
+{"state": 0, "phase_index": 8111579, "max_area": 9.968399033480991e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8124703, "max_area": 9.967915275341515e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8125485, "max_area": 9.968287651100598e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8146467, "max_area": 9.955038355002992e-07, "disposition": "exact_radius_rejected", "radius": 2.948528894737055}
+{"state": 0, "phase_index": 8168009, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288058204646}
+{"state": 0, "phase_index": 8207018, "max_area": 9.966527777662688e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 8319409, "max_area": 9.96835985330889e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 8319409, "max_area": 9.96835985330889e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 8342157, "max_area": 9.969180268293802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 8342157, "max_area": 9.969180268293802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8362163, "max_area": 9.96347210251498e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8398047, "max_area": 9.962307677779763e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 8400739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 8400739, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 8431671, "max_area": 9.96818970300473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 8431671, "max_area": 9.96818970300473e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8460070, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 0, "phase_index": 8471826, "max_area": 9.952612808173433e-07, "disposition": "exact_radius_rejected", "radius": 2.948528827767231}
+{"state": 1, "phase_index": 8472836, "max_area": 9.96953142794595e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 8472836, "max_area": 9.96953142794595e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8486006, "max_area": 9.966180595271885e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8507346, "max_area": 9.960799186780173e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8515042, "max_area": 9.96562941873944e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8549605, "max_area": 9.95367234420971e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287721303273}
+{"state": 0, "phase_index": 8576003, "max_area": 9.96896457245895e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8577542, "max_area": 9.96562941873944e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8613480, "max_area": 9.96560982063674e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8614452, "max_area": 9.96836343291241e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8623379, "max_area": 9.95446975383183e-07, "disposition": "exact_radius_rejected", "radius": 2.948528979632005}
+{"state": 0, "phase_index": 8629871, "max_area": 9.951741075412367e-07, "disposition": "exact_radius_rejected", "radius": 2.948528981992345}
+{"state": 0, "phase_index": 8635208, "max_area": 9.965929356464534e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8639188, "max_area": 9.964148905036923e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8657854, "max_area": 9.949111023581425e-07, "disposition": "exact_radius_rejected", "radius": 2.948529125135501}
+{"state": 0, "phase_index": 8710070, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 0, "phase_index": 8730509, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288058204646}
+{"state": 0, "phase_index": 8748646, "max_area": 9.96316153138953e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8749703, "max_area": 9.967915275341515e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8773210, "max_area": 9.969955721722249e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8773704, "max_area": 9.962814291049467e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8791009, "max_area": 9.960780427043054e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8793009, "max_area": 9.956224701693082e-07, "disposition": "exact_radius_rejected", "radius": 2.948528805820465}
+{"state": 0, "phase_index": 8819162, "max_area": 9.965634987026251e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8871134, "max_area": 9.956224701680884e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288058204646}
+{"state": 0, "phase_index": 8872139, "max_area": 9.958566091900497e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288362318074}
+{"state": 1, "phase_index": 8877585, "max_area": 1.1093224861521133e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 8877585, "max_area": 1.1093224861521133e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8955186, "max_area": 9.967427243706012e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 8963013, "max_area": 9.968464528680337e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 8963013, "max_area": 9.968464528680337e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 8973261, "max_area": 9.949562705377372e-07, "disposition": "exact_radius_rejected", "radius": 2.9485289206881715}
+{"state": 1, "phase_index": 8976305, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 8976305, "max_area": 9.962818492975322e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9022570, "max_area": 9.95425694148009e-07, "disposition": "exact_radius_rejected", "radius": 2.948528962874649}
+{"state": 1, "phase_index": 9035336, "max_area": 9.96953142794595e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 9035336, "max_area": 9.96953142794595e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9076146, "max_area": 9.968632249171382e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9092341, "max_area": 9.970087482973517e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9120703, "max_area": 9.96283641240169e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9128568, "max_area": 9.960708914799977e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9140042, "max_area": 9.96562941873944e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9193156, "max_area": 9.953717980136218e-07, "disposition": "exact_radius_rejected", "radius": 2.9485287803404256}
+{"state": 1, "phase_index": 9235873, "max_area": 9.967385682050216e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 9235873, "max_area": 9.967385682050216e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9244583, "max_area": 9.965929356462114e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9253516, "max_area": 9.96711716484085e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 9275421, "max_area": 9.96818970300473e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 9275421, "max_area": 9.96818970300473e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9278181, "max_area": 9.960463185717421e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9299485, "max_area": 9.95960111180934e-07, "disposition": "exact_radius_rejected", "radius": 2.948528796671724}
+{"state": 1, "phase_index": 9323545, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.948528875282127}
+{"state": 2, "phase_index": 9323545, "max_area": 9.95942214020892e-07, "disposition": "exact_radius_rejected", "radius": 2.948528875282127}
+{"state": 1, "phase_index": 9338239, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 9338239, "max_area": 9.96909911992802e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9355642, "max_area": 9.96194071858039e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9362943, "max_area": 9.960708914800092e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 9397575, "max_area": 9.966275268118002e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 9397575, "max_area": 9.966275268118002e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 9440085, "max_area": 1.1093224861521133e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 9440085, "max_area": 1.1093224861521133e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9463596, "max_area": 9.960799186780173e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9472073, "max_area": 9.96948669654112e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9478240, "max_area": 9.968770924249133e-07, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9507358, "max_area": 9.959545428860472e-07, "disposition": "exact_radius_rejected", "radius": 2.9485290010465866}
+{"state": 1, "phase_index": 9516283, "max_area": 9.968137195856926e-07, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 9516283, "max_area": 9.968137195856926e-07, "disposition": "exact_area_rejected"}
+{"state": 1, "phase_index": 9519466, "max_area": 1.0181878697315997e-06, "disposition": "exact_area_rejected"}
+{"state": 2, "phase_index": 9519466, "max_area": 1.0181878697315997e-06, "disposition": "exact_area_rejected"}
+{"state": 0, "phase_index": 9566248, "max_area": 9.958380203090623e-07, "disposition": "exact_radius_rejected", "radius": 2.9485288102595844}

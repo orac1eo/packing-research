@@ -93,3 +93,35 @@ It derives entirely from our independent round-4 construction.
 
 The redacted submission record is
 `experiments/submissions/submission_20261211T123457Z_29a055a9a246.json`.
+
+## Round 5 grid-phase refinement
+
+* File: `solutions/round5_official.json`.
+* Source: deterministic grid projection of the independent round-4 accepted
+  candidate, run `r5c_area_slp`. The winning phase uses the starting state.
+* Local and server radius: `2.948528837136022`.
+* SHA-256: `fd74b37e49b7ea367d00ade6eeef300d5a4518b34e340d9c75aeb6b79e15b6b3`.
+* Strict geometry: overlapping, independently audited.
+* Strategy: `Grid Phase Refinement`.
+* Submission: `b8c3f673-2cf8-4f44-8b6b-d7774889d460`.
+* Rank: 14 of 49 at the 2026-12-11 13:25:26 UTC read.
+
+The source is our own independently generated construction. The gain comes
+from rounding a slightly rotated and translated version of that construction.
+The public witness was used only as an earlier contact-graph control.
+Receipt: `experiments/submissions/submission_20261211T132352Z_fd74b37e49b7.json`.
+
+## Round 6 endpoint-aware area optimization
+
+* File: `solutions/round6_official.json`.
+* Provenance: direct polygon-area optimization with both diameter endpoint
+  constraints, then deterministic grid projection, seeded from our independently
+  generated round-4 accepted file.
+* Local radius: `2.9485285457719907`. Server radius: `2.948528545771991`.
+* SHA-256: `7f0f91fac982bcb34a0960bebfb0727efaf117e2728be169d7855881c989e377`.
+* Strict geometry: overlapping, independent audit under `r6_area_slp`.
+* Strategy: `Endpoint-Aware Area Optimization`.
+* Submission: `90402d11-50b3-4512-b77e-6460dae1b3af`.
+* Rank after submission: 14 of 49.
+
+Receipt: `experiments/submissions/submission_20261211T135340Z_7f0f91fac982.json`.

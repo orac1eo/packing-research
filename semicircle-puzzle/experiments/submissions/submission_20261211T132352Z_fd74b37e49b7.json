@@ -1,0 +1,110 @@
+{
+  "submitted_utc": "2026-12-11T13:23:52Z",
+  "endpoint": "https://www.paradigm.xyz/puzzles/api/v1/packing/run-stream",
+  "request": {
+    "name": "Grid Phase Refinement",
+    "semicircles": [
+      {
+        "x": -0.499244,
+        "y": -1.883482,
+        "theta": -2.667158
+      },
+      {
+        "x": 2.76652,
+        "y": 0.200537,
+        "theta": -3.069233
+      },
+      {
+        "x": -0.02794,
+        "y": 1.948331,
+        "theta": 0.389273
+      },
+      {
+        "x": -0.644685,
+        "y": -1.600279,
+        "theta": 0.474435
+      },
+      {
+        "x": -0.996406,
+        "y": 1.674497,
+        "theta": 1.238622
+      },
+      {
+        "x": -1.741614,
+        "y": 0.873804,
+        "theta": -4.221988
+      },
+      {
+        "x": 0.579565,
+        "y": -1.860339,
+        "theta": -0.854567
+      },
+      {
+        "x": -1.374285,
+        "y": -1.381334,
+        "theta": -3.529265
+      },
+      {
+        "x": 1.245221,
+        "y": 1.498736,
+        "theta": 0.340806
+      },
+      {
+        "x": 1.530326,
+        "y": 0.694745,
+        "theta": 3.482367
+      },
+      {
+        "x": -0.451843,
+        "y": 0.428889,
+        "theta": 1.269624
+      },
+      {
+        "x": 1.448336,
+        "y": -1.303492,
+        "theta": 0.320399
+      },
+      {
+        "x": -1.916285,
+        "y": -0.352981,
+        "theta": 2.590986
+      },
+      {
+        "x": -0.833053,
+        "y": -0.499763,
+        "theta": -5.003927
+      },
+      {
+        "x": 0.238249,
+        "y": -0.831757,
+        "theta": -6.113665
+      }
+    ],
+    "authorization": "Bearer [redacted]"
+  },
+  "candidate_file": "experiments/runs/r5c_area_slp/candidate.json",
+  "candidate_sha256": "fd74b37e49b7ea367d00ade6eeef300d5a4518b34e340d9c75aeb6b79e15b6b3",
+  "http_status": 200,
+  "events": [
+    {
+      "event": "message",
+      "fields": {}
+    },
+    {
+      "event": "message",
+      "fields": {}
+    },
+    {
+      "event": "message",
+      "fields": {
+        "id": "b8c3f673-2cf8-4f44-8b6b-d7774889d460",
+        "name": "Grid Phase Refinement",
+        "createdAt": "2026-12-11T13:23:53.812877Z",
+        "score": 2.948528837136022
+      }
+    }
+  ],
+  "submission_id": "b8c3f673-2cf8-4f44-8b6b-d7774889d460",
+  "score": 2.948528837136022,
+  "server_created_at": "2026-12-11T13:23:53.812877Z"
+}

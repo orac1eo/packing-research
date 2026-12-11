@@ -1,0 +1,47 @@
+{
+  "run_id": "r5b_ordinary_s505",
+  "created_utc": "2026-12-11T13:11:15+00:00",
+  "hypothesis": "Multiple ordinary grid-annealing seeds improve the server-accepted incumbent.",
+  "method": "single-shape annealing",
+  "expected_observation": "At least two seeds give a lower pinned score in 120 s each.",
+  "source": "experiments/runs/r4_submission_repair/candidate.json",
+  "source_sha256": "29a055a9a246caccb403b870c54e7d8a62143f546069e70dfebd1016ade7260d",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/r5_anneal.py 505",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_files_sha256": {
+    "experiments/r5_anneal.py": "351c69ca2648bb5e04bd4201dd63761c0460871004f93a30891b90a8fd1b1559",
+    "src/semipack/lattice.py": "500787c1d3b50677c95cfd65da1a2a5210c4235374835f63d3114d088795ee08"
+  },
+  "config": {
+    "max_seconds": 120.0,
+    "seed": 505,
+    "area_tol": 9.96e-07,
+    "penalty": 100.0,
+    "t_start": 2e-07,
+    "t_end": 1e-09,
+    "steps": [
+      1,
+      2
+    ],
+    "coordinated": false
+  },
+  "config_sha256": "c5b5d2de7f5aa1f4ca2bc89c152a957071f6438fac18e657c8bf95739f4065fd",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "machine": "x86_64",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "search_processes": 1
+}

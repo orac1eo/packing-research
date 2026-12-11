@@ -1,0 +1,53 @@
+[
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_polish/warm_start.json",
+    "stages": [
+      "warm_start"
+    ],
+    "sha256": "673041687b906a97d61894ec8a26ed10e335559e86a7bb3e737b7ff5f56ca533",
+    "valid": true,
+    "score": 2.9486427827228057,
+    "mec": [
+      -6.541642949916925e-08,
+      -6.669393688773757e-08,
+      2.9486427827228057
+    ],
+    "errors": [],
+    "max_official_area": 4.7428226476244897e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_polish/checkpoints/001_polish_incumbent.json",
+    "stages": [
+      "polish_incumbent"
+    ],
+    "sha256": "e384018faa51a6b6313ff39751006e4112b5e41d04a905fb6101245cc913ccd6",
+    "valid": true,
+    "score": 2.9486438220044544,
+    "mec": [
+      -3.806056752162177e-08,
+      1.0468439002901522e-07,
+      2.9486438220044544
+    ],
+    "errors": [],
+    "max_official_area": 4.781807071265708e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_polish/checkpoints/002_polish_incumbent.json",
+    "stages": [
+      "polish_incumbent"
+    ],
+    "sha256": "5eaf5b8af59a5d5711b782062eb1a0b52c353e738bf28d21033688e07dc81fa1",
+    "valid": true,
+    "score": 2.948618228209966,
+    "mec": [
+      -1.1778706946202891e-07,
+      8.546401511170511e-08,
+      2.948618228209966
+    ],
+    "errors": [],
+    "max_official_area": 8.030476543573743e-07,
+    "within_cap": true
+  }
+]

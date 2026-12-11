@@ -1,0 +1,29 @@
+{
+  "run_id": "r5a_rank6_polish",
+  "rank": 6,
+  "seed": 0,
+  "status": "timeout",
+  "official": {
+    "valid": true,
+    "score": 2.948658055437148,
+    "mec": [
+      -1.945700901828211e-07,
+      -3.632215516386974e-07,
+      2.948658055437148
+    ],
+    "errors": []
+  },
+  "strict_shape_status": "overlapping",
+  "candidate_sha256": "cd9f37e75f1f2e9891c21e9ff97f59785fd4c7a27d5ff79c0f8d30714e34d404",
+  "source_official_radius": 2.948658055437148,
+  "max_official_area": 1.7966110609499082e-07,
+  "within_cap": true,
+  "chosen_stages": [
+    "warm_start"
+  ],
+  "checkpoint_count": 1,
+  "search_wall_s": 180.63309634100005,
+  "search_cpu_s": 183.9453072,
+  "validation_wall_s": 57.75968701198872,
+  "validation_cpu_s": 44.987225699999996
+}

@@ -453,6 +453,57 @@ official polygon intersection of $9.956213\times10^{-7}$. Each comparison
 used one seed. The commands, hashes and validation reports are indexed in
 \texttt{experiments/round4\_report.md}. These results are local scores.
 
+\subsection{Grid phase refinement and a containment model failure}
+
+A fifth round started from the server-accepted fourth-round repair at
+2.948528852472775. Three 120-second ordinary annealing runs retained that
+input. Two 180-second tolerance continuations timed out. Short recovery
+replays followed by two annealing seeds per source produced valid results
+well above the incumbent. The intended full continuation comparison remains
+incomplete.
+
+A direct polygon-area sequential linear program exposed a nonsmooth
+containment branch. Its initial predicted radius was 2.9485268584483397,
+but one semicircle switched its controlling diameter endpoint and exact
+containment required 2.948537459864715. Exact checks rejected the step.
+The best continuous state did not improve the verified rounded file.
+Deterministic rotation and translation phases applied to the independent
+starting construction did yield 2.948528837136022 after rounding. The server
+accepted that exact score under Grid Phase Refinement, retaining rank 14
+of 49 on 11 December 2026. The true shapes overlap.
+
+The direct-area pilot reached its 300-second limit. A postprocessing exception
+lost total CPU and wall measurements while preserving the candidate and
+audit. This limitation and the recovered report are recorded with the run.
+All commands, provenance and negative outcomes are indexed in
+\texttt{experiments/round5\_report.md}.
+
+\subsection{Endpoint-aware area refinement}
+
+The sixth round constrained both diameter endpoints in each linear program
+and included the curved-side support branch where it could become active
+inside the trust box. Reusing area Jacobians at unchanged base poses reduced
+repeated derivative work. The largest measured containment prediction error
+fell to $4.06\times10^{-12}$. The pilot used 420.011 wall seconds and
+440.402 reported CPU seconds. A tighter polygon-area target failed to yield
+a feasible continuous state.
+
+Projection of an improved continuous state yielded the pinned radius
+2.9485285457719907. The server accepted 2.948528545771991 under
+Endpoint-Aware Area Optimization, retaining rank 14 of 49. This improves
+on the round-5 accepted score by $2.914\times10^{-7}$. The largest official
+polygon intersection is $9.957936\times10^{-7}$ and the true shapes overlap.
+The construction supplies an official-score result. The strict numerical
+construction is reported separately. Exact coordinates, hashes, validation
+and commands are in \texttt{experiments/round6\_report.md}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.6\textwidth]{figures/round6_packing.pdf}
+\caption{The accepted round-6 construction. Red contacts have geometric
+overlap within the competition's acceptance rule.}
+\end{figure}
+
 \subsection{Contact geometry}
 
 Our two constructions have isomorphic contact graphs: thirty contacts with the degree sequence

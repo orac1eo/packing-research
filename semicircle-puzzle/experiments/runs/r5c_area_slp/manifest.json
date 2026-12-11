@@ -1,0 +1,76 @@
+{
+  "run_id": "r5c_area_slp",
+  "created_utc": "2026-12-11T13:14:13+00:00",
+  "hypothesis": "Direct polygon-area linearization improves on penalty-based grid search.",
+  "method": "Sequential LP with central area differences and deterministic lattice projection",
+  "expected_observation": "Improve the accepted radius and outperform Round 5 grid annealing.",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/r5_area.py",
+  "source": "experiments/runs/r4_submission_repair/candidate.json",
+  "source_sha256": "29a055a9a246caccb403b870c54e7d8a62143f546069e70dfebd1016ade7260d",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_files_sha256": {
+    "experiments/r5_area.py": "c7e6755fca50fe10a3cfc902f34b4de6fdb67d80ff20ad817773c77a61816915",
+    "src/semipack/geometry.py": "ba0a68086ea721c69f150e92708ff2b4b2d51f19a79f9eefd391089e0d3354de",
+    "src/semipack/official.py": "efd7a296c23ca1d599086cf66f578525eb5d4ff03477eec2e92054358ae9d693",
+    "uv.lock": "0edce8f32943839c7d339ff846176f99548fda257f75719afdd24bf3bf9c6343"
+  },
+  "config": {
+    "seed": null,
+    "search_budget_s": 300.0,
+    "continuous_budget_s": 100.0,
+    "targets": [
+      9.96e-07,
+      9.95e-07,
+      9.93e-07,
+      9.91e-07,
+      9.87e-07,
+      9.83e-07
+    ],
+    "rounded_area_cap": 9.96e-07,
+    "fd_step": 2e-07,
+    "step_unit": 1e-06,
+    "area_unit": 1e-08,
+    "initial_trust": 4e-06,
+    "min_trust": 2e-09,
+    "max_trust": 1.6e-05,
+    "max_iterations_per_target": 45,
+    "area_constraint_buffer": 2e-13,
+    "continuous_feasibility_tol": 2e-13,
+    "merit_area_weight": 300.0,
+    "min_merit_gain": 1e-12,
+    "model_radius_screening_slack": 1e-08,
+    "model_area_screening_slack": 1e-09,
+    "projection_rotation_half_width_rad": 0.005,
+    "projection_translation_half_width": 5e-07,
+    "projection_batch": 128,
+    "projection_search": "Unshifted rounding, then unscrambled three-dimensional Halton phases",
+    "highs_method": "highs-ds",
+    "highs_threads": 1,
+    "highs_primal_feasibility_tolerance": 1e-09
+  },
+  "config_sha256": "2f77dec587abf49e56704bd4a5d37e074d3528ccd949c41643ff0da47800eee7",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "machine": "x86_64",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "versions": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "shapely": "2.2.0"
+  },
+  "search_processes": 1
+}

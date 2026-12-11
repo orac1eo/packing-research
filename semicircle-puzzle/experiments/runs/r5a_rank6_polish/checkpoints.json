@@ -1,0 +1,19 @@
+[
+  {
+    "path": "experiments/runs/r5a_rank6_polish/warm_start.json",
+    "stages": [
+      "warm_start"
+    ],
+    "sha256": "cd9f37e75f1f2e9891c21e9ff97f59785fd4c7a27d5ff79c0f8d30714e34d404",
+    "valid": true,
+    "score": 2.948658055437148,
+    "mec": [
+      -1.945700901828211e-07,
+      -3.632215516386974e-07,
+      2.948658055437148
+    ],
+    "errors": [],
+    "max_official_area": 1.7966110609499082e-07,
+    "within_cap": true
+  }
+]

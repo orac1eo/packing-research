@@ -1,0 +1,24 @@
+{
+  "run_id": "r5b_ordinary_s503",
+  "file": "experiments/runs/r5b_ordinary_s503/candidate.json",
+  "sha256": "29a055a9a246caccb403b870c54e7d8a62143f546069e70dfebd1016ade7260d",
+  "official": {
+    "valid": true,
+    "score": 2.948528852472775,
+    "mec": [
+      4.784834168827867e-06,
+      2.383400003309042e-06,
+      2.948528852472775
+    ],
+    "errors": []
+  },
+  "strict_shape_status": "overlapping",
+  "max_official_area": 9.945862025363797e-07,
+  "min_pair_clearance": -0.0009899237096319972,
+  "source_official_radius": 2.948528852472775,
+  "within_cap": true,
+  "checkpoints": 1,
+  "run_status": "discard",
+  "search_wall_s": 121.60284252099518,
+  "search_cpu_s": 124.5021734
+}

@@ -1,0 +1,479 @@
+[
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/warm_start.json",
+    "stages": [
+      "warm_start",
+      "anneal_incumbent"
+    ],
+    "sha256": "5eaf5b8af59a5d5711b782062eb1a0b52c353e738bf28d21033688e07dc81fa1",
+    "valid": true,
+    "score": 2.948618228209966,
+    "mec": [
+      -1.1778706946202891e-07,
+      8.546401511170511e-08,
+      2.948618228209966
+    ],
+    "errors": [],
+    "max_official_area": 8.030476543573743e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/001_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "a3c311a4a48468f9eb0bbfa2876e5ba819d0e77d653c01afcab63f2340fa88c4",
+    "valid": true,
+    "score": 2.9486178702948687,
+    "mec": [
+      -3.669688868653926e-07,
+      -2.1134697828292456e-07,
+      2.9486178702948687
+    ],
+    "errors": [],
+    "max_official_area": 8.71192458063108e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/002_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "3df7cc6815e2806cc6ccca778aa26d91c615ed128717170ff971b986ae65a561",
+    "valid": true,
+    "score": 2.948617869873151,
+    "mec": [
+      -3.698709696537426e-07,
+      -2.108759410566099e-07,
+      2.948617869873151
+    ],
+    "errors": [],
+    "max_official_area": 8.71192458063108e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/003_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "d7518dd3132eff6d1a0a0fd3ee384af40e33a86044d5653c7a892b4da24fdf2a",
+    "valid": true,
+    "score": 2.948617857219451,
+    "mec": [
+      -4.5695074938055183e-07,
+      -1.9674230966382775e-07,
+      2.948617857219451
+    ],
+    "errors": [],
+    "max_official_area": 8.771834455141082e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/004_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "beec9becc72d6c1a551a98b94f77a6dd263f548734d42dc968e9b46f1e0d5cf0",
+    "valid": true,
+    "score": 2.948617857219386,
+    "mec": [
+      -4.569507077774912e-07,
+      -1.9674224565215443e-07,
+      2.948617857219386
+    ],
+    "errors": [],
+    "max_official_area": 8.771834455141082e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/005_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "d2309e9432c936ec827a01e330dd107be8d4b7689b5d212eea24890867d7c7d1",
+    "valid": true,
+    "score": 2.9486178572193817,
+    "mec": [
+      -4.5695059549909676e-07,
+      -1.9674224521615901e-07,
+      2.9486178572193817
+    ],
+    "errors": [],
+    "max_official_area": 8.771834455141082e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/006_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "9835424777f5781c24b87b9b2ef5abac65b4672bb63b4d9801baf9e5a3c0c157",
+    "valid": true,
+    "score": 2.9486178065678925,
+    "mec": [
+      -3.368762960110429e-07,
+      -1.481216231173472e-07,
+      2.9486178065678925
+    ],
+    "errors": [],
+    "max_official_area": 9.464359502502992e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/007_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "3c2b24307e3f8815afc3fe3c38d5fef040fcf802b3127696643669cf5b522436",
+    "valid": true,
+    "score": 2.9486177948191377,
+    "mec": [
+      -3.46488988564154e-07,
+      -1.7015526067349341e-07,
+      2.9486177948191377
+    ],
+    "errors": [],
+    "max_official_area": 9.146856445527795e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/008_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "d2f1b5dcd2c561fca295f10f8863c404f7065c258123f698afecdb3726315df5",
+    "valid": true,
+    "score": 2.948617483914355,
+    "mec": [
+      -5.90726805824431e-07,
+      -8.55060200725577e-07,
+      2.948617483914355
+    ],
+    "errors": [],
+    "max_official_area": 9.146856445527795e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/009_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "6e010a09ccc2f2601e5f4bc937c90401cd4bc3aa75a69a981511600e0635bfb8",
+    "valid": true,
+    "score": 2.948617483914355,
+    "mec": [
+      -5.90726805824431e-07,
+      -8.55060200725577e-07,
+      2.948617483914355
+    ],
+    "errors": [],
+    "max_official_area": 9.146856445527795e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/010_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "78e4c374359f580ae789fe31a0048774721513323faf39bad6efdb070e99da3c",
+    "valid": true,
+    "score": 2.948617483914425,
+    "mec": [
+      -5.907267269004593e-07,
+      -8.55060284054977e-07,
+      2.948617483914425
+    ],
+    "errors": [],
+    "max_official_area": 9.458967884907548e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/011_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "478c75089c1c628a93eafe28be243d89a6fe32ae75ddbe9b0aa4a63e483b7f68",
+    "valid": true,
+    "score": 2.948617327193421,
+    "mec": [
+      -2.1920330650780849e-07,
+      -7.046226175766722e-07,
+      2.948617327193421
+    ],
+    "errors": [],
+    "max_official_area": 9.517654430517645e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/012_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "d7a26f9236c2ae50f118e375cc1d34da75d3a271ac5c2285ba1f83319ea21062",
+    "valid": true,
+    "score": 2.948616847520663,
+    "mec": [
+      -3.0613176089383303e-07,
+      -1.470812116738748e-06,
+      2.948616847520663
+    ],
+    "errors": [],
+    "max_official_area": 9.517654430517645e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/013_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "255f0f35722a7f374f9d056b5e75038c85ee12ae9281d2983f1eb83019da2942",
+    "valid": true,
+    "score": 2.94861657117551,
+    "mec": [
+      -3.562123028221361e-07,
+      -1.91222306502532e-06,
+      2.94861657117551
+    ],
+    "errors": [],
+    "max_official_area": 9.517654430517645e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/014_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "8424f983dec3618e5ebc5f75ef6797c510836f345e78cc59e352c1ad16edf598",
+    "valid": true,
+    "score": 2.948616571175298,
+    "mec": [
+      -3.562120678627621e-07,
+      -1.912222959862194e-06,
+      2.948616571175298
+    ],
+    "errors": [],
+    "max_official_area": 9.517654430517645e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/015_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "7e462433f28cd2bd165284948b1b931f71515fb2b11ecfb6ec4e5fe0ef8b268c",
+    "valid": true,
+    "score": 2.948616484944983,
+    "mec": [
+      -5.134312298459862e-07,
+      -1.8233115870600546e-06,
+      2.948616484944983
+    ],
+    "errors": [],
+    "max_official_area": 9.517654430517645e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/016_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "09a845d177092ea6cf9e848c493312f3db8efc3615afba1e550ba424ca405945",
+    "valid": true,
+    "score": 2.9486164343199106,
+    "mec": [
+      1.7688853881064584e-08,
+      -2.7690369603297803e-06,
+      2.9486164343199106
+    ],
+    "errors": [],
+    "max_official_area": 9.517654430517645e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/017_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "1885285af1cb96a286c6e3fd8638c1af9e3769dd2daa38cc24af760d70c3155b",
+    "valid": true,
+    "score": 2.948616401103054,
+    "mec": [
+      3.661792128511331e-07,
+      -3.389567790956593e-06,
+      2.948616401103054
+    ],
+    "errors": [],
+    "max_official_area": 9.953084906955535e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/018_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "d13ca0e298cac4ea204b1e3e345ec5841ac2f23c73bb4b4e0a00deb5162fc191",
+    "valid": true,
+    "score": 2.9486164011024756,
+    "mec": [
+      3.6617894744428594e-07,
+      -3.3895672767486306e-06,
+      2.9486164011024756
+    ],
+    "errors": [],
+    "max_official_area": 9.497583147753197e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/019_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "612c2f5670002b04b2ffd2694bf8fb46cf5472e35609ddea0816eca03b38b70a",
+    "valid": true,
+    "score": 2.9486164011024756,
+    "mec": [
+      3.6617894744428594e-07,
+      -3.3895672767486306e-06,
+      2.9486164011024756
+    ],
+    "errors": [],
+    "max_official_area": 9.497583147753197e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/020_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "5d62b68e467feef92996a27c709fffa5875f715d0008a21b1c19bdcc6d6e3c88",
+    "valid": true,
+    "score": 2.948616401102475,
+    "mec": [
+      3.6617894710237675e-07,
+      -3.38956727635848e-06,
+      2.948616401102475
+    ],
+    "errors": [],
+    "max_official_area": 9.729228121993397e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/021_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "89d6991d65dc8dda4e45483618627fd43ac600f39853e4de0b5a1275889d3765",
+    "valid": true,
+    "score": 2.9486159843086552,
+    "mec": [
+      -3.398332302425376e-07,
+      -3.0460989128060135e-06,
+      2.9486159843086552
+    ],
+    "errors": [],
+    "max_official_area": 9.72922783851356e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/022_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "6099fa7b57b93dae6df01e611bdf7f0dc1d392ea383a357c80e8d7cce146a493",
+    "valid": true,
+    "score": 2.94861598430839,
+    "mec": [
+      -3.398340958295848e-07,
+      -3.0460980265051715e-06,
+      2.94861598430839
+    ],
+    "errors": [],
+    "max_official_area": 9.643960774546336e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/023_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "d323b7eb20bfee6d45c679e2dfa9620c71a163e2c4a685b960cc16f41f9daa9a",
+    "valid": true,
+    "score": 2.9486155689740357,
+    "mec": [
+      -6.116402219424345e-08,
+      -2.675354151049494e-06,
+      2.9486155689740357
+    ],
+    "errors": [],
+    "max_official_area": 9.503363510453462e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/024_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "69bb300f9f4526563575573c43c9fbe406fda677296aa5c6f3834b2ff3d08d6a",
+    "valid": true,
+    "score": 2.9486155689741746,
+    "mec": [
+      -6.116390364205963e-08,
+      -2.6753536862726093e-06,
+      2.9486155689741746
+    ],
+    "errors": [],
+    "max_official_area": 9.708082880656693e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/025_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "4ed298696a1febeda0e7cf56303c5a30b930af3474feb5b45b629c63c69d3d25",
+    "valid": true,
+    "score": 2.9486155689741746,
+    "mec": [
+      -6.116390364205963e-08,
+      -2.6753536862726093e-06,
+      2.9486155689741746
+    ],
+    "errors": [],
+    "max_official_area": 9.708082880656693e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/026_anneal_incumbent.json",
+    "stages": [
+      "anneal_incumbent"
+    ],
+    "sha256": "f57dfd4cc1d4a2c8a6e16a1c233708c7bd7ad711f76669d3cf92af61038c56be",
+    "valid": true,
+    "score": 2.9486153794352408,
+    "mec": [
+      -6.207002342925421e-07,
+      -2.137430324220622e-06,
+      2.9486153794352408
+    ],
+    "errors": [],
+    "max_official_area": 9.708082880656693e-07,
+    "within_cap": true
+  },
+  {
+    "path": "experiments/runs/r5a_recovery_rank0_s502/checkpoints/027_anneal_incumbent.json",
+    "stages": [
+      "deadline_checkpoint"
+    ],
+    "sha256": "95438d1f12f4fa40e606075b2561c2b4f43f9ca36048289596ae8f17b64cac87",
+    "valid": true,
+    "score": 2.948614716457032,
+    "mec": [
+      -7.605972390603218e-08,
+      -1.7021128922379584e-06,
+      2.948614716457032
+    ],
+    "errors": [],
+    "max_official_area": 9.708082880656693e-07,
+    "within_cap": true
+  }
+]

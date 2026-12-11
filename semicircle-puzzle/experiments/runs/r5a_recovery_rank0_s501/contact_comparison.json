@@ -1,0 +1,80 @@
+[
+  {
+    "tolerance": 0.0001,
+    "edges": 30,
+    "kinds": {
+      "flat-flat": 4,
+      "arc-flat": 20,
+      "arc-arc": 6
+    },
+    "controls": {
+      "round4_pool_source": {
+        "file": "experiments/runs/r4a_pool_diverse/candidate_00000.json",
+        "labelled": true,
+        "unlabelled": true
+      },
+      "round1_independent": {
+        "file": "solutions/round1_strict.json",
+        "labelled": true,
+        "unlabelled": true
+      },
+      "published_rorz": {
+        "file": "solutions/published_rorz.json",
+        "labelled": false,
+        "unlabelled": false
+      }
+    }
+  },
+  {
+    "tolerance": 0.001,
+    "edges": 30,
+    "kinds": {
+      "flat-flat": 4,
+      "arc-flat": 20,
+      "arc-arc": 6
+    },
+    "controls": {
+      "round4_pool_source": {
+        "file": "experiments/runs/r4a_pool_diverse/candidate_00000.json",
+        "labelled": true,
+        "unlabelled": true
+      },
+      "round1_independent": {
+        "file": "solutions/round1_strict.json",
+        "labelled": true,
+        "unlabelled": true
+      },
+      "published_rorz": {
+        "file": "solutions/published_rorz.json",
+        "labelled": false,
+        "unlabelled": false
+      }
+    }
+  },
+  {
+    "tolerance": 0.002,
+    "edges": 30,
+    "kinds": {
+      "flat-flat": 4,
+      "arc-flat": 20,
+      "arc-arc": 6
+    },
+    "controls": {
+      "round4_pool_source": {
+        "file": "experiments/runs/r4a_pool_diverse/candidate_00000.json",
+        "labelled": true,
+        "unlabelled": true
+      },
+      "round1_independent": {
+        "file": "solutions/round1_strict.json",
+        "labelled": true,
+        "unlabelled": true
+      },
+      "published_rorz": {
+        "file": "solutions/published_rorz.json",
+        "labelled": false,
+        "unlabelled": false
+      }
+    }
+  }
+]

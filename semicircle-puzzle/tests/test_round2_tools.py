@@ -6,7 +6,10 @@ import json
 from pathlib import Path
 
 import numpy as np
+import pytest
+from semicircle_packing.scoring import ValidationResult
 
+from semipack import tolerance
 from semipack.geometry import PairTable, pair_clearance
 from semipack.io import read_candidate, state_from_placements
 from semipack.lattice import (
@@ -133,3 +136,41 @@ def test_tolerance_polish_continues_from_given_margins() -> None:
     assert res.radius < 2.948692737
     if res.placements is not None:
         assert res.score < 2.948692737
+
+
+def test_tolerance_polish_checkpoints_only_verified_cap_incumbents_before_timeout(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    pairs = PairTable.upper(N_SHAPES)
+    state = np.zeros(3 * N_SHAPES + 1)
+    rounds = iter(range(1, 6))
+    scores = {1: 3.0, 2: None, 3: 2.0, 4: 3.1, 5: 2.9}
+    checkpoints: list[list[dict[str, float]]] = []
+
+    def polish(*_args: object, **_kwargs: object) -> tuple[np.ndarray, None]:
+        step = next(rounds, None)
+        if step is None:
+            raise TimeoutError("experiment deadline")
+        trial = state.copy()
+        trial[0] = step
+        return trial, None
+
+    def areas(positions: np.ndarray, _angles: np.ndarray, _pairs: PairTable) -> np.ndarray:
+        area = 0.999e-6 if positions[0, 0] == 3 else 0.98e-6
+        return np.full(pairs.count, area)
+
+    def score(placements: list[dict[str, float]]) -> ValidationResult:
+        radius = scores[int(placements[0]["x"])]
+        return ValidationResult(valid=radius is not None, score=radius, mec=None)
+
+    monkeypatch.setattr(tolerance, "al_polish", polish)
+    monkeypatch.setattr(tolerance, "recenter", lambda trial: trial)
+    monkeypatch.setattr(tolerance, "official_pair_areas", areas)
+    monkeypatch.setattr(tolerance, "pair_clearance", lambda *_: np.full(pairs.count, -1e-5))
+    monkeypatch.setattr(tolerance, "min_enclosing_circle", lambda *_: (0.0, 0.0, 3.0))
+    monkeypatch.setattr(tolerance, "official_score", score)
+
+    with pytest.raises(TimeoutError, match="experiment deadline"):
+        tolerance_polish(state, pairs, rounds=6, area_budget=0.996e-6, on_incumbent=checkpoints.append)
+
+    assert [placements[0]["x"] for placements in checkpoints] == [1.0, 5.0]

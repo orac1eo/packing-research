@@ -1,0 +1,76 @@
+{
+  "run_id": "r6_area_slp",
+  "created_utc": "2026-12-11T13:28:50+00:00",
+  "hypothesis": "Including both diameter endpoints improves the verified six-decimal radius.",
+  "method": "Endpoint-aware sequential LP with cached polygon area Jacobians",
+  "expected_observation": "Smaller containment model errors and an improved rounded projection",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/r6_area.py --run-id r6_area_slp",
+  "source": "experiments/runs/r4_submission_repair/candidate.json",
+  "source_sha256": "29a055a9a246caccb403b870c54e7d8a62143f546069e70dfebd1016ade7260d",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_files_sha256": {
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e",
+    "experiments/r5_area.py": "67de427c52f8aee67a9cdb1801b9607a860f7f01193216e817fe26c5378c5ba1",
+    "src/semipack/geometry.py": "ba0a68086ea721c69f150e92708ff2b4b2d51f19a79f9eefd391089e0d3354de",
+    "src/semipack/official.py": "efd7a296c23ca1d599086cf66f578525eb5d4ff03477eec2e92054358ae9d693",
+    "uv.lock": "0edce8f32943839c7d339ff846176f99548fda257f75719afdd24bf3bf9c6343"
+  },
+  "config": {
+    "seed": null,
+    "search_budget_s": 420.0,
+    "continuous_budget_s": 300.0,
+    "targets": [
+      9.96e-07,
+      9.9e-07
+    ],
+    "rounded_area_cap": 9.96e-07,
+    "fd_step": 2e-07,
+    "step_unit": 1e-06,
+    "area_unit": 1e-08,
+    "initial_trust": 4e-06,
+    "min_trust": 2e-09,
+    "max_trust": 1.6e-05,
+    "max_iterations_per_target": 45,
+    "area_constraint_buffer": 2e-13,
+    "continuous_feasibility_tol": 2e-13,
+    "merit_area_weight": 300.0,
+    "min_merit_gain": 1e-12,
+    "model_radius_screening_slack": 1e-08,
+    "model_area_screening_slack": 1e-09,
+    "projection_rotation_half_width_rad": 0.005,
+    "projection_translation_half_width": 5e-07,
+    "projection_batch": 128,
+    "projection_search": "Unshifted rounding, then unscrambled three-dimensional Halton phases",
+    "highs_method": "highs-ds",
+    "highs_threads": 1,
+    "highs_primal_feasibility_tolerance": 1e-09,
+    "round5_reference_radius": 2.948528837136022,
+    "containment_rows": "Both diameter endpoints and arc extremum if reachable inside trust box",
+    "jacobian_cache": "Reuse polygon-area derivatives after a rejected step at the same pose"
+  },
+  "config_sha256": "5d22251222e61f8ec258ce685c451beedb8453d2afe40ac6c5b888c216cb69e5",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "machine": "x86_64",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "versions": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "shapely": "2.2.0"
+  },
+  "search_processes": 1
+}

@@ -20,8 +20,9 @@ This workspace is for MiniMax M4 research on the 15-semicircle packing problem. 
 - Run the project and upstream tests plus lint before finalizing a code change. Record any unavailable check.
 - Use low-cost subagents for independent experiments and ordinary local processes
   for enumeration. Reserve Astra for fundamental research questions.
-- Commit verified research milestones locally, scoped to this puzzle. Obtain the
-  user's confirmation before pushing commits to GitHub.
+- Commit verified research milestones locally, scoped to this puzzle. The user
+  authorized GitHub pushes after completed research stages on 2026-12-11.
+  Push only after the stage report, validation and tests are complete.
 
 ## Submission and paper
 

@@ -1,0 +1,57 @@
+{
+  "run_id": "r5c_area_slp",
+  "run_status": "keep",
+  "report_status": "Recovered from completed search and matching pinned CLI and audit",
+  "script_exit_code": 1,
+  "script_error": "KeyError in summary writer, pairs_below_1e_4 should be pairs_below_1e-4",
+  "source_official_radius": 2.948528852472775,
+  "official": {
+    "valid": true,
+    "score": 2.948528837136022,
+    "mec": [
+      4.648530877224836e-06,
+      2.91262702871954e-06,
+      2.948528837136022
+    ],
+    "errors": []
+  },
+  "improvement": 1.5336753200756448e-08,
+  "strict_shape_status": "overlapping",
+  "candidate_sha256": "fd74b37e49b7ea367d00ade6eeef300d5a4518b34e340d9c75aeb6b79e15b6b3",
+  "max_official_area": 9.953739061149862e-07,
+  "search_budget_s": 300.0,
+  "search_wall_s": null,
+  "search_wall_lower_bound_s": 300.0,
+  "search_cpu_s": null,
+  "timing_note": "Search reached its time limit. Exact total wall and CPU time were lost in the summary writer error.",
+  "continuous_wall_s": 106.18769448999956,
+  "continuous_cpu_s": 110.75641159999999,
+  "continuous_states": 2,
+  "continuous_best_radius": 2.94852881735261,
+  "continuous_counts": {
+    "no_exact_merit_decrease": 11,
+    "accepted": 3
+  },
+  "exact_projection_counts": {
+    "starting_file": 1,
+    "exact_radius_rejected": 71,
+    "exact_area_rejected": 124,
+    "checkpoint": 1
+  },
+  "last_recorded_phase_index": 37729,
+  "best_phase_index": 35468,
+  "best_continuous_state": 0,
+  "first_step": {
+    "lp_radius": 2.9485268584483397,
+    "exact_radius": 2.948537459864715,
+    "radius_error": 1.0601416375433104e-05,
+    "max_abs_area_model_error": 1.0472600890183464e-06,
+    "sum_area_excess": 1.0719381856183247e-06,
+    "controlling_shape_zero_based": 1,
+    "diameter_coordinate_before": 1.316933134765108e-07,
+    "diameter_coordinate_after": -1.5629308061232416e-05
+  },
+  "executed_source_snapshot": "experiments/runs/r5c_area_slp/solver_executed.py",
+  "executed_source_sha256": "c7e6755fca50fe10a3cfc902f34b4de6fdb67d80ff20ad817773c77a61816915",
+  "corrected_reproduction_command": ".venv/bin/python experiments/r5_area.py --run-id r5c_area_slp_reproduction"
+}

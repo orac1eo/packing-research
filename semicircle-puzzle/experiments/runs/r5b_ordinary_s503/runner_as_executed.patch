@@ -1,0 +1,14 @@
+--- experiments/r5_anneal.py
++++ experiments/r5_anneal.py
+@@ -92,7 +92,4 @@
+-            if (
+-                official["valid"]
+-                and entry["max_official_area"] <= AREA_CAP
+-                and official["score"] < best_radius
+-            ):
+-                best_path = path
+-                best_radius = official["score"]
++            if official["valid"] and entry["max_official_area"] <= AREA_CAP:
++                if official["score"] < best_radius:
++                    best_path = path
++                    best_radius = official["score"]

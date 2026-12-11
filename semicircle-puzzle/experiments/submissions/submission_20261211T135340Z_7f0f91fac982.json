@@ -1,0 +1,110 @@
+{
+  "submitted_utc": "2026-12-11T13:53:40Z",
+  "endpoint": "https://www.paradigm.xyz/puzzles/api/v1/packing/run-stream",
+  "request": {
+    "name": "Endpoint-Aware Area Optimization",
+    "semicircles": [
+      {
+        "x": -0.498522,
+        "y": -1.883674,
+        "theta": -2.666775
+      },
+      {
+        "x": 2.766442,
+        "y": 0.201595,
+        "theta": -3.06885
+      },
+      {
+        "x": -0.028687,
+        "y": 1.948319,
+        "theta": 0.389657
+      },
+      {
+        "x": -0.644072,
+        "y": -1.600527,
+        "theta": 0.474819
+      },
+      {
+        "x": -0.997048,
+        "y": 1.674113,
+        "theta": 1.239004
+      },
+      {
+        "x": -1.741949,
+        "y": 0.873135,
+        "theta": -4.221605
+      },
+      {
+        "x": 0.580278,
+        "y": -1.860118,
+        "theta": -0.854184
+      },
+      {
+        "x": -1.373756,
+        "y": -1.381862,
+        "theta": -3.528882
+      },
+      {
+        "x": 1.244646,
+        "y": 1.499211,
+        "theta": 0.341188
+      },
+      {
+        "x": 1.530059,
+        "y": 0.69533,
+        "theta": 3.48275
+      },
+      {
+        "x": -0.452008,
+        "y": 0.428714,
+        "theta": 1.270006
+      },
+      {
+        "x": 1.448835,
+        "y": -1.302938,
+        "theta": 0.320781
+      },
+      {
+        "x": -1.91615,
+        "y": -0.353717,
+        "theta": 2.591369
+      },
+      {
+        "x": -0.832862,
+        "y": -0.500084,
+        "theta": -5.003544
+      },
+      {
+        "x": 0.238567,
+        "y": -0.831667,
+        "theta": -6.113281
+      }
+    ],
+    "authorization": "Bearer [redacted]"
+  },
+  "candidate_file": "experiments/runs/r6_area_slp/candidate.json",
+  "candidate_sha256": "7f0f91fac982bcb34a0960bebfb0727efaf117e2728be169d7855881c989e377",
+  "http_status": 200,
+  "events": [
+    {
+      "event": "message",
+      "fields": {}
+    },
+    {
+      "event": "message",
+      "fields": {}
+    },
+    {
+      "event": "message",
+      "fields": {
+        "id": "90402d11-50b3-4512-b77e-6460dae1b3af",
+        "name": "Endpoint-Aware Area Optimization",
+        "createdAt": "2026-12-11T13:53:41.204808Z",
+        "score": 2.948528545771991
+      }
+    }
+  ],
+  "submission_id": "90402d11-50b3-4512-b77e-6460dae1b3af",
+  "score": 2.948528545771991,
+  "server_created_at": "2026-12-11T13:53:41.204808Z"
+}

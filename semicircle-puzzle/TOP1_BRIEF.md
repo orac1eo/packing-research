@@ -1,5 +1,10 @@
 # Brief: what it actually takes to reach rank 1
 
+Historical working note. For current results read README.md and the later
+round reports. Round 3 withdrew the ceiling estimates below. Round 4
+independently recovered the witness contact graph from an archived random
+start. Round 5 submitted a radius of 2.948528837136022, rank 14.
+
 Temporary working note, 2026-12-11, written for an agent that starts without context.  It is not a
 paper section; delete it when it is no longer useful.  Numbers come from
 `experiments/round2_report.md`, `experiments/round3_ceiling.md` and

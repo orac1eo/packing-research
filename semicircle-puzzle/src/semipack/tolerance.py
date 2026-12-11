@@ -87,6 +87,8 @@ def tolerance_polish(
     margins: np.ndarray | None = None,
     rounding_aware: bool = False,
     area_budget: float | None = None,
+    *,
+    on_incumbent: Callable[[list[dict[str, float]]], None] | None = None,
 ) -> ToleranceResult:
     """Polish a state under the official area tolerance.
 
@@ -104,6 +106,9 @@ def tolerance_polish(
     *rounded* largest official area is within the budget becomes the incumbent.
     The server's area computation differs from the pinned local one by a few
     1e-9, so a candidate that sits exactly at the local limit can be rejected.
+
+    `on_incumbent` receives each improving rounded placement verified within
+    the area budget. Callers with a wall deadline can persist it immediately.
     """
     if margins is None:
         margins = np.full(pairs.count, 5e-6)
@@ -136,6 +141,8 @@ def tolerance_polish(
             within_budget = area_budget is None or float(rounded_areas.max()) <= area_budget
             if valid and within_budget and float(result.score) < best_score:  # type: ignore[arg-type]
                 best, best_score, best_areas = placements, float(result.score), areas.copy()  # type: ignore[arg-type]
+                if on_incumbent is not None:
+                    on_incumbent(placements)
             if rounding_aware and rounded_areas is not None:
                 pair_target = np.where(rounded_areas > 0.985 * AREA_TOL, pair_target * 0.95, pair_target)
                 pair_target = np.where(

@@ -1,0 +1,25 @@
+tolerance round  0  radius 2.948657711  rounded valid 2.948658055  overlapping 30  max area 6.488e-07  best 2.948658055
+tolerance round  1  radius 2.948644439  rounded valid 2.948644592  overlapping 30  max area 8.861e-07  best 2.948644592
+tolerance round  2  radius 2.948625806  rounded valid 2.948626352  overlapping 30  max area 9.995e-07  best 2.948626352
+tolerance round  3  radius 2.948599936  rounded invalid  overlapping 30  max area 1.112e-06  best 2.948626352
+tolerance round  4  radius 2.948577614  rounded invalid  overlapping 30  max area 1.026e-06  best 2.948626352
+tolerance round  5  radius 2.948573844  rounded invalid  overlapping 30  max area 9.856e-07  best 2.948626352
+tolerance round  6  radius 2.948571474  rounded invalid  overlapping 30  max area 9.908e-07  best 2.948626352
+tolerance round  7  radius 2.948567602  rounded invalid  overlapping 30  max area 1.021e-06  best 2.948626352
+tolerance round  8  radius 2.948562854  rounded invalid  overlapping 30  max area 1.010e-06  best 2.948626352
+tolerance round  9  radius 2.948556792  rounded invalid  overlapping 30  max area 1.005e-06  best 2.948626352
+tolerance round 10  radius 2.948548404  rounded invalid  overlapping 30  max area 1.032e-06  best 2.948626352
+tolerance round 11  radius 2.948541045  rounded invalid  overlapping 30  max area 9.980e-07  best 2.948626352
+tolerance round 12  radius 2.948538354  rounded invalid  overlapping 30  max area 9.863e-07  best 2.948626352
+tolerance round 13  radius 2.948538315  rounded invalid  overlapping 30  max area 1.001e-06  best 2.948626352
+tolerance round 14  radius 2.948538352  rounded invalid  overlapping 30  max area 9.884e-07  best 2.948626352
+tolerance round 15  radius 2.948538658  rounded invalid  overlapping 30  max area 9.950e-07  best 2.948626352
+tolerance round 16  radius 2.948538992  rounded invalid  overlapping 29  max area 9.969e-07  best 2.948626352
+tolerance round 17  radius 2.948536711  rounded invalid  overlapping 30  max area 3.349e-05  best 2.948626352
+tolerance round 18  radius 2.948537157  rounded invalid  overlapping 30  max area 2.345e-05  best 2.948626352
+tolerance round 19  radius 2.948537953  rounded invalid  overlapping 30  max area 1.567e-05  best 2.948626352
+tolerance round 20  radius 2.948537799  rounded invalid  overlapping 30  max area 1.099e-05  best 2.948626352
+tolerance round 21  radius 2.948537995  rounded invalid  overlapping 30  max area 7.733e-06  best 2.948626352
+tolerance round 22  radius 2.948538330  rounded invalid  overlapping 30  max area 5.924e-06  best 2.948626352
+tolerance round 23  radius 2.948538145  rounded invalid  overlapping 30  max area 4.100e-06  best 2.948626352
+Search reached its wall-clock deadline

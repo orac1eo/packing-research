@@ -1,0 +1,49 @@
+{
+  "run_id": "r5a_recovery_rank0_s502",
+  "created_utc": "2026-12-11T13:23:01+00:00",
+  "hypothesis": "The independent rank-6 graph reaches a lower official radius than the rank-0 graph.",
+  "method": "grid annealing",
+  "rank": 0,
+  "source": "experiments/runs/r5a_recovery_rank0_polish/candidate.json",
+  "source_sha256": "5eaf5b8af59a5d5711b782062eb1a0b52c353e738bf28d21033688e07dc81fa1",
+  "pool_source": "experiments/runs/r4a_pool_diverse/candidate_00000.json",
+  "pool_source_sha256": "673041687b906a97d61894ec8a26ed10e335559e86a7bb3e737b7ff5f56ca533",
+  "solver_revision": "6539e11+5d24725c61fb",
+  "solver_sha256": "648fe49b7ec58d0dbca119605938f28d32d1e3c5f319c4437e7522161046b6b6",
+  "script_sha256": "5d24725c61fbfdbab4d67da01eb4912d76c54b996c4e61faf52de14edfc1f40d",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "config": {
+    "method": "grid annealing",
+    "budget_s": 107.0,
+    "seed": 502,
+    "area_tol": 9.96e-07,
+    "penalty": 100.0,
+    "t_start": 2e-07,
+    "t_end": 1e-09,
+    "steps": [
+      1,
+      2
+    ]
+  },
+  "config_sha256": "5a66c372f7d30c283368a936032f0ef1260dff6cad475c47a7ed883b649d9523",
+  "command": "/home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/r5_basins.py --rank 0 --prefix r5a_recovery --anneal-seed 502 --anneal-seconds 107",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "machine": "x86_64",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "expected_observation": "At matched budgets and seeds, rank 6 beats rank 0 under the cap.",
+  "search_processes": 1
+}

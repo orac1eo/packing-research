@@ -1,6 +1,10 @@
 # Research plan: packing 15 unit semicircles in a circle
 
-**Status:** three research rounds executed on 2026-12-11 and two candidates submitted (see `solutions/SOURCES.md` and `experiments/round3_ceiling.md`); 64 project/upstream tests pass. The workspace is ready for handover: read `TOP1_BRIEF.md` for the current state of the problem.
+**Status:** six research rounds executed on 2026-12-11, with submission records
+in `solutions/SOURCES.md`. The current accepted score is 2.948528545771991,
+rank 14 of 49. All 71 project/upstream tests pass. Read README.md and
+`experiments/round6_report.md` for current results. Older working notes retain
+historical hypotheses that later rounds superseded.
 
 ## 1. Research question and success criteria
 
