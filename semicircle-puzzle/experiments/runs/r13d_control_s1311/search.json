@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "phases": 6569984,
+    "assignments": 11999,
+    "area_rejected": 1
+  },
+  "best_official_radius": 2.9485271135723607,
+  "search_wall_s": 420.35738635599955,
+  "search_cpu_s": 357.2487949,
+  "source_official_radius": 2.9485271135723607
+}

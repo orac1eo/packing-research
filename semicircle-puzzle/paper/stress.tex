@@ -1,0 +1,95 @@
+\section{Quantization loss at a nearly balanced contact network}\label{sec:stress}
+
+We now ask which displacements preserve the continuous competition state
+and why they can fail on the six-decimal grid. All calculations here
+refer to the independent round 9 B state in one contact neighborhood.
+They concern the tolerance model, separately from Section~\ref{sec:radial}.
+
+\paragraph{Differentiating a crossing.}
+Let $J$ rotate a vector by $\pi/2$. On one counterclockwise boundary
+fragment of polygon $i$ inside polygon $j$, with endpoints $a,b$,
+the integrated normal velocity contributes to the area gradient as follows.
+\[
+ \nabla_{p_i} A_{ij}=J(a-b),\qquad
+ \partial_{\theta_i} A_{ij}=
+ (\|a-p_i\|^2-\|b-p_i\|^2)/2 .
+\]
+Indeed the outward normal times arclength is $-J\,dx$ and the rotational
+velocity is $J(x-p_i)$. Only the endpoints survive integration. At a
+transverse crossing $q$, differentiate the two incident lines by solving
+\[
+ n_k\cdot\dot q=n_k\cdot(\dot p_k+\dot\theta_k J(q-p_k)),\quad k=i,j,
+\]
+where $n_k$ is the incident edge normal. Substitution into the fragment
+formula gives the second derivatives until an active edge changes.
+
+\paragraph{Stress and curvature.}
+Normalize each of the 30 contact rows by the magnitude of its first
+translation gradient and append eleven wall rows. Body 1 contributes
+both diameter endpoints. Write the matrix as $A=[P\ C\ h]$ for poses,
+center and radius. Minimize $\|P^\top w\|_2$ under $C^\top w=0$ and
+$h^\top w=-1$. All weights are positive, from 0.00868 to 0.12421.
+The residual is $2.856\cdot10^{-5}$, so this is an approximate stress.
+
+Fix the center and set $\dot\theta_1=0$ to remove rotation, retaining
+the radius. The linearized equalities leave four directions. Projecting
+the weighted Hessian onto an orthonormal basis gives the following
+numerical eigenvalues, with lengths in unit radii and angles in radians.
+\begin{center}\small
+\begin{tabular}{rrl}
+\toprule
+Endpoint derivatives & Central differences & Largest components or contact\\
+\midrule
+0.054948 & 0.054947 & Collective rotation of 13, 12 and 14\\
+0.111047 & 0.111048 & Rotations of 6 and 13, vertical motion of 3\\
+326.523 & 326.523 & Rotation of 8 at contact $(8,9)$\\
+31380.951 & 31381.000 & Relative twist at $(0,3)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Body 8 has little first-order angular sensitivity, yet its rotation is
+costly to second order. Requiring $\dot\theta_0=\dot\theta_3$ removes
+the largest eigenvalue but leaves the third. The stress residual and
+changes of active edges preclude an inference of local optimality.
+
+\paragraph{Accounting for the accepted radius.}
+In microunits let $d$ denote the displacement to the accepted file after
+undoing its rigid phase, $b$ the linearized allowances and $s=b-Ad$.
+Multiplication by the stress gives the identity
+\[
+ \Delta R=w^\top s-w^\top b+(P^\top w)^\top d_{\rm pose}
+ \simeq 0.413856+0.143682-0.004508+0.000001 .
+\]
+The first two terms partition weighted slack into contacts and walls.
+Pairs $(1,8)$ and $(1,9)$ contribute 0.04483 and 0.04286, respectively.
+Fifth place would require a net gain of just 0.003688 microunits.
+Changing one contact can worsen others, so a large contribution alone
+does not imply an attainable gain.
+
+\paragraph{Ablations.}
+Placing the center dual bound inside the assignment tree tested
+50,614,272 phases. A separate comparison tested 13,221,888 ordinary
+random phases and 12,566,528 attempts with the orientation of body 1
+anchored to a grid angle and three-dimensional tangent perturbations.
+All six pilots retained the previous accepted file. They used 2118.85
+CPU seconds in total. The latter comparison changed the sampling
+frame and the perturbation simultaneously. A subsequent experiment
+could hold the frame fixed and compare only the two low-curvature
+modes with the three-mode perturbation. At 11:57 UTC the score still
+ranked sixth~\cite{leaderboard}. We made no duplicate submission.
+
+\paragraph{Reproduction.}
+Run from the puzzle directory. The C++ proof uses signed 128-bit
+intermediates. The competition branch search also requires AVX2 and
+POPCNT. The two example searches use new directories.
+\begingroup\small
+\begin{verbatim}
+c++ -O3 -std=c++17 -DINTEGER_ONLY experiments/r13a/check.cpp -o /tmp/r13
+/tmp/r13 experiments/runs/r13a_radial/tangent_2833000_160.txt
+python3 -I experiments/r13b/verify.py
+.venv/bin/python experiments/r13c_stress.py
+.venv/bin/python experiments/r13c_slacks.py
+.venv/bin/python experiments/r13c.py 1301 --run-id replay13c
+.venv/bin/python experiments/r13d.py flex 1311 --run-id replay13d
+\end{verbatim}
+\endgroup

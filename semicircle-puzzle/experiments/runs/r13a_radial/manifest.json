@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-12-20T11:46:00Z",
+  "hypothesis": "A nonnegative combination of concentric angular capacities excludes containers above 2.8.",
+  "method": "Cutting planes for a radial coverage dual, then integer interval subdivision",
+  "seed": "deterministic",
+  "budget_s": 1200,
+  "target_radii": [2.82, 2.825, 2.83],
+  "comparison": "Round 12 lower bound 2.7766",
+  "criterion": "Every single feasible half disk consumes more than one fifteenth of a common radial budget."
+}

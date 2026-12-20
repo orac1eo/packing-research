@@ -1,0 +1,12 @@
+{
+  "experiments/r13a/check.cpp": "16f8197ba07ae6fe1683e69ccb43e79f5947d4ec4bb4d3543a8f1c601b2853ed",
+  "experiments/r13a/cuts.py": "d38a289aa8ee26cad26b45064e6f01ff47417060126fa5bc00af152844a35d5b",
+  "experiments/r13a/figure.py": "06821981f8243133fd3a62e16681d157adc6d8edfe890e053a2bf750d03d9d79",
+  "experiments/r13a/fit.py": "6378601493f921d7c7d31e7f569afa8cd75c0d03cdefb6ca3fee4e592fbea292",
+  "experiments/r13a/integer_cut.py": "9436d7910654390dd81fa8d13761c712cae6f20783b2d529e085a12f11092694",
+  "experiments/r13a/paired.py": "83bcbbf17d4d0bb56ab453fecd1d3080b7bd426aa660ac46ee88de52baf7e97c",
+  "experiments/runs/r13a_radial/tangent_2830000_120.txt": "c4118c39e1166d3c83c01c1d834e5ffd7fa7dd91e82e07a190545452a007da93",
+  "experiments/runs/r13a_radial/tangent_2833000_160.txt": "ebf8db69225b894cada8ed1e4dd57a8743c8b43b5e10bac2e40f211534557b33",
+  "experiments/runs/r13a_radial/weights_2820000_120.txt": "fc0dfe7b712a58547f3f21776be8a48930af717164d3940b3ddddebaddd33e29",
+  "experiments/runs/r13a_radial/weights_2825000_150.txt": "ca446fe19cf389162e655c1485999ccc205375153fc52b2591873e8edd99e31a"
+}

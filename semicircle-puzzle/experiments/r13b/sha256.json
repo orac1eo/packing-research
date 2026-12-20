@@ -1,0 +1,9 @@
+{
+  "experiments/r13b/fit.py": "451583a83a91bdc64ddeac420fec7fb9c0fd2d4c36da1e4f10b263887015f02c",
+  "experiments/r13b/integer.py": "bfff56ce843abe3c8d7601a6361854aba3a7c910ba79dac25ae00b32312ef0d7",
+  "experiments/r13b/integral.txt": "eb1b377154c44352973f739e6647fe10ca36b9d9fd091ea25aa8572f7de0d0c5",
+  "experiments/r13b/orbits.txt": "fd3c36197ed9d244439da42ee52f5fdb2f9a0d52de740121b5b296214296e466",
+  "experiments/r13b/pilot.py": "4a0d8bb5d5d722a694cbf292f7b99f8b400ecb66eb2e5faa231323fa965d2e4e",
+  "experiments/r13b/polish.py": "9edeada7566bd00935af8357482da0f3c7202c6ba3198f40aaecc5304c6d0f71",
+  "experiments/r13b/verify.py": "9895724e68d00f403fad31c7e9064c48fec29d7f11c7cf55f008a7ecfda06725"
+}

@@ -16,9 +16,13 @@
 
 \begin{abstract}
 We study the minimum radius of a circle containing fifteen unit half disks.
-We prove $2.7766<R_\ast\le 2.948680783872$ for the strict geometric
-problem. The lower bound combines annular area with a limit on the
-number of pieces occupying a common circular arc. The upper bound comes
+We prove $2.833<R_\ast\le 2.948680783872$ for the strict geometric
+problem. A discrete measure on 126 concentric circles yields the lower
+bound by integer interval arithmetic. At radius 2.837 a fractional
+construction defeats every common additive point measure. At 2.865
+we give an integral list of radial profiles satisfying all angular
+capacities and rule it out using cyclic order on just two circles.
+The upper bound comes
 from an independently constructed packing with 105 rational separating
 directions and verified containment. We derive signed clearances,
 optimize contact constraints and coordinate discrete rounding. Under
@@ -53,7 +57,9 @@ compiled kernel, and exact enough to drive a final lattice search on the six-dec
 
 Our contributions are as follows.
 \begin{itemize}
-\item An annular area and angular occupancy bound (Sections~\ref{sec:annulus} and~\ref{sec:occupancy}).
+\item Annular bounds and a computer-assisted radial inequality, with
+two certificates showing where angular length tests lose information
+(Sections~\ref{sec:annulus}--\ref{sec:radial}).
 \item An exact signed-clearance formula for two unit semicircles, with the subgradient cases that
   arise at flat-side contacts (Section~\ref{sec:geometry}).
 \item A penalty and augmented-Lagrangian model with a compiled kernel (C, called through
@@ -85,9 +91,6 @@ For fifteen placements the continuous problem is
 Translation of all shapes and of the container is a gauge freedom; the optimisers fix the container
 centre at the origin and re-centre on the exact MEC between stages.  The shapes are interchangeable.
 
-\input{annulus}
-\input{occupancy}
-
 \subsection{Official scoring and the two standards}\label{sec:standards}
 
 The pinned scorer~\cite{challenge} rounds $x$, $y$ and $\theta$ to six decimals, rejects a pair when
@@ -99,6 +102,10 @@ the exact clearances of all pairs are non-negative, so that the true semicircles
 interiors.  A strictly feasible candidate is always officially valid, since inscribed polygons are
 contained in the true shapes.  The converse fails: the public record is officially valid and
 strictly infeasible.
+
+\input{annulus}
+\input{occupancy}
+\input{radial}
 
 \section{Exact clearance of two semicircles}\label{sec:geometry}
 
@@ -531,6 +538,8 @@ not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Repor
 
 \input{round12}
 
+\input{stress}
+
 \section{Discussion and limitations}\label{sec:discussion}
 
 \paragraph{What the score measures.}
@@ -539,7 +548,7 @@ The difference between its official polygon test and the true shape is
 measurable at the scale of leaderboard gaps. Our strict result gives
 a certified geometric upper bound of $2.948680783872$. Each accepted
 competition result bounds a separate optimization problem with rounding
-and overlap tolerance. Section~\ref{sec:occupancy} leaves a substantial
+and overlap tolerance. Section~\ref{sec:radial} leaves a substantial
 gap between the geometric construction and the lower bound. Neither
 the best leaderboard score nor an unrounded stationary point establishes
 global optimality.
@@ -557,7 +566,7 @@ geometric audits are numerical. Those certificates give no local or
 global optimality guarantee.
 
 \textbf{Concurrency.} The first round used eight concurrent pilots on
-eight logical cores. The final comparison used one numerical thread
+eight logical cores. The round 12 comparison used one numerical thread
 per pilot, with up to four phase searches running concurrently.
 Throughput depends on concurrent load.
 
@@ -591,8 +600,8 @@ uv sync --locked --cache-dir .cache/uv
 The ledger \texttt{experiments/results.tsv} lists every run with its seed, budget, wall and CPU
 time, official radius, validity, strict status, candidate hash and outcome.  The two round-1
 candidates carry submission identifiers \StrictSubmissionId{} and \OfficialSubmissionId{} in
-\texttt{experiments/submissions/}.  The latest exact-file checks and the search commands appear in
-Section~\ref{sec:twelve}.
+\texttt{experiments/submissions/}.  The latest checks and search commands appear in
+Sections~\ref{sec:twelve} and~\ref{sec:stress}.
 
 \begingroup\small
 \begin{thebibliography}{9}

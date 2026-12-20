@@ -4,14 +4,14 @@ Place fifteen freely oriented unit semicircles in the smallest enclosing
 circle. This project compares strict nonoverlap with the polygon tolerance
 used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 
-[Read the English paper](paper/main.pdf) · [Final validation](experiments/round12_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
+[Read the English paper](paper/main.pdf) · [Round 13 report](experiments/round13_report.md) · [Candidate validation](experiments/round12_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
 
-## Results after round 12
+## Results after round 13
 
 **Rank 6 of 50 on December 20, 2026.** Paradigm accepted the independent
 [round 12 competition file](solutions/round12_official.json) at
 **2.9485271135723607**, up from ninth place. See the [redacted receipt](experiments/submissions/submission_20261220T112539Z_2d9bc4db9654.json),
-[standings](experiments/leaderboard_r12_end.json) and [round report](experiments/round12_report.md).
+[latest standings](experiments/leaderboard_r13_end.json) and [round 12 report](experiments/round12_report.md). Round 13 retained this file after 76,402,688 phase attempts.
 
 | File or reference | Radius | Interpretation |
 | --- | ---: | --- |
@@ -20,12 +20,19 @@ used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 | [Accepted competition file](solutions/round12_official.json) | 2.9485271135723607 | Same pinned and server score, true overlap |
 | [Rejected round 9 B file](solutions/round9_official.json) | 2.948527007600558 | Pinned score only, five server overlap pairs |
 | [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
-| [Leaderboard minimum](experiments/leaderboard_r12_end.json) | 2.9485269238856113 | Leading score at 11:26 UTC |
+| [Leaderboard minimum](experiments/leaderboard_r13_end.json) | 2.9485269238856113 | Leading score at 11:57 UTC |
 
-The [annulus and angular occupancy proof](experiments/r12_bound.md)
-and [rational certificates](experiments/r12_certificate.py) give
-**2.7766 < R* ≤ 2.948680783872** for disjoint interiors. The geometric
-optimum remains open. The server entry permits small polygon overlaps.
+The [weighted circle proof](paper/radial.tex) and [strict upper
+certificate](experiments/r12_certificate.py) give **2.833 < R* ≤ 2.948680783872**
+for disjoint interiors. The lower bound in the idealized polygon-area
+model is 2.829798. The contest entry has genuine overlap.
+
+The [obstruction witnesses](experiments/r13b/README.md) show why further
+progress requires more geometric information. A fractional example limits
+common additive point weights at 2.837. An integral list passes all radial
+length tests at 2.865 yet violates the cyclic order constraint on two rings.
+Neither list provides a feasible packing. The [contact analysis](experiments/r13c_stress.md)
+examines the independent competition state.
 
 ## Compare validation paths
 
@@ -52,8 +59,10 @@ From this directory run the following commands.
 ```bash
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/pytest -q tests vendor/official/tests
-.venv/bin/ruff check src tests experiments/*.py
-python3 -I experiments/r12_bound_check.py
+.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b
+c++ -O3 -std=c++17 -DINTEGER_ONLY experiments/r13a/check.cpp -o .cache/r13integer
+.cache/r13integer experiments/runs/r13a_radial/tangent_2833000_160.txt
+python3 -I experiments/r13b/verify.py
 python3 -I experiments/r12_certificate.py
 .venv/bin/semipack validate solutions/round12_strict.json
 .venv/bin/semipack preflight solutions/round12_official.json

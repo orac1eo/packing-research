@@ -1,0 +1,39 @@
+{
+  "run_id": "r13d_control_s1311",
+  "created_utc": "2026-12-20T11:45:13+00:00",
+  "method": "Anchored tangent search and matched random phase control",
+  "hypothesis": "A sweep in the double-wall frame with tangent displacements reduces quantization loss",
+  "command": ".venv/bin/python experiments/r13d.py control 1311",
+  "source": "solutions/round12_official.json",
+  "source_sha256": "2d9bc4db965490d33d247aceb9d598c01a0a867e3fdd43a84209fe7e03da9c29",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r13d.py": "f7d79e15ba02b8e94d35969044a1a5593532f1febe96b2cfa54bf4c27b9728c9",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7",
+    "experiments/r12_phases.py": "e60b1e91545165320ca8570fd0bd070be6cb4817dacd3b16e265ab506342a007",
+    "experiments/r12_phases.cpp": "e2274fb09cd687fd3ee5de146af7fae8273ab73209670f732d95526f4c41296c",
+    "experiments/grid_csp.cpp": "8027bb3f1b3a82153080bd130d4d2c750c21da7ebd0dbdedd88d850a1add9de5",
+    "experiments/r8_grid.py": "6feb2a5c51e5c6879ff13a56bd7057e592009c3b424b52afc1367cafabd8f0af",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e"
+  },
+  "config": {
+    "arm": "control",
+    "seed": 1311,
+    "budget_s": 420,
+    "batch": 16384,
+    "blocks": 1024,
+    "ceiling": 0.905,
+    "target": 9.99997e-07,
+    "initial": "experiments/runs/r9b_angles/joint.json",
+    "initial_sha256": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    }
+  },
+  "config_sha256": "bf34147cdfc698f66807afae8b215985e7a34e03cbe42672fe0dafb79d2c736f"
+}

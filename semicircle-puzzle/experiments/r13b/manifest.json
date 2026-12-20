@@ -1,0 +1,11 @@
+{
+  "id": "r13b",
+  "start_utc": "2026-12-20T11:43:04Z",
+  "hypothesis": "An explicit fractional mixture of rotational half-disk orbits exposes a concrete ceiling on all radial resource inequalities before reaching the incumbent.",
+  "input": "Origin-centered disk, fifteen disjoint unit semicircles, continuous orientations. No seed file.",
+  "method": "Solve a finite sampled packing LP for orbit weights and verify a selected mixture by interval inequalities over the full radius. Investigate pair cuts if feasible.",
+  "seed": "deterministic",
+  "budget_cpu_s": 1200,
+  "threads": 1,
+  "success": "A verified ceiling below the present strict upper bound, or an independently stronger lower bound."
+}

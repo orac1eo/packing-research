@@ -1,0 +1,153 @@
+\section{A radial certificate and the information it loses}\label{sec:radial}
+
+\paragraph{Theorem.}
+Fifteen unit half disks with disjoint interiors require $R>2.833$.
+A certificate using a common nonnegative measure of points cannot
+exclude radius $2.837$. Even with integer counts, checking the total
+angular length on every concentric circle leaves a false positive at
+$2.865$. These last two radii describe limitations of relaxations.
+Neither is a packing construction.
+
+\subsection{A dual inequality for all poses}
+
+A circle of radius $r$ supplies $2\pi$ radians of capacity. Put the
+unit disk center at $(d,0)$ and its normal at angle $\alpha\in[0,\pi]$
+by rotation and reflection. For $d,r>0$ define the clipped inverse
+cosine $C(x)=\arccos(\min(1,\max(-1,x)))$ and put
+\[
+ \beta=C\left(\frac{r^2+d^2-1}{2rd}\right),\qquad
+ \gamma=C\left(\frac{d\cos\alpha}{r}\right).
+\]
+The full disk and the cutting half-plane restrict the polar angle to
+arcs of half widths $\beta,\gamma$, centered at 0 and $\alpha$.
+Intersecting lifts to the real line and including the neighboring
+periodic copy gives angular length
+\[
+ F_r(d,\alpha)=
+ [\min(2\beta,2\gamma,\beta+\gamma-\alpha)]_+
+ +[\beta+\gamma+\alpha-2\pi]_+,\qquad [x]_+=\max(0,x).
+\]
+For $d=0$ use $\beta=\pi$ if $r<1$ and zero if $r>1$.
+We avoid $r=1$. Thus a test circle cannot coincide with a piece's
+boundary arc, and the overlap of boundary sets on it has measure zero.
+For each $r$, disjoint interiors imply $\sum_i F_r(d_i,\alpha_i)\le2\pi$.
+
+Choose nonnegative integer weights $w_r$ with $W=\sum_r w_r>0$.
+A sufficient condition for impossibility is
+\begin{equation}\label{eq:charge}
+ 15\sum_r w_r F_r(d,\alpha)>2\pi W
+ \quad\text{for every individually contained pose}.
+\end{equation}
+Indeed, summing over fifteen pieces contradicts the weighted capacities.
+To find weights we minimized their sum subject to unit charge
+$\sum_r w_r F_r/(2\pi)\ge1$ on a finite set of poses.
+We added violated constraints, explicitly sampling transitions at
+disk tangencies and contacts of a cutting line with a test circle.
+The final fit used 160 candidate radii and retained 126 after scaling
+and rounding. The weights at $2.222134$ and $2.239841$ alone carry
+$32.96\%$ of the mass. No radius exceeds $2.24$. This emphasizes
+the interior angular bottleneck well inside the container wall.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/round13_radial.pdf}
+\caption{Left, the discrete measure in~\eqref{eq:charge}. Right,
+the integral counterexample below, with the two circles used to
+derive a contradiction from cyclic order. The plot samples the
+profiles for illustration. The checks cover continuous intervals.}
+\end{figure}
+
+\paragraph{Verification independent of the fit.}
+The file \texttt{tangent\_2833000\_160.txt} specifies $R$ in millionths
+on the first line, then one radius in millionths and integer weight
+per line. Starting from $[0,R]\times[0,\pi]$, bisect pose boxes.
+For a box $[d_0,d_1]\times[a,b]$, discard it if
+\[
+ d_0^2+1+2d_0\cos(\max(0,b-\pi/2))>R^2.
+\]
+This is the minimum squared farthest distance on the box. Otherwise
+lower-bound $\beta$ by its smaller endpoint value in $d$. The
+threshold $(d+(r^2-1)/d)/(2r)$ is increasing for $r\le1$ and has
+only an interior minimum for $r>1$. For $\gamma$ maximize $d\cos a$
+over the two distance endpoints. Angular intersection length is
+nondecreasing in both widths and nonincreasing in the separation
+$\alpha$ up to $\pi$. The latter follows from the formula since when
+the second term grows, the first decreases at the same rate.
+Use the two lower widths and separation $b$ together. A box terminates
+only if containment fails or~\eqref{eq:charge} holds throughout.
+Any unresolved box at the minimum scale fails the proof.
+
+Distances use units $10^{-7}$, angles $\pi/L$ for $L=10^6$.
+The checker tabulates cosine bounds by interval angle addition on
+the first quadrant, then reflection. For $Q=10^{15}$, the integer
+parts of $Q\sin(\pi/L)$ and $Q\cos(\pi/L)$ are respectively
+$3141592653$ and $999999999995065$. The degree-three and degree-four
+Taylor inequalities suffice to check these constants. At each step
+the lower and upper endpoints round outwards. A proposed lower angle
+$k\pi/L$ for $C(p/q)$, with $-q<p<q$, is accepted only if its
+lower cosine times $q$ is at least $p$. Products use signed 128-bit
+integers, bounded in magnitude by $4\cdot10^{37}$. Integer bisection
+and an accelerated index lookup give the same concluding inequality.
+The checker visits $2{,}028{,}895$ boxes, of which $1{,}013{,}512$
+pass by angular charge. In units of $\pi/L$ the smallest certified
+left side and the total capacity satisfy
+\[
+ 20{,}000{,}000{,}024{,}334{,}840
+ > 19{,}999{,}999{,}990{,}000{,}000 .
+\]
+This proves the strict lower bound, independently of numerical
+optimality of the chosen weights.
+
+\paragraph{Transfer to the idealized polygon test.}
+Every scoring polygon contains a concentric half disk of radius
+$\lambda=0.9999999$ by the chord estimate of Section~\ref{sec:occupancy}.
+Its inball has radius $\lambda/2$. Shrink this half disk by the factor
+$1-\delta$ about its incenter, with $\delta=0.00113$. Every point of
+the shrunken set is the center of a disk of radius $\delta\lambda/2$
+inside the unshrunk set, by convexity. If two shrunken pieces intersect,
+their polygons share area at least $\pi(\delta\lambda/2)^2>10^{-6}$.
+Consequently the shrunken pieces are disjoint and still contained.
+Rescaling gives a reported radius above
+$2.833\lambda(1-\delta)-10^{-9}>2.829798$ under exact area and
+containment comparisons.
+
+\subsection{Why radial capacities stop short}
+
+\paragraph{Fractional obstruction.}
+The file \texttt{orbits.txt} lists 92 triples $(d,\cos\alpha,m)$ in
+units of $10^{-8}$, with total mass 15 and $d\le1.837$. Rotate
+each orbit uniformly about the origin. Its expected load at any point
+of radius $r>0$ is $mF_r/(2\pi)$. The sum of loads is at most one
+everywhere, with the origin checked directly. Integrating this
+inequality against any finite nonnegative measure shows that some
+contained pose costs at most one fifteenth of the container's measure.
+This excludes even nonradial measures from proving impossibility by
+this common additive test at $R=2.837$ or above.
+
+\paragraph{An integral obstruction and the role of order.}
+The file \texttt{integral.txt} replaces fractional masses by integer
+multiplicities. All fifteen profiles fit individually at $R=2.865$
+and the sum of arc lengths passes every concentric-circle test.
+To check both examples we bound $\gamma$ above at a radial endpoint.
+For $\beta$ use the appropriate endpoint or the maximum at
+$r=\sqrt{d^2-1}$ if present. Enclose the angles with integer Taylor
+bounds. On cells where the possible mass exceeds one, the angular
+upper bounds are $6.2812962023084$ for the fractional example
+(2837 cells overall) and $6.27873$ for the integral one (28650 cells).
+Other cells have capacity automatically.
+
+Ten outer profiles of the integral list have $d=1.865$, nine with
+$\cos\alpha=0.76940446$ and one with $0.28509763$. Each arc contains
+the ray to its center in its interior on both $r_1=1.882$ and
+$r_2=2.313$. The rays must have the same cyclic order on both circles.
+Let $B_j,N_j$ be lower bounds on broad and narrow reaches from the
+ray at $r_j$, given here by $\beta$ and $\min(\beta,\gamma-\alpha)$.
+Reflection swaps the sides. The certified reaches obey $N_2\ge N_1$
+and $B_1-B_2\le\Delta=0.10650$. Charge the broad side $B_1$ and the
+narrow side $\max(N_1,N_2-\Delta)$. A gap between two broad sides
+pays their charges on circle 1, a gap between narrow sides on circle 2.
+A mixed gap pays at least $\max(B_1+N_1,B_2+N_2)$ with the reaches
+taken from the facing pieces. Summing the charges requires at least
+$6.32451>2\pi$ radians. This excludes all realizations of the list,
+including arbitrary independent reflections. The contradiction concerns
+these profiles only. A general proof must still control which profiles
+can occur together.

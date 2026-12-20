@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "visited": 32192113,
+    "leaves": 1789,
+    "node_limited": 389,
+    "attempted": 22155264,
+    "shortlisted": 19,
+    "radius_rejected": 3,
+    "area_rejected": 1
+  },
+  "best": 2.9485271135723607,
+  "wall_s": 419.261949275
+}
