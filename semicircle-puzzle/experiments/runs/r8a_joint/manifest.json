@@ -1,0 +1,42 @@
+{
+  "run_id": "r8a_joint",
+  "created_utc": "2026-12-20T09:42:28+00:00",
+  "method": "Joint contact SLSQP and lattice assignment",
+  "hypothesis": "Coordinated rounding improves the round-7 best file on graph b",
+  "command": ".venv/bin/python experiments/r8_grid.py a",
+  "source": "solutions/round7_official.json",
+  "source_sha256": "3e90ef8827301829e020e97d85bfdafa37745b64b4eef4f5d45fe121903f0271",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "5e7b63eb2d15fb676a88f643dc7c9c11fd5910680c2e29e4cdc2315b0e12c41d",
+  "scripts": {
+    "experiments/r8_joint.py": "0c4d71354c932bbc3a1b1748aace72e5a25803c7ae243a3ae95cddf40e7d666a",
+    "experiments/r8_grid.py": "95c8260a0bfd9117d126564e9da28d46e108c5fe1bb3c523ba2a8d2cf537c0b4",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e",
+    "experiments/r5_area.py": "67de427c52f8aee67a9cdb1801b9607a860f7f01193216e817fe26c5378c5ba1",
+    "experiments/grid_csp.cpp": "8027bb3f1b3a82153080bd130d4d2c750c21da7ebd0dbdedd88d850a1add9de5",
+    "experiments/grid_csp.py": "c19e056b7790289ca9e3c3e2ce534611fcc6cbf2ad5b2ea8f551b6635873ea80"
+  },
+  "config": {
+    "budget_s": 240,
+    "continuous_s": 70,
+    "batch": 512,
+    "slack": 0.0004,
+    "max_phases": 2097152,
+    "node_budget": 100,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "choice_counts": [
+      8,
+      27
+    ],
+    "joint_steps": 2,
+    "initial": "experiments/runs/r7b_contacts/last.json",
+    "initial_sha256": "8c9232b8dc8a9f10e0b231948d101434cf703659c1a361f5345732e348aca303"
+  },
+  "config_sha256": "705c8d3b94fea28f0498668e4d190851457cd2a8f02384a84a43c2536e7f9352"
+}

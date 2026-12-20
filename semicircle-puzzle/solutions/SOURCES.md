@@ -137,3 +137,11 @@ Receipt: `experiments/submissions/submission_20261211T135340Z_7f0f91fac982.json`
   overlap. SHA-256 `3e90ef8827301829e020e97d85bfdafa37745b64b4eef4f5d45fe121903f0271`.
   Both files passed a fresh locked environment check. No public coordinates
   were used to generate either file.
+
+## Round 8
+
+`round8_official.json` comes from `r8b_joint`, initialized by the
+independent round-7 C continuous iterate. Coordinated lattice assignment
+at phase 191309 scored 2.9485273744933918 locally. All seven intermediate
+files were audited. The final file is geometrically overlapping.
+SHA-256 `1301a230e461155f4737a1b1ffe2c504cba7704b3354fe8e016f548f759e62d5`.

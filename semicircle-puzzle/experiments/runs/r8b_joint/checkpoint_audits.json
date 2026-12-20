@@ -1,0 +1,191 @@
+[
+  {
+    "file": "experiments/runs/r8b_joint/incumbents/0000.json",
+    "sha256": "28f499098260a04270b54b9c4ba17f05b5cdff77b3ef3637912f93b3f24e67ab",
+    "official": {
+      "valid": true,
+      "score": 2.9485277397452108,
+      "mec": [
+        2.3389371627698967e-05,
+        -6.957666590693604e-05,
+        2.9485277397452108
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        2.3389372061780818e-05,
+        -6.957666543362223e-05
+      ],
+      "mec_radius": 2.948527739745536,
+      "min_pair_clearance": -0.0009939219259496696,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.994267859005466e-07,
+      "max_overlap_area_upper_bound": 9.994333611468225e-07,
+      "containment_margin_min": -8.881784197001252e-16
+    },
+    "strict_shape_status": "overlapping"
+  },
+  {
+    "file": "experiments/runs/r8b_joint/incumbents/0001.json",
+    "sha256": "ea83f51ec1b538ff8b5ecebc766023009f52f5574987136e44946f4b8f11082a",
+    "official": {
+      "valid": true,
+      "score": 2.9485275758549294,
+      "mec": [
+        -1.1475292221613897e-05,
+        7.297335370455614e-05,
+        2.9485275758549294
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        -1.1475292209809065e-05,
+        7.297335374063204e-05
+      ],
+      "mec_radius": 2.9485275758548912,
+      "min_pair_clearance": -0.0009941059180419204,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.992126984208276e-07,
+      "max_overlap_area_upper_bound": 9.99219273194866e-07,
+      "containment_margin_min": -4.04121180963557e-14
+    },
+    "strict_shape_status": "overlapping"
+  },
+  {
+    "file": "experiments/runs/r8b_joint/incumbents/0002.json",
+    "sha256": "eeaaee55ad005509e7c919bbc50e68b23a3e83d65145671ac3f77c60d82884c1",
+    "official": {
+      "valid": true,
+      "score": 2.9485275588922324,
+      "mec": [
+        -3.1087867816208044e-06,
+        -7.350114695681903e-05,
+        2.9485275588922324
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        -3.1087862823373794e-06,
+        -7.350114687796366e-05
+      ],
+      "mec_radius": 2.9485275588925544,
+      "min_pair_clearance": -0.0009940065956200528,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.996052445713738e-07,
+      "max_overlap_area_upper_bound": 9.99611820204923e-07,
+      "containment_margin_min": -5.284661597215745e-14
+    },
+    "strict_shape_status": "overlapping"
+  },
+  {
+    "file": "experiments/runs/r8b_joint/incumbents/0003.json",
+    "sha256": "855b97e3445d6ce04e661cd7d00bb17dafde631961d4cdd8c0eef655c57c1206",
+    "official": {
+      "valid": true,
+      "score": 2.9485275298733122,
+      "mec": [
+        -2.0826803148162868e-05,
+        -7.083578941643962e-05,
+        2.9485275298733122
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        -2.0826803152987605e-05,
+        -7.083578941946064e-05
+      ],
+      "mec_radius": 2.9485275298733065,
+      "min_pair_clearance": -0.0009942471087031456,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.99596797187772e-07,
+      "max_overlap_area_upper_bound": 9.996072352982604e-07,
+      "containment_margin_min": -8.43769498715119e-15
+    },
+    "strict_shape_status": "overlapping"
+  },
+  {
+    "file": "experiments/runs/r8b_joint/incumbents/0004.json",
+    "sha256": "cbbb865b670da0a518fdfbb747db125247b70316eeb1d2c16b59f06d892819dc",
+    "official": {
+      "valid": true,
+      "score": 2.948527502824994,
+      "mec": [
+        -7.168200156588774e-05,
+        1.832214069774492e-05,
+        2.948527502824994
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        -7.168200182549269e-05,
+        1.8322140231159562e-05
+      ],
+      "mec_radius": 2.9485275028253666,
+      "min_pair_clearance": -0.000993667049442295,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.991269376294993e-07,
+      "max_overlap_area_upper_bound": 9.99137374112239e-07,
+      "containment_margin_min": -1.412203687323199e-13
+    },
+    "strict_shape_status": "overlapping"
+  },
+  {
+    "file": "experiments/runs/r8b_joint/incumbents/0005.json",
+    "sha256": "390d45b1f271f84302bef80ce54b88fed6a59dac4899460d7173f5ad0219cd0c",
+    "official": {
+      "valid": true,
+      "score": 2.948527387111529,
+      "mec": [
+        7.123913115251509e-05,
+        -2.0475331600228494e-05,
+        2.948527387111529
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        7.123913052768159e-05,
+        -2.0475331253960988e-05
+      ],
+      "mec_radius": 2.9485273871116764,
+      "min_pair_clearance": -0.0009942909890871751,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.995648573293061e-07,
+      "max_overlap_area_upper_bound": 9.995652954331853e-07,
+      "containment_margin_min": -3.552713678800501e-14
+    },
+    "strict_shape_status": "overlapping"
+  },
+  {
+    "file": "experiments/runs/r8b_joint/incumbents/0006.json",
+    "sha256": "1301a230e461155f4737a1b1ffe2c504cba7704b3354fe8e016f548f759e62d5",
+    "official": {
+      "valid": true,
+      "score": 2.9485273744933918,
+      "mec": [
+        -5.8072310322542744e-05,
+        -4.474807937023671e-05,
+        2.9485273744933918
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        -5.807230981435612e-05,
+        -4.474807947313489e-05
+      ],
+      "mec_radius": 2.9485273744937417,
+      "min_pair_clearance": -0.0009941743389309068,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.995904244470897e-07,
+      "max_overlap_area_upper_bound": 9.995912412555643e-07,
+      "containment_margin_min": -1.021405182655144e-14
+    },
+    "strict_shape_status": "overlapping"
+  }
+]
