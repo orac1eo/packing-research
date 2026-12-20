@@ -1,0 +1,10 @@
+{
+  "frames": 6283185,
+  "eligible": 400074,
+  "retained": 160000,
+  "min_cost": 0.07799241543866675,
+  "below_old_cut": 723,
+  "pool_sha256": "f8afe16a9e88034bb0bb3e16956c38da16ca290a55fc30184155828a57b5731f",
+  "search_cpu_s": 229.4314142,
+  "search_wall_s": 79.21339421599987
+}

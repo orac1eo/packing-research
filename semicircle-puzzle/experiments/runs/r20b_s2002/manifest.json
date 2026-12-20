@@ -1,0 +1,55 @@
+{
+  "run_id": "r20b_s2002",
+  "created_utc": "2026-12-20T14:12:48+00:00",
+  "method": "Offsets along weak contact",
+  "hypothesis": "Offsets along weak contact can improve on the accepted radius",
+  "command": ".venv/bin/python experiments/r20/wide.py 2002",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r20/wide.py": "767ad3129a7bc07482df55df019b5d7ea25d11207a97a826c3e648e5b13bad43",
+    "experiments/r20/tube.cpp": "b7c692658bd6bd03e0961a4a4e9342709f31fd92c3eba1aacca32f61ba8998a8",
+    "experiments/r20/scan.py": "d2b833b7718f4554e1281e5719d29dbf72587f8400913a74c35491d9c513e904",
+    "experiments/r19/slices.py": "5d391fd7219157aab6dc928a54e5a69fd870283ce230ee36c8dd94711269ed2d",
+    "experiments/r19/run_slices.py": "177b8ef7ba51015a45fec15566a0531e442aaf80902eb51c84af91d53d2a0d11",
+    "experiments/r17b/project.py": "86e702ef802d0f1bc2414029a52b962ac9743dcb63d36016ec94370458fee9a9",
+    "experiments/r17b/branch.cpp": "f5b425722efb6594366c948333140d573d783d61d7c580d68fd31a1b7689f992",
+    "experiments/r17b/curvature.py": "eba31b82b3b841021942cf6245bf3aae88b6a68247e01cb4d7e3285daead1d0f",
+    "experiments/r15/search.py": "a102d8add6f2a393d270c15509a01b72dffbd3e0ca93d728bf0c9d7a7ab8ebe7",
+    "experiments/r14b/pose.py": "a39767aab6903d4543e2122568cd083973ac5141334299f31999e76202f0abd9",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e"
+  },
+  "config": {
+    "seed": 2002,
+    "part": 1,
+    "workers": 4,
+    "budget_s": 300,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "settings": [
+      405,
+      0.007,
+      865
+    ],
+    "kernel": {
+      "radius": 0.081,
+      "limit": 190000,
+      "count": 3,
+      "reuse": 430
+    },
+    "pool": "experiments/runs/r20a_tube/pool.npy",
+    "pool_sha256": "22f2537057231dc1f12e351e327c8bc6a08c48f443194fbace1a52b01df6a6d5",
+    "modes_sha256": "cfaddf2c0f83982dedd68b668e2d5632c0a0f274d70e3c3d57b2ff669e12e60a",
+    "initial_sha256": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0"
+  },
+  "config_sha256": "46c5e3fcc0fb5dc662f36b8e9df81b22343fc2d8fcac8b2d95d18562bbba656f"
+}

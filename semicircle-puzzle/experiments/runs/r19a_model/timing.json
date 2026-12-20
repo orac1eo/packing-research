@@ -1,0 +1,5 @@
+{
+  "columns":["step","wall_s","cpu_s"],
+  "steps":[["rows",1.83,1.81],["displacements",1.75,1.74],["calibration",9.48,9.47],["support",1.631517,1.631366],["transfer",1.87,1.86]],
+  "notes":"Measured diagnostics exclude ad hoc console checks of the same matrices and repeated checks. The initial row inspection indexed the pair tuple instead of the edge matrix and exited with IndexError before data collection."
+}

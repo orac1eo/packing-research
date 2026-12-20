@@ -1,0 +1,37 @@
+\subsection{Beyond the two-step center window}\label{sec:tube}
+For the eleven fixed contact and wall rows let $M$ denote the
+invertible block of relative centers, angle 9 and enclosing center.
+At a given radius increment let $b$ denote the allowances. For
+positive weights $w$, the set of changes $z$ satisfying
+$s=b-Mz\ge0$ and $w^Ts\le L$ is a simplex with vertices
+\[
+ M^{-1}b,\qquad M^{-1}(b-Le_i/w_i),\qquad 1\le i\le11.
+\]
+This follows by mapping the coordinate vertices of the nonnegative
+slack simplex through an invertible affine transformation. The other
+contacts and integrality may cut off any of these vertices.
+
+At $L=0.15$ and radius increment $0.374$ microunits from the restored
+state, allocating all slack cost to contact $(1,11)$ predicts center
+changes of $(9.582,0.494)$, $(2.848,-7.887)$ and $(-6.614,-7.504)$
+for 2, 9 and 11. The previous grid window excluded such movements.
+We searched along this direction, retaining one tuple per orientation
+with price below $0.165$ and at least one component outside the old
+window. Across 6,283,185 orientations this gave 15,453 tuples.
+The largest observed component was seven grid steps.
+
+For the extended tuples, three relative angle choices led to
+571,177,298 search nodes and 1,293 relaxed leaves. A fourth angle
+choice on 94,036 frames from the original bank gave another 230
+relaxed leaves. None survived the quadratic and wall tests. We
+retained the independently generated round 15 file. As of 14:17 UTC
+on 20 December 2026 it remained second among 50 scores, trailing
+first by $7.7134017\times10^{-9}$. These searches do not establish
+optimality in either bank.
+\begingroup\small
+\begin{verbatim}
+.venv/bin/python experiments/r19/transfer.py
+.venv/bin/python experiments/r20/wide.py 2001 --run-id repeat2001
+.venv/bin/python experiments/r20/wide.py 2011 --run-id repeat2011
+\end{verbatim}
+\endgroup

@@ -4,15 +4,15 @@ Place fifteen freely oriented unit semicircles in the smallest enclosing
 circle. This project compares strict nonoverlap with the polygon tolerance
 used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 
-[Read the English paper](paper/main.pdf) · [Round 18 report](experiments/round18_report.md) · [Candidate validation](experiments/round15_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
+[Read the English paper](paper/main.pdf) · [Round 20 report](experiments/round20_report.md) · [Candidate validation](experiments/round15_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
 
-## Results after round 18
+## Results after round 20
 
-**Rank 2 of 50 at 13:27 UTC on December 20, 2026.** Paradigm accepted
+**Rank 2 of 50 at 14:17 UTC on December 20, 2026.** Paradigm accepted
 the independent [round 15 competition file](solutions/round15_official.json)
 at **2.948526931599013**. The third entry has the same score. The gap
 to the leader is 7.71 × 10⁻⁹. See the [receipt](experiments/submissions/submission_20261220T125546Z_3faebd23c662.json)
-and [standings](experiments/leaderboard_r18_end.json).
+and [standings](experiments/leaderboard_r20_end.json).
 
 The [linear mobility bound](experiments/r14c.md) motivates fixing five
 centers before a [joint integer correction](experiments/r14b/README.md).
@@ -23,7 +23,10 @@ leaderboard-scale improvement in true radius by changing any or all
 of the 45 coordinates by up to three steps in the exact polygon model.
 The [round 17 report](experiments/round17_report.md) separates this
 local result from the new strict lower bound. [Round 18](experiments/round18_report.md)
-tested 55,478 second choices at fixed orientations.
+tested 55,478 second choices at fixed orientations. [Round 19](experiments/round19_report.md)
+separated the two angle grids of nearly parallel diameter contacts.
+[Round 20](experiments/round20_report.md) tested coordinated changes
+of up to seven steps in the four relative centers.
 
 | File or reference | Radius | Interpretation |
 | --- | ---: | --- |
@@ -32,7 +35,7 @@ tested 55,478 second choices at fixed orientations.
 | [Accepted competition file](solutions/round15_official.json) | 2.948526931599013 | Same pinned and server score, true overlap |
 | [Rejected round 9 B file](solutions/round9_official.json) | 2.948527007600558 | Pinned score only, five server overlap pairs |
 | [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
-| [Leaderboard minimum](experiments/leaderboard_r18_end.json) | 2.9485269238856113 | Leading score at 13:27 UTC |
+| [Leaderboard minimum](experiments/leaderboard_r20_end.json) | 2.9485269238856113 | Leading score at 14:17 UTC |
 
 The [206-circle proof](paper/r17bound.tex) and [strict upper
 certificate](experiments/r12_certificate.py) give **2.834 < R* ≤ 2.948680783872**
@@ -71,7 +74,7 @@ From this directory run the following commands.
 ```bash
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/pytest -q tests vendor/official/tests
-.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b experiments/r14b experiments/r15 experiments/r17a experiments/r17b experiments/r17c experiments/r18
+.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b experiments/r14b experiments/r15 experiments/r17a experiments/r17b experiments/r17c experiments/r18 experiments/r19 experiments/r20 experiments/runs/r19d_diagnostic
 python3 experiments/r15_support.py
 .venv/bin/python experiments/r16_verify.py --rebuild-pairs
 python3 -I experiments/r14c_mobility.py

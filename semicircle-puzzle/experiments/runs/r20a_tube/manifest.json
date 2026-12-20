@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-20T14:11:36+00:00",
+  "budget_cpu_s": 960,
+  "workers": 6,
+  "seed": "deterministic",
+  "hypothesis": "Moving along slack (1,11) gives new core choices below 0.15",
+  "stride": 48,
+  "target": 0.36334,
+  "price_cap": 0.165,
+  "scripts": {
+    "experiments/r20/tube.cpp": "b7c692658bd6bd03e0961a4a4e9342709f31fd92c3eba1aacca32f61ba8998a8",
+    "experiments/r20/scan.py": "d2b833b7718f4554e1281e5719d29dbf72587f8400913a74c35491d9c513e904",
+    "experiments/r15/profile.cpp": "4c5102bb7cd80f1ad21d7fcc7ac27e46f9da0e7dec2a4206735a426e123f25ef",
+    "experiments/r15/bank.py": "b405521fcd3017d299ec01a9e2fc30a2e528a8215ef05ce2f1ced8042683579b",
+    "experiments/r14c.py": "aa92db4f354523e8b34f2c18f00c392fefb1c6129165e6ddacf18d00987d8c60",
+    "experiments/runs/r9b_angles/joint.json": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0"
+  }
+}

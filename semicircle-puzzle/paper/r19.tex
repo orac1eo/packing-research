@@ -1,0 +1,55 @@
+\subsection{A discrete penalty for nearly parallel diameters}
+\label{sec:tilts}
+The relative tilt of bodies 0 and 3 takes values on two different
+grids. If $d$ is their signed angle difference in microradians,
+$\phi=d-\operatorname{sign}(d)10^6\pi$ has one of two fractional
+parts. A continuous penalty on $\phi$ misses the difference between
+these grids.
+
+In the first body's normal and tangent coordinates put the second
+center at $(10^{-6}u,v)$ with $-1<v<0$. Neglecting the curved tips
+and using a first-order slope gives an intersection area in millionths
+of approximately
+\[
+ \int_{-1}^{1+v} [u-\phi(y-v)]_+\,dy .
+\]
+For $W=2+v$, setting the integral equal to one gives the threshold
+\[
+ u=\begin{cases}
+ 1/W-\phi v/2,& |\phi|W^2\le2,\\
+ \sqrt{2\phi}-\phi(1+v),& |\phi|W^2>2,\ \phi>0,\\
+ \sqrt{-2\phi}+\phi,& |\phi|W^2>2,\ \phi<0.
+ \end{cases}
+\]
+The full-width case integrates a trapezoid. Otherwise only a triangle
+contributes. On 372 isolated tests for pairs $(0,3)$ and $(8,9)$, the
+largest absolute area discrepancy divided by the interior boundary
+length was below $3.44\times10^{-8}$ microunits. This is an empirical
+test at selected poses.
+
+We measured the excess over the tangent prediction for pair $(0,3)$
+using polygon intersections at the restored state. The least costly
+negative and positive signed differences gave excesses of $0.004881$
+and $0.020073$ microunits respectively. Adding the corresponding
+penalties to the quadratic correction gave maximum absolute error
+below $0.00271$ across 180 isolated tests of six tilts.
+We fixed the difference at each of three values for its sign and
+tied the two angle increments. This reduces the integer dimension
+from 32 to 31. Each orientation needs one factorization for three
+right-hand sides.
+
+The original bank yielded 26,497 relaxed leaves in 62,045 frames.
+Twelve survived the quadratic and wall screens. None improved the
+radius. A separate check of the winning frame found 12 local passes
+that all kept support center 5 fixed. In a disjoint bank of angles,
+136,032 frames yielded 19 relaxed leaves and none passed the screens.
+These counts use the last saved prefixes of two interrupted jobs
+and their continuations. The cutoffs and frame lists differed.
+\begingroup\small
+\begin{verbatim}
+export PYTHONPATH=.cache/r14-geometry:experiments
+export PYTHONPATH=$PYTHONPATH:experiments/r14b:experiments/r15
+export PYTHONPATH=$PYTHONPATH:experiments/r17b:experiments/r19
+.venv/bin/python experiments/r19/run_slices.py 1901 --run-id repeat1901
+\end{verbatim}
+\endgroup

@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-12-20T13:46:38+00:00",
+  "hypothesis": "Relaxing three arc tests admits new promising orientations",
+  "seed": "deterministic",
+  "workers": 3,
+  "budget_cpu_s": 240,
+  "extra_microunits": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.00035,
+    0,
+    0,
+    0.00035,
+    0.00035
+  ],
+  "radius": 0.36334,
+  "scripts": {
+    "experiments/r15/profile.cpp": "4c5102bb7cd80f1ad21d7fcc7ac27e46f9da0e7dec2a4206735a426e123f25ef",
+    "experiments/r19/extend.py": "e25c2adeec72f51a3f9a3e46acf03c34cd28dce185ba6791d16f940b8c09ef72",
+    "experiments/runs/r15a_bank/pool.npy": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472"
+  }
+}

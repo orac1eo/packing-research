@@ -6,7 +6,9 @@ in [radial.tex](radial.tex) with the previous arguments in [annulus.tex](annulus
 results and replay commands through round 11. [Round 12](round12.tex) gives the round 12 competition result, server calibration and the two geometric certificates. The [stress analysis](stress.tex) motivates the [integer search](round14.tex). The [translation and support analysis](round15.tex) covers rounds 15 and 16. [Round 17](r17bound.tex) strengthens the radial certificate and its polygon transfer.
 The [three-step proof](r17support.tex) and [quadratic search](r17modes.tex)
 cover the local grid. [Round 18](../experiments/round18_report.md) tests
-second choices at fixed orientations. The bibliography is inline.
+second choices at fixed orientations. The [angle correction](r19.tex)
+and [extended center search](r20.tex) cover rounds 19 and 20.
+The bibliography is inline.
 
 From the puzzle directory, run the following in an environment with
 pdfLaTeX, standard LaTeX packages and the repository dependencies.

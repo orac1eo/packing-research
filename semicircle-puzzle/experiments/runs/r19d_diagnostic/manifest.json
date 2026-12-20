@@ -1,0 +1,10 @@
+{
+  "hypothesis":"The profile ignores nearly free angular choices whose polygon vertex phases affect the attainable tolerances",
+  "seed":"deterministic",
+  "budget_cpu_s":60,
+  "threads":1,
+  "input":"experiments/runs/r9b_angles/joint.json",
+  "control":"solutions/round15_official.json",
+  "commit":"ca98778",
+  "method":"Inspect active angular derivatives, contact normals and polygon phase sensitivity without generating candidates"
+}

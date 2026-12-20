@@ -1,0 +1,13 @@
+{
+  "best_official_radius": 2.948526931599013,
+  "counts": {
+    "frames": 3864,
+    "nodes": 142989601,
+    "raw": 307,
+    "screened": 0,
+    "limited": 0
+  },
+  "search_wall_s": 148.60011596299955,
+  "search_cpu_s": 147.8286417,
+  "source_official_radius": 2.948526931599013
+}
