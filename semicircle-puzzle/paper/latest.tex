@@ -1,0 +1,66 @@
+\paragraph{Replication and stopping.}
+Round 10 tested 524288 phases in each of three arms, including local
+perturbations around successful phases. Choosing angle offsets by a
+linear least-squares response to displacement gave no improvement.
+Round 11 used a disjoint block of $2^{20}$ phases. Its two competition
+arms again retained the previous results. For strict geometry we replaced
+area gradients by signed-clearance gradients, including both endpoints
+of the shared interval at a parallel diameter contact. The new block
+improved the strict radius four times. The best file has positive
+minimum clearance $2.11697\times10^{-9}$ and an independent enclosing
+radius $2.9486813439337483$. Across rounds 7--11, fourteen numerical
+searches used 1844.20 CPU seconds, excluding verification.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Final comparison. The first four entries use the pinned local
+scorer. The last two are published server scores on 20 December 2026.
+The public comparison file was excluded from the independent search.}
+\begin{tabular}{lrl}
+\toprule
+Construction & Radius & Geometric audit \\
+\midrule
+Strict, round 11 & 2.9486813439337256 & Positive clearance \\
+Guarded, round 9 & 2.9485271915046716 & Overlap \\
+Polygon target, round 9 & 2.948527007600558 & Overlap \\
+Public witness~\cite{rorz} & 2.948526950912552 & Overlap \\
+\midrule
+Accepted, round 6 & 2.948528545771991 & Overlap \\
+Leaderboard minimum~\cite{leaderboard} & 2.9485269238856113 & Poses unavailable \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.48\textwidth]{figures/round11_strict.pdf}\hfill
+\includegraphics[width=.48\textwidth]{figures/round9_official.pdf}
+\caption{The latest strict construction (left) and best local competition
+construction (right). Overlapping contacts are marked in red. The
+overlap depth is too small to judge from the picture alone.}
+\end{figure}
+
+The best competition file has maximum polygon intersection
+$9.99883905\times10^{-7}$. The independent geometric bracket for the
+largest true intersection is $[1.0011737,1.0011843]\times10^{-6}$.
+The guarded file reduces the upper endpoint to below
+$9.99853\times10^{-7}$. Both have genuine overlap. The difference from
+the leading score is $8.3715\times10^{-8}$ for the polygon-target
+file. A local result cannot establish an online rank. The last confirmed
+server submission remains the round-6 file.
+
+\paragraph{Reproduction.}
+From the project directory, use the pinned environment and a C++17
+compiler. The two search commands replay the winning arms using the
+archived independent continuous inputs. Give each replay a fresh run ID.
+The verifier checks the distributed files and regenerates the two figures.
+\begingroup\small
+\begin{verbatim}
+uv sync --locked --cache-dir .cache/uv
+.venv/bin/python experiments/r9_angles.py b --run-id replay9
+.venv/bin/python experiments/r11_recheck.py a --run-id replay11
+.venv/bin/python experiments/verify_final.py
+.venv/bin/semipack validate solutions/round9_official.json
+.venv/bin/semipack validate solutions/round11_strict.json
+\end{verbatim}
+\endgroup

@@ -1,0 +1,63 @@
+\subsection{Active contacts and coordinated rounding}\label{sec:joint}
+
+\paragraph{Strict geometry.}
+The seventh-ranked alternative in the round-4 archive (zero-based index 6)
+came from independent random seed 44. No public poses were used.
+Round 7 applied constrained optimization at successively smaller positive
+margins, then tested rigid motions and discrete moves. The smallest
+three positive margins yielded no strictly feasible rounded samples.
+A larger margin followed by lattice refinement gave the best strict
+JSON in that round. Checking all 105 pairs yielded minimum clearance
+$4.1308144\times10^{-9}$, with an independently computed enclosing
+radius $2.948681719192300$. The new radius improves the round-4
+strict construction by $9.83\times 10^{-6}$.
+
+\paragraph{Reducing polygon costs.}
+Given a separating direction $u$ for two nearly touching bodies,
+any point in their intersection projects at least as far along $u$
+as the minimum support of the other body. Retain polygon edges meeting
+this half plane, with a margin for finite differences. Their vertices
+span a convex subset of the original polygon containing the entire
+relevant cap. Repeating on the opposite side preserves the intersection.
+We test this reduction against the full polygons and reserve the unmodified
+scorer for every retained JSON file.
+
+\paragraph{Continuous optimization.}
+Round 8 imposed equality on 30 near-active intersections and 11
+container supports. Fixing one pose removes three rigid degrees of
+freedom. With the enclosing center and radius included, 45 variables
+remain. The 41 contact equations leave four degrees of freedom when
+the Jacobian has full row rank. Sequential quadratic programming
+minimizes radius on this local family. The alternate structure reached
+its iteration limit. The original structure reached $2.9485266929872074$
+with a contact-specific allowance for the discrepancy between the
+4096-vertex and denser polygons.
+
+\paragraph{Discrete optimization.}
+For each rigid phase, let $e_{ik}$ be the pose error of body $i$ under
+choice $k$. For each contact $(i,j)$ and indices $(k,l)$, require
+\[
+ \nabla_i A_{ij}\cdot e_{ik} + \nabla_j A_{ij}\cdot e_{jl}
+ \le T_{ij}-A_{ij}.
+\]
+Here $T_{ij}$ is the area target and $A_{ij}$ the unrounded polygon
+intersection. Linearized outer supports give a maximum cost to minimize.
+For each choice on one body, a minimum over the neighboring domain
+tests whether a compatible value remains. We propagate deletions and
+branch on the smallest remaining domain, with a node limit.
+The search can miss solutions. A fresh enclosing circle, full scorer and
+independent geometry audit check the proposed improvements.
+
+\paragraph{Angle representations.}
+For a full turn $2\pi$, rounding $\theta+2k\pi$ and rounding $\theta$
+can produce slightly different unit normals. We use adjacent finite
+representatives, explicitly round to the six-decimal lattice and score
+the resulting file. Round 9 used the same $2^{20}$ Halton phases on
+three arms. The guarded 24-choice and canonical 27-choice designs
+reached $2.9485271915046716$ and $2.948527267062812$ respectively.
+Translation options also differed between these two arms. Removing
+the dense area guard with 24 choices gave $2.948527007600558$ locally.
+Its largest true overlap exceeds $10^{-6}$. In particular, this score
+requires separate server validation.
+
+\input{latest}

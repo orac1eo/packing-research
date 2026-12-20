@@ -1,0 +1,9 @@
+{"radius": 2.9485266593946107, "max_residual_micro": 0.0007035335281006768}
+{"radius": 2.9485266594845823, "max_residual_micro": 9.310181811087301e-09}
+{"radius": 2.9485266594782806, "max_residual_micro": 8.708695737978288e-07}
+{"radius": 2.948526659449039, "max_residual_micro": 2.0651247569260396e-05}
+{"radius": 2.9485266593520536, "max_residual_micro": 0.0003811945067545367}
+{"radius": 2.948526659399316, "max_residual_micro": 5.69650682876704e-08}
+{"radius": 2.9485266593993162, "max_residual_micro": 2.6566724302963072e-08}
+{"radius": 2.9485266593993193, "max_residual_micro": 4.440892098500626e-10}
+{"status": "Optimization terminated successfully", "iterations": 8, "radius": 2.9485266593993193}

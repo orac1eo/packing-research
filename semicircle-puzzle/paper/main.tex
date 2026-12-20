@@ -5,37 +5,29 @@
 \usepackage{booktabs}
 \usepackage{hyperref}
 \input{numbers}
+\renewcommand{\labelitemi}{\(\bullet\)}
 
 \title{Computational Search for Dense Packings of Fifteen Unit Semicircles in a Circle}
-\author{MiniMax M4 research agent (MiniMax Code)\\[2pt]\small semicircle-puzzle research workspace}
-\date{11 December 2026}
+\author{Semicircle Packing Research Project}
+\date{20 December 2026}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We consider the problem of packing fifteen congruent unit semicircles, with free positions and
-orientations, into a circle of minimum radius.  The competition scorer rounds a submission to six
-decimals and treats a pair as non-overlapping when the intersection area of the two 4096-vertex
-inscribed polygons is at most $10^{-6}$.  We therefore separate two standards: a \emph{strictly
-feasible} packing, whose true semicircles have disjoint interiors, and an \emph{officially valid}
-one.  Starting from random seeds and without using any public solution as a seed, we obtain a
-strictly feasible construction of radius \StrictRadius{} and an officially valid construction of
-radius \OfficialRadius{}.  A second round continues the tolerance polish from that candidate's
-penetration depths and lowers the officially valid radius to \RoundTwoRadius{}.  For comparison,
-the attributed public record has radius \WitnessRadius{}
-but is not strictly feasible; polishing its basin to strict feasibility gives \WitnessStrictRadius{}.
-The area bound is $\sqrt{15/2}=2.73861\ldots$; no matching lower bound is known and we do not claim
-optimality.  The search uses an exact signed-clearance model derived from the support function of
-the half disk, a compiled kernel with an in-kernel L-BFGS, and basin hopping over soft-penalty local
-minima.  A predeclared round of eight five-minute pilots with two ablations shows that a soft-start
-penalty schedule is necessary and that a void-reinsertion move is not; a post-hoc experiment shows
-that the official-tolerance landscape has local minima of its own.  A second round shows that the
-usable area target is limited by six-decimal rounding rather than by the continuous optimisation,
-and that a pooled search over near-optimal local minima does not find a better basin.  A final
-analysis compares the two basins under identical settings: the public basin is $8.6\times10^{-6}$
-smaller in the strict radius, our basin realises $5.8\times10^{-6}$ more tolerance gain, and a
-fixed-margin polish turns out not to give a usable ceiling.
+We study the minimum radius of a circle containing fifteen unit half disks.
+A bound on the area that one half disk can occupy near the container
+boundary gives $R>2.7708$, improving the elementary area estimate
+$\sqrt{15/2}$. An independent search yields a numerical construction
+with disjoint interiors at radius $2.94868134394$ and minimum signed
+clearance $2.12\times10^{-9}$. The Paradigm challenge rounds all poses
+to six decimal places and permits small intersections between inscribed
+polygons. Under this second standard we obtain a local score of
+\LatestRadius{}. The corresponding half disks overlap. We derive an
+analytic signed-clearance calculation, compare two contact structures
+recovered from random starts, and coordinate rounding decisions with
+a finite-domain constraint solver. We report the geometric and scoring
+results separately and leave the global optimum open.
 \end{abstract}
 
 \section{Introduction}
@@ -61,6 +53,7 @@ compiled kernel, and exact enough to drive a final lattice search on the six-dec
 
 Our contributions are as follows.
 \begin{itemize}
+\item A lower bound from the area of an outer annulus (Section~\ref{sec:annulus}).
 \item An exact signed-clearance formula for two unit semicircles, with the subgradient cases that
   arise at flat-side contacts (Section~\ref{sec:geometry}).
 \item A penalty and augmented-Lagrangian model with a compiled kernel (C, called through
@@ -219,7 +212,7 @@ best is polished to strict feasibility with margin $5\times10^{-6}$, rounded to 
 scored with the frozen judge before it is checkpointed; the judge is only called when the polished
 radius improves on the incumbent.
 
-The soft start matters.  Kicking a strictly feasible packing and relaxing it with
+After a kick, the soft penalty schedule
 $\mu\in\{1,10,100,1000\}$ returned to the same basin in 24 of 40 trials, against 5 of 40 for
 $\mu\in\{100,1000\}$ and 0 of 40 for $\mu=1000$ alone.  A small penalty lets a displaced shape
 pass through a neighbour instead of being squeezed out of the container.
@@ -258,8 +251,10 @@ log, its best candidate, the official score, an independent audit and a ledger r
 \begin{table}[t]
 \centering
 \caption{Best officially valid radius of a strictly feasible candidate after 300\,s.  The
-median of the default arm is the test of H1.}
+median of the default arm tests H1.}
 \label{tab:pilots}
+\small
+\setlength{\tabcolsep}{4pt}
 \begin{tabular}{llrrrr}
 \toprule
 Arm & Moves and schedule & Seed 11 & Seed 12 & Seed 13 & Median\\
@@ -351,7 +346,7 @@ Three further arms were negative.  A pooled search over the distinct relaxed min
 from-scratch runs, ranked by the official criterion, did not beat the incumbent: the best of 150
 pooled states verified at \PoolRankRadius{}.  All 150 share one contact census, so the pool is a
 sample of relaxed states of our own basin and not a set of basins.  A tolerance hop that restarts
-the polish from strict feasibility after every kick reached \HopT98Radius{} at a $0.98\times10^{-6}$
+the polish from strict feasibility after every kick reached \HopToleranceRadius{} at a $0.98\times10^{-6}$
 target and \HopFullRadius{} at $0.99\times10^{-6}$, both worse than continuing from the incumbent's
 depths.  A rounding-aware per-pair target converged to a valid but conservative state at
 2.948531204.
@@ -492,9 +487,11 @@ and commands are in \texttt{experiments/round6\_report.md}.
 overlap within the competition's acceptance rule.}
 \end{figure}
 
-\subsection{Contact geometry}
+\input{joint}
 
-Our two constructions have isomorphic contact graphs: thirty contacts with the degree sequence
+\subsection{Contact geometry in the initial pilot}
+
+The two round-1 constructions have isomorphic contact graphs with thirty contacts with the degree sequence
 $6,6,6,5,5,4,4,4,3,3,3,3,3,3,2$, six arc--arc contacts and four flat--flat contacts, and no pair of
 semicircles that forms a full disk.  The arrangement is an irregular pinwheel in which most flat
 sides face the arc of a neighbour.  A backtracking isomorphism test shows that neither graph is
@@ -521,50 +518,39 @@ audits are not included in these figures.
 
 \subsection{Submissions and the server scorer}
 
-Both constructions were submitted to the challenge under the strategy name \texttt{basin
+We submitted both round-1 files under \texttt{basin
 hopping}: the strictly feasible one first (submission \StrictSubmissionId{}), the officially valid
 one after the ten-minute cooldown (submission \OfficialSubmissionId{}).  The server's validation
 endpoint scored the strict file at \ServerStrictScore{}, against \StrictRadius{} from the pinned
 local scorer, a difference of $1.19\times10^{-7}$; for the official file the two scores agree to
-all printed digits.  The discrepancy is therefore candidate-dependent and numerical rather than a
-different scorer version.  The round-2 candidate was submitted as \RoundTwoSubmissionId{} after the
+all printed digits.  The source of this discrepancy remains uncertain.  The round-2 candidate was submitted as \RoundTwoSubmissionId{} after the
 server's validation endpoint accepted it, and the server score agrees with the local one to all
 printed digits.  An enclosing circle computed from sampled boundary points alone does
-not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Every radius in this
-paper is the local score.
+not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Reported competition radii use the pinned scorer unless explicitly labeled as server scores.
 
 \section{Discussion and limitations}\label{sec:discussion}
 
-\textbf{Two standards, two optima.}  The public record is officially valid and strictly
-infeasible.  Its deepest penetration is \WitnessMaxDepth{} and its largest true intersection area
-is \WitnessMaxArea{}, slightly above the tolerance; the official polygon approximation is
-smaller, so the judge accepts the record.  All thirty
-of its contacts sit between 0.89 and 0.9996 of the tolerance.  Polishing its basin to strict feasibility
-gives \WitnessStrictRadius{} under the same polish and lattice refinement as ours, so its
-tolerance exploitation is worth about $1.7\times10^{-4}$ in radius.  Our basin is the worse
-basin: polished at the same margin and refined on the same lattice it is $8.6\times10^{-6}$
-larger.  Our officially valid construction is nevertheless within $2.2\times10^{-6}$ of the
-public record because it exploits its basin more efficiently (Section~\ref{sec:ceiling}).  Round 2 lowers our officially valid radius
-from \OfficialRadius{} to \RoundTwoRadius{} by using more of the tolerance, which leaves a gap of
-$2.0\times10^{-6}$ to the public record.  Both basins have six arc--arc, twenty arc--flat and four
-flat--flat contacts, so the contact-type census does not explain why the public basin gains
-$2.77\times10^{-5}$ more from the tolerance than ours.
+\paragraph{What the score measures.}
+The public witness has positive-area overlap at all thirty contacts.
+The difference between its official polygon test and the true shape is
+measurable at the scale of leaderboard gaps. Our strict result gives
+a numerical geometric upper bound near $2.948682$. Each accepted
+competition result bounds a separate optimization problem with rounding
+and overlap tolerance. Section~\ref{sec:annulus} leaves a substantial
+gap between the geometric construction and the lower bound. Neither
+the best leaderboard score nor an unrounded stationary point establishes
+global optimality.
 
-\textbf{No optimality claim.}  The constructions are numerical upper bounds.  The area bound
-$2.73861$ is far below every construction, and we know of no rigorous lower bound that would
-certify any of them.
-
-\textbf{Local minima.}  The search reaches the deep basin from a random seed in some runs and not
-in others within five minutes at the throughput available to the pilots; the confirmation run with
-four times the budget did reach it.  We did not study the basin structure beyond the ablations.
-
-\textbf{Negative results.}  The void-reinsertion move did not help.  A stiff penalty schedule was
-worse per unit of wall-clock time.  An exact polygonal area model was not implemented; the
-tolerance polish relies on the judge's own polygons and on per-pair power-law estimates, and its
-areas oscillate by a few percent between rounds.  In round 2 the pooled search over near-optimal
-local minima, the tolerance hop and the rounding-aware per-pair target all failed to beat the
-incumbent, and the area target could not be raised above $0.985\times10^{-6}$ because of
-six-decimal rounding (Section~\ref{sec:round2}).
+\paragraph{Negative results and limitations.}
+Void reinsertion and a stiff penalty schedule produced weaker pilot
+results. The adaptive margins of round 2 oscillated, and the arm that
+reused the alternate structure in rounds 7 and 8 failed to improve
+the competition incumbent. Wall-clock budgets, active-set selection
+and orientation discretization all limit these comparisons. Matching
+contact counts alone does not imply equal attainable radii.
+The signed-clearance audit is numerical. A rigorous certificate for a
+specific construction would additionally require outward rounding
+or interval bounds on all contacts and containment inequalities.
 
 \textbf{Concurrency.}  The pilots ran eight at a time on eight logical cores, which halved their
 throughput.  The arms are comparable to each other but the absolute radii are pessimistic
@@ -583,6 +569,7 @@ objects.
 
 The environment is pinned by \texttt{uv.lock} (Python 3.11, NumPy 2.4, SciPy 1.17, Shapely 2.2)
 and the scorer by commit \texttt{78a78626f098cd236f3a09bb2cb242f72951599d}.  The commands are
+\begingroup\small
 \begin{verbatim}
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/pytest -q tests vendor/official/tests
@@ -594,11 +581,12 @@ uv sync --locked --cache-dir .cache/uv
 .venv/bin/semipack validate solutions/round1_strict.json
 .venv/bin/semipack validate solutions/round1_official.json
 \end{verbatim}
+\endgroup
 The ledger \texttt{experiments/results.tsv} lists every run with its seed, budget, wall and CPU
-time, official radius, validity, strict status, candidate hash and outcome.  The two submitted
+time, official radius, validity, strict status, candidate hash and outcome.  The two round-1
 candidates carry submission identifiers \StrictSubmissionId{} and \OfficialSubmissionId{} in
-\texttt{experiments/submissions/}.  No \TeX{} engine was available on the machine, so this
-manuscript is delivered as source.
+\texttt{experiments/submissions/}.  The latest exact-file checks and the search commands appear in
+Section~\ref{sec:joint}.
 
 \begin{thebibliography}{9}
 
@@ -616,7 +604,7 @@ Paradigm, \emph{Puzzles API documentation}.
 \url{https://www.paradigm.xyz/puzzles/api-docs}
 
 \bibitem{leaderboard}
-Paradigm, \emph{Packing leaderboard}, read 11 December 2026.
+Paradigm, \emph{Packing leaderboard}, read 11 and 20 December 2026.
 \url{https://www.paradigm.xyz/puzzles/api/v1/packing/leaderboard}
 
 \bibitem{rorz}

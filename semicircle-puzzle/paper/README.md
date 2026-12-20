@@ -1,12 +1,19 @@
-# Paper
+# Manuscript
 
-`main.tex` is an arXiv-style manuscript; `numbers.tex` holds the result macros and
-`figures/` the figures built by `experiments/make_figures.py`.
+[Read the compiled paper](main.pdf). The geometric lower bound appears
+in [annulus.tex](annulus.tex). [joint.tex](joint.tex) and
+[latest.tex](latest.tex) describe contact optimization, numerical
+results and replay commands. The bibliography is inline.
 
-No TeX engine was installed on the machine that produced the manuscript (no `pdflatex`,
-`xelatex`, `lualatex`, `tectonic` or `latexmk`), so no PDF was built.  With a TeX
-installation the manuscript compiles with
+From the puzzle directory, run the following in an environment with
+pdfLaTeX, standard LaTeX packages and the repository dependencies.
 
-    pdflatex main.tex
+```bash
+.venv/bin/python experiments/verify_final.py
+cd paper
+pdflatex -halt-on-error main.tex
+pdflatex -halt-on-error main.tex
+```
 
-from this directory (the bibliography is inline).
+The final verifier refreshes the two latest figures and the JSON check
+record. Earlier figures remain as the original historical exhibits.

@@ -1,0 +1,29 @@
+[
+  {
+    "file": "experiments/runs/r9c_angles/incumbents/0000.json",
+    "sha256": "a8f7160099752c8e8fe443e9918bfbf92c20d6ca8c0cfd69a303a3597628d726",
+    "official": {
+      "valid": true,
+      "score": 2.948527267062812,
+      "mec": [
+        -2.4851262913841244e-05,
+        6.949410123264569e-05,
+        2.948527267062812
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        -2.485126325944216e-05,
+        6.949410110564974e-05
+      ],
+      "mec_radius": 2.948527267063127,
+      "min_pair_clearance": -0.000994188566775494,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.998774300501738e-07,
+      "max_overlap_area_upper_bound": 9.99884006282511e-07,
+      "containment_margin_min": -4.440892098500626e-16
+    },
+    "strict_shape_status": "overlapping"
+  }
+]

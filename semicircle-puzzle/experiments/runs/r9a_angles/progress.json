@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "phases_24": 1044992,
+    "feasible_24": 6,
+    "checked": 4,
+    "improved": 4,
+    "cap_rejected": 1,
+    "radius_rejected": 1
+  },
+  "best": 2.9485271915046716
+}

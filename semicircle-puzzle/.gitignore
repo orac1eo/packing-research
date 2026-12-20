@@ -36,3 +36,12 @@ experiments/tmp/
 experiments/runs/*/pool/pool_*.json
 !experiments/runs/*/pool/pool_00[0-9][0-9].json
 !experiments/runs/*/pool/pool_01[0-4][0-9].json
+
+# TeX intermediates. Keep the manuscript PDF and its figure assets.
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/*.toc
+/paper/*.fls
+/paper/*.fdb_latexmk
+/paper/*.synctex.gz

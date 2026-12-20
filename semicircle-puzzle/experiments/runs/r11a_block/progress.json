@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "phases": 1024512,
+    "feasible": 10,
+    "checked": 4,
+    "improved": 4
+  },
+  "best": 2.9486813439337256
+}

@@ -145,3 +145,25 @@ independent round-7 C continuous iterate. Coordinated lattice assignment
 at phase 191309 scored 2.9485273744933918 locally. All seven intermediate
 files were audited. The final file is geometrically overlapping.
 SHA-256 `1301a230e461155f4737a1b1ffe2c504cba7704b3354fe8e016f548f759e62d5`.
+
+## Round 9
+
+The two retained files continue the independent round-8 B construction.
+Both pass the pinned scorer and both have true overlap.
+
+- `round9_official.json` from `r9b_angles`, phase 1039005, scores
+  2.948527007600558. SHA-256
+  `9f64fdff5783ebc21f5c411bfb9eb9ec248dba047a83aa44490c764ca3ec5483`.
+- `round9_guarded.json` from `r9a_angles`, phase 421185, scores
+  2.9485271915046716. SHA-256
+  `01bb5b5aa443f1e547e2a0f9de047f5f3e67c7567b36551992ec85950f56b3ee`.
+
+## Round 11
+
+`round11_strict.json` is the best strict numerical construction. Run
+`r11a_block` initialized from `r7a_strict/continuous_4.json`, an independent
+seed-44 derivative. Phase 2390899 produced a pinned score of
+2.9486813439337256 and minimum signed clearance +2.1169674684059453e-9.
+SHA-256 `346d950346eeabaef86f26e0a45a070a955c053bfbf81a5648bc0361eabb6acd`.
+The [final checks](../experiments/final_validation.json) also cover the
+two retained round-9 files, the public comparator and baseline.

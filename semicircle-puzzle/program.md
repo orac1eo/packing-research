@@ -1,6 +1,6 @@
 # MiniMax M4 AutoResearch Program
 
-This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. The official harness and two starting candidates are already present; no original solver run has begun.
+This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. Rounds 1 through 11 are archived. Read the latest report before declaring a new round.
 
 ## Objective and fixed evaluator
 
@@ -9,7 +9,7 @@ Minimize the radius returned by the pinned organizer scorer for exactly 15 unit 
 Known controls:
 
 - `vendor/official/solution.json`: official baseline, radius `3.5`.
-- `solutions/published_rorz.json`: attributed public witness, radius `2.948526950912552`; use as a seed or comparison only. Its exact geometric status still needs an independent audit.
+- `solutions/published_rorz.json`: attributed public witness, radius `2.948526950912552`; use as a seed or comparison only. The independent audit confirms positive-area intersection.
 
 ## One research round
 
@@ -20,7 +20,7 @@ Known controls:
 5. Keep a solver change if it improves the verified radius or adds a genuinely distinct promising topology; prefer a simpler method at equal performance. Rerun tiny improvements to rule out chance or rounding artifacts.
 6. **Report the round to the user**: table of every hypothesis and best valid radius, the best candidate's provenance and validation, compute used, lessons, and a concrete next-round proposal. Then continue with the next round unless the user stops you.
 
-Begin round 1 by reproducing the baseline and public witness, auditing the published contact/overlap geometry, and comparing a small set of distinct seed/topology or local-improvement strategies. Avoid repeating the public fork's documented searches without a new hypothesis. Later rounds may use remove/reinsert, pair-breaking, contact changes, local constrained polishing, and six-decimal lattice refinement. The [research plan](RESEARCH_PLAN.md) gives the full strategy menu and paper requirements.
+Round 1 began by reproducing the baseline and public witness, auditing the published contact geometry, and comparing a small set of distinct seed/topology or local-improvement strategies. Avoid repeating the public fork's documented searches without a new hypothesis. Later rounds may use remove/reinsert, pair-breaking, contact changes, local constrained polishing, and six-decimal lattice refinement. The [research plan](RESEARCH_PLAN.md) gives the full strategy menu and paper requirements.
 
 ## Final gate
 

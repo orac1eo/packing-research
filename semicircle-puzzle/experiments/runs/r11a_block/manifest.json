@@ -1,0 +1,47 @@
+{
+  "run_id": "r11a_block",
+  "created_utc": "2026-12-20T09:54:50+00:00",
+  "method": "Disjoint phase block and contact assignment",
+  "hypothesis": "Replicate the 24-option method with a new phase block for round7_strict",
+  "command": ".venv/bin/python experiments/r11_recheck.py a",
+  "source": "solutions/round7_strict.json",
+  "source_sha256": "7e46380eaeddeadc42c50e148123660f9cf4695f029e64da75291c6db5fda06f",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "5e7b63eb2d15fb676a88f643dc7c9c11fd5910680c2e29e4cdc2315b0e12c41d",
+  "scripts": {
+    "experiments/r11_recheck.py": "344cb9d3cfc142ef374f47937c91a501ba1bb8546484f94786aa1a030abbd975",
+    "experiments/r9_angles.py": "c6fca1db8eaab0d7aa9e4873d44339e4b439bf7b60140d337221fd1b7515a31c",
+    "experiments/r8_joint.py": "0c4d71354c932bbc3a1b1748aace72e5a25803c7ae243a3ae95cddf40e7d666a",
+    "experiments/r8_grid.py": "6feb2a5c51e5c6879ff13a56bd7057e592009c3b424b52afc1367cafabd8f0af",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e",
+    "experiments/r5_area.py": "67de427c52f8aee67a9cdb1801b9607a860f7f01193216e817fe26c5378c5ba1",
+    "experiments/grid_csp.cpp": "8027bb3f1b3a82153080bd130d4d2c750c21da7ebd0dbdedd88d850a1add9de5",
+    "experiments/grid_csp.py": "c19e056b7790289ca9e3c3e2ce534611fcc6cbf2ad5b2ea8f551b6635873ea80"
+  },
+  "config": {
+    "budget_s": 150,
+    "continuous_s": 0,
+    "batch": 512,
+    "slack": 5e-05,
+    "max_phases": 1048576,
+    "node_budget": 100,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "choice_counts": [
+      24,
+      24
+    ],
+    "joint_steps": 0,
+    "initial": "experiments/runs/r7a_strict/continuous_4.json",
+    "initial_sha256": "394dd6659a8885bc30013aa91f8394ecaed81b110c8e4379bfeab83fc1d9fd7a",
+    "dense_guard": false,
+    "start": 2097152,
+    "signed_clearance_min": 1e-10
+  },
+  "config_sha256": "7930119feb16dabe5d26ec34b31a48ad56478b3c69a6a99000a180cb61a19cc5"
+}

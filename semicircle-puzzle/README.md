@@ -1,101 +1,76 @@
 # Semicircle Packing Research
 
-**Current accepted result after round 6.** The server scores
-`solutions/round6_official.json` at **2.948528545771991**, rank 14 of 49,
-under `Endpoint-Aware Area Optimization`. Its true semicircles overlap.
-Read [round 6](experiments/round6_report.md) for the improvement, and
-[round 5](experiments/round5_report.md) for replications, timeouts and the
-containment-model diagnosis.
+Place fifteen freely oriented unit semicircles in the smallest enclosing
+circle. This project compares strict nonoverlap with the polygon tolerance
+used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 
-Research workspace for the [Paradigm Shape Packing puzzle](https://www.optimizationarena.com/packing/about):
-place 15 freely oriented unit semicircles in the smallest enclosing circle.  The pinned official
-scorer, the reproducible Python environment, the validation command, the baseline and a clearly
-attributed public candidate are in place. The experiment ledger preserves each search round.
+[Read the English paper](paper/main.pdf) · [Final validation](experiments/final_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
 
-**Competition standing on 2026-12-11 at 11:34 UTC.** The server has accepted
-three independently generated files under the strategy name `basin hopping`.
-The best submission, `solutions/round2_official.json`, ranked 15th of 49 with
-radius `2.948529100731733`. The first-place radius was `2.9485269238856113`.
-The strict construction, `solutions/round1_strict.json`, scores `2.9486927369055542`
-locally. See [candidate provenance](solutions/SOURCES.md) for all three submissions.
-The [round 3 correction](experiments/round3_ceiling.md) supersedes estimates in
-[TOP1_BRIEF.md](TOP1_BRIEF.md) of how much either known basin can still improve.
+## Results after round 11
 
-**Round 4 local results.** The [parallel pilot](experiments/round4_report.md)
-produced an officially valid file at `2.9485287811255088` and a strictly
-feasible file at `2.9486915500841335`. Both await server verification.
-An independent archived random start also recovered the contact graph of
-the attributed public witness.
+| File or reference | Radius | Status |
+| --- | ---: | --- |
+| [Strict construction](solutions/round11_strict.json) | 2.9486813439337256 | Minimum numerical clearance +2.11697e-9 |
+| [Guarded competition file](solutions/round9_guarded.json) | 2.9485271915046716 | Local pass, true overlap below 1e-6 per pair |
+| [Best competition file](solutions/round9_official.json) | 2.948527007600558 | Local pass, true overlap above 1e-6 for at least one pair |
+| [Last accepted file](solutions/round6_official.json) | 2.948528545771991 | Server rank 14 of 50 on December 20 |
+| [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
+| [Public leaderboard](experiments/leaderboard_2026-12-20_final.json) | 2.9485269238856113 | Leading score on December 20, 2026 |
 
-**Submission update, 2026-12-11.** The server rejected the original round-4
-file at contact (1, 9). A bounded grid repair produced an accepted radius of
-`2.948528852472775` under `Six-Decimal Grid Annealing`, placing 14th of 49.
-See [provenance and submission ID](solutions/SOURCES.md).
-
-**Round 5 submission.** Grid Phase Refinement improved the accepted score to
-`2.948528837136022` and retained rank 14 of 49. The [round report](experiments/round5_report.md)
-records three unsuccessful annealing replicates, an incomplete basin comparison
-and the small gain from deterministic grid projection of our own construction.
-
-## Start here (for the next agent)
-
-1. [AGENTS.md](AGENTS.md) -- workspace rules, the two standards (officially valid against strictly
-   feasible), and the Git scope.
-2. [program.md](program.md) -- the experiment loop: predeclare, run one bounded round, record,
-   report.
-3. [TOP1_BRIEF.md](TOP1_BRIEF.md) -- what the problem actually is now, what has been tried and
-   failed, and what can still move the rank.
-4. [RESEARCH_PLAN.md](RESEARCH_PLAN.md) -- geometry, research standards, paper outline.
-5. The round reports: [round 1](experiments/round1_report.md), [round 2](experiments/round2_report.md),
-   [round 3](experiments/round3_ceiling.md).
-
-The project does not configure or store model credentials.  If automatic Paradigm submission is
-desired, provide the Puzzles API key to your local agent through a private environment variable named
-`PARADIGM_PUZZLES_API_KEY`; never paste it into a tracked file, prompt transcript, command line
-argument, or run log.  MiniMax authentication uses a separate credential.
-
-This folder is a subdirectory of the Git repository at its parent path.  Keep agent edits, commits,
-resets, and worktrees scoped to `semicircle-puzzle/`; check `git rev-parse --show-toplevel` before
-any Git operation.
-
-## What is established
-
-| | our basin | public witness basin |
-| --- | --- | --- |
-| strict radius (same polish and lattice refinement) | 2.948693367 | 2.948684800 |
-| best officially valid radius known | 2.948528980 (submitted 2.948529101) | 2.948526924 |
-| tolerance gain actually realised | 1.644e-4 | 1.578e-4 |
-
-- The board's top fifteen all share `2.94852`; their spread is `2.2e-6`, which is the scale of the
-  tolerance exploitation and not of the packing.
-- The two basins differ by `8.6e-6` in the strict radius (the witness's is smaller) and by
-  `5.8e-6` in the realised gain (ours is larger), so they end up `2.1e-6` apart.
-- A polish with one fixed penetration margin per contact does not give a usable ceiling, so there is
-  no reliable estimate of how much tolerance gain is left in either basin.
-- The concrete target for a new basin: strict radius at most `2.948685` with a realised gain of at
-  least `1.6e-4`, which would score about `2.9485204`, `6.5e-6` below the record.
+The [annulus argument](paper/annulus.tex) proves a strict geometric
+lower bound above 2.7708. It rules out equality in the elementary
+area estimate of 2.7386127875. The optimal radius remains open.
 
 ## Reproduce
+
+Use Python 3.11 or later, uv and a C++17 compiler for the grid search.
+From this directory run the following commands.
 
 ```bash
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/pytest -q tests vendor/official/tests
 .venv/bin/ruff check src tests experiments/*.py
-.venv/bin/semipack validate vendor/official/solution.json
-.venv/bin/semipack validate solutions/published_rorz.json
-.venv/bin/semipack validate solutions/round1_strict.json
-.venv/bin/semipack validate solutions/round2_official.json
+.venv/bin/semipack validate solutions/round9_official.json
+.venv/bin/semipack validate solutions/round11_strict.json
+.venv/bin/python experiments/verify_final.py
 ```
 
-The official baseline scores `3.5`.  The attributed public candidate scores `2.948526950912552` under
-the pinned local scorer; it is prior art, not an original result of this project.  The numerical area
-lower bound is `sqrt(7.5) = 2.7386127875...`; it does not prove optimality.  See
-[solutions/SOURCES.md](solutions/SOURCES.md) and [UPSTREAM.md](UPSTREAM.md) for provenance.
+The verifier checks upstream hashes, validates the three latest files and
+both controls, runs independent geometric audits and regenerates the
+two latest figures. [Paper build instructions](paper/README.md) cover
+the compiled manuscript.
 
-The round-2 and round-3 pipelines, with the exact arguments used, are in
-[experiments/round2_report.md](experiments/round2_report.md) and
-[experiments/round3_ceiling.md](experiments/round3_ceiling.md); every run directory carries its own
-`manifest.json` with the command line.
+## Continue the research
+
+Read [AGENTS.md](AGENTS.md), [program.md](program.md),
+[RESEARCH_PLAN.md](RESEARCH_PLAN.md), [UPSTREAM.md](UPSTREAM.md)
+and [solutions/SOURCES.md](solutions/SOURCES.md). The Git root is the
+parent repository. Restrict edits and Git operations to this puzzle.
+
+The [round 7](experiments/round7_report.md) results introduced smaller
+contact polygons and improved the strict construction. [Round 8](experiments/round8_report.md)
+jointly solved active constraints. [Round 9](experiments/round9_report.md)
+tested angular choices. [Round 10](experiments/round10_report.md) and
+[round 11](experiments/round11_report.md) retained the primary incumbent,
+triggering the stopping rule. The strict solver improved again in round 11.
+Use a new run ID for replay. Historical ceiling estimates in TOP1_BRIEF.md
+were withdrawn in [round 3](experiments/round3_ceiling.md).
+
+## Submission status
+
+The last confirmed server receipt is for round 6. Later files require
+server validation. With the private environment variable
+`PARADIGM_PUZZLES_API_KEY` configured, the following command checks the
+verified queue and submits the best server-validated improvement.
+
+```bash
+.venv/bin/python experiments/submit_verified.py
+```
+
+It skips recorded hashes and non-improvements, respects cooldowns
+and stops after one write. If the submission response is ambiguous,
+reconcile the existing receipt before retrying. Never put a credential
+in a command argument or a tracked file.
 
 ## Repository map
 
@@ -114,8 +89,5 @@ The round-2 and round-3 pipelines, with the exact arguments used, are in
   Only the 150 the ranking consumed are tracked; the rest are regenerable from the seeded run
   manifests.
 - The API key is never stored in this repository.  `experiments/tmp/` is gitignored scratch space.
-- No TeX engine was available on the machine that produced the paper, so `paper/main.tex` has been
-  checked statically (balanced braces and environments) but never compiled; see
-  [paper/README.md](paper/README.md).
-- A numerical construction is an upper bound; global optimality requires a separate proof, and none
-  is claimed.
+- The [paper](paper/main.pdf) includes numerical upper bounds and a
+  separate geometric lower bound. Global optimality remains open.

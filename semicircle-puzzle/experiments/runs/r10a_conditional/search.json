@@ -1,0 +1,11 @@
+{
+  "source_official_radius": 2.9485271915046716,
+  "best_official_radius": 2.9485271915046716,
+  "search_wall_s": 72.40326424999967,
+  "search_cpu_s": 72.36760869999999,
+  "continuous_radius": 2.948526659399316,
+  "counts": {
+    "phases_32": 524288,
+    "feasible_32": 0
+  }
+}
