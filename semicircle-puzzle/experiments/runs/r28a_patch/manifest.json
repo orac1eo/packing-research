@@ -1,0 +1,32 @@
+{
+  "run_id": "r28a_patch",
+  "created_utc": "2026-12-20T15:54:19+00:00",
+  "method": "One-step patch compatibility",
+  "hypothesis": "A small local move repairs a profiled near miss",
+  "command": ".venv/bin/python experiments/r28/patch28.py experiments/runs/r28a_patch",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r28/patch28.py": "3fa50e69b2ff00293eefe0f67bb8d5142269b2be75fa9ca1528dec7d895a7173",
+    "experiments/r28/extend.py": "0a6208478a0cfd2615a94799ef6c83f4e55069e898be1c051958f462074a1488",
+    "experiments/r24/repair.py": "18ccdf385dbe304408dd28bc5e6e6ec360d84bb11ae55639382894cb955b7a8c",
+    "experiments/r16_box.py": "3059cad263acca6538fbce0a853b4dfe1d5159f397d3025694825987429124a9"
+  },
+  "config": {
+    "seed": "deterministic",
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "budget_s": 60,
+    "shared": "B/C calibration",
+    "input": "1ce0befb5376bfe876d878a1b0483b2dde55e68bb7598ed3deff630a534d1ceb",
+    "pool": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "selection": "Least maximum patch area per reference, frame and tilt in the 0.09 calibration, below target"
+  },
+  "config_sha256": "c0206702cdfc9b6fdc4ec101b9b52942fca8e27d8b49f50a901dd845235c1a03"
+}

@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "frames": 51001,
+    "nodes": 114507226,
+    "leaves": 2,
+    "limited": 0,
+    "smaller": 0,
+    "area_pass": 0
+  },
+  "nearest": null,
+  "best": 2.948526931599013,
+  "worst": {
+    "[0, 3]": 2
+  }
+}

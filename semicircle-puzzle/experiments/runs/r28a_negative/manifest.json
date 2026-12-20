@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-20T15:57:20+00:00",
+  "seed": "deterministic",
+  "shared": "A calibration",
+  "budget_cpu_s": 100,
+  "target": "2.9485269238856113",
+  "width": 3,
+  "hypothesis": "The nearest below-target area failure cannot be repaired in three absolute steps",
+  "selected": "experiments/runs/r28c_s2811/rejected.json",
+  "inputs": {
+    "experiments/runs/r28b_s2801/rejected.json": "dd6300e31675031d81134c4e07f510cff391de8b860cae51323e6cd7d3a40824",
+    "experiments/runs/r28b_s2802/rejected.json": "0f427ee321651ce480dfe38f6860950cbc628df6c1ec451fa8d4689f355975d0",
+    "experiments/runs/r28b_s2803/rejected.json": "4625b54f7279b182cdd69232b4cba65531c933538dfe73b904cb01eb5e4f8826",
+    "experiments/runs/r28c_s2811/rejected.json": "4653c0fc68a67c28de1001486635dfac4e29b0a33a644e226cb02b5151d942a4"
+  },
+  "sources": {
+    "experiments/r28/negative.py": "1fcddef4df908fa9b4420d69e208fb0a652333c6f27bc0f13fc60ebb3bfb6bcc",
+    "experiments/r25/box.py": "7f3724a6623c4b7c203959149c8dd36be89e56f08aa07ca6bad631a0ad2b198f",
+    "experiments/r17c/branch.cpp": "c236b43b4b0ad61a1148253e8a67f8a9f1d3e2cd7c96870f52884adffd40618f",
+    "experiments/r17c/recheck.cpp": "32782f64e6f32dac39d56267a45a3fb62b9531604116eb46a94058399d7dc9c6"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-12-20T15:46:06+00:00",
+  "seed": "deterministic",
+  "hypothesis": "Window reuse permits ten times as many complete searches per second",
+  "budget_cpu_s": 180,
+  "interval": [
+    1800,
+    2400
+  ],
+  "frames": [
+    0,
+    172,
+    229,
+    345
+  ],
+  "sources": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r24d_rejections/rejected_172_0_0.json": "11a63644342c4aaab39f609a67ff6c98b2de119dc7dfc11751ce4019d720fa80",
+    "experiments/runs/r24d_rejections/rejected_229_0_0.json": "4716fceb87ee369f834a79c129888d0dbe29c4a925d7827fa026611e0d8c0549",
+    "experiments/runs/r24d_rejections/rejected_345_0_0.json": "38efff9af5524dd44e0649c80741c507661b41cc2498b4f1a53276850ddd966c",
+    "experiments/r27/cuts.cpp": "a4b9d2f5751d734da6b3366c9edd2f25e1cbf20b7e2f5ba02c05226a88f40f84",
+    "experiments/r27/angles.py": "10065a197ca43d31f2a261fc48c1837db6c40a12b237a378df17d4de6b6e78f1",
+    "experiments/r27/compare27.py": "496f44895b1040ef2c6442521a4ce5ffea847227dfd7df8407c5520f1346e7f7",
+    "experiments/r26/free26.py": "ea5aa5728448274ee0cc372fba24ea11e378a31ccf9f36794bac011c72f7596c"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "program": "branch.cpp",
+      "sha256": "26ea7077bedd1809637c3904e7798843565ef807d6f36d36920ee43322d7ee5c",
+      "nodes": 85337,
+      "witness": false
+    },
+    {
+      "program": "recheck.cpp",
+      "sha256": "26ea7077bedd1809637c3904e7798843565ef807d6f36d36920ee43322d7ee5c",
+      "nodes": 85337,
+      "witness": false
+    }
+  ],
+  "errors": [
+    "Semicircles 3 and 13 overlap",
+    "Semicircles 3 and 14 overlap",
+    "Semicircles 7 and 13 overlap",
+    "Semicircles 12 and 13 overlap"
+  ],
+  "wall_s": 34.26737878499989,
+  "cpu_s": 33.7541842
+}

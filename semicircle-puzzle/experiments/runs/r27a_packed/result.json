@@ -1,0 +1,246 @@
+{
+  "cases": [
+    {
+      "frame": 0,
+      "method": "original",
+      "counts": {
+        "visits": 601,
+        "nodes": 1626400,
+        "leaves": 28,
+        "passed": 4,
+        "limit": 0
+      },
+      "sha256": "ad9003501e3f444c0e83141cc19ea23551a6ce9889dffc7ea3d101ba58c6232b",
+      "reductions": 601,
+      "wall_s": 3.304819414999656,
+      "cpu_s": 3.3106036
+    },
+    {
+      "frame": 0,
+      "method": "window",
+      "counts": {
+        "visits": 601,
+        "nodes": 1626047,
+        "leaves": 28,
+        "passed": 4,
+        "limit": 0
+      },
+      "sha256": "ad9003501e3f444c0e83141cc19ea23551a6ce9889dffc7ea3d101ba58c6232b",
+      "reductions": 3,
+      "wall_s": 1.2505940739974903,
+      "cpu_s": 1.2592615
+    },
+    {
+      "frame": 0,
+      "method": "separated",
+      "counts": {
+        "visits": 601,
+        "nodes": 354471,
+        "leaves": 4,
+        "passed": 4,
+        "limit": 0
+      },
+      "sha256": "ad9003501e3f444c0e83141cc19ea23551a6ce9889dffc7ea3d101ba58c6232b",
+      "reductions": 3,
+      "wall_s": 0.7091904029985017,
+      "cpu_s": 0.714092
+    },
+    {
+      "frame": 0,
+      "method": "packed",
+      "counts": {
+        "visits": 601,
+        "nodes": 334879,
+        "leaves": 4,
+        "passed": 4,
+        "limit": 0
+      },
+      "sha256": "ad9003501e3f444c0e83141cc19ea23551a6ce9889dffc7ea3d101ba58c6232b",
+      "reductions": 3,
+      "wall_s": 0.3882535459997598,
+      "cpu_s": 0.39102499999999996
+    },
+    {
+      "frame": 172,
+      "method": "original",
+      "counts": {
+        "visits": 600,
+        "nodes": 763007,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 600,
+      "wall_s": 4.523386708999169,
+      "cpu_s": 4.508447899999998
+    },
+    {
+      "frame": 172,
+      "method": "window",
+      "counts": {
+        "visits": 600,
+        "nodes": 763007,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.762068089999957,
+      "cpu_s": 0.7478876000000003
+    },
+    {
+      "frame": 172,
+      "method": "separated",
+      "counts": {
+        "visits": 600,
+        "nodes": 171029,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.39469645700228284,
+      "cpu_s": 0.3881148999999997
+    },
+    {
+      "frame": 172,
+      "method": "packed",
+      "counts": {
+        "visits": 600,
+        "nodes": 156518,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.32653706400014926,
+      "cpu_s": 0.3212917000000015
+    },
+    {
+      "frame": 229,
+      "method": "original",
+      "counts": {
+        "visits": 600,
+        "nodes": 1602863,
+        "leaves": 15,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 600,
+      "wall_s": 4.987996012998337,
+      "cpu_s": 4.9486142000000015
+    },
+    {
+      "frame": 229,
+      "method": "window",
+      "counts": {
+        "visits": 600,
+        "nodes": 1651019,
+        "leaves": 15,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 1.2138641040000948,
+      "cpu_s": 1.2108997000000024
+    },
+    {
+      "frame": 229,
+      "method": "separated",
+      "counts": {
+        "visits": 600,
+        "nodes": 427844,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.6903863000006822,
+      "cpu_s": 0.6896094999999995
+    },
+    {
+      "frame": 229,
+      "method": "packed",
+      "counts": {
+        "visits": 600,
+        "nodes": 385129,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.349359979001747,
+      "cpu_s": 0.3491306999999999
+    },
+    {
+      "frame": 345,
+      "method": "original",
+      "counts": {
+        "visits": 600,
+        "nodes": 472783,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 600,
+      "wall_s": 4.497136417998263,
+      "cpu_s": 4.506730900000001
+    },
+    {
+      "frame": 345,
+      "method": "window",
+      "counts": {
+        "visits": 600,
+        "nodes": 472759,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.536651027003245,
+      "cpu_s": 0.538677100000001
+    },
+    {
+      "frame": 345,
+      "method": "separated",
+      "counts": {
+        "visits": 600,
+        "nodes": 93976,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.3338155219971668,
+      "cpu_s": 0.33517519999999834
+    },
+    {
+      "frame": 345,
+      "method": "packed",
+      "counts": {
+        "visits": 600,
+        "nodes": 82252,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.26219206400128314,
+      "cpu_s": 0.26323500000000166
+    }
+  ],
+  "cpu_s": 26.557055700000003,
+  "wall_s": 26.60581658099909
+}

@@ -1,0 +1,53 @@
+{
+  "run_id": "r28b_s2803",
+  "created_utc": "2026-12-20T15:53:18+00:00",
+  "method": "Complete profiled extension",
+  "hypothesis": "More angular assignments pass the full geometry screen",
+  "command": ".venv/bin/python experiments/r28/pilot28.py 2803",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/runs/r9b_angles/joint.json": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "experiments/r27/packed.cpp": "fed22341630e6237cf34a992967d181228c70471b42a7146bfea05fe1a732425",
+    "experiments/r28/pilot28.py": "af70ff13f8124c67ecd1f054f3ffefa9ca2925a4d2fc301af9f65e58b8b736b5",
+    "experiments/r28/extend.py": "0a6208478a0cfd2615a94799ef6c83f4e55069e898be1c051958f462074a1488",
+    "experiments/r28/calibrate28.py": "ce7cf21f0b15107c82dcbb9ca952fb2d0a54f3668b2559c59c44e5c6f0e48a62",
+    "experiments/r27/angles.py": "27fe481a200c989fa00bdb185a02aecc666f9e978f81ac6e4381b991b9b80478",
+    "experiments/r24/geometric.py": "4e0994cd1e4ac6a3c3771f604c9c67f75ff18b10ed59e1a06fd61527aaf97f38",
+    "experiments/r23/corner.py": "a3c519b56dfc7ebae5bbda414bed992e5ded4caf7dfa18f4dea3ab067dc8e3f7",
+    "experiments/r21/directions.py": "3dcf043fdf370e645b70a88338579019db8a36031189b4cea28a948e1b88039d",
+    "experiments/r19/slices.py": "b98c39df12b38f55ee9e2cfaef3304a4e994bc4c7c9a54f6d7e6eb092a5b1387",
+    "experiments/r15/search.py": "a102d8add6f2a393d270c15509a01b72dffbd3e0ca93d728bf0c9d7a7ab8ebe7"
+  },
+  "config": {
+    "seed": 2803,
+    "pool": "experiments/runs/r23c_bank/pool.npy",
+    "pool_sha256": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "budget_s": 225,
+    "part": 2,
+    "workers": 4,
+    "block": 120000,
+    "settings": [
+      [
+        0,
+        0
+      ],
+      325,
+      0.0075,
+      700
+    ],
+    "target": 2.9485269238856113,
+    "radius": 0.075,
+    "limit": 160000,
+    "reuse": 850
+  },
+  "config_sha256": "531a4168fa30861df2baf624970001b07482cea01926b16912c269eadd2b569b"
+}

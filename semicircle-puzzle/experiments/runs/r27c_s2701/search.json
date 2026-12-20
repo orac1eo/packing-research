@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "visits": 175160,
+    "nodes": 102305633,
+    "leaves": 0,
+    "limited": 0,
+    "passed": 0
+  },
+  "reductions": 229,
+  "nearest": null,
+  "source_official_radius": 2.948526931599013,
+  "best_official_radius": 2.948526931599013,
+  "search_cpu_s": 178.0079735,
+  "search_wall_s": 178.0005483390014
+}

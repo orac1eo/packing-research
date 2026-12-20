@@ -1,0 +1,79 @@
+\subsection{Screening all wall triples in a reduced lattice}\label{sec:fullwalls}
+
+The numerical rejections in the previous section have a common
+cause. We repeated all 54,818 trials with separate reduced bases
+for positive and negative rotation offsets. Counts matched all three
+archived leaf totals. Geometry matched the 28 individually recorded
+cases to the recorded comparison precision. Of 510 replayed leaves,
+263 passed the local area tests. None of the ten selected wall triples
+contained body 2 or body 4 at any leaf. A single omitted inequality,
+the balanced triple on bodies $0,2,6$, rejected all 510. The most
+violated triple predicted the active supports of the actual enclosing
+circle in each case. The maximum observed absolute error in the radius
+excess was below $3.42\times10^{-10}$. These are empirical results
+on a selected sample.
+
+\paragraph{Early feasibility checks.}
+Consider a row in triangular residual coordinates. Let $s$ be its
+slack after fixing a suffix of coordinates, $g$ its remaining free
+coefficients, and $r$ the remaining ball radius. By Cauchy--Schwarz,
+$s<-r\|g\|_2$ excludes every completion. We evaluated this test for
+all 30 pair rows and all 55 balanced wall triples, propagating the
+slacks in contiguous groups of four. We also reused an integer
+basis change for nearby angles of the same sign while recomputing
+the triangular factor at each new angle. The earlier alternating
+schedule repeatedly invalidated a single cache.
+
+\begin{center}
+\begin{tabular}{lrr}
+\hline
+Method & Nodes & Seconds \\
+\hline
+Ten triples with a final check & 4,465,053 & 17.313 \\
+Separate angle caches & 4,512,832 & 3.763 \\
+Periodic checks and recent conflicts & 1,047,320 & 2.128 \\
+All triples at each level & 958,778 & 1.326 \\
+\hline
+\end{tabular}
+\end{center}
+
+Over 2,401 identical single-thread trials the complete output multisets
+agreed and no trial hit a cap. Four outputs came from the positive
+control. The other trials returned none. The measured throughput
+ratio was $13.05$ on this alternating schedule. The comparison
+excludes compilation and model initialization. It does not estimate a
+speedup for arbitrary schedules. A subsequent 709,331 trials on
+unseen angle offsets gave no complete leaf.
+
+\paragraph{Transfer to profiled centers.}
+Retaining the five-center assignments and linking the two flat
+angles leaves 31 integer variables. Write $M$ for their lift into
+pose coordinates, $U$ for the unimodular basis change and $F$ for
+the fitting matrix. Given $FMU=QR$ and $t=Rz-y$, the physical rows
+$AMUz\le b$ become
+\[
+ Jt\le b-Jy,\qquad JR=AMU .
+\]
+Solving for $J$ directly preserves angle couplings even when the
+corresponding rows receive zero weight in the fit. With the accepted
+core assignment and a radius allowance of $10^{-9}$ above its score,
+both reference geometries reproduced the accepted grid at all three
+residual radii. On the first 384 assignments at the leading threshold,
+17 distinct reference, frame and tilt groups had smaller-circle
+predictions at residual radius 0.09. A one-step compatibility search
+around a selected failed grid from each group found no repair.
+These tests use numerical contact patches. The experimental contracts
+and exact commands accompany the code in
+\texttt{experiments/r27/README.md} and
+\texttt{experiments/r28/README.md}.
+
+Across the six timed profiled searches we visited 261,080 frames
+including repeats. Of 432 leaves, 328 had measured containment
+radius below the leading score. All 432 failed the local area test.
+We saved the grid minimizing the largest overlap in each pilot
+with a below-target leaf. The pinned evaluator rejected all four
+saved grids, each with a conflict incident to body 13. The lowest
+maximum area was $1.001684114\times10^{-6}$ at frame 20462.
+Two integer checkers each closed 85,337 nodes for this grid using
+the absolute width-three exclusion above. These observations apply
+to selected failures and leave the global geometric bounds unchanged.

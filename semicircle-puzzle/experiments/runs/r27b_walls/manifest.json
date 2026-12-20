@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-20T15:46:08+00:00",
+  "seed": "deterministic",
+  "hypothesis": "A small set of omitted wall triples rejects the area-passing leaves.",
+  "budget_cpu_s": 150,
+  "threads": 1,
+  "per_frame_cpu_s": 43,
+  "target": 2.9485269238856113,
+  "revision": "e9a3b44",
+  "pad_micro": 0.0002,
+  "files": {
+    "experiments/r27/walls27.py": "27fafe935870f857c68909d894118e3085777ab3b23e5cfe9b21e939503f345a",
+    "experiments/r26/free26.py": "ea5aa5728448274ee0cc372fba24ea11e378a31ccf9f36794bac011c72f7596c",
+    "experiments/r26/wide.cpp": "e52b93de2fa57a6d85018adb120b9556a7f6c3d22973402c4312fc55b2dc0c41",
+    "experiments/runs/r24d_rejections/rejected_172_0_0.json": "11a63644342c4aaab39f609a67ff6c98b2de119dc7dfc11751ce4019d720fa80",
+    "experiments/runs/r24d_rejections/rejected_229_0_0.json": "4716fceb87ee369f834a79c129888d0dbe29c4a925d7827fa026611e0d8c0549",
+    "experiments/runs/r24d_rejections/rejected_345_0_0.json": "38efff9af5524dd44e0649c80741c507661b41cc2498b4f1a53276850ddd966c",
+    "experiments/runs/r26c_review_172/result.json": "f4256e0bf09f82e0cb87f55e845cbeb2e9ed4470e5f6ca01723dabe4ffbc84ad",
+    "experiments/runs/r26c_review_229/result.json": "164f08eb2d0477427e15f5aa8a069f5cd0f4724c6cb5221f308f0b5421f930ca",
+    "experiments/runs/r26c_review_345/result.json": "3638beb3e38abb5793eaccf7fd5f591b6da72c06a37605ca3a57302bd063a48f",
+    "experiments/runs/r26c_s2601/search.json": "355eb472d6dc65a198de276487ed7aa6d6c8737c9e286114f455da21a9888d34",
+    "experiments/runs/r26c_s2602/search.json": "e0efb203c95cd356f0352299d7b5e1d698442950f773a4b0f853f87d07ed9c05",
+    "experiments/runs/r26c_s2603/search.json": "4de9fb6322a98542906545431347853874f35a957cd2f666d911fe20c9f6aef8"
+  }
+}

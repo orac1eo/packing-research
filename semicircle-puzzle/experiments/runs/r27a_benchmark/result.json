@@ -1,0 +1,186 @@
+{
+  "cases": [
+    {
+      "frame": 0,
+      "method": "original",
+      "counts": {
+        "visits": 601,
+        "nodes": 1626400,
+        "leaves": 28,
+        "passed": 4,
+        "limit": 0
+      },
+      "sha256": "ad9003501e3f444c0e83141cc19ea23551a6ce9889dffc7ea3d101ba58c6232b",
+      "reductions": 601,
+      "wall_s": 3.185009002001607,
+      "cpu_s": 3.1981191000000004
+    },
+    {
+      "frame": 0,
+      "method": "window",
+      "counts": {
+        "visits": 601,
+        "nodes": 1626047,
+        "leaves": 28,
+        "passed": 4,
+        "limit": 0
+      },
+      "sha256": "ad9003501e3f444c0e83141cc19ea23551a6ce9889dffc7ea3d101ba58c6232b",
+      "reductions": 3,
+      "wall_s": 1.2929058910012827,
+      "cpu_s": 1.2997565999999994
+    },
+    {
+      "frame": 0,
+      "method": "separated",
+      "counts": {
+        "visits": 601,
+        "nodes": 354471,
+        "leaves": 4,
+        "passed": 4,
+        "limit": 0
+      },
+      "sha256": "ad9003501e3f444c0e83141cc19ea23551a6ce9889dffc7ea3d101ba58c6232b",
+      "reductions": 3,
+      "wall_s": 0.7243671849973907,
+      "cpu_s": 0.7284650000000008
+    },
+    {
+      "frame": 172,
+      "method": "original",
+      "counts": {
+        "visits": 600,
+        "nodes": 763007,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 600,
+      "wall_s": 4.412765618999401,
+      "cpu_s": 4.4411356
+    },
+    {
+      "frame": 172,
+      "method": "window",
+      "counts": {
+        "visits": 600,
+        "nodes": 763007,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.7040124330014805,
+      "cpu_s": 0.7088403999999997
+    },
+    {
+      "frame": 172,
+      "method": "separated",
+      "counts": {
+        "visits": 600,
+        "nodes": 171029,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.4109810349982581,
+      "cpu_s": 0.41388580000000097
+    },
+    {
+      "frame": 229,
+      "method": "original",
+      "counts": {
+        "visits": 600,
+        "nodes": 1602863,
+        "leaves": 15,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 600,
+      "wall_s": 4.885330747001717,
+      "cpu_s": 4.9202137000000015
+    },
+    {
+      "frame": 229,
+      "method": "window",
+      "counts": {
+        "visits": 600,
+        "nodes": 1651019,
+        "leaves": 15,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 1.322967318999872,
+      "cpu_s": 1.298807
+    },
+    {
+      "frame": 229,
+      "method": "separated",
+      "counts": {
+        "visits": 600,
+        "nodes": 427844,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.7817906849995779,
+      "cpu_s": 0.7658257000000006
+    },
+    {
+      "frame": 345,
+      "method": "original",
+      "counts": {
+        "visits": 600,
+        "nodes": 472783,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 600,
+      "wall_s": 5.168398308000178,
+      "cpu_s": 5.113770500000001
+    },
+    {
+      "frame": 345,
+      "method": "window",
+      "counts": {
+        "visits": 600,
+        "nodes": 472759,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.5596068650011148,
+      "cpu_s": 0.5569699999999997
+    },
+    {
+      "frame": 345,
+      "method": "separated",
+      "counts": {
+        "visits": 600,
+        "nodes": 93976,
+        "leaves": 0,
+        "passed": 0,
+        "limit": 0
+      },
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "reductions": 2,
+      "wall_s": 0.349339296000835,
+      "cpu_s": 0.3481508999999967
+    }
+  ],
+  "cpu_s": 25.467441400000002,
+  "wall_s": 25.477492285001063
+}
