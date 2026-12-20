@@ -1,0 +1,4 @@
+Additional replay with -DINTEGER_ONLY started at 13:14:30 UTC.
+It exited with status 143 before the first poll at 13:26:57 UTC
+after termination. No comparison or timing output was emitted.
+The complete proof used the accelerated integer comparison path.

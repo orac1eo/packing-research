@@ -1,0 +1,17 @@
+{
+  "created_utc":"2026-12-20T13:09:48Z",
+  "base_commit":"f89602ba2ad98c2884fecea46bd739b0d9bd3f1d",
+  "hypothesis":"Denser radial sampling or an integer count split can prove a strict lower bound exceeding 2.833.",
+  "expected_observation":"One or more sets of nonnegative radial weights verified for all contained poses by integer intervals.",
+  "inputs":"Round 13 A sampling and checking code, no packing seed",
+  "seed":"deterministic",
+  "cpu":"Intel Core i7-10510U",
+  "cores":1,
+  "search_budget_cpu_s":900,
+  "verification":"separate",
+  "pilots":[
+    {"method":"LP on tangencies with denser coverage inside r=2.26, integer verification","radii":[2.834,2.8335,2.8345,2.835],"ring_counts":[180,210,240,300],"max_iterations":60},
+    {"method":"split the outer profiles by count and/or test auxiliary angular charges conditional on multiple ring crossings","radii":[2.835,2.836,2.837,2.84,2.845,2.85],"max_iterations":60,"ring_counts":[100,140,180,210,240]}
+  ],
+  "stopping":"Select additional pilots adaptively by observed dual gap and elapsed time. Preserve every attempt."
+}

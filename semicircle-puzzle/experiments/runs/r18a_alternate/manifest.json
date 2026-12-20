@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-20T13:24:04+00:00",
+  "budget_cpu_s": 120,
+  "seed": "deterministic",
+  "source": {
+    "experiments/r18/alternate.cpp": "edd63f365c779852c50da20472cf52b4455955ba4ff7fb63a1400352add11aea",
+    "experiments/r18/alternate.py": "f6e284e104904b8774d8abd26807b9975b7612f4ee5d84f175be40b9526b8c51",
+    "experiments/r15/profile.cpp": "4c5102bb7cd80f1ad21d7fcc7ac27e46f9da0e7dec2a4206735a426e123f25ef",
+    "experiments/r15/bank.py": "b405521fcd3017d299ec01a9e2fc30a2e528a8215ef05ce2f1ced8042683579b",
+    "experiments/runs/r15a_bank/pool.npy": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472"
+  }
+}

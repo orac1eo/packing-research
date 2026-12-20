@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "experiments/r17c/proof.py", line 197, in <module>
+    main()
+  File "experiments/r17c/proof.py", line 179, in main
+    save(directory / "proof.json", proof)
+  File "experiments/r17c/proof.py", line 142, in save
+    json.dump(data, fh, indent=2)
+  File "<python>/lib/python3.11/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "<python>/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "<python>/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "<python>/lib/python3.11/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "<python>/lib/python3.11/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "<python>/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "<python>/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

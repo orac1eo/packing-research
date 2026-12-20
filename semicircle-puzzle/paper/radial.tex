@@ -1,7 +1,7 @@
 \section{A radial certificate and the information it loses}\label{sec:radial}
 
 \paragraph{Theorem.}
-Fifteen unit half disks with disjoint interiors require $R>2.833$.
+Fifteen unit half disks with disjoint interiors require $R>2.834$.
 A certificate using a common nonnegative measure of points cannot
 exclude radius $2.837$. Even with integer counts, checking the total
 angular length on every concentric circle leaves a false positive at
@@ -43,7 +43,7 @@ To find weights we minimized their sum subject to unit charge
 $\sum_r w_r F_r/(2\pi)\ge1$ on a finite set of poses.
 We added violated constraints, explicitly sampling transitions at
 disk tangencies and contacts of a cutting line with a test circle.
-The final fit used 160 candidate radii and retained 126 after scaling
+The round 13 fit used 160 candidate radii and retained 126 after scaling
 and rounding. The weights at $2.222134$ and $2.239841$ alone carry
 $32.96\%$ of the mass. No radius exceeds $2.24$. This emphasizes
 the interior angular bottleneck well inside the container wall.
@@ -94,21 +94,9 @@ left side and the total capacity satisfy
  20{,}000{,}000{,}024{,}334{,}840
  > 19{,}999{,}999{,}990{,}000{,}000 .
 \]
-This proves the strict lower bound, independently of numerical
-optimality of the chosen weights.
+This proves $R_\ast>2.833$ for the original fit.
 
-\paragraph{Transfer to the idealized polygon test.}
-Every scoring polygon contains a concentric half disk of radius
-$\lambda=0.9999999$ by the chord estimate of Section~\ref{sec:occupancy}.
-Its inball has radius $\lambda/2$. Shrink this half disk by the factor
-$1-\delta$ about its incenter, with $\delta=0.00113$. Every point of
-the shrunken set is the center of a disk of radius $\delta\lambda/2$
-inside the unshrunk set, by convexity. If two shrunken pieces intersect,
-their polygons share area at least $\pi(\delta\lambda/2)^2>10^{-6}$.
-Consequently the shrunken pieces are disjoint and still contained.
-Rescaling gives a reported radius above
-$2.833\lambda(1-\delta)-10^{-9}>2.829798$ under exact area and
-containment comparisons.
+\input{r17bound}
 
 \subsection{Why radial capacities stop short}
 

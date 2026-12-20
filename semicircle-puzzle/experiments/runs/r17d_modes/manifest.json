@@ -1,0 +1,1 @@
+{"seed":"deterministic","input":"experiments/runs/r9b_angles/joint.json","budget_cpu_s":360,"task":"Quantify the continuous slack and signed angular branches available for discrete motion."}

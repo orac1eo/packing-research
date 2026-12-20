@@ -1,0 +1,169 @@
+ac69ced836ac9d02cbf23338ad58c8c214d97c1f3ee09d72ba9b854077833f81  experiments/r17c/setup.py
+ 0  3 0.2010191 [ 0.8244034  -0.56600268 -0.26571862 -0.05329974]
+ 0  6 0.0323923 [ 0.82440303 -0.56600322  0.71204908 -0.23962773]
+ 0  7 0.0662167 [-1.07404098e-01  9.94215449e-01  3.28689620e-08  1.34814874e-01]
+ 1  8 0.5121793 [ 2.10055797e-01  9.77689400e-01 -1.79553605e-06 -5.98899196e-07]
+ 1  9 0.3980169 [-7.41684780e-01  6.70748602e-01 -8.15350954e-07  8.78955229e-01]
+ 1 11 0.2095015 [-9.74830642e-01  2.22946675e-01  1.60037942e-06  2.53290045e-06]
+ 2  4 0.0269778 [-7.73434939e-01  6.33875694e-01  1.14358550e-01 -1.35439954e-06]
+ 2  9 0.0823359 [-1.81639594e-01 -9.83365170e-01  3.35189270e-06 -2.52957827e-06]
+ 2 10 0.0507687 [-9.05525586e-01  4.24291661e-01 -9.68041027e-01  4.71704893e-06]
+ 3  6 0.0554961 [-3.53212455e-01 -9.35543137e-01  7.85765584e-07 -7.53912911e-01]
+ 3  7 0.1986748 [-0.1074041   0.99421545  0.65142461 -0.7243775 ]
+ 3 13 0.0718261 [ 9.79349265e-01  2.02175709e-01 -1.73050883e-06 -4.94588453e-01]
+ 3 14 0.0196912 [ 6.15417329e-01 -7.88201441e-01 -7.05859218e-07 -6.08777692e-01]
+ 4  5 0.3023271 [-9.86750891e-01 -1.62242657e-01  4.43704661e-01 -1.92687436e-06]
+ 4 10 0.4097273 [-9.86750891e-01 -1.62242657e-01 -9.20524057e-01 -2.00765466e-06]
+ 5 10 0.0484484 [-5.52333042e-01 -8.33623543e-01 -9.28036329e-01  9.51701829e-08]
+ 5 12 0.0398360 [-5.52333042e-01 -8.33623543e-01  7.32298340e-01 -1.18159750e-06]
+ 6 11 0.2999609 [ 7.27655174e-01 -6.85943108e-01 -1.38653053e-06 -2.55201000e-01]
+ 6 14 0.0599739 [3.53212455e-01 9.35543137e-01 4.16761430e-01 1.48330734e-06]
+ 7 12 0.4343317 [5.70982558e-02 9.98368564e-01 1.72785279e-06 5.91023956e-01]
+ 7 13 0.0920989 [ 9.79349265e-01  2.02175709e-01 -1.80237661e-06  2.66764112e-01]
+ 8  9 0.0034798 [-0.74170065  0.67073106  0.00164567 -0.85468289]
+ 9 10 0.2382598 [-5.87511045e-01  8.09216147e-01  2.20735520e-06  3.56869038e-06]
+ 9 11 0.2943712 [-8.98788329e-01 -4.38382868e-01 -1.62995377e-06 -2.11466940e-06]
+ 9 14 0.1734847 [-9.78577536e-01  2.05878621e-01  5.41967256e-07  1.23317618e-06]
+10 13 0.0925876 [-9.81409257e-01 -1.91926731e-01  8.69377675e-02  1.66568389e-06]
+10 14 0.6121162 [-9.73482143e-01 -2.28763014e-01 -9.95720082e-01  6.94062207e-06]
+11 14 0.2330339 [-7.27655174e-01  6.85943108e-01  8.28106923e-01  5.78399347e-07]
+12 13 0.0848464 [-5.70982558e-02 -9.98368564e-01 -4.43879215e-01 -1.46532645e-06]
+13 14 0.1304293 [ 6.15417329e-01 -7.88201441e-01  1.13439123e-06  5.06786898e-01]
+
+real	0m1.425s
+user	0m1.329s
+sys	0m0.096s
+aa85273e54ca57399d833a8a603532e738970e6b483f189dd9f16265a05561a0  experiments/r17c/branch.cpp
+436e97120484bc6b47424a1a4ed45e8d084a0365359d3749bbbdbc3496165135  experiments/r17c/calibrate.py
+770b55d6cca541570fe5139ff92c8baa8f8979934753b394dfe69928f8bbc499  experiments/r17c/pilot.sh
+ac69ced836ac9d02cbf23338ad58c8c214d97c1f3ee09d72ba9b854077833f81  experiments/r17c/setup.py
+2
+9903 1
+0 0 0
+0 0 0
+0 0 0
+0 0 -1
+0 0 0
+0 0 0
+0 0 0
+0 0 -1
+0 0 -1
+0 0 0
+0 0 1
+0 0 0
+0 0 0
+0 0 0
+0 0 0
+1.79user 0.00system 0:01.80elapsed 99%CPU (0avgtext+0avgdata 3692maxresident)k
+80inputs+0outputs (1major+277minor)pagefaults 0swaps
+3
+Command exited with non-zero status 124
+7.98user 0.01system 0:08.00elapsed 99%CPU (0avgtext+0avgdata 3440maxresident)k
+0inputs+0outputs (0major+304minor)pagefaults 0swaps
+
+real	0m17.539s
+user	0m16.021s
+sys	0m0.662s
+aa85273e54ca57399d833a8a603532e738970e6b483f189dd9f16265a05561a0  experiments/r17c/branch.cpp
+cb8f698896d67d56d8e68927cb10fcac3403b2eafc992b989934a665e531697c  experiments/r17c/cal2.py
+436e97120484bc6b47424a1a4ed45e8d084a0365359d3749bbbdbc3496165135  experiments/r17c/calibrate.py
+770b55d6cca541570fe5139ff92c8baa8f8979934753b394dfe69928f8bbc499  experiments/r17c/pilot.sh
+795b8ce44afd752b81e8181c5fb328f57e6bfebcf83953f1617946363473a823  experiments/r17c/pilot2.sh
+ac69ced836ac9d02cbf23338ad58c8c214d97c1f3ee09d72ba9b854077833f81  experiments/r17c/setup.py
+2
+503 1
+-2 1 0
+-2 1 0
+-2 1 0
+-2 1 -2
+-2 1 0
+-2 1 0
+-2 1 0
+-2 1 -2
+-2 1 0
+-2 1 0
+-2 1 1
+-2 1 -1
+-2 1 0
+-2 1 0
+-2 1 0
+0.03user 0.00system 0:00.03elapsed 100%CPU (0avgtext+0avgdata 3576maxresident)k
+0inputs+0outputs (0major+257minor)pagefaults 0swaps
+3
+17443 1
+-3 1 0
+-3 1 0
+-3 1 0
+-3 1 0
+-3 1 0
+-3 1 0
+-3 1 0
+-3 1 0
+-3 1 0
+-3 1 0
+-3 1 1
+-3 1 -1
+-3 1 0
+-3 1 0
+-3 1 0
+1.54user 0.00system 0:01.55elapsed 99%CPU (0avgtext+0avgdata 3700maxresident)k
+0inputs+0outputs (0major+275minor)pagefaults 0swaps
+4
+Command exited with non-zero status 124
+9.98user 0.00system 0:10.00elapsed 99%CPU (0avgtext+0avgdata 3484maxresident)k
+0inputs+0outputs (0major+285minor)pagefaults 0swaps
+
+real	0m13.772s
+user	0m13.538s
+sys	0m0.233s
+bd65e5fcb1b6b0e93cadc07a59c708d155a107aa10fbef59808d454a7b2a8d64  experiments/r17c/branch.cpp
+5d5c8e8f3e8f7123dac921fa7da1fdc6470ea8e62770fa04404707e28b7d0315  experiments/r17c/calibration/pilot3.sh
+2
+4012 0
+0.13user 0.00system 0:00.13elapsed 99%CPU (0avgtext+0avgdata 4076maxresident)k
+0inputs+0outputs (0major+377minor)pagefaults 0swaps
+3
+260934 0
+14.13user 0.00system 0:14.14elapsed 99%CPU (0avgtext+0avgdata 5496maxresident)k
+0inputs+0outputs (0major+713minor)pagefaults 0swaps
+4
+Command exited with non-zero status 124
+14.98user 0.01system 0:15.00elapsed 99%CPU (0avgtext+0avgdata 6744maxresident)k
+0inputs+0outputs (0major+1109minor)pagefaults 0swaps
+5
+c236b43b4b0ad61a1148253e8a67f8a9f1d3e2cd7c96870f52884adffd40618f  experiments/r17c/branch.cpp
+2
+2189 0
+0.12user 0.00system 0:00.12elapsed 99%CPU (0avgtext+0avgdata 4116maxresident)k
+0inputs+0outputs (0major+412minor)pagefaults 0swaps
+3
+80031 0
+4.82user 0.00system 0:04.83elapsed 99%CPU (0avgtext+0avgdata 5520maxresident)k
+0inputs+0outputs (0major+776minor)pagefaults 0swaps
+4
+Command exited with non-zero status 124
+14.97user 0.02system 0:15.00elapsed 99%CPU (0avgtext+0avgdata 8824maxresident)k
+0inputs+0outputs (0major+1641minor)pagefaults 0swaps
+6
+Command exited with non-zero status 124
+14.96user 0.02system 0:15.00elapsed 99%CPU (0avgtext+0avgdata 7132maxresident)k
+0inputs+0outputs (0major+1185minor)pagefaults 0swaps
+5
+Command exited with non-zero status 124
+14.95user 0.03system 0:15.00elapsed 99%CPU (0avgtext+0avgdata 12256maxresident)k
+0inputs+0outputs (0major+2498minor)pagefaults 0swaps
+
+real	1m1.579s
+user	1m0.923s
+sys	0m0.248s
+Command exited with non-zero status 124
+14.93user 0.06system 0:15.00elapsed 99%CPU (0avgtext+0avgdata 9056maxresident)k
+0inputs+0outputs (0major+1724minor)pagefaults 0swaps
+6
+Command exited with non-zero status 124
+14.98user 0.00system 0:15.00elapsed 99%CPU (0avgtext+0avgdata 12384maxresident)k
+0inputs+0outputs (0major+2497minor)pagefaults 0swaps
+
+real	0m53.189s
+user	0m52.284s
+sys	0m0.334s

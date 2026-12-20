@@ -1,0 +1,31 @@
+{
+  "search_wall_s": 479.5066736550016,
+  "search_cpu_s": 390.8063892,
+  "best_official_radius": 2.948526931599013,
+  "counts": {
+    "bases": 27132,
+    "anchors": 53274,
+    "nodes": 86566250,
+    "limited": 0,
+    "raw": 968,
+    "corrected": 12,
+    "radius_rejected": 12
+  },
+  "reference_radius": 2.948526549764403,
+  "source_official_radius": 2.948526931599013,
+  "official": {
+    "valid": true,
+    "score": 2.948526931599013,
+    "mec": [
+      1.8537434493716148e-05,
+      -7.063156753690366e-05,
+      2.948526931599013
+    ],
+    "errors": []
+  },
+  "candidate_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "max_official_area": 9.999051542612476e-07,
+  "strict_shape_status": "overlapping",
+  "improvement_vs_round5": 1.9055370090725887e-06,
+  "run_status": "discard"
+}

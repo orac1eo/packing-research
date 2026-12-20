@@ -1,0 +1,3 @@
+# Predeclaration
+
+Round 17 C will test whether convexity of polygon overlap superlevel sets under relative translation, combined with balanced walls, excludes an improvement in true radius for the round 15 grid when all offsets are at least two steps wide. Use the independent input 3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399, target 2.94852693159900 or 2.948526925 if necessary, no random seed, one process. Try widths 2 to 32 depending on resource use. Total budget 600 CPU seconds for calibration and search, checking separately. Expect a conditional exclusion. Record code hashes before runs. No public seed or submission.

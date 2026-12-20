@@ -1,0 +1,57 @@
+{
+  "columns": [
+    "step",
+    "wall_s",
+    "charged_cpu_s"
+  ],
+  "rows": [
+    [
+      "derivatives",
+      1.425,
+      1.425
+    ],
+    [
+      "relative centers",
+      17.539,
+      16.683
+    ],
+    [
+      "absolute centers",
+      13.772,
+      13.771
+    ],
+    [
+      "fixed active triple",
+      61.579,
+      61.171
+    ],
+    [
+      "binary split",
+      53.189,
+      52.618
+    ],
+    [
+      "width 3 serialization failure",
+      15.53,
+      16.0
+    ],
+    [
+      "width 3 certified",
+      30.821,
+      26.735
+    ],
+    [
+      "width 4 timeout",
+      320.066,
+      321.0
+    ]
+  ],
+  "total_wall_s": 513.921,
+  "total_cpu_upper_s": 509.403,
+  "budget_cpu_s": 600,
+  "notes": [
+    "Verification separate. Wall is summed, including concurrent calibration.",
+    "Width 3 successful run uses total process times including imports. Width 3 serialization failure was timed by file timestamps and charged 16 CPU seconds. The width 4 timeout did not report descendant CPU. The full single-process wall limit rounded up is charged.",
+    "Calibration did not retain competition candidates. The width 4 run produced valid cuts but timed out during enumeration. No width 4 exclusion is claimed."
+  ]
+}

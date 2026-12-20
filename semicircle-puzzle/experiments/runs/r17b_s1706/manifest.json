@@ -1,0 +1,51 @@
+{
+  "run_id": "r17b_s1706",
+  "created_utc": "2026-12-20T13:14:11+00:00",
+  "method": "Quadratic slack correction with early wall cuts",
+  "hypothesis": "Recovery of first-order violations improves the integer search",
+  "command": ".venv/bin/python experiments/r17b/pilot.py 1706",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r17b/pilot.py": "0823be75e2e8193b7cd039135d6b1f188221ebedc08937925116720725d261b8",
+    "experiments/r17b/project.py": "86e702ef802d0f1bc2414029a52b962ac9743dcb63d36016ec94370458fee9a9",
+    "experiments/r17b/branch.cpp": "f5b425722efb6594366c948333140d573d783d61d7c580d68fd31a1b7689f992",
+    "experiments/r17b/curvature.py": "eba31b82b3b841021942cf6245bf3aae88b6a68247e01cb4d7e3285daead1d0f",
+    "experiments/r15/search.py": "a102d8add6f2a393d270c15509a01b72dffbd3e0ca93d728bf0c9d7a7ab8ebe7",
+    "experiments/r14b/pose.py": "a39767aab6903d4543e2122568cd083973ac5141334299f31999e76202f0abd9",
+    "experiments/r14b/run.py": "b2ad17bef9b4d89f7e221a80f13bfdf36be9e36059ab9093829b157c79e4ed70",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r13c_stress.json": "54b18214a6a0a9a78c72c2b0eaa21df475ad537d8841291360f7b3a282a72649",
+    "experiments/r14a.py": "d944084f949225f97a3891750565cec9028284d91825243d289eb2f3fa0cc851",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e",
+    "experiments/r5_area.py": "67de427c52f8aee67a9cdb1801b9607a860f7f01193216e817fe26c5378c5ba1"
+  },
+  "config": {
+    "seed": 1706,
+    "part": 2,
+    "settings": [
+      435,
+      0.63,
+      0.0078,
+      980,
+      0.069
+    ],
+    "reuse": 540,
+    "limit": 40000,
+    "budget_s": 480,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "pool_sha256": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "modes_sha256": "cfaddf2c0f83982dedd68b668e2d5632c0a0f274d70e3c3d57b2ff669e12e60a",
+    "initial_sha256": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0"
+  },
+  "config_sha256": "ea2916cb803e8041c71dc0bd137661c2cb1c5af40bb0726456ffcc181ae8b394"
+}

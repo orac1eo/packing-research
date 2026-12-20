@@ -1,0 +1,62 @@
+\paragraph{Refining the radial weights.}
+We restricted the sampling grid to the interior region suggested by
+the first fit. We used the midpoints of 210 equal subintervals of
+$[0,2.26]$, rounded to millionths. The separation step retained the
+disk and line tangencies, added line tangencies at $d=R-1$, and
+refined a local mesh around the active poses. At $R=2.834$ the file
+\texttt{2.834\_210a.txt} retains 206 positive weights. The same
+integer inequalities as above close all $6{,}823{,}297$ boxes visited,
+including $3{,}410{,}796$ leaves settled by charge. The final comparison is
+\[
+ 20{,}000{,}000{,}003{,}539{,}605
+ >19{,}999{,}999{,}996{,}000{,}000.
+\]
+This gives $R_\ast>2.834$. A second implementation uses a table of
+65,536 intervals and integer interpolation to propose inverse cosine
+indices. Both checkers verify the proposed lower bounds by integer
+multiplication. They agree on the box counts and the final inequality.
+\begingroup\small
+\begin{verbatim}
+c++ -O3 -std=c++17 experiments/r17a/replay.cpp -o .cache/r17integer
+.cache/r17integer experiments/runs/r17a_bound/2.834_210a.txt
+\end{verbatim}
+\endgroup
+A separate coarse fit at $2.836$ split
+the poses by the number of outer pieces. The branch with at most
+ten outer pieces still had sampled objective above 15 for each of
+twenty tested definitions of the outer group.
+
+\paragraph{Transfer to the idealized polygon test.}
+The chord estimate in Section~\ref{sec:occupancy} inscribes in each
+scoring polygon a half disk of radius $\lambda=0.9999999$.
+We choose a center of contraction to bound how much two such half
+disks must intersect if their contracted copies touch.
+
+In unit coordinates let $S=\{(x,y):x\ge0,\ x^2+y^2\le1\}$,
+$t=1/\sqrt5$, $c=(t,0)$, and $D$ the disk of radius $\sqrt2\,t$
+centered at $c$. The two segments of $D$ cut off by $x<0$ and
+$x>2t$ each have area $\pi t^2/2-t^2$. The crossing points of the
+two circular boundaries are $(2t,\pm t)$. The portion of the second
+segment inside $S$ is the cap of the unit circle with area
+$\arctan(1/2)-2t^2$. Thus
+\[
+ |D\setminus S|=\pi t^2-\arctan(1/2).
+\]
+Any two rotations of $S$ about $c$ share area at least
+$|D|-2|D\setminus S|=2\arctan(1/2)$ within $D$.
+This estimate is attained for a quarter turn. In coordinates $(u,v)$
+relative to $c$, the two omitted parts of $D$ require respectively
+$|u|>t$ and $|v|>t$, so they are disjoint. Outside $D$, membership
+in both half disks would require $u,v\ge-t$, hence $u>t$ or $v>t$.
+In the first case $(u+t)^2+v^2>5t^2=1$, and the second case violates
+the rotated disk constraint in the same way.
+
+Contract each inscribed half disk by $1-\delta$ around the image of
+$c$, with $\delta=0.0010385$. If $z$ lies in two contracted copies,
+each original half disk contains $z+\delta\lambda U(S-c)$ for its
+own rotation $U$, by convexity. Hence the polygons share area at least
+$2\arctan(1/2)(\delta\lambda)^2>10^{-6}$, where six terms of the
+alternating arctangent series suffice for a rational lower estimate.
+The contracted pieces are therefore disjoint. Rescaling gives a
+reported radius above $2.834\lambda(1-\delta)-10^{-9}>2.8310566$
+under exact area and containment comparisons.

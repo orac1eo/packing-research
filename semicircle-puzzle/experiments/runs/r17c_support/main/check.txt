@@ -1,0 +1,6 @@
+width 3 verified at 2948526931599/1000000000000, nodes 80019, witness 0
+width 3 verified at 7371317329/2500000000, nodes 80, witness 1
+
+real	1m27.283s
+user	0m53.579s
+sys	0m4.197s

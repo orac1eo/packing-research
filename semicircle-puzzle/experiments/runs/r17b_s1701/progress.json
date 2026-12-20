@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "bases": 26999,
+    "anchors": 53001,
+    "nodes": 86106130,
+    "limited": 0,
+    "raw": 968,
+    "corrected": 12,
+    "radius_rejected": 12
+  },
+  "best": 2.948526931599013,
+  "wall_s": 476.94277667000097
+}

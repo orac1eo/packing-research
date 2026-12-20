@@ -1,0 +1,15 @@
+The two parameter sets visited 157,367 and 148,773 frames respectively.
+Their lists overlap. Of 12,384 relaxed leaves, 24 survived the
+quadratic and wall tests. All 24 failed to improve the enclosing
+radius. The result illustrates a limitation of the correction. Lower
+prediction error on the continuous branch need not imply a better
+integer assignment.
+
+We then removed the chosen tuple of four relative centers and one
+angle at each of the 200,000 listed orientations. Keeping only the
+cheapest remaining tuple with price below 0.20 left 55,478 cases.
+Of these, 4,009 had price below 0.16. Three disjoint searches visited
+117,877,051 nodes and returned 238 relaxed leaves. None survived the
+correction and wall tests. No frame reached a node or output cap.
+This experiment tests one alternative per orientation under heuristic
+screening. Other orientations and contact graphs remain open.

@@ -1,0 +1,51 @@
+\subsection{A larger neighborhood in the exact polygon model}
+\label{sec:multistep}
+A continuous translation argument removes the need for numerical pair
+tables. Use the ideal polygon with 4096 equally spaced points on each arc
+and exact area cutoff $10^{-6}$. Containment still concerns the full half
+disks. Around the round 15 file, allow each of the 45 grid coordinates to
+move independently by at most $K$ steps.
+
+Let $U=10^6$. Measure lengths in microunits and angles in microradians.
+For a contact $(i,j)$ let $p$ be the original center difference, $u$
+the change in that difference, and $h_i,h_j$ the angle changes. We seek
+necessary inequalities
+\[
+ n^T u + c h_i + e h_j \le b.
+\]
+The numerical derivative supplies trial coefficients only.
+Fix $d=h_i-h_j$ and undo the rotation of $j$. The new center difference is
+$p+v=R(-h_j/U)(p+u)$. With $J$ the positive quarter turn,
+$\|p\|\le 2U$ and $\|u\|\le 2\sqrt{2}K$ give
+\[
+ \|v-u+(h_j/U)Jp\|\le (1+2\sqrt{2})K^2/U.
+\]
+For $\|n\|\le1.01$, a violation requires
+\[
+ n^Tv\ge b-cd-K\left|n^TJp/U+c+e\right|-5K^2/U,
+ \qquad |n^Tv|,\ |(Jn)^Tv|\le 6K .
+\]
+These inequalities put $v$ in a rectangle for each possible $d$.
+
+For fixed orientations the square root of the area of intersection
+is concave on the translations with nonempty intersection. Indeed the
+intersection at an interpolated translation contains the corresponding
+Minkowski combination of the two intersections. Apply the planar
+Brunn--Minkowski inequality. Thus it suffices to exceed the cutoff at
+the four corners of each rectangle. We enlarge the rectangles to cover
+rounding, then clip rational inner polygons and evaluate the shoelace
+sum with downward rounding. The code and error bounds appear in
+\texttt{experiments/r17c/README.md}.
+
+The 30 certified rows and 55 balanced wall cuts from
+Section~\ref{sec:sixteen} admit no assignment at a true radius of
+$2.94852693159900$ or less for $K=3$. This covers $7^{45}$ assignments.
+Two integer implementations exhausted the same 80,019 nodes. At
+$2.948526931600$ the relaxation admits an assignment. The exclusion
+concerns exact polygons and true containment. It does not bound
+floating-point errors in the competition implementation.
+\begingroup\small
+\begin{verbatim}
+PYTHONPATH=experiments .venv/bin/python experiments/r17c/check.py 3
+\end{verbatim}
+\endgroup

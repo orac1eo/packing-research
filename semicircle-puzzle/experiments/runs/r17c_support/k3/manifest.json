@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-20T13:14:25+00:00",
+  "seed": "deterministic",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "input_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "bound": "2948526931599/1000000000000",
+  "width": 3,
+  "model": "Idealized 4096-gons and true containment",
+  "budget_cpu_s": 600,
+  "cores": 1,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu": 8,
+  "source": {
+    "experiments/r17c/branch.cpp": "c236b43b4b0ad61a1148253e8a67f8a9f1d3e2cd7c96870f52884adffd40618f",
+    "experiments/r17c/geometry.py": "d00688f7beef39665fbc4505fdb049f5f97517bd31268f4b8b1b89c1f63d6081",
+    "experiments/r17c/proof.py": "15154a3ea204afe3a508607cbfd26ba56d567a72765ca7661309165215c37751",
+    "experiments/r17c/setup.py": "8e60741c9048bb7acad32b59ef9a76853e8700989fbb9f993469ecb81b5821c8"
+  }
+}

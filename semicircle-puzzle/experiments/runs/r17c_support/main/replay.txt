@@ -1,0 +1,5 @@
+{'nodes': 80019, 'witness': None, 'sha256': '828dde5f93a02661601b6d00604d31b29fe637345495cf71f6a66b309a0de4c5'}
+
+real	0m35.103s
+user	0m26.765s
+sys	0m1.379s

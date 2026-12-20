@@ -1,0 +1,46 @@
+\subsection{A quadratic test for the discrete search}\label{sec:quadratic}
+
+The first two eigenvectors predict inexpensive collective motion, yet
+individual contact rows can incur substantial errors. To measure this,
+we restored all active equalities at mode coordinates $(450,110,0,0)$
+in microsteps relative to the round 9 continuous state. At this
+reference let $s_i$ be the linearized slack of contact $i$. Write
+$x(a,b)$ for the restored point displaced by $a,b$ in the two
+original soft coordinates. We fit
+\[
+ s_i(x(a,b))\simeq A_i a^2+2B_i ab+C_i b^2
+\]
+on the eight noncentral points of
+$\{-350,0,350\}\times\{-250,0,250\}$. Since the true slacks vanish
+after restoration, the quadratic approximates the error of each
+linearized row. At 30 held-out states the median over states of the
+largest absolute error in the 30 pair constraints fell from 0.07629
+to 0.00177 microsteps. The maximum fell from 0.22047 to 0.00568.
+Every restored state had a negative linearized pair slack.
+
+As a separate numerical diagnostic, we recomputed the four-dimensional
+tangent basis $V$ at each step and solved $Hh=-V^T e_R$, where $H$
+is the reduced weighted second variation and $e_R$ selects the radius.
+After each step $Vh$ we restored the equalities. The final radius was
+$2.9485265497592494$ with force residual $1.68\times10^{-9}$ and
+minimum fitted weight $0.008684$. Reduced eigenvalues were about
+$0.0560,0.111,326.52,31368$. The pair area target was
+$0.999997\times10^{-6}$. This numerical stationary point is neither
+a grid file nor a bound on other branches.
+
+We relaxed the linear pair cuts using the smallest eigenvalue of each
+fitted form over a nominal ellipse, then subtracted the estimated
+nonlinear corrections at the enumerated leaves. The search also
+included eight balanced wall triples in the tree, followed by all
+55 at the leaves. The ellipse, search ball and node cap are heuristic.
+\input{r17counts}
+
+\begingroup\small
+\begin{verbatim}
+export PYTHONPATH=.cache/r14-geometry:experiments
+export PYTHONPATH=$PYTHONPATH:experiments/r14b:experiments/r15
+.venv/bin/python experiments/r17b/pilot.py 1701 --run-id repeat_1701
+export PYTHONPATH=$PYTHONPATH:experiments/r17b
+.venv/bin/python experiments/r18/solve.py 1801 --run-id repeat_1801
+\end{verbatim}
+\endgroup
