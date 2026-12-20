@@ -125,3 +125,15 @@ Receipt: `experiments/submissions/submission_20261211T132352Z_fd74b37e49b7.json`
 * Rank after submission: 14 of 49.
 
 Receipt: `experiments/submissions/submission_20261211T135340Z_7f0f91fac982.json`.
+
+## Round 7
+
+- `round7_strict.json` comes from run `r7a_strict`, rank 6 of the
+  independent random pool, seed 44. Pinned radius 2.948681719192283.
+  Minimum numerical clearance +4.130814387939357e-9.
+  SHA-256 `7e46380eaeddeadc42c50e148123660f9cf4695f029e64da75291c6db5fda06f`.
+- `round7_official.json` comes from run `r7c_contacts`, starting from
+  our accepted round-6 file. Pinned radius 2.948528357075777 with true
+  overlap. SHA-256 `3e90ef8827301829e020e97d85bfdafa37745b64b4eef4f5d45fe121903f0271`.
+  Both files passed a fresh locked environment check. No public coordinates
+  were used to generate either file.

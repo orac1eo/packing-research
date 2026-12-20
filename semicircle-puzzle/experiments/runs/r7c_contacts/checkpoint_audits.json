@@ -1,0 +1,83 @@
+[
+  {
+    "file": "experiments/runs/r7c_contacts/incumbents/0000.json",
+    "sha256": "03605508c17866e51bdab5b748cd15db35377192ed2d00face73b7b0e3dada7c",
+    "official": {
+      "valid": true,
+      "score": 2.9485285310924665,
+      "mec": [
+        3.1043639067631106e-06,
+        1.6738964388535631e-06,
+        2.9485285310924665
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        3.1043638471341994e-06,
+        1.6738960756108438e-06
+      ],
+      "mec_radius": 2.948528531092667,
+      "min_pair_clearance": -0.0009917099267958492,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.968578529941547e-07,
+      "max_overlap_area_upper_bound": 9.968644225904756e-07,
+      "containment_margin_min": -3.8191672047105385e-14
+    },
+    "strict_shape_status": "overlapping"
+  },
+  {
+    "file": "experiments/runs/r7c_contacts/incumbents/0001.json",
+    "sha256": "14efe69aae179f1dfdcbb5ef1272795bf06d757833a137212bc6b11f9d1e96ee",
+    "official": {
+      "valid": true,
+      "score": 2.948528480964684,
+      "mec": [
+        3.092275730514772e-06,
+        2.470085921163897e-06,
+        2.948528480964684
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        3.0922750853508925e-06,
+        2.4700860050116e-06
+      ],
+      "mec_radius": 2.948528480965328,
+      "min_pair_clearance": -0.0009916200521771265,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.971839229651401e-07,
+      "max_overlap_area_upper_bound": 9.971943526707415e-07,
+      "containment_margin_min": -4.440892098500626e-16
+    },
+    "strict_shape_status": "overlapping"
+  },
+  {
+    "file": "experiments/runs/r7c_contacts/incumbents/0002.json",
+    "sha256": "3e90ef8827301829e020e97d85bfdafa37745b64b4eef4f5d45fe121903f0271",
+    "official": {
+      "valid": true,
+      "score": 2.948528357075777,
+      "mec": [
+        3.128018252717882e-06,
+        2.192625717759573e-06,
+        2.948528357075777
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        3.1280178279929754e-06,
+        2.192625524310409e-06
+      ],
+      "mec_radius": 2.948528357076257,
+      "min_pair_clearance": -0.000991774821142015,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 9.963012436873446e-07,
+      "max_overlap_area_upper_bound": 9.963078120697833e-07,
+      "containment_margin_min": -1.7763568394002505e-15
+    },
+    "strict_shape_status": "overlapping"
+  }
+]

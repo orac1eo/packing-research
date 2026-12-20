@@ -1,0 +1,40 @@
+{
+  "run_id": "r7a_strict",
+  "created_utc": "2026-12-20T09:30:54+00:00",
+  "hypothesis": "Seed-44 contact structure improves the strict round-4 incumbent.",
+  "method": "Constrained polish, rigid-pose grid repair and strict lattice descent",
+  "source": "experiments/runs/r4a_pool_diverse/state_00006.json",
+  "source_sha256": "f7fff6b309e63c06943a6e9d7fe3aaee4c28ce7079a1c491f71ba0f3aed8693f",
+  "provenance": "Rank 6 from independent random pool seed 44, no public coordinates.",
+  "script_sha256": "e0a1742ace2c55b3502a377e4020debb03318340d61cda0b7acedb5428e1cc2b",
+  "solver_revision": "uncommitted:e0a1742ace2c",
+  "solver_sha256": "5e7b63eb2d15fb676a88f643dc7c9c11fd5910680c2e29e4cdc2315b0e12c41d",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "config": {
+    "seed": 701,
+    "margins": [
+      2e-06,
+      1e-06,
+      5e-07,
+      2e-07,
+      1e-07,
+      0.0
+    ],
+    "slsqp_maxiter": 250,
+    "slsqp_ftol": 1e-12,
+    "phases_per_margin": 12000,
+    "top_phases": 8,
+    "min_screening_clearance": 1e-10,
+    "lattice_max_sweeps": 30,
+    "reference_radius": 2.9486915500841335
+  },
+  "config_sha256": "c4cfa5669afa130382334b0df0054442ab544db281b50c1c51e4ba7ef56e8b74",
+  "budget": {
+    "wall_s": 300.0,
+    "processes": 1,
+    "threads": 1
+  },
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu_count": 8,
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1 /home/leo/packing-research/semicircle-puzzle/.venv/bin/python experiments/r7_strict.py"
+}

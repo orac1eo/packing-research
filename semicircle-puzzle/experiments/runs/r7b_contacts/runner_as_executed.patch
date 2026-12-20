@@ -1,0 +1,103 @@
+--- a/experiments/r7_contacts.py
++++ b/experiments/r7_contacts.py
+@@ -19,2 +18,0 @@
+-# isort: split
+-
+@@ -102 +100 @@
+-            def violation(a, scale=scale):
++            def violation(a):
+@@ -117,8 +115,8 @@
+-                {
+-                    "k": k,
+-                    "trust": trust,
+-                    "radius": state.radius,
+-                    "accepted": accepted,
+-                    "fraction": fraction,
+-                    "max_area": float(areas.max()),
+-                },
++                dict(
++                    k=k,
++                    trust=trust,
++                    radius=state.radius,
++                    accepted=accepted,
++                    fraction=fraction,
++                    max_area=float(areas.max()),
++                ),
+@@ -134,5 +132 @@
+-                {
+-                    "placements": s.placements.tolist(),
+-                    "center": s.center.tolist(),
+-                    "radius": s.radius,
+-                },
++                dict(placements=s.placements.tolist(), center=s.center.tolist(), radius=s.radius),
+@@ -166,8 +160,8 @@
+-        | {
+-            "file": path.name,
+-            "sha256": digest,
+-            "score": result.score,
+-            "valid": result.valid,
+-            "mec": result.mec,
+-            "errors": result.errors,
+-        },
++        | dict(
++            file=path.name,
++            sha256=digest,
++            score=result.score,
++            valid=result.valid,
++            mec=result.mec,
++            errors=result.errors,
++        ),
+@@ -216 +210 @@
+-                        {"arm": arm, "phase": offset + int(index), "max_area": float(max(actual))},
++                        dict(arm=arm, phase=offset + int(index), max_area=float(max(actual))),
+@@ -219 +213 @@
+-                write_report(out / "progress.json", {"counts": counts, "best": best})
++                write_report(out / "progress.json", dict(counts=counts, best=best))
+@@ -225,14 +219,14 @@
+-    manifest = {
+-        "run_id": out.name,
+-        "created_utc": now_utc(),
+-        "method": method,
+-        "hypothesis": hypothesis,
+-        "command": shlex.join([".venv/bin/python", *sys.argv]),
+-        "source": str(source),
+-        "source_sha256": sha256_file(source),
+-        "scorer_commit": SCORER_COMMIT,
+-        "solver_revision": solver_digest(),
+-        "scripts": {str(p): sha256_file(p) for p in files},
+-        "config": config,
+-        "config_sha256": hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest(),
+-    }
++    manifest = dict(
++        run_id=out.name,
++        created_utc=now_utc(),
++        method=method,
++        hypothesis=hypothesis,
++        command=shlex.join([".venv/bin/python", *sys.argv]),
++        source=str(source),
++        source_sha256=sha256_file(source),
++        scorer_commit=SCORER_COMMIT,
++        solver_revision=solver_digest(),
++        scripts={str(p): sha256_file(p) for p in files},
++        config=config,
++        config_sha256=hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest(),
++    )
+@@ -305,9 +299,9 @@
+-        {
+-            "source_official_radius": base.score,
+-            "best_official_radius": best,
+-            "search_wall_s": time.perf_counter() - wall,
+-            "search_cpu_s": time.process_time() - cpu,
+-            "continuous_wall_s": elapsed,
+-            "continuous_radius": state.radius,
+-            "counts": counts,
+-        },
++        dict(
++            source_official_radius=base.score,
++            best_official_radius=best,
++            search_wall_s=time.perf_counter() - wall,
++            search_cpu_s=time.process_time() - cpu,
++            continuous_wall_s=elapsed,
++            continuous_radius=state.radius,
++            counts=counts,
++        ),

@@ -1,0 +1,81 @@
+\subsection{An outer annulus bound}\label{sec:annulus}
+
+Comparing areas gives $R\ge\sqrt{15/2}=2.7386127\ldots$ for disjoint
+interiors. We prove the stronger inequality $R>2.7708$ by bounding how
+much of the outermost annulus can be filled. It suffices to consider
+$2.738<R<2.78$. Put $D=1/2$, $\rho=R-1$, and $h=D/(2\rho)$, so
+$0.140<h<0.144$. Let $A$ be the area of one half disk in the annulus
+$R^2-D<|q|^2\le R^2$. We claim that
+\begin{equation}\label{eq:annulus}
+ A\le 0.675 B,\qquad
+ B=\frac{4\sqrt{2}}{3}h^{3/2}=\frac{2}{3}(D/\rho)^{3/2}.
+\end{equation}
+Choose axes so that the disk center is $(d,0)$ with $d\ge0$.
+Write $q=(d+x,y)$ and $x^2+y^2\le1$.
+
+\paragraph{Centers with $d\le\rho$.}
+The annulus requires $x>0$ since $d^2+1<R^2-D$.
+Then $|q|^2\le\rho^2+1+2\rho x$ implies $z=1-x<h$.
+The outer unit arc gives $|y|\le\sqrt{2z-z^2}$, while the inner
+annulus boundary requires $y^2>2Rz-z^2-D\ge\alpha z-D$,
+where $\alpha=2R-h$. The excluded central interval fits inside
+the unit disk since $\alpha z-D\le 2z-z^2$ for $0\le z\le h$.
+Integrating the remaining width gives
+\[
+ A\le \int_0^h 2\left(\sqrt{2z}-\sqrt{\max(0,\alpha z-D)}\right)\,dz
+ =B\left(1-\frac{(2-h)^{3/2}}{\sqrt{2}\alpha}\right)<0.675 B.
+\]
+The final estimate uses $2-h>1.856$ and $\alpha<5.42$.
+
+\paragraph{Centers with $d>\rho$.}
+Let $a$ be the largest first coordinate of an allowed unit direction.
+Then $0\le a<1$ and $d^2+1+2da\le R^2$. Any point of the half disk
+in the annulus has $a-h<x\le a$. If $a\ge 3/5$, the direction
+attaining $a$ is a diameter endpoint. Reflecting the second coordinate
+if necessary, the diameter constraint is $y\ge x\sqrt{1-a^2}/a$.
+At $x=a-z$, the available width is at most
+\[
+ \sqrt{1-(a-z)^2}-(a-z)\sqrt{1-a^2}/a
+ \le \sqrt{2z}+4z/3.
+\]
+Integrating over $0\le z\le h$ gives $A/B\le1/2+\sqrt h/(2\sqrt2)<0.64$.
+
+If $a<3/5$, write $(x,y)=s(\cos t,\sin t)$. Subtracting the two
+squared-radius inequalities gives
+$1-s^2+2d(a-s\cos t)<D$. Hence $s>\sqrt{1-D}$ and
+\[
+ \frac{a-(D-1+s^2)/(2d)}{s}<\cos t\le a .
+\]
+The cosine interval lies in $[-0.21,0.6]$ and has width at most
+$(D-1+s^2)/(2ds)$. Both inverse cosine branches have derivative
+of magnitude at most $1/0.8$ there. Integration against $s\,ds$,
+using $s\ge\sqrt{1-D}$ in the width bound, yields
+\[
+ A\le \frac{D^2}{4d\sqrt{1-D}\,(0.8)},\qquad
+ \frac{A}{B}\le\frac{3\sqrt{D\rho}}{8(0.8)\sqrt{1-D}}<0.64.
+\]
+This completes the proof of~\eqref{eq:annulus}.
+
+\paragraph{Consequences.}
+Write $U$ for the area of the union. The inner disk contributes at
+most $\pi(R^2-D)$, and the fifteen annular patches contribute at most
+$15(0.675)B$. Thus
+\[
+ R^2\ge U/\pi+D-\frac{6.75}{\pi}\left(\frac{D}{R-1}\right)^{3/2}.
+\]
+For strict packing, $U/\pi=7.5$. For the idealized scoring model,
+apply the same upper estimate to the union of the inscribed polygons.
+Each has $4095$ triangles of angle $\pi/4095$ and the sum of the $105$
+pairwise intersection areas is at most $105\cdot10^{-6}$. The first
+two inclusion--exclusion terms therefore give
+\[
+ U/\pi\ge\frac{15\cdot4095}{2\pi}\sin(\pi/4095)
+             -105\cdot10^{-6}/\pi>7.499965.
+\]
+This also justifies the initial bound $R>2.738$. In both cases the
+right side of the radius inequality increases with $R$. Starting at
+$2.738$, successive conservative lower bounds are $2.7691$, $2.7707$
+and $2.77084$. In the polygon model take $R$ equal to the reported
+radius plus the $10^{-9}$ containment tolerance. Both models give a
+radius above $2.7708$. The polygon argument assumes exact arithmetic
+for geometric tests. It does not certify every floating-point execution.

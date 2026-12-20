@@ -1,0 +1,39 @@
+{
+  "run_id": "r7c_contacts",
+  "created_utc": "2026-12-20T09:33:04+00:00",
+  "method": "Patch SLP and buffered Halton projection",
+  "hypothesis": "Direct contact optimization improves the independent c input",
+  "command": ".venv/bin/python experiments/r7_contacts.py c",
+  "source": "solutions/round6_official.json",
+  "source_sha256": "7f0f91fac982bcb34a0960bebfb0727efaf117e2728be169d7855881c989e377",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "5e7b63eb2d15fb676a88f643dc7c9c11fd5910680c2e29e4cdc2315b0e12c41d",
+  "scripts": {
+    "/home/leo/packing-research/semicircle-puzzle/experiments/r7_contacts.py": "c15b788296cfd52ca6f7e25847a1714b337c544e26549975c4ee8fb22fe85be6",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e",
+    "experiments/r5_area.py": "67de427c52f8aee67a9cdb1801b9607a860f7f01193216e817fe26c5378c5ba1"
+  },
+  "config": {
+    "budget_s": 300,
+    "continuous_s": 95,
+    "max_steps": 350,
+    "area_cap": 9.96e-07,
+    "fd": 2e-09,
+    "max_trust": 8e-05,
+    "grid_buffers": [
+      0.2,
+      0.32,
+      0.48,
+      0.65
+    ],
+    "halton_batch": 4096,
+    "max_phases": 4194304,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    }
+  },
+  "config_sha256": "6adb9e1304ed8d72b236d73eb526c3f06d7bacd43eaf20d1f491b937a847c5e4"
+}
