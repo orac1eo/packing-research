@@ -1,0 +1,40 @@
+{
+  "started": "2026-12-20T18:14:55+00:00",
+  "budget_cpu_s": 30,
+  "method": "Matched orientation replay",
+  "hypothesis": "Tightening the radius loses full completions earlier than core alternatives.",
+  "targets": [
+    2.94852712,
+    2.94852708,
+    2.94852704,
+    2.948527,
+    2.94852696,
+    2.948526932599013,
+    2.948526931499013,
+    2.9485269241856114
+  ],
+  "cases": [
+    [
+      1,
+      2936721
+    ],
+    [
+      0,
+      3036766
+    ],
+    [
+      0,
+      -839511
+    ],
+    [
+      1,
+      2137960
+    ]
+  ],
+  "inputs": {
+    "experiments/r38/curved.cpp": "93ec3d7c349c477612c27419b460ece14f45c56e333020d9afa82d22d6dfcd20",
+    "experiments/r39/release39.py": "305637dd265cb802d2f48ecd21cc3e829d863260c4791f14a6e3b6a2dee1eee8",
+    "experiments/r39/pilot39.py": "e91baecdf6e31ed827ec9309d4ba50d8f23aa65559dcaaeca4112d14e2db524e",
+    "experiments/r39/trace39.py": "3c068a14a4114bad87e0ae3f8def2504c7b1d06dcb66d2910582048827749a0b"
+  }
+}

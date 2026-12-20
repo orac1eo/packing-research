@@ -1,0 +1,57 @@
+--- witness39.py
++++ launch.py
+@@ -3 +2,0 @@
+-import argparse
+@@ -49,7 +48,7 @@
+-            {
+-                "angle": angle,
+-                "coordinates": list(core),
+-                "sha256": digest,
+-                "predicted": radius,
+-                "validation": verdict,
+-            }
++            dict(
++                angle=angle,
++                coordinates=list(core),
++                sha256=digest,
++                predicted=radius,
++                validation=verdict,
++            )
+@@ -61,3 +60 @@
+-    parser = argparse.ArgumentParser()
+-    parser.add_argument("--out", type=Path, default=RUNS / "r39d_witness")
+-    out = parser.parse_args().out
++    out = RUNS / "r39d_witness"
+@@ -70,8 +67,8 @@
+-        {
+-            "hypothesis": "Two different center patterns complete in one released tree at a looser target.",
+-            "method": "Joint positive control on alternative-rich angles",
+-            "seed": 3933,
+-            "started": now_utc(),
+-            "budget_s": 150,
+-            "target": target,
+-            "inputs": {
++        dict(
++            hypothesis="Two different center patterns complete in one released tree at a looser target.",
++            method="Joint positive control on alternative-rich angles",
++            seed=3933,
++            started=now_utc(),
++            budget_s=150,
++            target=target,
++            inputs={
+@@ -81 +78 @@
+-        },
++        ),
+@@ -114,6 +111,6 @@
+-    report = {
+-        "records": records,
+-        "counts": counts,
+-        "cpu_s": time.process_time() - cpu,
+-        "wall_s": time.perf_counter() - start,
+-    }
++    report = dict(
++        records=records,
++        counts=counts,
++        cpu_s=time.process_time() - cpu,
++        wall_s=time.perf_counter() - start,
++    )

@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "branch": 1,
+      "angle": 2137960,
+      "trials": 12,
+      "angle8_offsets_to_match": [
+        1
+      ],
+      "patch_pass_offsets": [
+        -1,
+        0,
+        1,
+        2
+      ],
+      "recovered": true
+    },
+    {
+      "branch": 0,
+      "angle": -839511,
+      "trials": 4,
+      "angle8_offsets_to_match": [
+        0
+      ],
+      "patch_pass_offsets": [
+        0
+      ],
+      "recovered": true
+    }
+  ],
+  "cpu_s": 0.8425715999999999,
+  "wall_s": 0.899445711998851
+}

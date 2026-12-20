@@ -1,0 +1,50 @@
+{
+  "input_angles": 115322,
+  "histograms": [
+    [
+      464,
+      88605,
+      20287,
+      4312,
+      1654
+    ],
+    [
+      447,
+      87265,
+      21165,
+      4847,
+      1598
+    ]
+  ],
+  "deduplicated_eligible": 158768,
+  "failed_repricing": 0,
+  "price_quantiles": [
+    0.11798237983248366,
+    0.1658939972518515,
+    0.181874217323778,
+    0.19107130999586683,
+    0.19349025613582257
+  ],
+  "distinct_orientations": 115077,
+  "primary": 115077,
+  "multiple_positions": 31806,
+  "only_tilt_changed": 1,
+  "changed_position_count": 43690,
+  "fresh": 39018,
+  "moved_relative_centers": [
+    25919,
+    4588,
+    25022,
+    11591
+  ],
+  "by_movement_count": [
+    0,
+    25149,
+    3027,
+    7451,
+    3391
+  ],
+  "sha256": "725060f300650a4b4fd92aaef224ed75077d884ad61c9d115fdc013195088471",
+  "cpu_s": 7.086378200000001,
+  "wall_s": 7.225168859000405
+}

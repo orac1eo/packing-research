@@ -1,0 +1,73 @@
+\subsection{Can several core assignments complete at one orientation?}
+\label{sec:release39}
+
+Fix the signed angle of body 1, remove common translation, and fix
+the two angular differences for pairs $(0,3)$ and $(8,9)$ within
+one tree. This leaves 28 relative center coordinates and 12 angles.
+We write the integer vector as $(s,c)$ with $s\in\mathbb Z^{31}$
+and $c\in\mathbb Z^9$. The new block $c$ contains the eight center
+coordinates of bodies $2,8,11,9$ relative to body 1 and the angle of
+body 9. Body 8 follows the latter angle. At the final area check
+we can vary its difference by up to three microradians.
+
+\paragraph{Separating a continuous test from integer completion.}
+Write the weighted linear fit, including soft displacement rows, as
+$\|Ss+Cc-y\|^2$. Let $P$ be the orthogonal projector onto the
+column space of $S$. For each fixed $c$,
+\[
+ \min_{s\in\mathbb R^{31}}\|Ss+Cc-y\|^2
+   =\|(I-P)(Cc-y)\|^2
+   \leq \min_{s\in\mathbb Z^{31}}\|Ss+Cc-y\|^2 .
+\]
+Indeed, $Ss$ can cancel precisely the projected component of $Cc-y$
+over the reals. We reduce the columns of $S$ and $(I-P)C$ separately
+by integer changes of basis. A triangular factorization of the full
+transformed matrix then permits enumeration of $c$ first. Each
+surviving assignment spends part of a common residual budget before
+we visit the remaining 31 coordinates. The displayed identity holds
+for the linear fit. Neither the chosen budget nor the nonlinear
+contact approximation gives an exclusion for the original packing.
+
+\paragraph{Evidence at two scales.}
+We recovered both control grids from their orientations and branch
+models without supplying the printed centers. Matching the established
+grid also required a one-microradian correction to body 8.
+At a target $3\times10^{-10}$ above the leader we visited 117,770
+orientation and branch combinations over 60,854 distinct angles.
+Of these visits 117,764 reached at least two different center patterns.
+No complete integer vector survived. The count of patterns sums
+over visits and merges the two tilt choices within each visit.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Angle of body 1 & $2.94852708$ & $2.948526931499013$ & $2.9485269241856114$ \\
+\midrule
+ $2.936721$ & 61/0 & 31/0 & 31/0 \\
+ $3.036766$ & 46/199 & 30/0 & 29/0 \\
+ $-0.839511$ & 36/4 & 20/0 & 19/0 \\
+ $2.137960$ & 25/28 & 11/12 & 11/0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Each cell gives the number of distinct core positions followed by
+the number of full vectors in a matched replay. The twelve vectors
+in the last row of the middle column share a single core and have
+independent enclosing radius $2.94852693159913$, above that target.
+Even a full vector can miss the requested radius.
+
+A separate enumeration retained up to four assignments per branch
+and orientation. It identified 39,018 changed assignments outside
+the preceding shortlist. At the middle target 23,424 of them were
+tested without finding a leaf. At a relaxed target of $2.94852712$,
+the preferred and alternative cores at angle $3.036766$ differed in
+one grid step of the relative $x$ coordinate of body 2. Their best
+checked completions scored $2.9485270551936367$ and
+$2.948527093864488$. A wider joint search at angle $2.936721$
+and target $2.94852716$ also produced a pair with distinct core
+positions. Both pairs pass the pinned scorer and violate strict
+nonoverlap. These examples establish multiplicity at relaxed radii.
+They leave open whether the loss of completions near the leader
+comes from integer constraints or errors in the contact model.
+The archived reproduction commands are in
+\texttt{experiments/r39/README.md}.

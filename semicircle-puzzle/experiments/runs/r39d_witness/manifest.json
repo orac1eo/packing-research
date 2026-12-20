@@ -1,0 +1,15 @@
+{
+  "hypothesis": "Two different center patterns complete in one released tree at a looser target.",
+  "method": "Joint positive control on alternative-rich angles",
+  "seed": 3933,
+  "started": "2026-12-20T18:12:56+00:00",
+  "budget_s": 150,
+  "target": 2.94852716,
+  "inputs": {
+    "experiments/r38/curved.cpp": "93ec3d7c349c477612c27419b460ece14f45c56e333020d9afa82d22d6dfcd20",
+    "experiments/r39/release39.py": "305637dd265cb802d2f48ecd21cc3e829d863260c4791f14a6e3b6a2dee1eee8",
+    "experiments/r39/pilot39.py": "e91baecdf6e31ed827ec9309d4ba50d8f23aa65559dcaaeca4112d14e2db524e",
+    "experiments/runs/r39c_multi/second.npy": "725060f300650a4b4fd92aaef224ed75077d884ad61c9d115fdc013195088471",
+    "experiments/r39/witness39.py": "fae1cab6b5bb60ca027ca4d9fa041526d3c9aae956fbdf0285b8eb7ea2323e02"
+  }
+}

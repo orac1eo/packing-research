@@ -1,0 +1,64 @@
+{
+  "search": {
+    "branch_1": 12235,
+    "cores": 23424,
+    "nodes": 12272603,
+    "leaves": 0,
+    "capped": 0,
+    "branch_0": 11189
+  },
+  "relaxed": {
+    "cores": 2,
+    "nodes": 12254,
+    "leaves": 59,
+    "capped": 0,
+    "below_incumbent": 0,
+    "below_leader": 0,
+    "patch_pass": 59,
+    "checked": 2
+  },
+  "primary": {
+    "cores": 1,
+    "nodes": 13437,
+    "leaves": 711,
+    "capped": 0,
+    "below_incumbent": 0,
+    "below_leader": 0,
+    "patch_pass": 683,
+    "checked": 2
+  },
+  "search_best_including_incumbent": 2.948526931599013,
+  "search_cpu_s": 174.012973,
+  "control_pair": {
+    "index": 1,
+    "graph": 0,
+    "new": [
+      3036766,
+      -2442651,
+      2212983,
+      -1268660,
+      1546018,
+      -1562639,
+      -1248131,
+      -1129731,
+      704370,
+      -2978004
+    ],
+    "chosen": [
+      3036766,
+      -2442650,
+      2212983,
+      -1268660,
+      1546018,
+      -1562639,
+      -1248131,
+      -1129731,
+      704370,
+      -2978004
+    ],
+    "new_score": 2.948527093864488,
+    "primary_score": 2.9485270551936367
+  },
+  "wall_s": 235.51659849599673,
+  "cpu_s": 226.7395405
+}

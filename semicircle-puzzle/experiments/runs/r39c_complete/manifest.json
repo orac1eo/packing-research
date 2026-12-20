@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-20T18:08:53+00:00",
+  "method": "Nonprimary positions with curved shell search",
+  "hypothesis": "New center choices support a competitive completion, or a valid relaxed control.",
+  "budget_cpu_s": 245,
+  "target": 2.948526931499013,
+  "control": 2.94852712,
+  "block": 4096,
+  "spread": 320,
+  "search_radius": 0.066,
+  "control_radius": 0.073,
+  "node_limit": 100000,
+  "tilts": 2,
+  "inputs": {
+    "experiments/runs/r39c_multi/second.npy": "725060f300650a4b4fd92aaef224ed75077d884ad61c9d115fdc013195088471",
+    "experiments/runs/r39c_multi/primary.npy": "aaf25691eb84554a11de73425c971dd029f6ee0f8b2a95fd3f781e6c1ee13789",
+    "experiments/runs/r39c_multi/prices.npy": "7139105c083eb129e86295e0b497dcb648fcbbb6552c99e236b7888640051d72",
+    "experiments/r39c/complete39.py": "500ead7562ebee1759d1733c2690686510eb1ee3d156dba21b5ab35bf9e0b4aa",
+    "experiments/r38/curved.cpp": "93ec3d7c349c477612c27419b460ece14f45c56e333020d9afa82d22d6dfcd20",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/r38/curved.py": "ede5df361b4b61c081558da69cd0cd1b7df055f091f750873272aad40a8b7252"
+  }
+}

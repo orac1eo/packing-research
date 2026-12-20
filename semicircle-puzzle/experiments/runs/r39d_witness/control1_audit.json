@@ -1,0 +1,310 @@
+{
+  "file": "experiments/runs/r39d_witness/control1.json",
+  "n": 15,
+  "official": {
+    "valid": true,
+    "score": 2.9485270997864403,
+    "mec": [
+      -5.572927900543245e-07,
+      3.4205589348887995e-07,
+      2.9485270997864403
+    ],
+    "errors": []
+  },
+  "exact": {
+    "mec_center": [
+      -5.572928413555987e-07,
+      3.4205617074143426e-07
+    ],
+    "mec_radius": 2.9485270997864523,
+    "min_pair_clearance": -0.0009943625011875855,
+    "strict_nonoverlap": false,
+    "max_overlap_area_lower_bound": 1.001719837938294e-06,
+    "max_overlap_area_upper_bound": 1.0017302834320414e-06,
+    "containment_margin_min": -7.904787935331115e-14
+  },
+  "pairs_below_1e-4": [
+    {
+      "i": 3,
+      "j": 7,
+      "clearance": -0.0009943625011875855,
+      "area_inscribed": 9.996180361612096e-07,
+      "area_circumscribed": 9.99618474145418e-07,
+      "area_official_polygon": 9.995430914122794e-07
+    },
+    {
+      "i": 2,
+      "j": 10,
+      "clearance": -0.0006894290940329117,
+      "area_inscribed": 9.990424945179595e-07,
+      "area_circumscribed": 9.990435298192068e-07,
+      "area_official_polygon": 9.988669957147938e-07
+    },
+    {
+      "i": 0,
+      "j": 6,
+      "clearance": -0.0006808275361925676,
+      "area_inscribed": 9.97235884377947e-07,
+      "area_circumscribed": 9.972367000562651e-07,
+      "area_official_polygon": 9.970939883712473e-07
+    },
+    {
+      "i": 10,
+      "j": 14,
+      "clearance": -0.00027044478628779345,
+      "area_inscribed": 9.953975813689994e-07,
+      "area_circumscribed": 9.953997095032656e-07,
+      "area_official_polygon": 9.95038565119809e-07
+    },
+    {
+      "i": 2,
+      "j": 9,
+      "clearance": -8.26435249881019e-05,
+      "area_inscribed": 1.001719837938294e-06,
+      "area_circumscribed": 1.0017302834320414e-06,
+      "area_official_polygon": 9.99944871441018e-07
+    },
+    {
+      "i": 9,
+      "j": 11,
+      "clearance": -8.260919981983861e-05,
+      "area_inscribed": 1.0010958199653431e-06,
+      "area_circumscribed": 1.001106263281674e-06,
+      "area_official_polygon": 9.993290577139534e-07
+    },
+    {
+      "i": 1,
+      "j": 11,
+      "clearance": -8.259919265651838e-05,
+      "area_inscribed": 1.0009139208029384e-06,
+      "area_circumscribed": 1.0009243635000057e-06,
+      "area_official_polygon": 9.991402049497508e-07
+    },
+    {
+      "i": 1,
+      "j": 8,
+      "clearance": -8.231984163908912e-05,
+      "area_inscribed": 9.958405651180196e-07,
+      "area_circumscribed": 9.958509901389633e-07,
+      "area_official_polygon": 9.940780633837818e-07
+    },
+    {
+      "i": 9,
+      "j": 14,
+      "clearance": -8.223535941342952e-05,
+      "area_inscribed": 9.943079611230704e-07,
+      "area_circumscribed": 9.943183807925875e-07,
+      "area_official_polygon": 9.925471330558131e-07
+    },
+    {
+      "i": 9,
+      "j": 10,
+      "clearance": -8.167035151163127e-05,
+      "area_inscribed": 9.840783072482884e-07,
+      "area_circumscribed": 9.840886910498892e-07,
+      "area_official_polygon": 9.823018802642153e-07
+    },
+    {
+      "i": 0,
+      "j": 7,
+      "clearance": -6.555618178416545e-05,
+      "area_inscribed": 1.0008477954249995e-06,
+      "area_circumscribed": 1.0008543737838502e-06,
+      "area_official_polygon": 9.99724724108683e-07
+    },
+    {
+      "i": 4,
+      "j": 5,
+      "clearance": -6.555428953047837e-05,
+      "area_inscribed": 1.0008044630856888e-06,
+      "area_circumscribed": 1.0008110413485527e-06,
+      "area_official_polygon": 9.99683998937888e-07
+    },
+    {
+      "i": 11,
+      "j": 14,
+      "clearance": -6.553556984878472e-05,
+      "area_inscribed": 1.0003758098860697e-06,
+      "area_circumscribed": 1.0003823872098113e-06,
+      "area_official_polygon": 9.992590666531448e-07
+    },
+    {
+      "i": 2,
+      "j": 4,
+      "clearance": -6.552794241609927e-05,
+      "area_inscribed": 1.000201172504894e-06,
+      "area_circumscribed": 1.0002077494428392e-06,
+      "area_official_polygon": 9.990805826616085e-07
+    },
+    {
+      "i": 10,
+      "j": 13,
+      "clearance": -6.552240224155792e-05,
+      "area_inscribed": 1.0000743282060764e-06,
+      "area_circumscribed": 1.0000809048682513e-06,
+      "area_official_polygon": 9.989548521399894e-07
+    },
+    {
+      "i": 6,
+      "j": 14,
+      "clearance": -6.547608592777365e-05,
+      "area_inscribed": 9.990141251166394e-07,
+      "area_circumscribed": 9.99020699454705e-07,
+      "area_official_polygon": 9.978970629295585e-07
+    },
+    {
+      "i": 7,
+      "j": 13,
+      "clearance": -6.542916929286324e-05,
+      "area_inscribed": 9.979405608933468e-07,
+      "area_circumscribed": 9.979471328707466e-07,
+      "area_official_polygon": 9.968190483661512e-07
+    },
+    {
+      "i": 7,
+      "j": 12,
+      "clearance": -6.541253359915178e-05,
+      "area_inscribed": 9.975599911586349e-07,
+      "area_circumscribed": 9.975665623050939e-07,
+      "area_official_polygon": 9.964378760308693e-07
+    },
+    {
+      "i": 6,
+      "j": 11,
+      "clearance": -6.535488150372082e-05,
+      "area_inscribed": 9.962414688289704e-07,
+      "area_circumscribed": 9.962480370714182e-07,
+      "area_official_polygon": 9.951281774015487e-07
+    },
+    {
+      "i": 12,
+      "j": 13,
+      "clearance": -6.533696989241555e-05,
+      "area_inscribed": 9.95831943351313e-07,
+      "area_circumscribed": 9.958385106954208e-07,
+      "area_official_polygon": 9.947181659264242e-07
+    },
+    {
+      "i": 3,
+      "j": 6,
+      "clearance": -6.533054994894982e-05,
+      "area_inscribed": 9.956851734185962e-07,
+      "area_circumscribed": 9.956917404394413e-07,
+      "area_official_polygon": 9.945693359861607e-07
+    },
+    {
+      "i": 1,
+      "j": 9,
+      "clearance": -6.532554526506029e-05,
+      "area_inscribed": 9.955707633075913e-07,
+      "area_circumscribed": 9.95577330081555e-07,
+      "area_official_polygon": 9.944571941722803e-07
+    },
+    {
+      "i": 3,
+      "j": 13,
+      "clearance": -6.532288062621738e-05,
+      "area_inscribed": 9.955098488198565e-07,
+      "area_circumscribed": 9.955164154651928e-07,
+      "area_official_polygon": 9.943969513692924e-07
+    },
+    {
+      "i": 13,
+      "j": 14,
+      "clearance": -6.529986280801037e-05,
+      "area_inscribed": 9.949837172531802e-07,
+      "area_circumscribed": 9.949902827330157e-07,
+      "area_official_polygon": 9.938619744794806e-07
+    },
+    {
+      "i": 3,
+      "j": 14,
+      "clearance": -6.520625086492426e-05,
+      "area_inscribed": 9.928449240072412e-07,
+      "area_circumscribed": 9.928514847829374e-07,
+      "area_official_polygon": 9.91723287480363e-07
+    },
+    {
+      "i": 5,
+      "j": 12,
+      "clearance": -6.51550766734843e-05,
+      "area_inscribed": 9.916763728570462e-07,
+      "area_circumscribed": 9.916829310603403e-07,
+      "area_official_polygon": 9.90555006882516e-07
+    },
+    {
+      "i": 5,
+      "j": 10,
+      "clearance": -6.481491897802893e-05,
+      "area_inscribed": 9.83920617344057e-07,
+      "area_circumscribed": 9.83927158399894e-07,
+      "area_official_polygon": 9.828074602329998e-07
+    },
+    {
+      "i": 4,
+      "j": 10,
+      "clearance": -6.46822775142164e-05,
+      "area_inscribed": 9.80901835443245e-07,
+      "area_circumscribed": 9.80908369804459e-07,
+      "area_official_polygon": 9.797962061090787e-07
+    },
+    {
+      "i": 8,
+      "j": 9,
+      "clearance": -6.831855810141441e-06,
+      "area_inscribed": 9.99602366948444e-07,
+      "area_circumscribed": 9.996023688599881e-07,
+      "area_official_polygon": 9.99602358543598e-07
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "clearance": -8.513964474229554e-07,
+      "area_inscribed": 9.416346654295128e-07,
+      "area_circumscribed": 9.416346659587297e-07,
+      "area_official_polygon": 9.416346652850693e-07
+    }
+  ],
+  "worst_pair": {
+    "i": 3,
+    "j": 7,
+    "clearance": -0.0009943625011875855,
+    "area_inscribed": 9.996180361612096e-07,
+    "area_circumscribed": 9.99618474145418e-07,
+    "area_official_polygon": 9.995430914122794e-07
+  },
+  "contacts": {
+    "tolerance": 1e-06,
+    "count": 30,
+    "kinds": {
+      "arc-arc": 6,
+      "arc-flat": 9,
+      "flat-arc": 11,
+      "flat-flat": 4
+    },
+    "degree": [
+      3,
+      3,
+      3,
+      5,
+      3,
+      3,
+      4,
+      4,
+      2,
+      6,
+      6,
+      4,
+      3,
+      5,
+      6
+    ],
+    "flat_overlap_lengths": []
+  },
+  "grid_sensitivity": {
+    "step": 1e-06,
+    "max_radius_change": 4.654920982005706e-07,
+    "max_min_clearance_change": 7.87300041025802e-07
+  },
+  "strict_shape_status": "overlapping"
+}

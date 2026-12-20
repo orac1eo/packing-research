@@ -1,0 +1,37 @@
+{
+  "run_id": "r39b_s3904",
+  "created_utc": "2026-12-20T18:09:23+00:00",
+  "method": "Released centers and quadratic cuts",
+  "hypothesis": "More than one integer core per angle can complete under the target.",
+  "command": ".venv/bin/python experiments/r39/pilot39.py 3904",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r38/curved.cpp": "93ec3d7c349c477612c27419b460ece14f45c56e333020d9afa82d22d6dfcd20",
+    "experiments/r39/release39.py": "305637dd265cb802d2f48ecd21cc3e829d863260c4791f14a6e3b6a2dee1eee8",
+    "experiments/r39/pilot39.py": "e91baecdf6e31ed827ec9309d4ba50d8f23aa65559dcaaeca4112d14e2db524e",
+    "experiments/runs/r37a_pair/cores.npy": "03c376e3ed74776f54ef0985e0edbe4f196911a975af90d05a2d505409cb1607",
+    "experiments/r38/curved.py": "ede5df361b4b61c081558da69cd0cd1b7df055f091f750873272aad40a8b7252",
+    "experiments/r37/paired.py": "8b937afe643c5e7150047b48b396956ffc540e653ff6dffa2fe2aff5af983095"
+  },
+  "config": {
+    "seed": 3904,
+    "branch": 1,
+    "part": 0,
+    "workers": 3,
+    "budget_s": 240,
+    "target": 2.9485269241856114,
+    "weight": 0.76,
+    "radius": 0.082,
+    "spread": 310,
+    "trust": 880,
+    "block": 16000,
+    "tilts": 2,
+    "limit": 130000,
+    "reuse": 1100,
+    "bank": "03c376e3ed74776f54ef0985e0edbe4f196911a975af90d05a2d505409cb1607"
+  },
+  "config_sha256": "7c0b5498ceb719398f3adcf40adfcc200eb004214fdf688b911199392b4a5916"
+}

@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "angles": 2001,
+    "nodes": 60909345,
+    "leaves": 0,
+    "prefixes": 90784,
+    "unlogged": 0,
+    "capped": 0,
+    "distinct_positions": 30393,
+    "changed_positions": 28436,
+    "several": 2001,
+    "has_alternative": 2001
+  },
+  "best": 2.948526931599013,
+  "nearest": null
+}

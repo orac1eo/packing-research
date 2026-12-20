@@ -18,6 +18,8 @@ and [extended center search](r20.tex) cover rounds 19 and 20.
 [Partial reflection and strict certificates](r35.tex) covers rounds 35 and 36.
 [Matched cores and quadratic contact cuts](r37.tex) covers rounds 37 and 38.
 [Reproduction commands](../experiments/r38/README.md) include both branch controls.
+[Round 39](r39.tex) releases the core coordinates and tests several
+assignments at the same orientation. See the [replay instructions](../experiments/r39/README.md).
 Run `python3 -I experiments/r36/graph_certificate.py` from the puzzle root to verify the new upper bound and noncongruence.
 The bibliography is inline.
 
