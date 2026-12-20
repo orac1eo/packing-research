@@ -1,0 +1,41 @@
+{
+  "run_id": "r32a_local",
+  "created_utc": "2026-12-20T16:36:58+00:00",
+  "method": "Quarter turn one-step repairs",
+  "hypothesis": "New signed phases change local feasibility",
+  "command": ".venv/bin/python experiments/r32/local32.py experiments/runs/r32a_local",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r30b_s3001/area_failure.json": "c6c773d7fdbccf8d17ab3c193a338dd8882bf06616672b8fb876020f11c1865e",
+    "experiments/runs/r30b_s3004/area_failure.json": "2d1900279cb36d2abdb13a7e9cdd84d034c866ef5b5bedd7484fa6c158e20b16",
+    "experiments/runs/r30b_s3003/area_failure.json": "dd6300e31675031d81134c4e07f510cff391de8b860cae51323e6cd7d3a40824",
+    "experiments/runs/r28b_s2802/rejected.json": "0f427ee321651ce480dfe38f6860950cbc628df6c1ec451fa8d4689f355975d0",
+    "experiments/runs/r28b_s2803/rejected.json": "4625b54f7279b182cdd69232b4cba65531c933538dfe73b904cb01eb5e4f8826",
+    "experiments/runs/r28c_s2811/rejected.json": "4653c0fc68a67c28de1001486635dfac4e29b0a33a644e226cb02b5151d942a4",
+    "experiments/runs/r30c_s3011/area_failure.json": "11a63644342c4aaab39f609a67ff6c98b2de119dc7dfc11751ce4019d720fa80",
+    "experiments/runs/r24d_rejections/rejected_229_0_0.json": "4716fceb87ee369f834a79c129888d0dbe29c4a925d7827fa026611e0d8c0549",
+    "experiments/runs/r24d_rejections/rejected_345_0_0.json": "38efff9af5524dd44e0649c80741c507661b41cc2498b4f1a53276850ddd966c",
+    "experiments/r32/local32.py": "8b5607fe133eaa5e946986d4d06a31cf883a8c69c65599908fa441a40988f2ba",
+    "experiments/r32/turns.py": "2847f8a41edf2c3b81b641cd1a3ac3cf48f585432e9ae7920088bb5abf8732b4",
+    "experiments/r24/repair.py": "18ccdf385dbe304408dd28bc5e6e6ec360d84bb11ae55639382894cb955b7a8c",
+    "experiments/r16_box.py": "3059cad263acca6538fbce0a853b4dfe1d5159f397d3025694825987429124a9",
+    "experiments/r31/slack.py": "9a0c70609add23bcdde1149346260501fba0b6026984083fea36f0aa1f32ddc2"
+  },
+  "config": {
+    "seed": 3200,
+    "budget_s": 120,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "created_utc": "2026-12-20T16:36:58+00:00",
+    "target": 2.9485269238856113
+  },
+  "config_sha256": "a44dca08809d501065e6575da4b716fcf1dc2de1ded494cac02017c401152d14"
+}

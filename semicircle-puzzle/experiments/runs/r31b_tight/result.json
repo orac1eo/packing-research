@@ -1,0 +1,392 @@
+{
+  "runs": [
+    {
+      "path": "solutions/round15_official.json",
+      "proof": "solutions_32.json",
+      "width": 32,
+      "bound": "2.948526931600",
+      "tests": [
+        {
+          "free": [
+            3,
+            7,
+            13
+          ],
+          "unary_sizes": [
+            18925,
+            960,
+            29380
+          ],
+          "nodes": 4,
+          "witness": [
+            [
+              0,
+              0,
+              -3
+            ],
+            [
+              0,
+              0,
+              -2
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "free": [
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            1,
+            8848,
+            2530
+          ],
+          "nodes": 1,
+          "witness": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "free": [
+            3,
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            58680,
+            960,
+            77805,
+            49140
+          ],
+          "nodes": 4,
+          "witness": [
+            [
+              0,
+              0,
+              -3
+            ],
+            [
+              0,
+              0,
+              -2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r30b_s3001/area_failure.json",
+      "proof": "r30b_s3001_32.json",
+      "width": 32,
+      "bound": "2.9485269238856113",
+      "tests": [
+        {
+          "free": [
+            3,
+            7,
+            13
+          ],
+          "unary_sizes": [
+            12978,
+            725,
+            34580
+          ],
+          "nodes": 1,
+          "witness": null
+        },
+        {
+          "free": [
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            1,
+            11029,
+            2523
+          ],
+          "nodes": 1,
+          "witness": null
+        },
+        {
+          "free": [
+            3,
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            61231,
+            725,
+            83785,
+            38610
+          ],
+          "nodes": 1,
+          "witness": null
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r30b_s3003/area_failure.json",
+      "proof": "r30b_s3003_32.json",
+      "width": 32,
+      "bound": "2.9485269238856113",
+      "tests": [
+        {
+          "free": [
+            3,
+            7,
+            13
+          ],
+          "unary_sizes": [
+            11674,
+            748,
+            36140
+          ],
+          "nodes": 1,
+          "witness": null
+        },
+        {
+          "free": [
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            1,
+            10658,
+            2450
+          ],
+          "nodes": 1,
+          "witness": null
+        },
+        {
+          "free": [
+            3,
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            60445,
+            748,
+            84045,
+            37375
+          ],
+          "nodes": 9,
+          "witness": [
+            [
+              -1,
+              -2,
+              -32
+            ],
+            [
+              2,
+              1,
+              -23
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              -4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r30b_s3003/area_failure.json",
+      "proof": "r30b_s3003_4.json",
+      "width": 4,
+      "bound": "2.9485269238856113",
+      "tests": [
+        {
+          "free": [
+            3,
+            7,
+            13
+          ],
+          "unary_sizes": [
+            55,
+            5,
+            99
+          ],
+          "nodes": 1,
+          "witness": null
+        },
+        {
+          "free": [
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            1,
+            19,
+            14
+          ],
+          "nodes": 1,
+          "witness": null
+        },
+        {
+          "free": [
+            3,
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            172,
+            5,
+            216,
+            108
+          ],
+          "nodes": 1,
+          "witness": null
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r30b_s3004/area_failure.json",
+      "proof": "r30b_s3004_32.json",
+      "width": 32,
+      "bound": "2.9485269238856113",
+      "tests": [
+        {
+          "free": [
+            3,
+            7,
+            13
+          ],
+          "unary_sizes": [
+            12015,
+            793,
+            37635
+          ],
+          "nodes": 1,
+          "witness": null
+        },
+        {
+          "free": [
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            1,
+            9696,
+            2659
+          ],
+          "nodes": 1,
+          "witness": null
+        },
+        {
+          "free": [
+            3,
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            61734,
+            793,
+            80275,
+            46410
+          ],
+          "nodes": 1,
+          "witness": null
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r30c_s3011/area_failure.json",
+      "proof": "r30c_s3011_32.json",
+      "width": 32,
+      "bound": "2.9485269238856113",
+      "tests": [
+        {
+          "free": [
+            3,
+            7,
+            13
+          ],
+          "unary_sizes": [
+            11908,
+            614,
+            29705
+          ],
+          "nodes": 1,
+          "witness": null
+        },
+        {
+          "free": [
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            0,
+            11086,
+            2949
+          ],
+          "nodes": 1,
+          "witness": null
+        },
+        {
+          "free": [
+            3,
+            7,
+            13,
+            14
+          ],
+          "unary_sizes": [
+            59113,
+            614,
+            81510,
+            41080
+          ],
+          "nodes": 1,
+          "witness": null
+        }
+      ]
+    }
+  ],
+  "cpu_s": 27.351583100000003,
+  "wall_s": 27.306512669998483
+}

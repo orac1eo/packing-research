@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-12-20T16:31:47+00:00",
+  "seed": "deterministic",
+  "budget_cpu_s": 120,
+  "settings": {
+    "3101": [
+      [
+        450,
+        110
+      ],
+      false,
+      false,
+      0.078
+    ],
+    "3102": [
+      [
+        450,
+        110
+      ],
+      true,
+      false,
+      0.078
+    ],
+    "3103": [
+      [
+        450,
+        110
+      ],
+      true,
+      true,
+      0.082
+    ],
+    "3104": [
+      [
+        0,
+        0
+      ],
+      true,
+      true,
+      0.082
+    ]
+  },
+  "hypothesis": "Recover the incumbent with repriced rows",
+  "inputs": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/r31/pricing.py": "7e7f01e1041913f8bf6fb2eb1a42db0490b0b7c3bab7b34813d6504a556b20e9",
+    "experiments/runs/r31a_slack/result.json": "2d7b874f3135d625a1bad625c186f573a551efccb8603d92cd2b0a3652778882",
+    "experiments/runs/r23c_bank/pool.npy": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe"
+  }
+}

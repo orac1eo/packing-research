@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-20T16:35:29+00:00",
+  "seed": 3003,
+  "threads": 1,
+  "budget_cpu_s": 140,
+  "wall_stop_s": 110,
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "width": 32,
+  "hypothesis": "With cached pair exclusions, all residual leaves of the four-body relaxation fail a direct polygon check",
+  "inputs": {
+    "experiments/runs/r31b_tight/r30b_s3003_32.json": "2e3902721d52a85a8dc5f32bdb73069e3a449efdccbb793c3d06b89c4c90bcda",
+    "experiments/runs/r30b_s3003/area_failure.json": "dd6300e31675031d81134c4e07f510cff391de8b860cae51323e6cd7d3a40824",
+    "experiments/r31b/cache31.py": "e4f75320e326c5f3b431f080e0680ccf6223e812139a8195ce74403a79a829e3",
+    "experiments/r31b/repair31.py": "65b7632fec40ab16a2d84a07f24382314c8bd60ae8c6528cd967497a0309cd59",
+    "experiments/r17c/geometry.py": "a723cfa450c7c496fd55a3c12cb6ce1009c42aec6e0549a22e2aea35fa5601b0"
+  }
+}

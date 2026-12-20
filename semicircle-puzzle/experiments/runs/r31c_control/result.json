@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "seed": 3101,
+      "estimated_gain": 2.877830640717511e-10,
+      "nodes": 11557,
+      "recovered": true
+    },
+    {
+      "seed": 3102,
+      "estimated_gain": 2.877830640717511e-10,
+      "nodes": 11599,
+      "recovered": true
+    },
+    {
+      "seed": 3103,
+      "estimated_gain": 2.877830640717511e-10,
+      "nodes": 20447,
+      "recovered": true
+    },
+    {
+      "seed": 3104,
+      "estimated_gain": 2.877296171151342e-10,
+      "nodes": 13791,
+      "recovered": true
+    }
+  ],
+  "cpu_s": 0.6242429,
+  "wall_s": 0.6219466020011168
+}

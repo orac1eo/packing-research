@@ -1,0 +1,8 @@
+{
+  "tests": 40,
+  "counts": {
+    "nodes": 689,
+    "pair_prunes": 541,
+    "wall_prunes": 91
+  }
+}

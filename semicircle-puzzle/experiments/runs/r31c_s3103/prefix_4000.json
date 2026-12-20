@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "frames": 4000,
+    "nodes": 65110715,
+    "limited": 0,
+    "leaves": 189,
+    "under_leader": 130,
+    "under_best": 143,
+    "area_pass": 0
+  },
+  "nearest": {
+    "index": 196,
+    "rank": 1554,
+    "branch": 0,
+    "angle8": 0,
+    "radius": 2.9485269133747503,
+    "max_area": 1.002891156118127e-06,
+    "bad": [
+      2,
+      19,
+      28,
+      29
+    ]
+  },
+  "source_official_radius": 2.948526931599013,
+  "best_official_radius": 2.948526931599013,
+  "search_cpu_s": 87.02629519999999,
+  "search_wall_s": 88.01543094099907
+}

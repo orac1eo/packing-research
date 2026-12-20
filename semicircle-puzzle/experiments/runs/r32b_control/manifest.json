@@ -1,0 +1,11 @@
+{
+  "seed": "deterministic",
+  "created_utc": "2026-12-20T16:37:52+00:00",
+  "budget_cpu_s": 90,
+  "hypothesis": "Recover accepted poses at zero rotation",
+  "inputs": {
+    "experiments/r32/pilot32.py": "9c95629e7debfc3999b2d46a4622d14cb57647bcfbafb93e2f4c4b2778385e80",
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/r27/packed.cpp": "fed22341630e6237cf34a992967d181228c70471b42a7146bfea05fe1a732425"
+  }
+}

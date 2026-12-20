@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "radius": 0.099,
+      "nodes": 6070,
+      "leaves": 4,
+      "match": true
+    },
+    {
+      "radius": 0.112,
+      "nodes": 24145,
+      "leaves": 4,
+      "match": true
+    },
+    {
+      "radius": 0.125,
+      "nodes": 86356,
+      "leaves": 4,
+      "match": true
+    }
+  ],
+  "cpu_s": 0.2708018000000001,
+  "wall_s": 0.26897794699834776
+}

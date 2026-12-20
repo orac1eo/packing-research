@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-20T16:34:15+00:00",
+  "seed": "deterministic",
+  "target": 2.9485269238856113,
+  "incumbent": 2.948526931599013,
+  "budget_cpu_s": 90,
+  "threads": 1,
+  "hypothesis": "Measure heterogeneity of area slack and one-step repairs",
+  "inputs": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r30b_s3001/area_failure.json": "c6c773d7fdbccf8d17ab3c193a338dd8882bf06616672b8fb876020f11c1865e",
+    "experiments/runs/r30b_s3003/area_failure.json": "dd6300e31675031d81134c4e07f510cff391de8b860cae51323e6cd7d3a40824",
+    "experiments/runs/r30b_s3004/area_failure.json": "2d1900279cb36d2abdb13a7e9cdd84d034c866ef5b5bedd7484fa6c158e20b16",
+    "experiments/runs/r30c_s3011/area_failure.json": "11a63644342c4aaab39f609a67ff6c98b2de119dc7dfc11751ce4019d720fa80",
+    "experiments/r31/slack.py": "9a0c70609add23bcdde1149346260501fba0b6026984083fea36f0aa1f32ddc2"
+  }
+}

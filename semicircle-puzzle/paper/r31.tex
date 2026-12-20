@@ -1,0 +1,57 @@
+\subsection{The value of a safety margin}\label{sec:margin31}
+
+The search used a polygon area cap of $0.999997\times10^{-6}$,
+whereas the scorer accepts up to $10^{-6}$ for each pair separately.
+For contact $i$ let $g_i$ be the norm of its area derivative with
+respect to the translation of one neighbor. In the normalized local
+model the increase in slack is $3\times10^{-12}/g_i$ in length units.
+With fitted stresses $w_i$ at the displaced reference, the predicted
+radius reduction is
+\[
+ \sum_{i=1}^{30} w_i\,\frac{3\times10^{-12}}{g_i}
+ \simeq 2.878\times10^{-10}.
+\]
+This is about $3.73\%$ of the gap to the leading score. The calculation
+assumes a fixed linear model and does not bound a discrete change.
+In a matched sample of 10,000 assignments, the guarded and full
+caps produced 309 and 310 leaves. Each returned 12 area passes,
+all at the known core assignment, with no improvement. The final
+containment tolerance does not enter the radius objective as a
+deduction. Independent containment on the retained grid differs
+from the reported score by about $1.18\times10^{-13}$.
+
+\paragraph{Two minimum covers and their union.}
+For each of the four distinct rejections in the previous section,
+allow either triple or their union to move by at most 32 grid steps
+per component, keeping all exterior poses fixed. At radius at most
+$2.9485269238856113$, all twelve problems are infeasible in the
+exact polygon model with true containment. To verify this, impose
+the relative polygon cuts and wall triples described above.
+Each free body starts with $65^3$ possible poses. For a row
+$u(p)+v(q)\le b$, delete $p$ whenever $u(p)+\min_q v(q)>b$,
+and apply the reverse test as well. Iterate and split any remaining
+ambiguous domain. Eleven cases close using these inequalities.
+For the remaining four-body case, 1,183 surviving assignments
+reduce to 45 poses of body 3. In each case the two inner polygons
+for bodies 0 and 3 certify intersection above $1.2096\times10^{-5}$.
+The cached replay tests each pair once. The argument is local.
+It permits no conclusion about configurations with a moving body 0.
+The proof and numerical commands are in
+\texttt{experiments/r31b/README.md} and \texttt{experiments/r31/README.md}.
+
+\subsection{Quarter turns on the signed angle grid}\label{sec:quarter32}
+
+A quarter turn preserves all integer centers. It adds
+$500000\pi$ to an orientation in microradians before reduction
+by integer multiples of $2000000\pi$. The resulting rounding
+residual depends on the number of full turns removed. We transformed
+ten independent-search grids by all four square rotations, then
+allowed simultaneous one-step changes to every rounded pose.
+The numerical pair tables and rational wall cuts admitted no
+assignment at the leading score in 40 trials. A second experiment
+fixed one pose and two angle differences, releasing 40 integers.
+All three residual radii recovered the accepted file in a positive
+control. Across 109,500 trees at the leading radius, no complete
+leaf survived. The node limit interrupted 46 trees. These searches
+do not prove that this contact graph is optimal. See
+\texttt{experiments/r32/README.md} for reproduction.

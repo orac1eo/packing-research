@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "experiments/r31b/repair31.py", line 228, in <module>
+    run(parser.parse_args().out)
+  File "experiments/r31b/repair31.py", line 209, in run
+    proof = generate(poses(path), k, bound)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/r31b/repair31.py", line 100, in generate
+    raise ValueError(pair)
+ValueError: [3 7]

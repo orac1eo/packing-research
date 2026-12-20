@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "visits": 26000,
+    "nodes": 108089195,
+    "leaves": 0,
+    "limited": 11,
+    "skipped": 0
+  },
+  "best": 2.948526931599013,
+  "nearest": null
+}

@@ -1,0 +1,62 @@
+{
+  "run_id": "r32b_s3203",
+  "created_utc": "2026-12-20T16:38:02+00:00",
+  "method": "Quarter turn extensions",
+  "hypothesis": "Angular phases permit new center assignments",
+  "command": ".venv/bin/python experiments/r32/pilot32.py 3203 experiments/runs/r32b_s3203",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r30b_s3001/area_failure.json": "c6c773d7fdbccf8d17ab3c193a338dd8882bf06616672b8fb876020f11c1865e",
+    "experiments/runs/r30b_s3004/area_failure.json": "2d1900279cb36d2abdb13a7e9cdd84d034c866ef5b5bedd7484fa6c158e20b16",
+    "experiments/runs/r30b_s3003/area_failure.json": "dd6300e31675031d81134c4e07f510cff391de8b860cae51323e6cd7d3a40824",
+    "experiments/runs/r28b_s2802/rejected.json": "0f427ee321651ce480dfe38f6860950cbc628df6c1ec451fa8d4689f355975d0",
+    "experiments/runs/r28b_s2803/rejected.json": "4625b54f7279b182cdd69232b4cba65531c933538dfe73b904cb01eb5e4f8826",
+    "experiments/runs/r28c_s2811/rejected.json": "4653c0fc68a67c28de1001486635dfac4e29b0a33a644e226cb02b5151d942a4",
+    "experiments/runs/r30c_s3011/area_failure.json": "11a63644342c4aaab39f609a67ff6c98b2de119dc7dfc11751ce4019d720fa80",
+    "experiments/runs/r24d_rejections/rejected_229_0_0.json": "4716fceb87ee369f834a79c129888d0dbe29c4a925d7827fa026611e0d8c0549",
+    "experiments/runs/r24d_rejections/rejected_345_0_0.json": "38efff9af5524dd44e0649c80741c507661b41cc2498b4f1a53276850ddd966c",
+    "experiments/r32/pilot32.py": "9c95629e7debfc3999b2d46a4622d14cb57647bcfbafb93e2f4c4b2778385e80",
+    "experiments/r27/packed.cpp": "fed22341630e6237cf34a992967d181228c70471b42a7146bfea05fe1a732425",
+    "experiments/r32/turns.py": "2847f8a41edf2c3b81b641cd1a3ac3cf48f585432e9ae7920088bb5abf8732b4",
+    "experiments/r26/free26.py": "ea5aa5728448274ee0cc372fba24ea11e378a31ccf9f36794bac011c72f7596c",
+    "experiments/r27/angles.py": "27fe481a200c989fa00bdb185a02aecc666f9e978f81ac6e4381b991b9b80478",
+    "experiments/r25/tilts.py": "114685a8857175d5d03847dea35c12ad5ed5f46b2251164214a6073a3c3dbe76",
+    "experiments/r24/geometric.py": "4e0994cd1e4ac6a3c3771f604c9c67f75ff18b10ed59e1a06fd61527aaf97f38",
+    "experiments/r25/conflicts.py": "b33b7efce2a5b92e39a36aaf4a66ad3cecc2b9a41344019d1a4b4c0dd2f8a188"
+  },
+  "config": {
+    "seed": 3203,
+    "quarter": 2,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "budget_s": 135,
+    "target": 2.9485269238856113,
+    "radii": [
+      0.099,
+      0.112,
+      0.125
+    ],
+    "limit": 200000,
+    "sources": [
+      "solutions/round15_official.json",
+      "experiments/runs/r30b_s3001/area_failure.json",
+      "experiments/runs/r30b_s3004/area_failure.json",
+      "experiments/runs/r30b_s3003/area_failure.json",
+      "experiments/runs/r28b_s2802/rejected.json",
+      "experiments/runs/r28b_s2803/rejected.json",
+      "experiments/runs/r28c_s2811/rejected.json",
+      "experiments/runs/r30c_s3011/area_failure.json",
+      "experiments/runs/r24d_rejections/rejected_229_0_0.json",
+      "experiments/runs/r24d_rejections/rejected_345_0_0.json"
+    ]
+  },
+  "config_sha256": "1f606c69e88b110186886d2380470133df1bc64eb6d6de8e353fc875b0124d03"
+}

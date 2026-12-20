@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-12-20T16:30:40+00:00",
+  "seed": "deterministic",
+  "threads": 1,
+  "budget_cpu_s": 420,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "inputs": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r30b_s3001/area_failure.json": "c6c773d7fdbccf8d17ab3c193a338dd8882bf06616672b8fb876020f11c1865e",
+    "experiments/runs/r30b_s3003/area_failure.json": "dd6300e31675031d81134c4e07f510cff391de8b860cae51323e6cd7d3a40824",
+    "experiments/runs/r30b_s3004/area_failure.json": "2d1900279cb36d2abdb13a7e9cdd84d034c866ef5b5bedd7484fa6c158e20b16",
+    "experiments/runs/r30c_s3011/area_failure.json": "11a63644342c4aaab39f609a67ff6c98b2de119dc7dfc11751ce4019d720fa80"
+  },
+  "sources": {
+    "experiments/r31b/repair31.py": "916fef57d0da635e936f4265f1de2a7450363dd790a327a467c955ef44fdb6c7",
+    "experiments/r13c_stress.json": "54b18214a6a0a9a78c72c2b0eaa21df475ad537d8841291360f7b3a282a72649",
+    "experiments/r25/box.py": "7f3724a6623c4b7c203959149c8dd36be89e56f08aa07ca6bad631a0ad2b198f",
+    "experiments/r17c/geometry.py": "a723cfa450c7c496fd55a3c12cb6ce1009c42aec6e0549a22e2aea35fa5601b0",
+    "experiments/r17c/proof.py": "b9b0a0c97a31d79ad01bd8d576bbb409d7c7631508a69f40ca78c7e2dc87a20f",
+    "experiments/r29/body13.py": "c1f027b9255195505329141fc93a3b95258c262ac1a3d6c9d0d319daf67db86a",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r16_box.py": "3059cad263acca6538fbce0a853b4dfe1d5159f397d3025694825987429124a9",
+    "experiments/r12_certificate.py": "90f69f7c71bf161746e8638719439ea546d475344671c783bd252c693bc177aa"
+  },
+  "hypothesis": "Neither triple nor the union permits a local repair at the leading radius",
+  "method": "Relative polygon area cuts and support triples with finite domain propagation",
+  "free": [
+    [
+      3,
+      7,
+      13
+    ],
+    [
+      7,
+      13,
+      14
+    ],
+    [
+      3,
+      7,
+      13,
+      14
+    ]
+  ],
+  "leader": "2.9485269238856113",
+  "control": "2.948526931600",
+  "width": 16,
+  "fallback": 4
+}

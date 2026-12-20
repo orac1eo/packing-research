@@ -1,0 +1,23 @@
+{
+  "test": {
+    "free": [
+      3,
+      7,
+      13,
+      14
+    ],
+    "unary_sizes": [
+      60445,
+      748,
+      84045,
+      37375
+    ],
+    "nodes": 2365,
+    "witness": null
+  },
+  "unique_exclusions": 45,
+  "leaves": 1183,
+  "unique_checks": 45,
+  "cpu_s": 1.9933277,
+  "wall_s": 1.9942245530000946
+}
