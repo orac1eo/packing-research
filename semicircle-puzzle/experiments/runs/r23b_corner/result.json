@@ -1,0 +1,60 @@
+{
+  "reports": [
+    {
+      "solver": "Displaced",
+      "radius": 0.056,
+      "cpu_s": 0.46341659999999973,
+      "nodes": 71132,
+      "raw": 12,
+      "passed": 12,
+      "control": true
+    },
+    {
+      "solver": "Displaced",
+      "radius": 0.066,
+      "cpu_s": 0.5650900000000001,
+      "nodes": 281803,
+      "raw": 20,
+      "passed": 12,
+      "control": true
+    },
+    {
+      "solver": "Displaced",
+      "radius": 0.074,
+      "cpu_s": 0.8127343000000002,
+      "nodes": 865542,
+      "raw": 70,
+      "passed": 12,
+      "control": true
+    },
+    {
+      "solver": "Corner",
+      "radius": 0.056,
+      "cpu_s": 0.4695323,
+      "nodes": 50835,
+      "raw": 12,
+      "passed": 12,
+      "control": true
+    },
+    {
+      "solver": "Corner",
+      "radius": 0.066,
+      "cpu_s": 0.5377969,
+      "nodes": 190525,
+      "raw": 12,
+      "passed": 12,
+      "control": true
+    },
+    {
+      "solver": "Corner",
+      "radius": 0.074,
+      "cpu_s": 0.7707648999999996,
+      "nodes": 564659,
+      "raw": 45,
+      "passed": 12,
+      "control": true
+    }
+  ],
+  "cpu_s": 5.002212699999999,
+  "wall_s": 5.008348693001608
+}

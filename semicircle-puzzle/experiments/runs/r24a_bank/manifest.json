@@ -1,0 +1,28 @@
+{
+  "seed": "deterministic",
+  "created_utc": "2026-12-20T15:01:09+00:00",
+  "budget_cpu_s": 450,
+  "threads": 6,
+  "radius": 0.37412,
+  "arc_allowance": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.001,
+    0,
+    0,
+    0.00065,
+    0.00135
+  ],
+  "hypothesis": "Keep additional core assignments outside the previous banks",
+  "sources": {
+    "experiments/r24/four.cpp": "2f1c50ba7bf3d15ceb0a6fc24fbba2e6fe069546958c167d7809cda81890daab",
+    "experiments/runs/r23c_bank/pool.npy": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "experiments/r15/profile.cpp": "4c5102bb7cd80f1ad21d7fcc7ac27e46f9da0e7dec2a4206735a426e123f25ef",
+    "experiments/r23/rank23.py": "bde4015096010a18ac3660ffe90816153a8ea21ed0d568059d8be91844adf05f",
+    "experiments/r24/rescan.py": "180d42b81f3fa57659dc469fdafd79e6513e169de226be4c295f38e019cfacb8"
+  }
+}

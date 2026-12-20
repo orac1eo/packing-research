@@ -1,0 +1,26 @@
+{
+  "control": {
+    "tested": 162,
+    "ab": 13,
+    "bc": 45,
+    "both": 13,
+    "joined": 13,
+    "capped": 22,
+    "full": 2,
+    "corrected": 12,
+    "lost": 0
+  },
+  "marker": {
+    "tested": 204,
+    "ab": 16,
+    "bc": 52,
+    "both": 16,
+    "joined": 14,
+    "capped": 35,
+    "full": 0,
+    "corrected": 0,
+    "lost": 0
+  },
+  "wall_s": 10.16876664299707,
+  "cpu_s": 6.6078827
+}

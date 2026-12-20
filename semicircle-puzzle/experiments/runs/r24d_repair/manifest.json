@@ -1,0 +1,105 @@
+{
+  "seed": "deterministic",
+  "created_utc": "2026-12-20T15:05:51+00:00",
+  "threads": 1,
+  "budget_cpu_s": 75,
+  "shared": "D",
+  "cases": [
+    [
+      172,
+      0,
+      0
+    ],
+    [
+      172,
+      0,
+      1
+    ],
+    [
+      172,
+      0,
+      2
+    ],
+    [
+      172,
+      0,
+      3
+    ],
+    [
+      172,
+      0,
+      4
+    ],
+    [
+      172,
+      0,
+      5
+    ],
+    [
+      229,
+      0,
+      0
+    ],
+    [
+      229,
+      0,
+      1
+    ],
+    [
+      229,
+      0,
+      2
+    ],
+    [
+      229,
+      0,
+      3
+    ],
+    [
+      229,
+      0,
+      4
+    ],
+    [
+      229,
+      0,
+      5
+    ],
+    [
+      345,
+      0,
+      0
+    ],
+    [
+      345,
+      0,
+      1
+    ],
+    [
+      345,
+      0,
+      2
+    ],
+    [
+      345,
+      0,
+      3
+    ],
+    [
+      345,
+      2,
+      0
+    ],
+    [
+      345,
+      2,
+      1
+    ]
+  ],
+  "sources": {
+    "experiments/runs/r24d_frontier/leaves.json": "838d71eab95a3b17db9a56b980e16032061ac767e8a6550c8ede264d906b20e6",
+    "experiments/runs/r15a_bank/pool.npy": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "experiments/r24/repair.py": "18ccdf385dbe304408dd28bc5e6e6ec360d84bb11ae55639382894cb955b7a8c",
+    "experiments/r16_box.py": "3059cad263acca6538fbce0a853b4dfe1d5159f397d3025694825987429124a9"
+  }
+}

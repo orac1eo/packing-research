@@ -1,0 +1,12 @@
+{
+  "seed": "deterministic",
+  "created_utc": "2026-12-20T15:07:06+00:00",
+  "threads": 1,
+  "budget_cpu_s": 120,
+  "shared": "D",
+  "sources": {
+    "experiments/runs/r24d_frontier/leaves.json": "838d71eab95a3b17db9a56b980e16032061ac767e8a6550c8ede264d906b20e6",
+    "experiments/runs/r15a_bank/pool.npy": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "experiments/r24/rejections.py": "1fb28e21da820ede51c64d4fc3f97150c39f9f4e7976ce154e348dd3e21f9e00"
+  }
+}

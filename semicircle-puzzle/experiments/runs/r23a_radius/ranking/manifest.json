@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-12-20T14:52:30.563232+00:00",
+  "cpu_s_budget_within_arm_A": 60,
+  "threads": 1,
+  "seed": "deterministic",
+  "revision": "d8b5d61",
+  "method": "Rank fixed-wall hits by weighted slack on the movable contacts",
+  "expected": "Recover R15 with positive slack and identify poor matches",
+  "allowance_micro": 0.0004,
+  "box_micro": 1200,
+  "tilts": 3,
+  "inputs": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r15a_bank/pool.npy": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "experiments/runs/r23a_radius/marker.json": "3666f0eed91154b4f1bbf12db2d9694150ddcef8d70a4ec309b0bba395ac77c2",
+    "experiments/runs/r23a_radius/control.json": "df689f2ef26608f7dc7b32b16efe68c33b6f13f25facc8b1d48fd91513d12280",
+    "experiments/r23/radius_rank.py": "0fc53f956e284cb1293e731e21b3b915ff172354a4a1db1a8061adc784c5f04e",
+    "experiments/r21/directions.py": "3dcf043fdf370e645b70a88338579019db8a36031189b4cea28a948e1b88039d",
+    "experiments/r19/slices.py": "f30483e0513ad389fde10d29c542d1d393d3f7cddef961faf33851dff3d34479"
+  }
+}

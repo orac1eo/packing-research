@@ -1,0 +1,95 @@
+\subsection{Projection across orientations}\label{sec:framejoin}
+
+We next allowed the relative centers and orientation to vary together.
+For a fixed frame write the fitted residual as $F_Iu+F_Jv-y$.
+If $Q$ spans the columns of $F_J$ with orthonormal columns, relaxing
+$v$ to real values gives the identity
+\[
+ \min_{v\in\mathbb R^{|J|}}\|F_Iu+F_Jv-y\|^2
+ =\|(I-QQ^T)(F_Iu-y)\|^2 .
+\]
+Indeed $F_Jv$ can cancel the projection onto the column space, leaving
+the orthogonal component unchanged. We applied the integer enumeration
+to the projected problem and retained inequalities independent of the
+omitted bodies. For the two choices $I=A\cup B$ and $I=B\cup C$,
+every complete solution in a common residual ball induces the same
+integer assignment on $B$. After fixing center 5 this assignment has
+12 components. A truncated list is inconclusive. The implemented
+search also selects different wall inequalities in each dimension.
+The numerical comparison therefore provides no certificate of exclusion
+for the full geometric problem.
+
+With center 5 free, the two projections passed 477 and 691 of 696
+frame and tilt combinations. Together they consumed 2.22 CPU seconds,
+compared with 1.09 for direct extension. We used a separate sample to
+study the conditional test. Given a scalar radius $R$, construct the
+circle of radius $R-1$ through centers 2 and 11 nearest the original
+container center. Sweep one grid coordinate of 5 and solve for the
+other on the circle. Recompute the resulting candidate radii from the
+squared integer distances. At tolerance $10^{-12}$ the leading scalar
+gave 232 matches after fixed wall checks across 200,000 orientations.
+Ten nearby scalars gave 156 to 230 matches. A radius alone thus gives
+little information about the geometry.
+
+Of 68 matches with positive continuous slack, three tilt choices
+produced 204 cases. Requiring both projections retained 16. Agreement
+on the shared integers reduced this to 14, including undecided cases.
+Direct extension found no leaves in the tested ball. All 12 corrected
+control passes at the incumbent threshold survived the joint test.
+A broader search centered the moving contacts at the translation
+minimizing the fixed wall cost. It made 80,287 frame visits. A further
+11,693 visits concentrated on the radius matches and nearby changes
+of 5. None of the 36 corrected passes improved the radius.
+
+\subsection{Geometric checks on smaller enclosing circles}\label{sec:rechecks}
+
+Keeping up to four assignments per angle across 6,283,185 orientations
+yielded 120,469 tuples absent from the stored union of rounds 15, 18
+and 19. We visited 68,219 of these and 77,417 complementary entries
+from the previous bank. All 775 preliminary leaves underwent contact
+patch tests. Nine passed the area test, but each required a larger
+circle. In a separate 385-frame control the quadratic and wall screen
+kept 12 of 1,047 leaves. Polygon patches passed another 55 on area
+alone. None gave a smaller circle.
+
+In that control 18 leaves had enclosing radii below the leading
+score. The pinned scorer rejected all 18 after serialization.
+The table lists the common errors of the six files in each frame.
+The approximate radii describe overlapping shapes and carry no
+competition score.
+\begin{center}
+\begin{tabular}{rrl}
+\toprule
+Frame & Enclosing radius & Common failing contacts\\
+\midrule
+172 & 2.948526913375 & $(0,7),(7,12),(12,13),(13,14)$\\
+229 & 2.948526893655 & $(4,5),(7,13),(10,13),(12,13)$\\
+345 & 2.948526922896 & $(0,3),(0,6),(3,13),(7,13)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+At frame 172 the largest measured contact area was approximately
+$1.002891156\times10^{-6}$. Allowing each of 45 coordinates to change
+by one step in either direction produced no witness in 336 search
+nodes across the 18 files. This finite test uses numerical contact
+patch masks with a pruning allowance of $10^{-14}$ above the area
+limit and the wall cuts of round 16. All three frames implicate body
+13, suggesting coordinated changes of its neighbors at fixed supports.
+The sample contains only three distinct frames. The independent
+round 15 entry remained second of 50 at 15:07 UTC on 20 December 2026.
+No new file was submitted.
+
+\paragraph{Reproduction.}
+With the environment in \texttt{experiments/r23/README.md}, run
+the following from the puzzle root. Round 23 pilots use 2301--2306
+and 2311--2312. Round 24 pilots use 2401--2403 and 2411--2413.
+\begingroup\small
+\begin{verbatim}
+.venv/bin/python experiments/r23/join23.py experiments/runs/repeat23join
+.venv/bin/python experiments/r23/pilot23.py 2301 --run-id repeat2301
+.venv/bin/python experiments/r24/rescan.py experiments/runs/repeat24a
+.venv/bin/python experiments/r24/pilot24.py 2401 --run-id repeat2401
+.venv/bin/python experiments/r24/frontier.py experiments/runs/repeatfront
+.venv/bin/python experiments/r24/repair.py experiments/runs/repeatrepair
+\end{verbatim}
+\endgroup

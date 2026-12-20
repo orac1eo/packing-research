@@ -33,6 +33,14 @@ class Slices(Profile):
     lift = LIFT
     observe = None
 
+    def fit_rhs(self, rhs):
+        return (self.w * rhs - self.mean) @ self.eliminate.T
+
+    def select(self, slack, tolerance):
+        good = (slack[:, :30] >= -tolerance).all(axis=1)
+        good &= (slack[:, 30:] @ self.dual.T).min(axis=1) >= -0.0007
+        return good
+
     def candidates(self, anchor, target, radius, limit, count, reuse=350):
         base, x, D = self.fixed(anchor)
         mat = D @ self.lift
@@ -57,7 +65,7 @@ class Slices(Profile):
         rhs = self.b - X @ self.a[:, :45].T
         rhs[:, 30:] += target
         rhs[:, 0] -= price
-        y = np.hstack([(self.w * rhs - self.mean) @ self.eliminate.T, -X @ self.fit_scale.T])
+        y = np.hstack([self.fit_rhs(rhs), -X @ self.fit_scale.T])
         centers = np.zeros((count, 32))
         centers[:, :dim] = y @ Q
         bias = rhs - centers @ J.T
@@ -84,8 +92,7 @@ class Slices(Profile):
             tol[:, 0] = 0.007
             if self.observe is not None:
                 self.observe(anchor, i, slack, delta)
-            good = (slack[:, :30] >= -tol).all(axis=1)
-            good &= (slack[:, 30:] @ self.dual.T).min(axis=1) >= -0.0007
+            good = self.select(slack, tol)
             trials = np.tile(base, (int(good.sum()), 1, 1))
             trials.reshape(len(trials), 45)[:, FREE] += k[good] @ self.lift.T
             trials[:, 3, 2] += step[i]

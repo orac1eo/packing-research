@@ -9,6 +9,7 @@ cover the local grid. [Round 18](../experiments/round18_report.md) tests
 second choices at fixed orientations. The [angle correction](r19.tex)
 and [extended center search](r20.tex) cover rounds 19 and 20.
 [Competing supports and integrality](r21.tex) covers rounds 21 and 22.
+[Block projections and geometric checks](r23.tex) covers rounds 23 and 24.
 The bibliography is inline.
 
 From the puzzle directory, run the following in an environment with

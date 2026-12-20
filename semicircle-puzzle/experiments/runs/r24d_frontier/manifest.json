@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-20T15:04:04+00:00",
+  "seed": "deterministic",
+  "budget_cpu_s": 120,
+  "shared": "D",
+  "threads": 1,
+  "sample": "experiments/runs/r24d_control/manifest.json",
+  "target": 2.9485269238856113,
+  "sources": {
+    "experiments/runs/r24d_control/manifest.json": "04d927010911f2c43b0efd11ad953fd7a9ee256d60d81909931661a074187aef",
+    "experiments/runs/r15a_bank/pool.npy": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "experiments/r24/frontier.py": "2a029a7954fa6617444ece02471bab6ce311c645cce9ad4c16947f6f389f93d2",
+    "experiments/r24/geometric.py": "4e0994cd1e4ac6a3c3771f604c9c67f75ff18b10ed59e1a06fd61527aaf97f38"
+  }
+}

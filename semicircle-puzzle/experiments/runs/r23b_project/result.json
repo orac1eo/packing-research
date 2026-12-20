@@ -1,0 +1,28 @@
+{
+  "full": {
+    "cpu_s": 1.0910288000000001,
+    "nodes": 480863,
+    "passed": 4,
+    "limits": 0,
+    "lost_raw": 0,
+    "control": true
+  },
+  "AB": {
+    "cpu_s": 1.0364077000000003,
+    "nodes": 557334,
+    "passed": 477,
+    "limits": 115,
+    "lost_raw": 2,
+    "control": true
+  },
+  "BC": {
+    "cpu_s": 1.1799305000000002,
+    "nodes": 724988,
+    "passed": 691,
+    "limits": 614,
+    "lost_raw": 0,
+    "control": true
+  },
+  "wall_s": 3.9653469119984948,
+  "cpu_s": 3.9636791999999996
+}

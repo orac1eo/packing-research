@@ -1,0 +1,16 @@
+{
+  "seed": "deterministic",
+  "threads": 1,
+  "created_utc": "2026-12-20T14:53:20+00:00",
+  "budget_cpu_s": 240,
+  "shared": "bank preparation",
+  "target": 2.9485269238856113,
+  "sources": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r15a_bank/pool.npy": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "experiments/runs/r18a_alternate/pool.npy": "c7b46520cd099a026c5dc16e512519b0755231415b30cb3dc20265bd37272894",
+    "experiments/runs/r19c_bank/pool.npy": "f8afe16a9e88034bb0bb3e16956c38da16ca290a55fc30184155828a57b5731f",
+    "experiments/r23/rank23.py": "bde4015096010a18ac3660ffe90816153a8ea21ed0d568059d8be91844adf05f",
+    "experiments/r23/corner.py": "a3c519b56dfc7ebae5bbda414bed992e5ded4caf7dfa18f4dea3ab067dc8e3f7"
+  }
+}

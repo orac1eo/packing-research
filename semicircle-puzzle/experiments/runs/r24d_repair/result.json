@@ -1,0 +1,249 @@
+{
+  "results": [
+    {
+      "index": [
+        172,
+        0,
+        0
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 16,
+        "pair_prunes": 15
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        172,
+        0,
+        1
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 16,
+        "pair_prunes": 15
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        172,
+        0,
+        2
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 16,
+        "pair_prunes": 15
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        172,
+        0,
+        3
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 16,
+        "pair_prunes": 15
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        172,
+        0,
+        4
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 16,
+        "pair_prunes": 15
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        172,
+        0,
+        5
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 16,
+        "pair_prunes": 15
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        229,
+        0,
+        0
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 23,
+        "pair_prunes": 20
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        229,
+        0,
+        1
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 23,
+        "pair_prunes": 20
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        229,
+        0,
+        2
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 23,
+        "pair_prunes": 20
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        229,
+        0,
+        3
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 19,
+        "pair_prunes": 16,
+        "wall_prunes": 1
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        229,
+        0,
+        4
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 19,
+        "pair_prunes": 16,
+        "wall_prunes": 1
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        229,
+        0,
+        5
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 19,
+        "pair_prunes": 16,
+        "wall_prunes": 1
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        345,
+        0,
+        0
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 19,
+        "pair_prunes": 15,
+        "wall_prunes": 3
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        345,
+        0,
+        1
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 19,
+        "pair_prunes": 15,
+        "wall_prunes": 3
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        345,
+        0,
+        2
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 19,
+        "pair_prunes": 15,
+        "wall_prunes": 3
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        345,
+        0,
+        3
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 19,
+        "pair_prunes": 15,
+        "wall_prunes": 3
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        345,
+        2,
+        0
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 19,
+        "pair_prunes": 15,
+        "wall_prunes": 3
+      },
+      "cuts": 55
+    },
+    {
+      "index": [
+        345,
+        2,
+        1
+      ],
+      "witness": null,
+      "counts": {
+        "nodes": 19,
+        "pair_prunes": 15,
+        "wall_prunes": 3
+      },
+      "cuts": 55
+    }
+  ],
+  "wall_s": 43.30232689300101,
+  "cpu_s": 42.1395214
+}

@@ -1,0 +1,58 @@
+{
+  "run_id": "r23c_s2303",
+  "created_utc": "2026-12-20T14:53:53+00:00",
+  "method": "Corner translation fit",
+  "hypothesis": "Corner translation fit can improve on the accepted radius",
+  "command": ".venv/bin/python experiments/r23/pilot23.py 2303",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r23/pilot23.py": "dae7cf61a9139c7577951147a9ae96e8dc8feb37cfa2af3906692316cf663828",
+    "experiments/r23/corner.py": "a3c519b56dfc7ebae5bbda414bed992e5ded4caf7dfa18f4dea3ab067dc8e3f7",
+    "experiments/r23/rank23.py": "bde4015096010a18ac3660ffe90816153a8ea21ed0d568059d8be91844adf05f",
+    "experiments/r21/directions.py": "3dcf043fdf370e645b70a88338579019db8a36031189b4cea28a948e1b88039d",
+    "experiments/r21/joint.cpp": "3ff08bf98ad4a87ed20ae8419e20cfce2a4365684b190dae07b7adef000b4976",
+    "experiments/r19/slices.py": "f30483e0513ad389fde10d29c542d1d393d3f7cddef961faf33851dff3d34479",
+    "experiments/r19/run_slices.py": "42960f362e3085ce8690331184bcf994a7a2160e6939d1f2906ca7b1800d4a65",
+    "experiments/r17b/project.py": "888bd63722d134b0a585efa02af3b31423531012cab04933e046f73efc9fee6a",
+    "experiments/r17b/curvature.py": "eba31b82b3b841021942cf6245bf3aae88b6a68247e01cb4d7e3285daead1d0f",
+    "experiments/r15/search.py": "a102d8add6f2a393d270c15509a01b72dffbd3e0ca93d728bf0c9d7a7ab8ebe7",
+    "experiments/r14b/pose.py": "a39767aab6903d4543e2122568cd083973ac5141334299f31999e76202f0abd9",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e"
+  },
+  "config": {
+    "seed": 2303,
+    "budget_s": 300,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "workers": 6,
+    "part": 2,
+    "settings": [
+      505,
+      0.0077,
+      940,
+      0,
+      0
+    ],
+    "kernel": {
+      "radius": 0.075,
+      "limit": 125000,
+      "count": 3,
+      "reuse": 530
+    },
+    "pool": "experiments/runs/r23c_bank/pool.npy",
+    "pool_sha256": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "modes_sha256": "cfaddf2c0f83982dedd68b668e2d5632c0a0f274d70e3c3d57b2ff669e12e60a",
+    "initial_sha256": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0"
+  },
+  "config_sha256": "5f1a7b40952cb0089bbc50600264d4e10d4a96b438ace0882628dea5acd11fa6"
+}

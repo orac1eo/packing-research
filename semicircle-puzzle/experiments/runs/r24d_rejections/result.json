@@ -1,0 +1,227 @@
+{
+  "rows": [
+    {
+      "file": "rejected_172_0_0.json",
+      "sha256": "11a63644342c4aaab39f609a67ff6c98b2de119dc7dfc11751ce4019d720fa80",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 7 overlap",
+        "Semicircles 7 and 12 overlap",
+        "Semicircles 12 and 13 overlap",
+        "Semicircles 13 and 14 overlap"
+      ],
+      "geometric_radius": 2.9485269133747503
+    },
+    {
+      "file": "rejected_172_0_1.json",
+      "sha256": "e40394d13c0dd24808d864b2042726a5dc56c69a24b3b3e9535000c62e7ebb4d",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 7 overlap",
+        "Semicircles 7 and 12 overlap",
+        "Semicircles 12 and 13 overlap",
+        "Semicircles 13 and 14 overlap"
+      ],
+      "geometric_radius": 2.9485269133747503
+    },
+    {
+      "file": "rejected_172_0_2.json",
+      "sha256": "698d81b71f299f18bfe05c4463e5f63f8afaca343d99da3d1da20a9b91b66b27",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 7 overlap",
+        "Semicircles 7 and 12 overlap",
+        "Semicircles 10 and 13 overlap",
+        "Semicircles 12 and 13 overlap",
+        "Semicircles 13 and 14 overlap"
+      ],
+      "geometric_radius": 2.9485269133747503
+    },
+    {
+      "file": "rejected_172_0_3.json",
+      "sha256": "8e9d64fbacc0daefb8f975553577ef288fcd1aaee7f110d98dcaa6ce03b46906",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 7 overlap",
+        "Semicircles 7 and 12 overlap",
+        "Semicircles 12 and 13 overlap",
+        "Semicircles 13 and 14 overlap"
+      ],
+      "geometric_radius": 2.9485269133747503
+    },
+    {
+      "file": "rejected_172_0_4.json",
+      "sha256": "8be5d53326847fcf167aaa52f1fc6e4b2b7dcc9fb4dd054e26a271d9f4d42ec6",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 7 overlap",
+        "Semicircles 7 and 12 overlap",
+        "Semicircles 12 and 13 overlap",
+        "Semicircles 13 and 14 overlap"
+      ],
+      "geometric_radius": 2.9485269133747503
+    },
+    {
+      "file": "rejected_172_0_5.json",
+      "sha256": "12d5343d594d4c534495abc930d9a3f7d5c8e4c21a87fb8910d24c73842fe478",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 7 overlap",
+        "Semicircles 7 and 12 overlap",
+        "Semicircles 10 and 13 overlap",
+        "Semicircles 12 and 13 overlap",
+        "Semicircles 13 and 14 overlap"
+      ],
+      "geometric_radius": 2.9485269133747503
+    },
+    {
+      "file": "rejected_229_0_0.json",
+      "sha256": "4716fceb87ee369f834a79c129888d0dbe29c4a925d7827fa026611e0d8c0549",
+      "valid": false,
+      "errors": [
+        "Semicircles 4 and 5 overlap",
+        "Semicircles 7 and 13 overlap",
+        "Semicircles 10 and 13 overlap",
+        "Semicircles 12 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485268936550026
+    },
+    {
+      "file": "rejected_229_0_1.json",
+      "sha256": "340b5bb6e2aa17dc67e5a1248f09737e3d63039c8d7c5c29670bd1fd03c4fe8a",
+      "valid": false,
+      "errors": [
+        "Semicircles 4 and 5 overlap",
+        "Semicircles 7 and 13 overlap",
+        "Semicircles 10 and 13 overlap",
+        "Semicircles 12 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485268936550026
+    },
+    {
+      "file": "rejected_229_0_2.json",
+      "sha256": "d7bb025dbcf69febf2464a521d8a51cd8b270b7ec328616f5b91a568aae05511",
+      "valid": false,
+      "errors": [
+        "Semicircles 4 and 5 overlap",
+        "Semicircles 7 and 13 overlap",
+        "Semicircles 10 and 13 overlap",
+        "Semicircles 12 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485268936550026
+    },
+    {
+      "file": "rejected_229_0_3.json",
+      "sha256": "dcd9c46e8680e637344adde2d7a87bd5eb11210ec3f93e6a7ab5e25e24ec667d",
+      "valid": false,
+      "errors": [
+        "Semicircles 4 and 5 overlap",
+        "Semicircles 7 and 13 overlap",
+        "Semicircles 10 and 13 overlap",
+        "Semicircles 12 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485268936550026
+    },
+    {
+      "file": "rejected_229_0_4.json",
+      "sha256": "78575044f406ccfa2e0e6b8e7e89b5b6790d2927f83f81fabf4e2e37015dfa45",
+      "valid": false,
+      "errors": [
+        "Semicircles 4 and 5 overlap",
+        "Semicircles 7 and 13 overlap",
+        "Semicircles 10 and 13 overlap",
+        "Semicircles 12 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485268936550026
+    },
+    {
+      "file": "rejected_229_0_5.json",
+      "sha256": "b4fbcd0a14c0c44437e182aedcdddc8d7f67e20e19139f854e8f0f92c64ba0bb",
+      "valid": false,
+      "errors": [
+        "Semicircles 4 and 5 overlap",
+        "Semicircles 7 and 13 overlap",
+        "Semicircles 10 and 13 overlap",
+        "Semicircles 12 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485268936550026
+    },
+    {
+      "file": "rejected_345_0_0.json",
+      "sha256": "38efff9af5524dd44e0649c80741c507661b41cc2498b4f1a53276850ddd966c",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 3 overlap",
+        "Semicircles 0 and 6 overlap",
+        "Semicircles 3 and 13 overlap",
+        "Semicircles 7 and 13 overlap",
+        "Semicircles 10 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485269228957427
+    },
+    {
+      "file": "rejected_345_0_1.json",
+      "sha256": "c7c52365ac96fe3754110ee5887126343b348276382143a220db7d01943d6260",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 3 overlap",
+        "Semicircles 0 and 6 overlap",
+        "Semicircles 3 and 13 overlap",
+        "Semicircles 7 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485269228957427
+    },
+    {
+      "file": "rejected_345_0_2.json",
+      "sha256": "71528ab65be8deaec21f6add4a316033bcb5cbdb9f05937dfe3805b5db9d3cd4",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 3 overlap",
+        "Semicircles 0 and 6 overlap",
+        "Semicircles 3 and 13 overlap",
+        "Semicircles 7 and 13 overlap",
+        "Semicircles 10 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485269228957423
+    },
+    {
+      "file": "rejected_345_0_3.json",
+      "sha256": "455fa97d15074ea525e9e22b9446154ade91b91fcdb30cfed8b75ce3c15d7ba4",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 3 overlap",
+        "Semicircles 0 and 6 overlap",
+        "Semicircles 3 and 13 overlap",
+        "Semicircles 7 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485269228957423
+    },
+    {
+      "file": "rejected_345_2_0.json",
+      "sha256": "a0a07bf9842dabeafe00e20f42e500b2e274a539e4dc0135ff3aeeaa1021611b",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 3 overlap",
+        "Semicircles 0 and 6 overlap",
+        "Semicircles 3 and 13 overlap",
+        "Semicircles 7 and 13 overlap",
+        "Semicircles 10 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485269228957427
+    },
+    {
+      "file": "rejected_345_2_1.json",
+      "sha256": "3e3020a8bb282bd0b82b8b3317c2ff0f306b0704582c3558e64779e82ef954e1",
+      "valid": false,
+      "errors": [
+        "Semicircles 0 and 3 overlap",
+        "Semicircles 0 and 6 overlap",
+        "Semicircles 3 and 13 overlap",
+        "Semicircles 7 and 13 overlap"
+      ],
+      "geometric_radius": 2.9485269228957427
+    }
+  ],
+  "wall_s": 7.459308276000229,
+  "cpu_s": 7.4578032
+}

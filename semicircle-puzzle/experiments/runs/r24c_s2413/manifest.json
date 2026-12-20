@@ -1,0 +1,62 @@
+{
+  "run_id": "r24c_s2413",
+  "created_utc": "2026-12-20T15:02:25+00:00",
+  "method": "Complementary frames",
+  "hypothesis": "Complementary frames can improve on the accepted radius",
+  "command": ".venv/bin/python experiments/r24/pilot24.py 2413",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r24/pilot24.py": "87e7a2f8614ced10893ba5d5f3bb3be40d06dc29e56e24a8a71d8be52a56c94f",
+    "experiments/r24/geometric.py": "4e0994cd1e4ac6a3c3771f604c9c67f75ff18b10ed59e1a06fd61527aaf97f38",
+    "experiments/r24/rescan.py": "070ea0d093ae4f20dc3c50d6650d5b043dd52ebf2d9493e33e9829f17a93a1ef",
+    "experiments/r24/four.cpp": "2f1c50ba7bf3d15ceb0a6fc24fbba2e6fe069546958c167d7809cda81890daab",
+    "experiments/r23/corner.py": "a3c519b56dfc7ebae5bbda414bed992e5ded4caf7dfa18f4dea3ab067dc8e3f7",
+    "experiments/r23/rank23.py": "bde4015096010a18ac3660ffe90816153a8ea21ed0d568059d8be91844adf05f",
+    "experiments/r21/directions.py": "3dcf043fdf370e645b70a88338579019db8a36031189b4cea28a948e1b88039d",
+    "experiments/r21/joint.cpp": "3ff08bf98ad4a87ed20ae8419e20cfce2a4365684b190dae07b7adef000b4976",
+    "experiments/r19/slices.py": "b98c39df12b38f55ee9e2cfaef3304a4e994bc4c7c9a54f6d7e6eb092a5b1387",
+    "experiments/r19/run_slices.py": "42960f362e3085ce8690331184bcf994a7a2160e6939d1f2906ca7b1800d4a65",
+    "experiments/r17b/project.py": "888bd63722d134b0a585efa02af3b31423531012cab04933e046f73efc9fee6a",
+    "experiments/r17b/curvature.py": "eba31b82b3b841021942cf6245bf3aae88b6a68247e01cb4d7e3285daead1d0f",
+    "experiments/r15/search.py": "a102d8add6f2a393d270c15509a01b72dffbd3e0ca93d728bf0c9d7a7ab8ebe7",
+    "experiments/r14b/pose.py": "a39767aab6903d4543e2122568cd083973ac5141334299f31999e76202f0abd9",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e"
+  },
+  "config": {
+    "seed": 2413,
+    "budget_s": 240,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "workers": 3,
+    "part": 2,
+    "skip": 26660,
+    "settings": [
+      410,
+      0.007,
+      825,
+      -150,
+      -80
+    ],
+    "kernel": {
+      "radius": 0.072,
+      "limit": 130000,
+      "count": 3,
+      "reuse": 620
+    },
+    "pool": "experiments/runs/r23c_bank/pool.npy",
+    "pool_sha256": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "modes_sha256": "cfaddf2c0f83982dedd68b668e2d5632c0a0f274d70e3c3d57b2ff669e12e60a",
+    "initial_sha256": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0"
+  },
+  "config_sha256": "37de9392b27e6012b0e8b4d7708a4eb84b9354900b0a63b06f09e1175b985fd7"
+}

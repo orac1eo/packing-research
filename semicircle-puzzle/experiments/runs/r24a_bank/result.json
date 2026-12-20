@@ -1,0 +1,12 @@
+{
+  "angles": 6283185,
+  "eligible": 519403,
+  "new": 120469,
+  "new_angles": 86868,
+  "min_price": 0.07160989557001912,
+  "below_015": 657,
+  "retained": 120469,
+  "pool_sha256": "28ed96acabee4057c7a053b8c1c422d61d7f7ebc18b78a05d8700ad37e78d687",
+  "wall_s": 18.707728335000866,
+  "cpu_s": 102.6491639
+}

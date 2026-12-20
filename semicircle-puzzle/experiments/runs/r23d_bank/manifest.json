@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-20T14:54:58+00:00",
+  "seed": "deterministic",
+  "budget_cpu_s": 240,
+  "shared": "bank preparation",
+  "threads": 1,
+  "sources": {
+    "experiments/runs/r23a_radius/ranking/marker.json": "4a68c76b3058d74e9d80f07ef16a9946249d00c70e0b054f6d0217ed855fe061",
+    "experiments/runs/r23a_radius/ranking/control.json": "977aef309c691903b81371edfdc2d0499f7a426d311b3a353ecedb1f31133b44",
+    "experiments/runs/r15a_bank/pool.npy": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "experiments/r23/nearby.py": "ed212666baafaf8e75d82a8e24b20eb106844aa2b85bac88106d68ca8908412e"
+  },
+  "width": 175,
+  "radius": 2.948526931599013,
+  "target": 2.9485269238856113
+}

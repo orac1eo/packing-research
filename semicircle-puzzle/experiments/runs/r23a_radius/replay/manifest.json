@@ -1,0 +1,48 @@
+{
+  "run_id": "replay",
+  "created_utc": "2026-12-20T14:52:35.994447+00:00",
+  "hypothesis": "Three-center support may distinguish promising angular frames",
+  "method": "Compare target circle intersections with the integer lattice",
+  "revision": "d8b5d61",
+  "platform": "x86_64",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "config": {
+    "seed": "deterministic",
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "budget_cpu_s": 360,
+    "shift": [
+      450,
+      110
+    ],
+    "tangent_axis_limit": 480,
+    "probes": [
+      "2.948526931599013",
+      "2.9485269238856113",
+      "2.9485269223206113",
+      "2.9485269226336113",
+      "2.9485269229466113",
+      "2.9485269232596113",
+      "2.9485269235726113",
+      "2.9485269241986113",
+      "2.9485269245116113",
+      "2.9485269248246113",
+      "2.9485269251376113",
+      "2.9485269254506113"
+    ],
+    "pool_sha256": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "initial_sha256": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "expected": "Recover the control and few fixed-wall hits"
+  },
+  "config_sha256": "01149764eee0393f97c6afa8180348de0cc0166a2c0ee2a5120294cfdaa82307",
+  "scripts": {
+    "experiments/r23/radius.cpp": "5eea62f253fe1274035d3dc7caa216362bd3921a8619e46ff7d48490a39c60be",
+    "experiments/r23/radius.py": "79e59cbc8155df15957cf142fc6278472dacb5e2735ffdb25cf69d6fd765ed71",
+    "experiments/r15/search.py": "a102d8add6f2a393d270c15509a01b72dffbd3e0ca93d728bf0c9d7a7ab8ebe7"
+  }
+}

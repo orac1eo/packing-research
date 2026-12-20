@@ -1,0 +1,351 @@
+{
+  "frames": 200000,
+  "probes": [
+    {
+      "target": "2.948526931599013",
+      "prefilter": 7434,
+      "all": {
+        "within_1e-12": 1077,
+        "within_1e-13": 124,
+        "within_1e-14": 18,
+        "nearest": {
+          "index": 188728,
+          "dx": -382,
+          "dy": -248,
+          "error": 1.677002335027e-15,
+          "margin_micro": 0.07081982865929604
+        }
+      },
+      "fixed": {
+        "within_1e-12": 161,
+        "within_1e-13": 15,
+        "within_1e-14": 3,
+        "nearest": {
+          "index": 188728,
+          "dx": -382,
+          "dy": -248,
+          "error": 1.677002335027e-15,
+          "margin_micro": 0.07081982865929604
+        }
+      }
+    },
+    {
+      "target": "2.9485269238856113",
+      "prefilter": 7972,
+      "all": {
+        "within_1e-12": 1168,
+        "within_1e-13": 113,
+        "within_1e-14": 10,
+        "nearest": {
+          "index": 28753,
+          "dx": -349,
+          "dy": -400,
+          "error": -5.134379981539e-15,
+          "margin_micro": -0.1057009706273675
+        }
+      },
+      "fixed": {
+        "within_1e-12": 232,
+        "within_1e-13": 19,
+        "within_1e-14": 0,
+        "nearest": {
+          "index": 68085,
+          "dx": 344,
+          "dy": 218,
+          "error": -2.6288015642372e-14,
+          "margin_micro": 0.005423779599368572
+        }
+      }
+    },
+    {
+      "target": "2.9485269223206113",
+      "prefilter": 7600,
+      "all": {
+        "within_1e-12": 1135,
+        "within_1e-13": 125,
+        "within_1e-14": 10,
+        "nearest": {
+          "index": 32544,
+          "dx": 62,
+          "dy": -172,
+          "error": -6.810872384e-17,
+          "margin_micro": -0.3941048779524863
+        }
+      },
+      "fixed": {
+        "within_1e-12": 206,
+        "within_1e-13": 29,
+        "within_1e-14": 2,
+        "nearest": {
+          "index": 56479,
+          "dx": 3,
+          "dy": 1,
+          "error": -4.632552400715e-15,
+          "margin_micro": 0.019187356811016798
+        }
+      }
+    },
+    {
+      "target": "2.9485269226336113",
+      "prefilter": 7663,
+      "all": {
+        "within_1e-12": 1097,
+        "within_1e-13": 110,
+        "within_1e-14": 7,
+        "nearest": {
+          "index": 5095,
+          "dx": -48,
+          "dy": -65,
+          "error": 1.212706039741e-15,
+          "margin_micro": 0.052280754782259464
+        }
+      },
+      "fixed": {
+        "within_1e-12": 176,
+        "within_1e-13": 30,
+        "within_1e-14": 1,
+        "nearest": {
+          "index": 5095,
+          "dx": -48,
+          "dy": -65,
+          "error": 1.212706039741e-15,
+          "margin_micro": 0.052280754782259464
+        }
+      }
+    },
+    {
+      "target": "2.9485269229466113",
+      "prefilter": 7598,
+      "all": {
+        "within_1e-12": 1101,
+        "within_1e-13": 119,
+        "within_1e-14": 17,
+        "nearest": {
+          "index": 192769,
+          "dx": -173,
+          "dy": -285,
+          "error": 3.8006922045e-16,
+          "margin_micro": 0.045319251250475645
+        }
+      },
+      "fixed": {
+        "within_1e-12": 214,
+        "within_1e-13": 31,
+        "within_1e-14": 9,
+        "nearest": {
+          "index": 192769,
+          "dx": -173,
+          "dy": -285,
+          "error": 3.8006922045e-16,
+          "margin_micro": 0.045319251250475645
+        }
+      }
+    },
+    {
+      "target": "2.9485269232596113",
+      "prefilter": 7761,
+      "all": {
+        "within_1e-12": 1124,
+        "within_1e-13": 120,
+        "within_1e-14": 8,
+        "nearest": {
+          "index": 151996,
+          "dx": 24,
+          "dy": -327,
+          "error": -1.534092468075e-15,
+          "margin_micro": -0.657448420766741
+        }
+      },
+      "fixed": {
+        "within_1e-12": 211,
+        "within_1e-13": 16,
+        "within_1e-14": 1,
+        "nearest": {
+          "index": 136800,
+          "dx": 41,
+          "dy": 35,
+          "error": -6.573096136818e-15,
+          "margin_micro": 0.011723608244210482
+        }
+      }
+    },
+    {
+      "target": "2.9485269235726113",
+      "prefilter": 7744,
+      "all": {
+        "within_1e-12": 1150,
+        "within_1e-13": 116,
+        "within_1e-14": 15,
+        "nearest": {
+          "index": 58656,
+          "dx": -26,
+          "dy": -25,
+          "error": -6.06654892907e-16,
+          "margin_micro": 0.017163913697004318
+        }
+      },
+      "fixed": {
+        "within_1e-12": 230,
+        "within_1e-13": 16,
+        "within_1e-14": 5,
+        "nearest": {
+          "index": 58656,
+          "dx": -26,
+          "dy": -25,
+          "error": -6.06654892907e-16,
+          "margin_micro": 0.017163913697004318
+        }
+      }
+    },
+    {
+      "target": "2.9485269241986113",
+      "prefilter": 7565,
+      "all": {
+        "within_1e-12": 1092,
+        "within_1e-13": 108,
+        "within_1e-14": 10,
+        "nearest": {
+          "index": 6416,
+          "dx": -185,
+          "dy": 14,
+          "error": 6.4037842002e-17,
+          "margin_micro": -0.16749419318512082
+        }
+      },
+      "fixed": {
+        "within_1e-12": 172,
+        "within_1e-13": 11,
+        "within_1e-14": 1,
+        "nearest": {
+          "index": 44959,
+          "dx": -6,
+          "dy": -176,
+          "error": -6.45086830416e-15,
+          "margin_micro": 0.06915554497390985
+        }
+      }
+    },
+    {
+      "target": "2.9485269245116113",
+      "prefilter": 7549,
+      "all": {
+        "within_1e-12": 1124,
+        "within_1e-13": 114,
+        "within_1e-14": 12,
+        "nearest": {
+          "index": 144306,
+          "dx": 157,
+          "dy": -338,
+          "error": -8.535440149e-17,
+          "margin_micro": -0.12212857650592923
+        }
+      },
+      "fixed": {
+        "within_1e-12": 205,
+        "within_1e-13": 15,
+        "within_1e-14": 0,
+        "nearest": {
+          "index": 98755,
+          "dx": 285,
+          "dy": 56,
+          "error": 1.0799446657481e-14,
+          "margin_micro": 0.05001250095665455
+        }
+      }
+    },
+    {
+      "target": "2.9485269248246113",
+      "prefilter": 7645,
+      "all": {
+        "within_1e-12": 1081,
+        "within_1e-13": 120,
+        "within_1e-14": 7,
+        "nearest": {
+          "index": 93979,
+          "dx": -123,
+          "dy": -174,
+          "error": -8.3468842036e-16,
+          "margin_micro": -0.2644032803364098
+        }
+      },
+      "fixed": {
+        "within_1e-12": 180,
+        "within_1e-13": 18,
+        "within_1e-14": 1,
+        "nearest": {
+          "index": 18208,
+          "dx": -323,
+          "dy": 350,
+          "error": 9.796072799568e-15,
+          "margin_micro": 0.02474420377984643
+        }
+      }
+    },
+    {
+      "target": "2.9485269251376113",
+      "prefilter": 7716,
+      "all": {
+        "within_1e-12": 1124,
+        "within_1e-13": 118,
+        "within_1e-14": 14,
+        "nearest": {
+          "index": 165333,
+          "dx": 8,
+          "dy": 13,
+          "error": 3.075356445884e-15,
+          "margin_micro": 0.07626976678147912
+        }
+      },
+      "fixed": {
+        "within_1e-12": 156,
+        "within_1e-13": 16,
+        "within_1e-14": 4,
+        "nearest": {
+          "index": 165333,
+          "dx": 8,
+          "dy": 13,
+          "error": 3.075356445884e-15,
+          "margin_micro": 0.07626976678147912
+        }
+      }
+    },
+    {
+      "target": "2.9485269254506113",
+      "prefilter": 7629,
+      "all": {
+        "within_1e-12": 1097,
+        "within_1e-13": 113,
+        "within_1e-14": 6,
+        "nearest": {
+          "index": 52815,
+          "dx": -77,
+          "dy": 6,
+          "error": -1.101605782371e-15,
+          "margin_micro": -0.01599679235368967
+        }
+      },
+      "fixed": {
+        "within_1e-12": 193,
+        "within_1e-13": 24,
+        "within_1e-14": 1,
+        "nearest": {
+          "index": 76862,
+          "dx": 176,
+          "dy": 97,
+          "error": -2.815527033666e-15,
+          "margin_micro": 0.028243033215403557
+        }
+      }
+    }
+  ],
+  "lines_per_probe": 192200000,
+  "positive_control": {
+    "index": 37611,
+    "dx": 20,
+    "dy": 1,
+    "error": 1.18231040235347e-13,
+    "margin_micro": 0.09747295407578349
+  },
+  "wall_s": 18.99735160400087,
+  "cpu_s": 18.818013699999998
+}
