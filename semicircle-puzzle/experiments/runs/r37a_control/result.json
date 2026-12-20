@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "branch": 1,
+      "index": 41233,
+      "recovered": true,
+      "radius": 0.078,
+      "hits": 12,
+      "best_unrounded_mec": 2.9485269315991305,
+      "spread": 470
+    },
+    {
+      "branch": 1,
+      "index": 41233,
+      "recovered": true,
+      "radius": 0.082,
+      "hits": 12,
+      "best_unrounded_mec": 2.9485269315991305,
+      "spread": 380
+    },
+    {
+      "branch": 1,
+      "index": 41233,
+      "recovered": true,
+      "radius": 0.086,
+      "hits": 12,
+      "best_unrounded_mec": 2.9485269315991305,
+      "spread": 550
+    },
+    {
+      "branch": 0,
+      "index": 2044,
+      "recovered": true,
+      "radius": 0.078,
+      "hits": 6,
+      "best_unrounded_mec": 2.948526950268346,
+      "spread": 470
+    },
+    {
+      "branch": 0,
+      "index": 2044,
+      "recovered": true,
+      "radius": 0.082,
+      "hits": 6,
+      "best_unrounded_mec": 2.948526950268346,
+      "spread": 380
+    },
+    {
+      "branch": 0,
+      "index": 2044,
+      "recovered": true,
+      "radius": 0.086,
+      "hits": 6,
+      "best_unrounded_mec": 2.948526950268346,
+      "spread": 550
+    }
+  ],
+  "cpu_s": 1.1161256,
+  "wall_s": 1.1531072219986527
+}

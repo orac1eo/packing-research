@@ -1,0 +1,61 @@
+{
+  "recorded_utc": "2026-12-20T17:48:01+00:00",
+  "command": ".venv/bin/semipack preflight --online experiments/runs/r36b_replay/trial.json",
+  "candidate_sha256": "eb99bfc463cf777deae2f874e6e36dded024b1ae44884554981842d4c7f54a33",
+  "changed_angles": [],
+  "pinned": {
+    "valid": false,
+    "score": null,
+    "pairs": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        6,
+        11
+      ]
+    ]
+  },
+  "predicted": {
+    "valid": false,
+    "score": null,
+    "pairs": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        6,
+        11
+      ]
+    ]
+  },
+  "server": {
+    "valid": false,
+    "score": null,
+    "pairs": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        6,
+        11
+      ]
+    ]
+  },
+  "submitted": false
+}

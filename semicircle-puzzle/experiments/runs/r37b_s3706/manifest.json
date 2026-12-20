@@ -1,0 +1,31 @@
+{
+  "run_id": "r37b_s3706",
+  "created_utc": "2026-12-20T17:51:52+00:00",
+  "method": "Matched core projection",
+  "hypothesis": "Changing the shell at fixed core improves the grid.",
+  "command": ".venv/bin/python experiments/r37/pilot37.py 3706",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r27/packed.cpp": "fed22341630e6237cf34a992967d181228c70471b42a7146bfea05fe1a732425",
+    "experiments/r37/paired.py": "8b937afe643c5e7150047b48b396956ffc540e653ff6dffa2fe2aff5af983095",
+    "experiments/r37/pilot37.py": "1adbd490aa1753668928bf06fcf9cded73d5c35c4acb0bc7c155bad1eeb15041"
+  },
+  "config": {
+    "seed": 3706,
+    "budget_s": 210,
+    "radius": 0.08,
+    "target": 2.9485269242856114,
+    "bank": "03c376e3ed74776f54ef0985e0edbe4f196911a975af90d05a2d505409cb1607",
+    "block": 24000,
+    "part": 5,
+    "workers": 6,
+    "spread": 470,
+    "limit": 120000,
+    "tilts": 2,
+    "reuse": 1100
+  },
+  "config_sha256": "418ee87ef6b9609f393237e922316f5b54c06740418dc025efb536943063ebd6"
+}

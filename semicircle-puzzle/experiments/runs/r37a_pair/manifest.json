@@ -1,0 +1,14 @@
+{
+  "method": "Paired integer cores",
+  "budget_cpu_s": 120,
+  "started": "2026-12-20T17:50:39+00:00",
+  "hypothesis": "Repricing both shell completions changes the core ranking.",
+  "inputs": {
+    "experiments/runs/r35c_recenter/layout_0.json": "d013fa5984aa79e87927d680a3ccca14a5d8a03ea915bbace78e20fae5dbed41",
+    "experiments/runs/r35a_compare/b.json": "ce559f09551c26ac6f89f38207febf435c03c0c71af76d00192edbb8b8f11084",
+    "experiments/runs/r9b_angles/joint.json": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "experiments/runs/r23c_bank/pool.npy": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "experiments/runs/r36a_bank/pool.npy": "40145c984aac238fe9c9e6c7e12de3941699e1c0ee51314cf7ee1349401fb00c",
+    "experiments/r37/paired.py": "8b937afe643c5e7150047b48b396956ffc540e653ff6dffa2fe2aff5af983095"
+  }
+}

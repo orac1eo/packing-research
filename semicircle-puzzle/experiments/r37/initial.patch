@@ -1,0 +1,27 @@
+--- experiments/r37/pilot37.py
++++ experiments/r37/pilot37.py
+@@ -36,11 +35,0 @@
+-    search(
+-        out,
+-        cfg,
+-        Paired,
+-        "Matched core projection",
+-        "Changing the shell at fixed core improves the grid.",
+-        [PACKED],
+-    )
+-
+-
+-def search(out, cfg, model, method, hypothesis, files):
+@@ -51,3 +40,3 @@
+-        method,
+-        hypothesis,
+-        [*files, Path("experiments/r37/paired.py"), Path("experiments/r37/pilot37.py")],
++        "Matched core projection",
++        "Changing the shell at fixed core improves the grid.",
++        [PACKED, Path("experiments/r37/paired.py"), Path("experiments/r37/pilot37.py")],
+@@ -57 +46 @@
+-    models = [model(k, cfg["spread"]) for k in range(2)]
++    models = [Paired(k, cfg["spread"]) for k in range(2)]
+@@ -127 +116 @@
+-    print(cfg["seed"], len(indices), counts, best)
++    print(seed, len(indices), counts, best)

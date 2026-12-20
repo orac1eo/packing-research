@@ -1,0 +1,93 @@
+\subsection{Matched integer cores and the number of moving bodies}
+\label{sec:paired37}
+
+We compared the two branches of Section~\ref{sec:switch36} at a
+common set of printed centers. A stored offset refers to a particular
+rounded reference, which changes between charts. We therefore decoded
+each entry to the microradian angle of body 1, the eight integer
+components of the centers of bodies $2,8,11,9$ relative to body 1,
+and the microradian angle of 9. Of the 200,000 alternate and 415,478
+established assignments, 198,231 were common to both. Each of the
+417,247 distinct tuples received the better of two estimated costs,
+including the signed tilt cost of pair $0,3$. Extending the same
+64,764 tuples on both graphs gave 67 alternate and 50 established
+leaves. None passed the area test. Sixteen established leaves had
+enclosing radius below the leader's score. These counts include
+repeated radii.
+
+\paragraph{A conditional support bound.}
+The alternate grid at index 9353 of the round 36 bank had radius
+$2.9485268982654116$. Both the pinned scorer and the server rejected
+the three disjoint pairs $0,4$ and $3,10$ and $6,11$. In the exact
+polygon model with true half-disk containment, reaching the leading
+radius within seven grid steps per component requires moving at least
+twelve bodies.
+
+To obtain this bound, we generated necessary inequalities on the
+30 near contacts at width seven, including thirteen additional
+slopes on the opposed diameters. After projecting out continuous
+translation of the enclosure, we wrote the integer increments in
+absolute coordinates. This last step matters because a common shift
+can change the number of bodies that move. Each pose domain consists
+of integer triples. At any node the number of domains missing the zero
+triple is a lower bound on the number of moved bodies. Split a domain
+containing zero and another triple into the singleton zero and its
+complement. These two cases are exhaustive. Discard the second case
+if fixing one more moving body would violate the cap. When all such
+splits are resolved, use ordinary pose branching.
+
+The search at a cap of eleven exhausted 31,823 nodes. The twelve-body
+test timed out. Independently, an unrestricted three-step test
+excluded the full box in 38,101 nodes. The four-step unrestricted
+test did not finish. Neither result concerns arbitrary displacements
+or models the judge's floating-point arithmetic.
+
+\subsection{Directional contact costs in the search tree}
+\label{sec:curved38}
+
+Let $d$ denote the triangular residual vector in the 31-dimensional
+fit. Project the pose displacement onto the two lowest-curvature
+modes, measured in units of 400 grid steps, giving $t=t_0+Vd$.
+For each pair fit a symmetric matrix $H$ to six equality restorations
+and require the linear slack to be at least $t^\top Ht$, up to a
+numerical allowance. Write $h=\max(0,-\lambda_{\min}(H))$. The
+search imposes $\|t\|\le 820/400$, so the largest possible gain
+over the linear test is bounded by $h(820/400)^2$ in the fit.
+
+Suppose the remaining squared residual budget is $L$ and $V_k$
+contains the columns for the $k$ unassigned coordinates. The unknown
+shift $e$ in the current projected displacement $t$ satisfies
+$\|e\|\le\rho=\sqrt{L}\,\|V_k\|_2$. Expansion yields
+\[
+(t+e)^\top H(t+e) \ge t^\top Ht -2\rho\|Ht\| - h\rho^2 .
+\]
+With eight or fewer coordinates remaining, we compare this lower
+bound with the largest remaining linear slack allowed by
+Cauchy--Schwarz. This bound holds for the fit. Its approximation
+error on polygon areas is a separate issue.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+Length & Linear error & Quadratic error & Linear passes & Quadratic passes \\
+\midrule
+200 & 0.00873 & 0.000153 & 0/24 & 24/24 \\
+500 & 0.05457 & 0.000918 & 0/24 & 21/24 \\
+800 & 0.13983 & 0.002290 & 0/24 & 14/24 \\
+\bottomrule
+\end{tabular}
+\end{center}
+At each length we restored twelve held-out directions per graph
+without rounding. Errors are medians of the largest absolute pair
+error in millionths of length. Passes concern the pair screen alone.
+On 103 matched integer tuples per graph, including relaxed controls,
+the new screen removed sixteen false positives and introduced two
+others. Both methods kept the same fourteen leaves that passed
+the polygon patch tests.
+
+Two subsequent searches visited 106,757 and 15,570 tuples,
+respectively, with overlapping prefixes and different parameters.
+Neither returned a complete leaf. These negative results leave
+open the effects of omitted core assignments, large displacements
+and errors in the fitted costs. The thirteen missed continuous
+controls illustrate the last limitation.

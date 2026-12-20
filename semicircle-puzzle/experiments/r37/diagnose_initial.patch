@@ -1,0 +1,8 @@
+--- experiments/r37/diagnose.py
++++ experiments/r37/diagnose.py
+@@ -38 +38 @@
+-        slack[30:] += g.a[30:, 45:47] @ ((m.state.placements[1, :2] - g.original[1, :2]) * 1e6)
++        slack[30:] -= g.a[30:, 45:47] @ ((m.state.placements[1, :2] - g.original[1, :2]) * 1e6)
+@@ -45 +45 @@
+-    out = RUNS / "r37a_corrected"
++    out = RUNS / "r37a_response"

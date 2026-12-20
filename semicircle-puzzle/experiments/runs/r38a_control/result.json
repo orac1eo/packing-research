@@ -1,0 +1,186 @@
+{
+  "records": [
+    {
+      "graph": 1,
+      "index": 41233,
+      "method": "Paired",
+      "radius": 0.063,
+      "nodes": 1873,
+      "pass": 12,
+      "same": true,
+      "leaves": 12
+    },
+    {
+      "graph": 1,
+      "index": 41233,
+      "method": "Paired",
+      "radius": 0.071,
+      "nodes": 4571,
+      "pass": 12,
+      "same": true,
+      "leaves": 12
+    },
+    {
+      "graph": 1,
+      "index": 41233,
+      "method": "Paired",
+      "radius": 0.078,
+      "nodes": 9881,
+      "pass": 12,
+      "same": true,
+      "leaves": 12
+    },
+    {
+      "graph": 1,
+      "index": 41233,
+      "method": "Curved",
+      "radius": 0.063,
+      "nodes": 1932,
+      "pass": 12,
+      "same": true,
+      "leaves": 12
+    },
+    {
+      "graph": 1,
+      "index": 41233,
+      "method": "Curved",
+      "radius": 0.071,
+      "nodes": 4836,
+      "pass": 12,
+      "same": true,
+      "leaves": 12
+    },
+    {
+      "graph": 1,
+      "index": 41233,
+      "method": "Curved",
+      "radius": 0.078,
+      "nodes": 10504,
+      "pass": 12,
+      "same": true,
+      "leaves": 12
+    },
+    {
+      "graph": 0,
+      "index": 2044,
+      "method": "Paired",
+      "radius": 0.063,
+      "nodes": 1227,
+      "pass": 3,
+      "same": true,
+      "leaves": 6
+    },
+    {
+      "graph": 0,
+      "index": 2044,
+      "method": "Paired",
+      "radius": 0.071,
+      "nodes": 2735,
+      "pass": 3,
+      "same": true,
+      "leaves": 6
+    },
+    {
+      "graph": 0,
+      "index": 2044,
+      "method": "Paired",
+      "radius": 0.078,
+      "nodes": 5672,
+      "pass": 3,
+      "same": true,
+      "leaves": 6
+    },
+    {
+      "graph": 0,
+      "index": 2044,
+      "method": "Curved",
+      "radius": 0.063,
+      "nodes": 1199,
+      "pass": 3,
+      "same": true,
+      "leaves": 5
+    },
+    {
+      "graph": 0,
+      "index": 2044,
+      "method": "Curved",
+      "radius": 0.071,
+      "nodes": 2678,
+      "pass": 3,
+      "same": true,
+      "leaves": 5
+    },
+    {
+      "graph": 0,
+      "index": 2044,
+      "method": "Curved",
+      "radius": 0.078,
+      "nodes": 5549,
+      "pass": 3,
+      "same": true,
+      "leaves": 5
+    },
+    {
+      "graph": 0,
+      "index": 10778,
+      "method": "Paired",
+      "radius": 0.063,
+      "nodes": 1403,
+      "pass": 0,
+      "same": false,
+      "leaves": 0
+    },
+    {
+      "graph": 0,
+      "index": 10778,
+      "method": "Paired",
+      "radius": 0.071,
+      "nodes": 3066,
+      "pass": 0,
+      "same": false,
+      "leaves": 0
+    },
+    {
+      "graph": 0,
+      "index": 10778,
+      "method": "Paired",
+      "radius": 0.078,
+      "nodes": 6309,
+      "pass": 0,
+      "same": false,
+      "leaves": 0
+    },
+    {
+      "graph": 0,
+      "index": 10778,
+      "method": "Curved",
+      "radius": 0.063,
+      "nodes": 1309,
+      "pass": 0,
+      "same": false,
+      "leaves": 0
+    },
+    {
+      "graph": 0,
+      "index": 10778,
+      "method": "Curved",
+      "radius": 0.071,
+      "nodes": 2925,
+      "pass": 0,
+      "same": false,
+      "leaves": 0
+    },
+    {
+      "graph": 0,
+      "index": 10778,
+      "method": "Curved",
+      "radius": 0.078,
+      "nodes": 5992,
+      "pass": 0,
+      "same": false,
+      "leaves": 0
+    }
+  ],
+  "wall_s": 2.5220615549987997,
+  "cpu_s": 1.1756194000000002
+}

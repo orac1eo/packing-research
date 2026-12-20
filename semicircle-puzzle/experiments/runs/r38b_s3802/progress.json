@@ -1,0 +1,20 @@
+{
+  "frames": 17001,
+  "counts": [
+    {
+      "nodes": 7769867,
+      "leaves": 0,
+      "capped": 0
+    },
+    {
+      "nodes": 7763211,
+      "leaves": 0,
+      "capped": 0
+    }
+  ],
+  "best": 2.948526931599013,
+  "nearest": [
+    null,
+    null
+  ]
+}

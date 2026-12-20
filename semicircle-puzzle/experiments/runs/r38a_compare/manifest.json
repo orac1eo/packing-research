@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-20T17:59:19+00:00",
+  "method": "Matched leaf comparison",
+  "hypothesis": "The curved screen removes previously observed false positives.",
+  "budget_cpu_s": 75,
+  "inputs": {
+    "experiments/runs/r37b_s3701/search.json": "1150767e3f9847a12df8ed9443b898b08956757e4087c9d12c7868174240af42",
+    "experiments/runs/r37b_s3702/search.json": "b6221653c09945401dbc296dc682e40eb1a2adcc236e701e1b9127378d4bcaaa",
+    "experiments/runs/r37b_s3703/search.json": "a17c54749ebf4425c07eed0532bf67c9966a632b7a5f4b5076d3374cb3554967",
+    "experiments/runs/r37b_s3704/search.json": "e523615b309016394cce6fe4abfcd4766a15186f49b754b4cb4693a7e5d6961c",
+    "experiments/runs/r37b_s3705/search.json": "7f2e48de0847c53215d6363574061076c0d2a293d7e9d1d9fa7e287f551f65a6",
+    "experiments/runs/r37b_s3706/search.json": "8ba2d5d34cb711bfb3bdfe4b8efcf7de8aa57ca2c9b14b6812a4ec8215fc8fe7",
+    "experiments/r38/curved.cpp": "93ec3d7c349c477612c27419b460ece14f45c56e333020d9afa82d22d6dfcd20",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/runs/r37a_pair/cores.npy": "03c376e3ed74776f54ef0985e0edbe4f196911a975af90d05a2d505409cb1607",
+    "experiments/r38/compare38.py": "29a0bb103f6030ab32970fab050b8c9c85595e7b1e0009a371d56ad4634c5d36"
+  }
+}

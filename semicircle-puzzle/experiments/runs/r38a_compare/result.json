@@ -1,0 +1,79 @@
+{
+  "records": [
+    {
+      "graph": 0,
+      "index": 2044,
+      "linear": 2,
+      "curved": 4,
+      "added": 2,
+      "dropped": 0,
+      "accepted_linear": 2,
+      "accepted_curved": 2,
+      "smaller_valid": 0
+    },
+    {
+      "graph": 1,
+      "index": 175,
+      "linear": 6,
+      "curved": 0,
+      "added": 0,
+      "dropped": 6,
+      "accepted_linear": 0,
+      "accepted_curved": 0,
+      "smaller_valid": 0
+    },
+    {
+      "graph": 1,
+      "index": 416,
+      "linear": 6,
+      "curved": 0,
+      "added": 0,
+      "dropped": 6,
+      "accepted_linear": 0,
+      "accepted_curved": 0,
+      "smaller_valid": 0
+    },
+    {
+      "graph": 1,
+      "index": 1956,
+      "linear": 2,
+      "curved": 0,
+      "added": 0,
+      "dropped": 2,
+      "accepted_linear": 0,
+      "accepted_curved": 0,
+      "smaller_valid": 0
+    },
+    {
+      "graph": 1,
+      "index": 6898,
+      "linear": 2,
+      "curved": 0,
+      "added": 0,
+      "dropped": 2,
+      "accepted_linear": 0,
+      "accepted_curved": 0,
+      "smaller_valid": 0
+    },
+    {
+      "graph": 1,
+      "index": 41233,
+      "linear": 12,
+      "curved": 12,
+      "added": 0,
+      "dropped": 0,
+      "accepted_linear": 12,
+      "accepted_curved": 12,
+      "smaller_valid": 0
+    }
+  ],
+  "indices": [
+    175,
+    416,
+    1956,
+    6898,
+    10778
+  ],
+  "cpu_s": 7.8131325,
+  "wall_s": 10.002423843998258
+}

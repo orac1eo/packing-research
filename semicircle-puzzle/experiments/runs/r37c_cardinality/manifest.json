@@ -1,0 +1,17 @@
+{
+  "hypothesis": "At least six bodies must move in any width-seven repair of frame 9353.",
+  "method": "Absolute pose projection with an integer movement budget",
+  "budget_cpu_s": 89.0516949,
+  "seed": "deterministic",
+  "started": "2026-12-20T17:53:07+00:00",
+  "leader": "2.9485269238856113",
+  "sources": {
+    "experiments/runs/r36b_replay/trial.json": "eb99bfc463cf777deae2f874e6e36dded024b1ae44884554981842d4c7f54a33",
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r37c_cuts/certificate.json": "d9d049e6ce2b97b1fcb77e4c23800c86cd1c9c498badab9fdfa1673afbb8255a",
+    "experiments/r34/domain.cpp": "83ef5dc31921c58ca4691e1a82617c26a55a58a272a95648c74cc72efaeb06b2",
+    "experiments/r37c/cardinality.inc": "7772088210b3ff511fd4099fe1e259721dbe4a497a52f562fc0cc46c23436cdb",
+    "experiments/r37c/cardinality.py": "bd65e518d53d543ed63cbde7c71d8b063e208210a524feedb3a6d5a5768368e5",
+    "experiments/r37c/solve37.py": "a3971ce109847337035584dbe198180b8754d7d367eb97e70d9a5db0b2df5f06"
+  }
+}

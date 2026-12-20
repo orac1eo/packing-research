@@ -1,0 +1,34 @@
+{
+  "run_id": "r38c_s3812",
+  "created_utc": "2026-12-20T17:58:55+00:00",
+  "method": "Two-mode quadratic contact costs",
+  "hypothesis": "Directional corrections retain feasible grids missed by a fixed linear pad.",
+  "command": ".venv/bin/python experiments/r38/pilot38.py 3812",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r38/curved.cpp": "93ec3d7c349c477612c27419b460ece14f45c56e333020d9afa82d22d6dfcd20",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/r38/curved.py": "ede5df361b4b61c081558da69cd0cd1b7df055f091f750873272aad40a8b7252",
+    "experiments/r38/pilot38.py": "c2f831b460551506806f2359ca5e6f72583570ba8db32b94bacbc25520d86aa5",
+    "experiments/r37/paired.py": "8b937afe643c5e7150047b48b396956ffc540e653ff6dffa2fe2aff5af983095",
+    "experiments/r37/pilot37.py": "3e078fd14d4542eba73b5de887da735086832ad967e40880982ab12115527e6a"
+  },
+  "config": {
+    "seed": 3812,
+    "budget_s": 135,
+    "target": 2.948526931499013,
+    "bank": "03c376e3ed74776f54ef0985e0edbe4f196911a975af90d05a2d505409cb1607",
+    "block": 24000,
+    "part": 1,
+    "workers": 3,
+    "spread": 440,
+    "radius": 0.073,
+    "limit": 140000,
+    "tilts": 3,
+    "reuse": 1100
+  },
+  "config_sha256": "0e5c2cfbeb1d66b36a8c2938ba1693bc9806c04ed3a97f5c74753191770b7d34"
+}

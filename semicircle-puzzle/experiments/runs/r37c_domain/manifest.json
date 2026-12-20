@@ -1,0 +1,15 @@
+{
+  "hypothesis": "No local integer repair reaches the leading radius in the ideal polygon model.",
+  "method": "Certified area cuts and balanced wall constraints with domain propagation",
+  "budget_cpu_s": 126,
+  "seed": "deterministic",
+  "started": "2026-12-20T17:51:03+00:00",
+  "leader": "2.9485269238856113",
+  "sources": {
+    "experiments/runs/r36b_replay/trial.json": "eb99bfc463cf777deae2f874e6e36dded024b1ae44884554981842d4c7f54a33",
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r37c_cuts/certificate.json": "d9d049e6ce2b97b1fcb77e4c23800c86cd1c9c498badab9fdfa1673afbb8255a",
+    "experiments/r34/domain.cpp": "83ef5dc31921c58ca4691e1a82617c26a55a58a272a95648c74cc72efaeb06b2",
+    "experiments/r37c/solve37.py": "a3971ce109847337035584dbe198180b8754d7d367eb97e70d9a5db0b2df5f06"
+  }
+}

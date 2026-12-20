@@ -1,0 +1,122 @@
+{
+  "runs": {
+    "control": {
+      "movement_limit": 0,
+      "sha256": "8a1aa9d4db3432b5958ff92a43bdfb08f58c7ff9f34ed864555c903091b8ca29",
+      "nodes": 7,
+      "status": "admitted",
+      "witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cpu_s": 0.20962700000000112
+    },
+    "3": {
+      "movement_limit": 3,
+      "sha256": "3665f2300cb44c136ad004066e57cf1759d0b0feef284c5a896366894712fede",
+      "nodes": 60,
+      "status": "excluded",
+      "cpu_s": 0.3553165000000007
+    },
+    "5": {
+      "movement_limit": 5,
+      "sha256": "3665f2300cb44c136ad004066e57cf1759d0b0feef284c5a896366894712fede",
+      "nodes": 173,
+      "status": "excluded",
+      "cpu_s": 0.36562059999999796
+    },
+    "6": {
+      "movement_limit": 6,
+      "sha256": "3665f2300cb44c136ad004066e57cf1759d0b0feef284c5a896366894712fede",
+      "nodes": 280,
+      "status": "excluded",
+      "cpu_s": 0.4801365000000004
+    },
+    "7": {
+      "movement_limit": 7,
+      "sha256": "3665f2300cb44c136ad004066e57cf1759d0b0feef284c5a896366894712fede",
+      "nodes": 469,
+      "status": "excluded",
+      "cpu_s": 0.6598179999999978
+    },
+    "8": {
+      "movement_limit": 8,
+      "sha256": "3665f2300cb44c136ad004066e57cf1759d0b0feef284c5a896366894712fede",
+      "nodes": 765,
+      "status": "excluded",
+      "cpu_s": 0.9343148000000028
+    },
+    "9": {
+      "movement_limit": 9,
+      "sha256": "3665f2300cb44c136ad004066e57cf1759d0b0feef284c5a896366894712fede",
+      "nodes": 1264,
+      "status": "excluded",
+      "cpu_s": 1.4239292999999975
+    },
+    "10": {
+      "movement_limit": 10,
+      "sha256": "3665f2300cb44c136ad004066e57cf1759d0b0feef284c5a896366894712fede",
+      "nodes": 4129,
+      "status": "excluded",
+      "cpu_s": 4.573585300000001
+    },
+    "11": {
+      "movement_limit": 11,
+      "sha256": "3665f2300cb44c136ad004066e57cf1759d0b0feef284c5a896366894712fede",
+      "nodes": 31823,
+      "status": "excluded",
+      "cpu_s": 29.957124599999997
+    },
+    "12": {
+      "movement_limit": 12,
+      "sha256": "3665f2300cb44c136ad004066e57cf1759d0b0feef284c5a896366894712fede",
+      "status": "limited",
+      "cpu_s": 33.510960799999985
+    }
+  },
+  "wall_s": 89.49566821299959,
+  "cpu_s": 84.17471179999998
+}

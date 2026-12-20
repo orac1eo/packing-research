@@ -1,0 +1,12 @@
+{
+  "started": "2026-12-20T17:57:17+00:00",
+  "method": "Nonlinear cut calibration",
+  "budget_cpu_s": 120,
+  "hypothesis": "Quadratic cuts retain known solutions and remove spurious grids.",
+  "inputs": {
+    "experiments/r38/curved.cpp": "93ec3d7c349c477612c27419b460ece14f45c56e333020d9afa82d22d6dfcd20",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/runs/r37a_pair/cores.npy": "03c376e3ed74776f54ef0985e0edbe4f196911a975af90d05a2d505409cb1607",
+    "experiments/r38/curved.py": "ede5df361b4b61c081558da69cd0cd1b7df055f091f750873272aad40a8b7252"
+  }
+}

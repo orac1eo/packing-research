@@ -1,0 +1,12 @@
+{
+  "started": "2026-12-20T17:51:07+00:00",
+  "budget_cpu_s": 45,
+  "hypothesis": "The two new coordinate charts recover known solutions.",
+  "method": "Core-only positive control",
+  "inputs": {
+    "experiments/runs/r37a_pair/cores.npy": "03c376e3ed74776f54ef0985e0edbe4f196911a975af90d05a2d505409cb1607",
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r36c_s3612/incumbents/0001.json": "72f8882ab44d380263635746b424ec54d39f166986e742d0527cbe91d8f6fc07",
+    "experiments/r37/control.py": "f81afc7678dce5444142a4a6f8246905364377f2ddb9c47b3802991b8135e469"
+  }
+}

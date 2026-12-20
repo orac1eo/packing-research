@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-20T18:00:00+00:00",
+  "budget_cpu_s": 35,
+  "method": "Unrounded tangent holdout at twelve directions and three lengths",
+  "hypothesis": "Quadratic pair costs prevent false rejections on restored equalities.",
+  "inputs": {
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/r38/accuracy.py": "90e098be33818917302e852ffb831f40c86946f63b38792e7f8b34f706069c8d"
+  }
+}

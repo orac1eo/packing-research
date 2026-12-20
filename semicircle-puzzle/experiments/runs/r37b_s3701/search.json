@@ -1,0 +1,57 @@
+{
+  "frames": 10717,
+  "counts": [
+    {
+      "nodes": 52717637,
+      "leaves": 0,
+      "capped": 0
+    },
+    {
+      "nodes": 63043949,
+      "leaves": 10,
+      "capped": 0,
+      "area_pass": 0,
+      "below": 8
+    }
+  ],
+  "nearest": [
+    null,
+    {
+      "index": 175,
+      "graph": 1,
+      "tilt": 0,
+      "angle8": 0,
+      "mec": 2.948526893655003,
+      "max_area": 1.0030286344273932e-06,
+      "bad": [
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "sha256": "87fe99b601334aeb4b0d75c626d18859f006b6422105807cfdb893ed776573f8",
+      "errors": [
+        "Semicircles 4 and 5 overlap",
+        "Semicircles 7 and 13 overlap",
+        "Semicircles 10 and 13 overlap",
+        "Semicircles 12 and 13 overlap"
+      ]
+    }
+  ],
+  "source_official_radius": 2.948526931599013,
+  "best_official_radius": 2.948526931599013,
+  "search_cpu_s": 203.80103430000003,
+  "search_wall_s": 209.7531762309991
+}

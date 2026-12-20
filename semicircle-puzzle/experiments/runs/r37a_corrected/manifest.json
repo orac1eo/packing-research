@@ -1,0 +1,11 @@
+{
+  "started": "2026-12-20T17:54:18+00:00",
+  "budget_cpu_s": 50,
+  "method": "Paired directional response",
+  "hypothesis": "Both supports have similar second-order effects on their completions.",
+  "inputs": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r36c_s3612/incumbents/0001.json": "72f8882ab44d380263635746b424ec54d39f166986e742d0527cbe91d8f6fc07",
+    "experiments/r37/diagnose.py": "845a9a784a2dcd7e34b6b6cab12632cb117158a4af9f866d1b9d8e3f250a60b2"
+  }
+}
