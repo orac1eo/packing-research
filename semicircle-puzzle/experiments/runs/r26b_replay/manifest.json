@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-20T15:26:07+00:00",
+  "frames": [
+    0,
+    172,
+    229,
+    345
+  ],
+  "seed": "deterministic",
+  "budget_cpu_s": 600,
+  "shared": "r26b",
+  "method": "Independent prefix masks and corner replay",
+  "files": {
+    "experiments/r17c/recheck.cpp": "32782f64e6f32dac39d56267a45a3fb62b9531604116eb46a94058399d7dc9c6",
+    "experiments/r26/replay26.py": "78560c2cce4b4b33c3052828915f62c4c5df5b686747f4b76b3d59e6be1e1840",
+    "experiments/r26/bounds26.py": "d9a83763c4cf8bfec8df45fd47dea070c8cb2bc6331a04459ee43b41b6172708"
+  }
+}

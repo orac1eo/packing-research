@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "optimal": 20,
+    "limited": 20
+  },
+  "source_official_radius": 2.948526931599013,
+  "best_official_radius": 2.948526931599013,
+  "search_cpu_s": 115.3337619,
+  "search_wall_s": 110.45302864800033
+}

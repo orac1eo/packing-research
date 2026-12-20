@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "frame": 0,
+      "nodes": 80447,
+      "sha256": "54bfca5c421d6c43f9f3971ee8133cf038e1787b3498c82370e01fb537f89095",
+      "rows": 194
+    },
+    {
+      "frame": 172,
+      "nodes": 36097,
+      "sha256": "ae8a26b0f9f02ddbdd22a909c6c8a605a4dfc2071e65068bf3a16833edf276c6",
+      "rows": 198
+    },
+    {
+      "frame": 229,
+      "nodes": 99843,
+      "sha256": "8d852f981f5ad1f9b9a28a4b17da69a24b1149f039ce078db76157f9d7bbfc0c",
+      "rows": 196
+    },
+    {
+      "frame": 345,
+      "nodes": 29047,
+      "sha256": "01fe4d9c363887c090d6d1dd627491afa6408fa7628af33bc74fdcc10b82e38a",
+      "rows": 199
+    }
+  ],
+  "cpu_s": 120.8019411,
+  "wall_s": 122.57492873599767
+}

@@ -1,0 +1,24 @@
+{
+  "relative4": {
+    "sha256": "ae8a26b0f9f02ddbdd22a909c6c8a605a4dfc2071e65068bf3a16833edf276c6",
+    "nodes": 36097,
+    "witness": null,
+    "status": "excluded",
+    "wall_s": 3.36048293299973,
+    "cpu_s": 3.3427100999999997
+  },
+  "wall_s": 28.4612693329982,
+  "cpu_s": 28.4091004,
+  "relative5": {
+    "sha256": "19b349459cf250ff12966c69472adb22d3216016ee37ae03a31ac0e5ec5fe713",
+    "status": "limited",
+    "wall_s": 10.011726884000382,
+    "cpu_s": 10.039773499999999
+  },
+  "relative6": {
+    "sha256": "8e729c21702b937e3c090e60d1de41bb80d5c0afc90fcd8e3188f39b8c0c8a95",
+    "status": "limited",
+    "wall_s": 12.014443299001869,
+    "cpu_s": 12.102767499999999
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "visits": 61,
+    "nodes": 4233,
+    "limited": 0,
+    "leaves": 12,
+    "wall_pass": 12,
+    "radius_pass": 12,
+    "area_pass": 12
+  },
+  "recovered": true,
+  "source_official_radius": 2.948526931599013,
+  "best_official_radius": 2.948526931599013,
+  "search_cpu_s": 0.27399510000000005,
+  "search_wall_s": 1.6750802599999588
+}

@@ -1,0 +1,102 @@
+{
+  "created_utc": "2026-12-20T15:13:19+00:00",
+  "seed": "deterministic",
+  "threads": 1,
+  "budget_cpu_s": 200,
+  "hypothesis": "Local and extended contact groups have different integer repair costs",
+  "target": 2.9485269238856113,
+  "incumbent": 2.948526931599013,
+  "groups": {
+    "patch": [
+      [
+        7,
+        10,
+        12,
+        13,
+        14
+      ],
+      [
+        2,
+        5,
+        11
+      ]
+    ],
+    "incident": [
+      [
+        0,
+        3,
+        4,
+        6,
+        7,
+        10,
+        12,
+        13,
+        14
+      ],
+      [
+        2,
+        5,
+        11
+      ]
+    ],
+    "support": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        2,
+        5,
+        11
+      ]
+    ],
+    "free": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        1
+      ]
+    ]
+  },
+  "limits_s": 4,
+  "widths": [
+    8,
+    512
+  ],
+  "sources": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r24d_rejections/rejected_172_0_0.json": "11a63644342c4aaab39f609a67ff6c98b2de119dc7dfc11751ce4019d720fa80",
+    "experiments/runs/r24d_rejections/rejected_229_0_0.json": "4716fceb87ee369f834a79c129888d0dbe29c4a925d7827fa026611e0d8c0549",
+    "experiments/runs/r24d_rejections/rejected_345_0_0.json": "38efff9af5524dd44e0649c80741c507661b41cc2498b4f1a53276850ddd966c",
+    "experiments/r25/conflicts.py": "b33b7efce2a5b92e39a36aaf4a66ad3cecc2b9a41344019d1a4b4c0dd2f8a188",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d"
+  }
+}

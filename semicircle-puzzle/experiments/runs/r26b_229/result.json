@@ -1,0 +1,22 @@
+{
+  "relative4": {
+    "sha256": "8d852f981f5ad1f9b9a28a4b17da69a24b1149f039ce078db76157f9d7bbfc0c",
+    "status": "limited",
+    "wall_s": 6.007981659000507,
+    "cpu_s": 5.989866899999998
+  },
+  "wall_s": 31.12228802000027,
+  "cpu_s": 31.0344107,
+  "relative5": {
+    "sha256": "8ec89912c1d40cf6285e6df67b251c467e934959cbe41cd0818b1c30c47a19bc",
+    "status": "limited",
+    "wall_s": 10.01067725699977,
+    "cpu_s": 10.067630100000004
+  },
+  "relative6": {
+    "sha256": "028b9e3cc565183c4044fc90743ca7050e339262500e10787e704843cf4c46a5",
+    "status": "limited",
+    "wall_s": 12.016826265000418,
+    "cpu_s": 12.029964600000003
+  }
+}

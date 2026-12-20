@@ -1,0 +1,40 @@
+{
+  "run_id": "r26c_s2603",
+  "created_utc": "2026-12-20T15:25:49+00:00",
+  "method": "Free support lattice",
+  "hypothesis": "Holding only a body pose and two tilt differences permits a better packing",
+  "command": ".venv/bin/python experiments/r26/free26.py 2603",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r26/free26.py": "f8900c5cd3922cf04b84ad038cd360add374518cac784fb218c99caec9409270",
+    "experiments/r26/wide.cpp": "e52b93de2fa57a6d85018adb120b9556a7f6c3d22973402c4312fc55b2dc0c41",
+    "experiments/r25/conflicts.py": "b33b7efce2a5b92e39a36aaf4a66ad3cecc2b9a41344019d1a4b4c0dd2f8a188",
+    "experiments/r25/tilts.py": "114685a8857175d5d03847dea35c12ad5ed5f46b2251164214a6073a3c3dbe76",
+    "experiments/r17b/project.py": "888bd63722d134b0a585efa02af3b31423531012cab04933e046f73efc9fee6a"
+  },
+  "config": {
+    "seed": 2603,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "budget_s": 180,
+    "frame": 345,
+    "input_sha256": "38efff9af5524dd44e0649c80741c507661b41cc2498b4f1a53276850ddd966c",
+    "control": false,
+    "limit": 180000,
+    "reg": 0.00014,
+    "radius": [
+      0.082,
+      0.1,
+      0.116
+    ],
+    "mean": 0.01
+  },
+  "config_sha256": "904eb9bb98ce0c7a01b4233e4687bcad37d4593c5c726cc5f2018efb7cfae5eb"
+}

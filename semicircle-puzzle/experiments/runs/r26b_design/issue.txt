@@ -1,0 +1,7 @@
+In the first pass the relative systems ran normally but the absolute
+system was rejected at input by the three-term validator in every run.
+Undoing the translation substitution can add a fourth term when a rounded
+wall row has nonzero sum. No absolute result or relative-seven run was
+recorded. The retry allows four distinct bodies and keeps the projection
+bounds. The first-pass driver corresponds to the archived source hashes
+before adding the retry switch and increasing the arity limit.

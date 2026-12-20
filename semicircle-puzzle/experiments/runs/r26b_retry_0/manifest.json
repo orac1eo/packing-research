@@ -1,0 +1,17 @@
+{
+  "retry": true,
+  "created_utc": "2026-12-20T15:24:29+00:00",
+  "frame": 0,
+  "seed": "deterministic",
+  "budget_cpu_s": 600,
+  "shared": "r26b",
+  "target": "2.9485269238856113",
+  "control": "2.948526931600",
+  "sources": {
+    "experiments/r26/trial.py": "fe7e0f8361a9dc395cc0bac2ddd5309f583a460b8259e1213f8b43f84faebecb",
+    "experiments/r26/close.py": "6ea716225caa27292d4224d8cb49c086ece02366befedb0469fe1344963310f8",
+    "experiments/r26/bounds26.py": "d9a83763c4cf8bfec8df45fd47dea070c8cb2bc6331a04459ee43b41b6172708",
+    "experiments/r17c/branch.cpp": "c236b43b4b0ad61a1148253e8a67f8a9f1d3e2cd7c96870f52884adffd40618f",
+    "experiments/runs/r26a_0/cuts.json": "89d87eeaeebe37ace89260e2815126edaa7828f46df9ea3e7dfaa9746502404d"
+  }
+}

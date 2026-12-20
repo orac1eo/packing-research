@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-20T15:18:27+00:00",
+  "input_sha256": "5505f81ebbfd1f23e7c3f930e4973db20e7810fb8252f35187efa1fd7bb7f0d7",
+  "script_sha256": "fd053e5fc5bcddb1f0d24388d2bcc8d22e5dc2d696f5c65b5affe9ff7e566214",
+  "hypothesis": "Neglected relative rotation can invalidate zero-cost repairs",
+  "budget_cpu_s": 200,
+  "shared": "r25b_conflicts",
+  "seed": "deterministic"
+}

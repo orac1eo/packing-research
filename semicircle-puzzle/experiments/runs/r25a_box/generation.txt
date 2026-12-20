@@ -1,0 +1,9 @@
+{'frame': 172, 'width': 3, 'spread': 1, 'bound': '2.9485269238856113', 'minimum_area_lower': 1.0000019062313462e-06, 'rows_sha256': 'f9b5436666c34d162fa9bf407ed4fea42b9a8da0d6b8b965f335887d73e3d4da', 'nodes': 46725, 'witness': False, 'cpu_s': 8.5420473}
+{'frame': 229, 'width': 3, 'spread': 1, 'bound': '2.9485269238856113', 'minimum_area_lower': 1.0000019557512214e-06, 'rows_sha256': '23460ca5dd8891ff9045393dee9bd83ac069ccebd57c688476058dedb5478e44', 'nodes': 78677, 'witness': False, 'cpu_s': 8.2460471}
+{'frame': 345, 'width': 3, 'spread': 1, 'bound': '2.9485269238856113', 'minimum_area_lower': 1.0000024478226183e-06, 'rows_sha256': 'b8f527b7728e87d0ee5a9cf32470165f2fed2ca749be1f167c1f9ba06156a1d9', 'nodes': 29957, 'witness': False, 'cpu_s': 6.552654499999999}
+{'frame': 'control', 'width': 3, 'spread': 0, 'bound': '2.948526931600', 'minimum_area_lower': 1.000001932201852e-06, 'rows_sha256': 'cd66cc2950697e55728e51c2e7ec39d64cc791b46919ac9716c69b0ad6560e56', 'nodes': 16, 'witness': True, 'cpu_s': 5.447761700000001}
+29.980248399999997 30.33129289900171
+
+real	0m32.069s
+user	0m31.322s
+sys	0m0.408s

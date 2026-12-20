@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-20T15:27:36+00:00",
+  "seed": "deterministic",
+  "frame": 229,
+  "visits": 4500,
+  "budget_cpu_s": 30,
+  "shared": "r26c preparation",
+  "hypothesis": "Wall projections can discard small enclosing circles",
+  "files": {
+    "experiments/r26/review26.py": "37d7c7d3e684cd6807cff29999b494c7ff026396833a2ff08b5e5f2d6d78030a",
+    "experiments/r26/free26.py": "f8900c5cd3922cf04b84ad038cd360add374518cac784fb218c99caec9409270",
+    "experiments/runs/r24d_rejections/rejected_229_0_0.json": "4716fceb87ee369f834a79c129888d0dbe29c4a925d7827fa026611e0d8c0549"
+  }
+}

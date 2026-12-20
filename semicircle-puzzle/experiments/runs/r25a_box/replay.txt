@@ -1,0 +1,10 @@
+7f3724a6623c4b7c203959149c8dd36be89e56f08aa07ca6bad631a0ad2b198f  experiments/r25/box.py
+{'frame': 172, 'width': 3, 'spread': 1, 'bound': '2.9485269238856113', 'minimum_area_lower': 1.0000019062313462e-06, 'rows_sha256': 'f9b5436666c34d162fa9bf407ed4fea42b9a8da0d6b8b965f335887d73e3d4da', 'nodes': 46725, 'witness': False, 'cpu_s': 8.9336815}
+{'frame': 229, 'width': 3, 'spread': 1, 'bound': '2.9485269238856113', 'minimum_area_lower': 1.0000019557512214e-06, 'rows_sha256': '23460ca5dd8891ff9045393dee9bd83ac069ccebd57c688476058dedb5478e44', 'nodes': 78677, 'witness': False, 'cpu_s': 10.592842000000003}
+{'frame': 345, 'width': 3, 'spread': 1, 'bound': '2.9485269238856113', 'minimum_area_lower': 1.0000024478226183e-06, 'rows_sha256': 'b8f527b7728e87d0ee5a9cf32470165f2fed2ca749be1f167c1f9ba06156a1d9', 'nodes': 29957, 'witness': False, 'cpu_s': 7.1505163}
+{'frame': 'control', 'width': 3, 'spread': 0, 'bound': '2.948526931600', 'minimum_area_lower': 1.000001932201852e-06, 'rows_sha256': 'cd66cc2950697e55728e51c2e7ec39d64cc791b46919ac9716c69b0ad6560e56', 'nodes': 80, 'witness': True, 'cpu_s': 4.551131999999999}
+32.6047445 32.94576831699669
+
+real	0m34.386s
+user	0m33.753s
+sys	0m0.294s

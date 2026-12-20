@@ -1,0 +1,1 @@
+The first control stopped before enumeration. The lift has 40 columns but the padded assignment requested 38. Removed padding and used all 40 columns. Charge five seconds for the failed setup.

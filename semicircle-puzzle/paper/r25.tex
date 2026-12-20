@@ -1,0 +1,69 @@
+\subsection{Relative motion near rejected grids}\label{sec:relativeboxes}
+
+The 18 rejected grids fall into three families. Within a family the
+centers coincide, and each angle differs by at most one microradian
+from a representative. We refer to these representatives by their
+bank indices 172, 229 and 345. Numerical support sets for their
+enclosing circles are respectively $\{0,1,5\}$, $\{1,5,11\}$ and
+$\{1,5,6\}$, using zero-based labels. Thus fixing the accepted grid's
+supports $\{2,5,11\}$ would condition the search on a different
+geometric event.
+
+A first-order model predicts a repair in all three families if bodies
+$0,3,4,6,7,10,12,13,14$ move by up to 512 units. In fact the predicted
+changes to $\theta_3-\theta_0$ are 627, 721 and 694 microradians.
+Recomputing the polygon contact gives areas 222, 255 and 245 times
+the threshold, respectively, to the nearest integer. The two flats
+cease to overlap along the same segment. We therefore interpolate
+the concave wedge threshold at consecutive integer tilt offsets from
+$-10$ to 10. Each extended secant majorizes the threshold on the
+sampled integers outside its interval by concavity. Their minimum
+equals the threshold at each sampled integer. The modified nine-body
+integer model has a positive minimum deficit at all three frames
+even at width 1600. These are observations about a surrogate.
+
+\paragraph{A finite exclusion.}
+Use millionths as units for both center coordinates and angles in
+radians. Let $d_i\in\mathbb Z^2$ and $h_i\in\mathbb Z$ denote
+increments. At each of the three representatives and at the accepted
+grid, no placement satisfying
+\[
+ \max_i\|d_i-d_1\|_\infty\le4,\qquad
+ \max_{i\ne8}|h_i|\le4,\qquad |h_8|\le7
+\]
+has true containment radius at most $2.9485269238856113$ and
+pairwise intersection areas at most $10^{-6}$ for the exact
+4096-vertex polygons. This computer-assisted statement allows
+arbitrary common translation. It does not cover an absolute box of
+width four or bound numerical error in a floating-point evaluator.
+
+To check the statement, translate by $-d_1$ and apply the rational
+corner construction at width seven. The coefficient of $h_8$ vanishes
+in all resulting rows. For a rounded wall row with residual sum $r$
+of its position coefficients, the elimination of a translation of
+width seven costs at most $7\|r\|_1$ on the right. We retain this
+allowance. For the remaining integer system $Ax\le b$, $|x|\le k$,
+any nonnegative integer multiplier $m$, integer row $v$ and positive
+integer $L$ give
+\[
+ vx\le\left\lfloor
+ \frac{m^Tb+|m^TA-Lv|k}{L}
+ \right\rfloor .
+\]
+Indeed $Lvx=m^TAx+(Lv-m^TA)x$, and the last term is bounded above
+by the stated componentwise absolute-value product. We choose
+$m$ by scaling approximate LP prices by $L=10^6$ and rounding.
+The row $v$ retains a projection of one body and the angle of body 1.
+Rounding a price can weaken the bound but cannot invalidate it.
+
+Two integer implementations exhaust the resulting four boxes
+in 245,434 nodes each. An independent absolute-width-three check
+at the rejected representatives covers width two around all 18
+files. The wider relative search timed out. Releasing all 14
+relative centers in a separate 40-dimensional heuristic search
+yielded 510 leaves after enforcing ten balanced wall triples.
+None passed all triples. Of 28 directly remeasured leaves, 19 passed
+the 30 local area checks but all 28 required a larger circle.
+The archived coefficients, control recovery and replay commands
+are in \texttt{experiments/r25/README.md} and
+\texttt{experiments/r26/README.md}.

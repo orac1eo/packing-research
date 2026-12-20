@@ -1,0 +1,49 @@
+{
+  "run_id": "r25c_s2503",
+  "created_utc": "2026-12-20T15:15:34+00:00",
+  "method": "Discrete flat envelope",
+  "hypothesis": "Releasing the actual supporting bodies permits a repair",
+  "command": ".venv/bin/python experiments/r25/tilts.py 2503",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r25/tilts.py": "114685a8857175d5d03847dea35c12ad5ed5f46b2251164214a6073a3c3dbe76",
+    "experiments/r25/conflicts.py": "b33b7efce2a5b92e39a36aaf4a66ad3cecc2b9a41344019d1a4b4c0dd2f8a188",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r21/directions.py": "3dcf043fdf370e645b70a88338579019db8a36031189b4cea28a948e1b88039d",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7"
+  },
+  "config": {
+    "seed": 2503,
+    "budget_s": 180,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "frame": 345,
+    "source_rejected": "38efff9af5524dd44e0649c80741c507661b41cc2498b4f1a53276850ddd966c",
+    "groups": [
+      "patch",
+      "incident",
+      "fixed",
+      "active",
+      "open"
+    ],
+    "widths": [
+      8,
+      64,
+      512,
+      1600
+    ],
+    "targets": [
+      2.9485269238856113,
+      2.948526931589013
+    ],
+    "solver_limit_s": 4.2
+  },
+  "config_sha256": "01dda888323816f098671767377b8d90d97e1b52c0a4d964ed28947e4d517048"
+}
