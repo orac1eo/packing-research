@@ -48,11 +48,19 @@ $9.99853\times10^{-7}$. Both have genuine overlap. The difference from
 the leading score is $8.3715\times10^{-8}$ for the polygon-target
 file. Remote validation rejected the two locally better files from
 round 9, arms B and A. In particular, the dense guard alone did not
-predict server acceptance. Only arm C was submitted. On 20 December
-2026 the server confirmed its local radius of $2.948527267062812$.
+predict server acceptance. On 20 December 2026 the server accepted
+arm C at its local radius of $2.948527267062812$.
 The leaderboard at 10:43 UTC placed it ninth among 50 entries, up from
 fourteenth. Its gap to the leader was $3.4317721\times10^{-7}$.
 The accepted file has genuine geometric overlap.
+
+At 10:53 UTC we submitted the unchanged files from B and A once each
+to check whether the submission endpoint agreed with preliminary
+validation. It rejected both for overlap. The reports identified
+five pairs for B and three for A, with pair $(8,9)$ common to both.
+Neither attempt received a score or submission identifier. Arm C
+remained ninth. These measurements do not identify the cause of the
+discrepancy between local and remote validation.
 
 \paragraph{Reproduction.}
 From the project directory, use the pinned environment and a C++17

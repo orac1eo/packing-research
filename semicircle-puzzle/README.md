@@ -16,8 +16,8 @@ and [post-submission standings](experiments/leaderboard_2026-12-20_after_r9c.jso
 | File or reference | Radius | Status |
 | --- | ---: | --- |
 | [Strict construction](solutions/round11_strict.json) | 2.9486813439337256 | Minimum numerical clearance +2.11697e-9 |
-| [Guarded competition file](solutions/round9_guarded.json) | 2.9485271915046716 | Local pass, rejected by server validation |
-| [Best local file](solutions/round9_official.json) | 2.948527007600558 | Local pass, rejected by server validation |
+| [Guarded competition file](solutions/round9_guarded.json) | 2.9485271915046716 | Local pass, formal submission rejected for overlap |
+| [Best local file](solutions/round9_official.json) | 2.948527007600558 | Local pass, formal submission rejected for overlap |
 | [Accepted competition file](solutions/round9_accepted.json) | 2.948527267062812 | Server rank 9 of 50, true overlap |
 | [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
 | [Public leaderboard](experiments/leaderboard_2026-12-20_after_r9c.json) | 2.9485269238856113 | Leading score on December 20, 2026 |
@@ -65,7 +65,11 @@ were withdrawn in [round 3](experiments/round3_ceiling.md).
 ## Submission status
 
 The server accepted arm C of round 9 after arms B and A failed remote
-validation. Only arm C was submitted. With the private environment variable
+validation. Subsequent formal submissions of B and A were each rejected
+for overlap. The [attempt records](solutions/SOURCES.md#official-submission-on-december-20-2026)
+preserve the reported pairs. Arm C retained rank 9 of 50.
+
+With the private environment variable
 `PARADIGM_PUZZLES_API_KEY` configured, the following command checks the
 verified queue and submits the best server-validated improvement.
 

@@ -1,0 +1,119 @@
+{
+  "submitted_utc": "2026-12-20T10:53:32Z",
+  "endpoint": "https://www.paradigm.xyz/puzzles/api/v1/packing/run-stream",
+  "request": {
+    "name": "Joint rounding 9f64fdff57",
+    "semicircles": [
+      {
+        "x": 0.993635,
+        "y": 1.676139,
+        "theta": 0.198423
+      },
+      {
+        "x": -2.716605,
+        "y": 0.560584,
+        "theta": -0.20349
+      },
+      {
+        "x": -0.50382,
+        "y": -1.882246,
+        "theta": -9.311175
+      },
+      {
+        "x": 1.056544,
+        "y": 1.363269,
+        "theta": -9.226354
+      },
+      {
+        "x": 0.502634,
+        "y": -1.882529,
+        "theta": -8.461644
+      },
+      {
+        "x": 1.437844,
+        "y": -1.314946,
+        "theta": -7.638962
+      },
+      {
+        "x": -0.050944,
+        "y": 1.947899,
+        "theta": 2.009823
+      },
+      {
+        "x": 1.698735,
+        "y": 0.954416,
+        "theta": -6.946197
+      },
+      {
+        "x": -1.606403,
+        "y": -1.102883,
+        "theta": -9.35983
+      },
+      {
+        "x": -1.661751,
+        "y": -0.251643,
+        "theta": -6.21826
+      },
+      {
+        "x": 0.317841,
+        "y": -0.536046,
+        "theta": -8.431556
+      },
+      {
+        "x": -1.03862,
+        "y": 1.64872,
+        "theta": -3.097378
+      },
+      {
+        "x": 1.939962,
+        "y": -0.181782,
+        "theta": 5.455389
+      },
+      {
+        "x": 0.936555,
+        "y": 0.254273,
+        "theta": -8.420917
+      },
+      {
+        "x": -0.003063,
+        "y": 0.865686,
+        "theta": -3.249369
+      }
+    ],
+    "authorization": "Bearer [redacted]"
+  },
+  "candidate_file": "solutions/round9_official.json",
+  "candidate_sha256": "9f64fdff5783ebc21f5c411bfb9eb9ec248dba047a83aa44490c764ca3ec5483",
+  "local_score": 2.948527007600558,
+  "http_status": 200,
+  "outcome": "rejected",
+  "submission_id": null,
+  "score": null,
+  "server_created_at": null,
+  "signals": [
+    "overlap",
+    "error"
+  ],
+  "reported_pairs": [
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      13
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      10,
+      14
+    ]
+  ]
+}

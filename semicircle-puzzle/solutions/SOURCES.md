@@ -179,9 +179,23 @@ the independent dense geometric upper estimate is 9.99884006282511e-7.
 The half disks overlap.
 
 Server validation rejected the two lower local scores from arms B
-and A. Neither was submitted. Arm C passed and was submitted once.
+and A. Arm C passed and was submitted once.
 The [redacted receipt](../experiments/submissions/submission_20261220T104300Z_a8f716009975.json)
 records ID `e062e0ac-df03-4c9b-9356-95b4bbc8d95a`. The
 [leaderboard at 10:43 UTC](../experiments/leaderboard_2026-12-20_after_r9c.json)
 matched its score and creation time at rank 9 of 50. The previous
 accepted radius was 2.948528545771991, ranked 14 of 50 before this submission.
+
+At 10:53 UTC the original files from arms B and A were each sent once
+to the official submission endpoint. The server reported overlap in
+both responses. The HTTP 200 status indicates a completed request.
+Neither response assigned a competition score or submission ID.
+
+| Attempt | UTC | Local radius | Pairs reported by the server |
+| --- | --- | ---: | --- |
+| [9B](../experiments/submissions/submission_20261220T105332Z_9f64fdff5783.json) | 10:53:32 | 2.948527007600558 | (2, 10), (3, 13), (7, 12), (8, 9), (10, 14) |
+| [9A](../experiments/submissions/submission_20261220T105338Z_01bb5b5aa443.json) | 10:53:38 | 2.9485271915046716 | (4, 5), (5, 12), (8, 9) |
+
+The public leaderboard at 10:53:46 UTC still showed the accepted arm C
+score and creation timestamp at rank 9 of 50. Both rejected hashes are
+excluded from automated resubmission.
