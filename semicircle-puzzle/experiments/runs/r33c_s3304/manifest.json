@@ -1,0 +1,45 @@
+{
+  "run_id": "r33c_s3304",
+  "created_utc": "2026-12-20T16:46:23+00:00",
+  "method": "Release all relative centers",
+  "hypothesis": "Ranked angles permit an alternative core",
+  "command": ".venv/bin/python experiments/r33/free.py 3304 experiments/runs/r33c_s3304",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r30a_rank/integer.npy": "eb8be7d6ded941f4e951513363154efe107ffceea06cba56d4ee167b987644b2",
+    "experiments/runs/r23c_bank/pool.npy": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "experiments/runs/r24a_bank/pool.npy": "28ed96acabee4057c7a053b8c1c422d61d7f7ebc18b78a05d8700ad37e78d687",
+    "experiments/r27/packed.cpp": "fed22341630e6237cf34a992967d181228c70471b42a7146bfea05fe1a732425",
+    "experiments/r33/free.py": "cf8a72cc2b76f382ca91e9e98b7dfb73dc4e5cb730e5cc9288db49228c02d179",
+    "experiments/r32/pilot32.py": "9c95629e7debfc3999b2d46a4622d14cb57647bcfbafb93e2f4c4b2778385e80",
+    "experiments/r27/angles.py": "27fe481a200c989fa00bdb185a02aecc666f9e978f81ac6e4381b991b9b80478",
+    "experiments/r26/free26.py": "ea5aa5728448274ee0cc372fba24ea11e378a31ccf9f36794bac011c72f7596c",
+    "experiments/r25/tilts.py": "114685a8857175d5d03847dea35c12ad5ed5f46b2251164214a6073a3c3dbe76",
+    "experiments/r25/conflicts.py": "b33b7efce2a5b92e39a36aaf4a66ad3cecc2b9a41344019d1a4b4c0dd2f8a188",
+    "experiments/runs/r9b_angles/joint.json": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "experiments/runs/r17d_modes/result.json": "cfaddf2c0f83982dedd68b668e2d5632c0a0f274d70e3c3d57b2ff669e12e60a"
+  },
+  "config": {
+    "seed": 3304,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "budget_s": 150,
+    "shift": [
+      790,
+      -120
+    ],
+    "reg": 1.8e-05,
+    "radius": 0.115,
+    "limit": 200000,
+    "target": 2.9485269238856113
+  },
+  "config_sha256": "2757c85b5ef18891d29102ea4a6258c1f0bda74f6b7c2c2b1a33c55adc63c65d"
+}

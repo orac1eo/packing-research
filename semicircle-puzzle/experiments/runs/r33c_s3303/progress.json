@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "orientations": 200,
+    "nodes": 109130154,
+    "skipped": 21,
+    "limited": 478,
+    "leaves": 696,
+    "area_pass": 0,
+    "below": 175
+  },
+  "nearest": {
+    "angle": -2960595,
+    "tilt": -1,
+    "repair": 0,
+    "radius": 2.9485269245242374,
+    "peak": 1.8779357408346738e-06
+  },
+  "best": 2.948526931599013
+}

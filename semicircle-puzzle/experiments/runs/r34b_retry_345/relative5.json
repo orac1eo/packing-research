@@ -1,0 +1,10 @@
+{
+  "width": 5,
+  "span": 0,
+  "rows": 217,
+  "sha256": "3e324673fc3de3db65256c391859d45ae022867228147ecb5a606ccbe1c5a48b",
+  "nodes": 122661,
+  "status": "excluded",
+  "cpu_s": 49.5480295,
+  "wall_s": 49.555019944997184
+}

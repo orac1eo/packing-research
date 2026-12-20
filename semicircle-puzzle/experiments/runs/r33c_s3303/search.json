@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "orientations": 259,
+    "nodes": 140849047,
+    "skipped": 21,
+    "limited": 608,
+    "leaves": 1295,
+    "area_pass": 0,
+    "below": 316
+  },
+  "nearest": {
+    "angle": -2437238,
+    "tilt": 0,
+    "repair": 0,
+    "radius": 2.9485269186408947,
+    "peak": 1.2922685753674246e-06,
+    "sha256": "1b97d51b7b0e8fe4b5144b5644954f9491249fdadcddfb6493e13ec90174d3d6",
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 0 and 6 overlap",
+      "Semicircles 3 and 13 overlap",
+      "Semicircles 3 and 14 overlap",
+      "Semicircles 13 and 14 overlap"
+    ]
+  },
+  "best_official_radius": 2.948526931599013,
+  "source_official_radius": 2.948526931599013,
+  "search_wall_s": 148.11437665199992,
+  "search_cpu_s": 145.5853909
+}

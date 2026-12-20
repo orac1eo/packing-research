@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-20T16:54:23+00:00",
+  "seed": "deterministic",
+  "budget_cpu_s": 200,
+  "threads": 1,
+  "method": "Reversible pose sets",
+  "hypothesis": "A second traversal reproduces the exclusions and can resolve timed-out boxes",
+  "inputs": {
+    "experiments/r34/sparse.cpp": "0b555970f8421863d030067cfd13a72e4faefc7f5c4266aa3ad5c542ce217bc4",
+    "experiments/runs/r34a_slopes/result.json": "0dbebe9d7d61c9f8601d5a3859ab7cf01d08bd550d0407ed9bc3a9dab4e4dd8a",
+    "experiments/r34/replay.py": "c3e8a9339f27d1ecb5e75a259b7d21b50c46ac11ea4da6bcff83d0105ceae12e",
+    "experiments/r34/run34.py": "fd1ec33053545bd0ddb3d3ff99649d7936ec12650d0fa27ef32085f071c4e8cb"
+  }
+}

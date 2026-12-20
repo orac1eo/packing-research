@@ -1,0 +1,19 @@
+{
+  "seed": "deterministic",
+  "frame": 0,
+  "created_utc": "2026-12-20T16:51:31+00:00",
+  "threads": 1,
+  "budget_s": 180,
+  "control": true,
+  "target": "2.9485269238856113",
+  "method": "Relative pose domains with a common center range",
+  "hypothesis": "Additional discrete slopes allow joint exclusion with all bodies free",
+  "sources": {
+    "experiments/r34/domain.cpp": "83ef5dc31921c58ca4691e1a82617c26a55a58a272a95648c74cc72efaeb06b2",
+    "experiments/runs/r34a_slopes/result.json": "0dbebe9d7d61c9f8601d5a3859ab7cf01d08bd550d0407ed9bc3a9dab4e4dd8a",
+    "experiments/r34/run34.py": "474294dcb2e25294e6fb8f2132cb0467233ae177b848f0070645eaeac91921a2",
+    "experiments/runs/r26a_0/cuts.json": "89d87eeaeebe37ace89260e2815126edaa7828f46df9ea3e7dfaa9746502404d",
+    "experiments/r26/bounds26.py": "d9a83763c4cf8bfec8df45fd47dea070c8cb2bc6331a04459ee43b41b6172708",
+    "experiments/r17c/proof.py": "b9b0a0c97a31d79ad01bd8d576bbb409d7c7631508a69f40ca78c7e2dc87a20f"
+  }
+}

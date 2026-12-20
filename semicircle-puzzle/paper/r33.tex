@@ -1,0 +1,60 @@
+\subsection{Joint motion of two opposed diameters}\label{sec:tilt33}
+
+The last obstruction involved body 0 with body 3. We therefore
+released body 0 together with $3,7,13,14$ on each of the four
+rejected grids of Section~\ref{sec:ranking30}. In an inequality for
+the diameter contact, let $a,b$ multiply relative translation and
+$c,e$ multiply the two angular changes. Replace $(c,e)$ with
+$(s,c+e-s)$. This preserves the derivative under common rotation.
+Each slope receives its own right side certified by the
+inner-triangle intersection tests for all signed angle differences.
+We also regenerate all inequalities that depended on the assumption
+that 0 was fixed.
+
+At the leading radius the resulting integer systems exclude
+all four files within 32 steps per free pose component.
+With one slope, the relaxation admitted witnesses for two files
+and needed 25 and 11 nodes to exclude the other two.
+With six slopes all four were excluded by propagation alone.
+This comparison uses the same exterior poses. Moving all bodies
+changes the problem. In a separate numerical experiment with
+40 free integers and ranked orientations, 679 leaves including
+repeats had smaller enclosing radii. All failed the area screen.
+The proof and search commands appear in
+\texttt{experiments/r33a/README.md} and \texttt{experiments/r33/README.md}.
+
+\subsection{Removing a common translation from a box}\label{sec:box34}
+
+For each center displacement $d_i$ let $z_i=d_i-d_1$.
+In one axis an integer translation $u$ can put all $z_i$ in
+$[-K,K]$ if and only if
+\[
+ \max_i z_i-\min_i z_i\le 2K.
+\]
+Indeed, $u$ must belong to the intersection of the integer intervals
+$[-K-z_i,K-z_i]$. Apply this independently in each axis. For finite
+domains with coordinate extrema $\ell_i,h_i$, a necessary condition
+on every surviving value $z$ is
+\[
+ \max_i\ell_i-2K\le z\le\min_i h_i+2K.
+\]
+Thus one can filter relative coordinates during search and enforce
+the exact span condition at a leaf. The original constraints must
+be valid before translation. We used the width-seven polygon
+inequalities with the allowance for the residual of rounded
+translation coefficients from the earlier relative search.
+
+On the four reference grids we certified 136 diameter inequalities.
+Retaining a minimizing row for each of 29 signed tilt differences
+left 69 rows in total. On the accepted grid, the relative four-step
+comparison took 80,823 nodes with the old system and 63,645 with
+the new slopes and recomputed projections. For the rejected frame
+345, the primary enumerator excluded both an absolute four-step
+box and a relative five-step box in 83,893 and 122,661 nodes,
+respectively. In the latter box, every center change relative to
+body 1 and every angle change is bounded by five steps per component.
+The independent enumerators timed out. These are single-program
+exclusions for frame 345 in the exact polygon model.
+Neither larger box was resolved for the accepted file.
+The replay commands and integer arithmetic bounds appear in
+\texttt{experiments/r34a/README.md} and \texttt{experiments/r34/README.md}.

@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-20T16:55:55+00:00",
+  "seed": "deterministic",
+  "budget_cpu_s": 77,
+  "threads": 1,
+  "method": "Independent prefix masks",
+  "hypothesis": "The relative five result survives an independent search",
+  "inputs": {
+    "experiments/r17c/recheck.cpp": "32782f64e6f32dac39d56267a45a3fb62b9531604116eb46a94058399d7dc9c6",
+    "experiments/runs/r34a_slopes/result.json": "0dbebe9d7d61c9f8601d5a3859ab7cf01d08bd550d0407ed9bc3a9dab4e4dd8a",
+    "experiments/r34/control.py": "9538746dc657e5200934c23a54d3f76acbae977073651e1b940240cbebfe85c0",
+    "experiments/r34/run34.py": "fd1ec33053545bd0ddb3d3ff99649d7936ec12650d0fa27ef32085f071c4e8cb",
+    "experiments/runs/r26a_345/cuts.json": "ab2ca02e86fb981f986dc6aa19b7ecba2287840a93e9b335526b3025b99028c8"
+  }
+}

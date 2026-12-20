@@ -1,0 +1,54 @@
+{
+  "run_id": "r33b_release",
+  "created_utc": "2026-12-20T16:44:37+00:00",
+  "method": "Minimum exterior changes",
+  "hypothesis": "The diameter pair needs additional neighbors",
+  "command": ".venv/bin/python experiments/r33/release.py experiments/runs/r33b_release",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r30b_s3001/area_failure.json": "c6c773d7fdbccf8d17ab3c193a338dd8882bf06616672b8fb876020f11c1865e",
+    "experiments/runs/r30b_s3003/area_failure.json": "dd6300e31675031d81134c4e07f510cff391de8b860cae51323e6cd7d3a40824",
+    "experiments/runs/r30b_s3004/area_failure.json": "2d1900279cb36d2abdb13a7e9cdd84d034c866ef5b5bedd7484fa6c158e20b16",
+    "experiments/runs/r30c_s3011/area_failure.json": "11a63644342c4aaab39f609a67ff6c98b2de119dc7dfc11751ce4019d720fa80",
+    "experiments/r33/release.py": "a0cda8e306e1879c34c027c8e0ffe0a357db6525a4fc2613d7797d0d0b883555",
+    "experiments/r25/tilts.py": "114685a8857175d5d03847dea35c12ad5ed5f46b2251164214a6073a3c3dbe76",
+    "experiments/r25/conflicts.py": "b33b7efce2a5b92e39a36aaf4a66ad3cecc2b9a41344019d1a4b4c0dd2f8a188"
+  },
+  "config": {
+    "seed": 3300,
+    "budget_s": 150,
+    "widths": [
+      32,
+      512
+    ],
+    "modes": [
+      "real",
+      "patch",
+      "all"
+    ],
+    "target": 2.9485269238856113,
+    "patch": [
+      0,
+      3,
+      7,
+      13,
+      14
+    ],
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "limits": [
+      2,
+      4,
+      8
+    ]
+  },
+  "config_sha256": "0457a3890c2cf010410bb26a816342cde2079e2b0c650ca570ee6bef15ec4e9a"
+}

@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-12-20T16:45:54+00:00",
+  "seed": "deterministic",
+  "threads": 1,
+  "budget_cpu_s": 120,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "width": 32,
+  "free": [
+    0,
+    3,
+    7,
+    13,
+    14
+  ],
+  "hypothesis": "Rechecking all inequalities reproduces the exclusions, but a single angular slope may fail",
+  "method": "Exact polygon and wall replay, ablation and leading radius control",
+  "leader": "2.9485269238856113",
+  "control": "2.948526931600",
+  "inputs": {
+    "experiments/runs/r30b_s3003/area_failure.json": "dd6300e31675031d81134c4e07f510cff391de8b860cae51323e6cd7d3a40824",
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r30b_s3001/area_failure.json": "c6c773d7fdbccf8d17ab3c193a338dd8882bf06616672b8fb876020f11c1865e",
+    "experiments/runs/r30b_s3004/area_failure.json": "2d1900279cb36d2abdb13a7e9cdd84d034c866ef5b5bedd7484fa6c158e20b16",
+    "experiments/runs/r30c_s3011/area_failure.json": "11a63644342c4aaab39f609a67ff6c98b2de119dc7dfc11751ce4019d720fa80",
+    "experiments/runs/r31b_tight/r30b_s3003_32.json": "2e3902721d52a85a8dc5f32bdb73069e3a449efdccbb793c3d06b89c4c90bcda",
+    "experiments/runs/r31b_tight/solutions_32.json": "c73266526ff0ff6d9c0a6efdeacf34314f9cae793c12f3ad15ab03be39431b15",
+    "experiments/runs/r31b_tight/r30b_s3001_32.json": "3a5482f66527ca525f7e620adf56666346402f496bdac7dfaa2eb0378af84f48",
+    "experiments/runs/r31b_tight/r30b_s3004_32.json": "1cf75f425ba2fdf9bfb01a1a8a51d9eb55e738b4cb29162a9ac796e5830e9ade",
+    "experiments/runs/r31b_tight/r30c_s3011_32.json": "12ab9645e288159a26e20f951d715a447c8af1846abaacb0887ceb9754082647",
+    "experiments/runs/r33a_tight/r30b_s3003_32.json": "7c58def6997b6586686edaa032a539e860b481888871870296494ea097f0f295",
+    "experiments/runs/r33a_tight/solutions_32.json": "684912e50fb6ce6861b673298acdbc7916616b9aab42781a551d0baa3f327e54",
+    "experiments/runs/r33a_tight/r30b_s3001_32.json": "ef824ff41f9e30d395bd1c5e60fe4dc75592cc0e6c530fb79f874ad768425f1c",
+    "experiments/runs/r33a_tight/r30b_s3004_32.json": "e6839072688f0ef6882cb514f95ac5e9366cb7ceae1a5c248e8c126cf05545c4",
+    "experiments/runs/r33a_tight/r30c_s3011_32.json": "8c4a2b96fa43f1c445b6297542758efd4e6b7ec64a647e123fed6635ddeae8e8"
+  },
+  "sources": {
+    "experiments/r31b/repair31.py": "65b7632fec40ab16a2d84a07f24382314c8bd60ae8c6528cd967497a0309cd59",
+    "experiments/r13c_stress.json": "54b18214a6a0a9a78c72c2b0eaa21df475ad537d8841291360f7b3a282a72649",
+    "experiments/r25/box.py": "7f3724a6623c4b7c203959149c8dd36be89e56f08aa07ca6bad631a0ad2b198f",
+    "experiments/r17c/geometry.py": "a723cfa450c7c496fd55a3c12cb6ce1009c42aec6e0549a22e2aea35fa5601b0",
+    "experiments/r17c/proof.py": "b9b0a0c97a31d79ad01bd8d576bbb409d7c7631508a69f40ca78c7e2dc87a20f",
+    "experiments/r29/body13.py": "c1f027b9255195505329141fc93a3b95258c262ac1a3d6c9d0d319daf67db86a",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r16_box.py": "3059cad263acca6538fbce0a853b4dfe1d5159f397d3025694825987429124a9",
+    "experiments/r12_certificate.py": "90f69f7c71bf161746e8638719439ea546d475344671c783bd252c693bc177aa",
+    "experiments/r33a/release.py": "a1ee054754519a4c92c95661198102716d0b7847361d80aa2e8f31ffb5040d9c",
+    "experiments/r33a/check.py": "d3728d48dd42a9195a6d5f711c26a7056b15d0125a43ddab6a32ac9dace0f3ec"
+  }
+}

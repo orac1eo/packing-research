@@ -1,0 +1,90 @@
+{
+  "cases": [
+    {
+      "seed": 3301,
+      "tilt": 0,
+      "nodes": 14861,
+      "leaves": 4,
+      "match": true
+    },
+    {
+      "seed": 3301,
+      "tilt": 1,
+      "nodes": 12703,
+      "leaves": 0,
+      "match": false
+    },
+    {
+      "seed": 3301,
+      "tilt": -1,
+      "nodes": 14111,
+      "leaves": 8,
+      "match": false
+    },
+    {
+      "seed": 3302,
+      "tilt": 0,
+      "nodes": 45855,
+      "leaves": 4,
+      "match": true
+    },
+    {
+      "seed": 3302,
+      "tilt": 1,
+      "nodes": 37897,
+      "leaves": 0,
+      "match": false
+    },
+    {
+      "seed": 3302,
+      "tilt": -1,
+      "nodes": 42895,
+      "leaves": 8,
+      "match": false
+    },
+    {
+      "seed": 3303,
+      "tilt": 0,
+      "nodes": 138543,
+      "leaves": 4,
+      "match": true
+    },
+    {
+      "seed": 3303,
+      "tilt": 1,
+      "nodes": 114630,
+      "leaves": 0,
+      "match": false
+    },
+    {
+      "seed": 3303,
+      "tilt": -1,
+      "nodes": 129031,
+      "leaves": 8,
+      "match": false
+    },
+    {
+      "seed": 3304,
+      "tilt": 0,
+      "nodes": 200000,
+      "leaves": 4,
+      "match": true
+    },
+    {
+      "seed": 3304,
+      "tilt": 1,
+      "nodes": 200000,
+      "leaves": 0,
+      "match": false
+    },
+    {
+      "seed": 3304,
+      "tilt": -1,
+      "nodes": 200000,
+      "leaves": 8,
+      "match": false
+    }
+  ],
+  "cpu_s": 3.2275552000000003,
+  "wall_s": 3.2586197999989963
+}

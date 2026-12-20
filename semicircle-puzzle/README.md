@@ -4,15 +4,15 @@ Place fifteen freely oriented unit semicircles in the smallest enclosing
 circle. This project compares strict nonoverlap with the polygon tolerance
 used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 
-[Read the English paper](paper/main.pdf) · [Round 32 report](experiments/round32_report.md) · [Candidate validation](experiments/round15_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
+[Read the English paper](paper/main.pdf) · [Round 34 report](experiments/round34_report.md) · [Candidate validation](experiments/round15_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
 
-## Results after round 32
+## Results after round 34
 
-**Rank 2 of 50 at 16:40 UTC on December 20, 2026.** Paradigm accepted
+**Rank 2 of 50 at 16:57 UTC on December 20, 2026.** Paradigm accepted
 the independent [round 15 competition file](solutions/round15_official.json)
 at **2.948526931599013**. The third entry has the same score. The gap
 to the leader is 7.71 × 10⁻⁹. See the [receipt](experiments/submissions/submission_20261220T125546Z_3faebd23c662.json)
-and [standings](experiments/leaderboard_r32_end.json).
+and [standings](experiments/leaderboard_r34_end.json).
 
 The [linear mobility bound](experiments/r14c.md) motivates fixing five
 centers before a [joint integer correction](experiments/r14b/README.md).
@@ -53,6 +53,11 @@ with the internal safety margin and excluded four-body repairs within
 32 steps on the four saved rejections. [Round 32](experiments/round32_report.md)
 tested quarter turns and nearby integer changes on ten grids. Neither
 experiment improved the competition score.
+[Round 33](experiments/round33_report.md) ruled out five-body repairs
+within 32 steps on four rejected grids by bounding both diameter angles.
+[Round 34](experiments/round34_report.md) excluded two wider boxes
+around rejected frame 345 with one enumerator. Independent replays
+timed out. The same boxes remain open for the accepted grid.
 
 | File or reference | Radius | Interpretation |
 | --- | ---: | --- |
@@ -61,7 +66,7 @@ experiment improved the competition score.
 | [Accepted competition file](solutions/round15_official.json) | 2.948526931599013 | Same pinned and server score, true overlap |
 | [Rejected round 9 B file](solutions/round9_official.json) | 2.948527007600558 | Pinned score only, five server overlap pairs |
 | [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
-| [Leaderboard minimum](experiments/leaderboard_r32_end.json) | 2.9485269238856113 | Leading score at 16:40 UTC |
+| [Leaderboard minimum](experiments/leaderboard_r34_end.json) | 2.9485269238856113 | Leading score at 16:57 UTC |
 
 The [206-circle proof](paper/r17bound.tex) and [strict upper
 certificate](experiments/r12_certificate.py) give **2.834 < R* ≤ 2.948680783872**
@@ -100,7 +105,7 @@ From this directory run the following commands.
 ```bash
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/pytest -q tests vendor/official/tests
-.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b experiments/r14b experiments/r15 experiments/r17a experiments/r17b experiments/r17c experiments/r18 experiments/r19 experiments/r20 experiments/r21 experiments/r23 experiments/r24 experiments/r25 experiments/r26 experiments/r27 experiments/r28 experiments/r29 experiments/r30 experiments/r31 experiments/r31b experiments/r32 experiments/runs/r19d_diagnostic
+.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b experiments/r14b experiments/r15 experiments/r17a experiments/r17b experiments/r17c experiments/r18 experiments/r19 experiments/r20 experiments/r21 experiments/r23 experiments/r24 experiments/r25 experiments/r26 experiments/r27 experiments/r28 experiments/r29 experiments/r30 experiments/r31 experiments/r31b experiments/r32 experiments/r33 experiments/r33a experiments/r34 experiments/r34a experiments/runs/r19d_diagnostic
 python3 experiments/r15_support.py
 .venv/bin/python experiments/r16_verify.py --rebuild-pairs
 python3 -I experiments/r14c_mobility.py

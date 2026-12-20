@@ -1,0 +1,1 @@
+Assembly failed before enumeration. Expected three outputs including box bounds, projection helper returned only two. Allocate 10 s per failed setup from development budget.

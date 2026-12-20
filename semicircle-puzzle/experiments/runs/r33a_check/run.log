@@ -1,0 +1,10 @@
+{'path': 'experiments/runs/r30b_s3003/area_failure.json', 'certified': 21, 'full': {'free': (0, 3, 7, 13, 14), 'unary_sizes': [46218, 138320, 80275, 84045, 37375], 'nodes': 1, 'witness': None}, 'single': {'free': (0, 3, 7, 13, 14), 'unary_sizes': [46218, 138320, 80275, 84045, 37375], 'nodes': 7, 'witness': [[-1, -2, 2], [1, -5, -32], [0, 0, -25], [1, 0, -5], [-1, -2, -4]]}}
+Traceback (most recent call last):
+  File "experiments/r33a/check.py", line 82, in <module>
+    run(Path(sys.argv[1]))
+  File "experiments/r33a/check.py", line 63, in run
+    record["full"] = old.search(proof, K, FREE)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/r31b/repair31.py", line 129, in search
+    raise ValueError("Unexpected wall")
+ValueError: Unexpected wall

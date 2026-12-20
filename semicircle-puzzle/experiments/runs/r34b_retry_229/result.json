@@ -1,0 +1,33 @@
+{
+  "cases": {
+    "absolute4": {
+      "width": 4,
+      "span": 8,
+      "rows": 213,
+      "sha256": "c9def43e5e195b6aafa984e57fc2fae82b98077798a7a23388c8b83604e177e6",
+      "status": "limited",
+      "cpu_s": 89.9162109,
+      "wall_s": 90.06878586699895
+    },
+    "relative5": {
+      "width": 5,
+      "span": 0,
+      "rows": 213,
+      "sha256": "be1735ab6cde599ce4f402255b7c38d1c64b72428a1d798843e4d82272ace1aa",
+      "status": "limited",
+      "cpu_s": 60.03349410000003,
+      "wall_s": 60.065436160999525
+    },
+    "relative6": {
+      "width": 6,
+      "span": 0,
+      "rows": 213,
+      "sha256": "25de13af320ca3baff5b6fb5315da27572ddfc3935ed75d69aa3c34df606c149",
+      "status": "limited",
+      "cpu_s": 4.278736699999968,
+      "wall_s": 4.269164567998814
+    }
+  },
+  "wall_s": 158.02689269999973,
+  "cpu_s": 157.6697423
+}

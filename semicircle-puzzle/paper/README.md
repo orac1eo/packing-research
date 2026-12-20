@@ -14,6 +14,7 @@ and [extended center search](r20.tex) cover rounds 19 and 20.
 [Complete wall screening](r27.tex) covers rounds 27 and 28.
 [Local obstruction and integer ranking](r29.tex) covers rounds 29 and 30.
 [Area sensitivity and signed angles](r31.tex) covers rounds 31 and 32.
+[Opposed diameters and translation bounds](r33.tex) covers rounds 33 and 34.
 The bibliography is inline.
 
 From the puzzle directory, run the following in an environment with
