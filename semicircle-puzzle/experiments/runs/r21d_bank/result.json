@@ -1,0 +1,13 @@
+{
+  "count": 576,
+  "prior_offset": [
+    20.0,
+    1.0
+  ],
+  "positive_control": 12,
+  "projected_sha256": "699decd2e90347cb1790909cc3f767d70c0ccb48d0c1fd1c7b5f282264ea8859",
+  "pool_sha256": "b27f5b675cb093495625026af37d08466d43c1584f3f6d87575d1f7239d257ef",
+  "source_sha256": "dca9139f56aead8240a6a32fb83570606095a82066434ea025fa156aba8aaccd",
+  "search_wall_s": 0.22424905200023204,
+  "search_cpu_s": 0.22401539999999986
+}

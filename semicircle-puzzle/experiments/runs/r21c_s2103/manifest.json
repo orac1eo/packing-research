@@ -1,0 +1,57 @@
+{
+  "run_id": "r21c_s2103",
+  "created_utc": "2026-12-20T14:34:28+00:00",
+  "method": "Displaced tangent",
+  "hypothesis": "Displaced tangent can improve on the accepted radius",
+  "command": ".venv/bin/python experiments/r21/pilot21.py 2103",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r21/pilot21.py": "268eeb00f979f35247edfae0ebba74a7d0f6adce98d9149ae9267478e10697c6",
+    "experiments/r21/directions.py": "3dcf043fdf370e645b70a88338579019db8a36031189b4cea28a948e1b88039d",
+    "experiments/r21/compare.py": "988a394a182ab590bd0f6d79378a36496d7c716876e03a0de17a5f2c07a00eeb",
+    "experiments/r21/joint.cpp": "3ff08bf98ad4a87ed20ae8419e20cfce2a4365684b190dae07b7adef000b4976",
+    "experiments/r19/slices.py": "4f89b02f5274b9d39e0fbe778d9fcf4f36555efe642c3349835eb83c2ac1488f",
+    "experiments/r19/run_slices.py": "42960f362e3085ce8690331184bcf994a7a2160e6939d1f2906ca7b1800d4a65",
+    "experiments/r17b/project.py": "888bd63722d134b0a585efa02af3b31423531012cab04933e046f73efc9fee6a",
+    "experiments/r17b/curvature.py": "eba31b82b3b841021942cf6245bf3aae88b6a68247e01cb4d7e3285daead1d0f",
+    "experiments/r15/search.py": "a102d8add6f2a393d270c15509a01b72dffbd3e0ca93d728bf0c9d7a7ab8ebe7",
+    "experiments/r14b/pose.py": "a39767aab6903d4543e2122568cd083973ac5141334299f31999e76202f0abd9",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e"
+  },
+  "config": {
+    "seed": 2103,
+    "part": 0,
+    "workers": 1,
+    "budget_s": 270,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "settings": [
+      245,
+      0.008,
+      670,
+      0,
+      590
+    ],
+    "kernel": {
+      "radius": 0.069,
+      "limit": 90000,
+      "count": 3,
+      "reuse": 430
+    },
+    "pool": "experiments/runs/r15a_bank/pool.npy",
+    "pool_sha256": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "modes_sha256": "cfaddf2c0f83982dedd68b668e2d5632c0a0f274d70e3c3d57b2ff669e12e60a",
+    "initial_sha256": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0"
+  },
+  "config_sha256": "b3cc88618fd6dc5b732ecb20783fbc55433322279fed013bc063479e603c68db"
+}

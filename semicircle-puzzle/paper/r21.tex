@@ -1,0 +1,97 @@
+\subsection{Competing supports and simultaneous deficits}\label{sec:competing}
+
+Consider an acute triangle of centers $p_i$ with circumcenter $c$ and
+circumradius $\rho$. Suppose that the points
+$p_i+(p_i-c)/\rho$ belong to the corresponding unit semicircles.
+They form a homothetic acute triangle of circumradius $1+\rho$.
+Any containing disk therefore has radius at least $1+\rho$, attained
+for this triple by containing the three full disks. For center
+differences $u,v$ in grid units, the exact test uses
+\[
+  (10^6\rho)^2 =
+  \frac{\|u\|^2\|v\|^2\|u-v\|^2}{4\det(u,v)^2}.
+\]
+We check membership by the sign of the radial dot product using
+the trigonometric bounds of Section~\ref{sec:twelve}.
+
+In the accepted grid, the triple $(2,5,11)$ determines the radius.
+Moving center 5 one step in the positive horizontal direction lowers
+its triple radius to approximately $2.948526919979022$. Yet the
+triple $(2,0,11)$ requires approximately $2.948526926810043$, above
+the leading $2.9485269238856113$. Thus while 2 and 11 are anchored
+and the radial points stay on the corresponding arcs, both 0 and 5
+must move to beat that threshold. This obstruction allows arbitrary
+recentering. Among $257^2$ shifts of 5 centered at zero, 33,019 clear
+the first triple test. A continuous linear projection with companion
+changes bounded by 1,200 steps and the original relative tilt of 3
+and 0 leaves 576 of these shifts.
+
+\paragraph{A joint pruning test.}
+At an enumeration node let $Hx\le r$ be the outstanding constraints
+in residual coordinates with $\|x\|^2\le L$. For every $\lambda\ge0$,
+Cauchy--Schwarz implies
+\[
+ \max(0,-\lambda^Tr)^2 \le L\|H^T\lambda\|^2.
+\]
+After testing each row separately we set
+$\lambda_j=\max(0,-r_j)/\max(10^{-16},\|H_j\|^2)$.
+Opposed violated rows can then reject a node even when each alone
+admits a repair. In a matched comparison over 129 frames and three
+tilts, the new test reduced visits from 7,563,606 to 3,280,572.
+The ordered lists of 413 relaxed leaves agreed in both run orders.
+Mean CPU time fell from 2.816 to 1.873 seconds per traversal.
+
+Across 166,315 frame visits at four displaced references in the
+first two soft directions, 1,869 relaxed leaves yielded 24 corrected
+passes. None improved the radius. Fixing each of the 576 proposed
+centers in the original frame and searching three tilts gave no
+leaves in the prescribed ball. The same implementation recovered
+the accepted placement in its control. Neither the numerical pruning
+test nor the search ball certifies geometric exclusion.
+
+\subsection{The cost of joint integrality}\label{sec:blocks}
+We removed the search ball and minimized the maximum absolute
+companion change in the linear projection. Coordinates are in
+millionths and angles in microradians. The disk center remains
+continuous. For the one-step shift of 5, the minimum grows from
+$1.034$ with continuous companions to $1.062$ for integer center 0,
+$1.209$ for integer pose 0 and $1.358$ for integer poses 0 and 3.
+Of the $13^2$ positions of center 0 within six steps per coordinate,
+37 allow a continuous extension.
+
+Partition the 29 free placement coordinates by body into
+$A=\{0,3,6,7\}$, $B=\{2,4,5,10,11,12\}$ and $C=\{13,14\}$.
+Only angles remain for 2, 5 and 11, and the two opposed flat angles
+share one increment. With all contact rows present, each column
+imposes integrality on the indicated blocks.
+\begin{center}
+\begin{tabular}{cccccc}
+\toprule
+$A$ & $B$ & $C$ & $A\cup B$ & $A\cup C$ & $B\cup C$\\
+\midrule
+5.331 & 7.419 & 1.547 & infeasible & 434 & infeasible\\
+\bottomrule
+\end{tabular}
+\end{center}
+HiGHS reported infeasibility for all seven leading shifts by
+continuous slack under full integrality. The incumbent control gave
+zero change. For the one-step case, relaxing a single body's free
+variables never restored feasibility. One time limit for body 10
+was resolved by substitution and a zero objective. These are
+numerical results for a particular tangent model. They motivate
+testing joint blocks across different orientations before extending
+the entire grid. At 14:44 UTC on 20 December 2026 the retained
+entry remained second of 50. No new submission was made.
+
+\paragraph{Reproduction.}
+Use the path and thread settings in \texttt{experiments/r21/README.md}.
+The full pilots use seeds 2101--2104 and 2111--2112.
+\begingroup\small
+\begin{verbatim}
+.venv/bin/python experiments/r21/support.py
+.venv/bin/python experiments/r21/pilot21.py 2111 --run-id repeat2111
+.venv/bin/python experiments/r21/companions.py experiments/runs/repeat22main
+.venv/bin/python experiments/r21/blocks.py experiments/runs/repeat22blocks
+.venv/bin/python experiments/r21/feasibility.py experiments/runs/repeat22check
+\end{verbatim}
+\endgroup

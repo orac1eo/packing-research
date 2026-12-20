@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "release_10": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "AB": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "BC": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  "wall_s": 9.780838919999951,
+  "cpu_s": 9.976356899999999
+}

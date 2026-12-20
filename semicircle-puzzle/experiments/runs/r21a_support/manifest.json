@@ -1,0 +1,13 @@
+{
+ "run_id":"r21a_support",
+ "created_utc":"2026-12-20T14:31:47Z",
+ "base_commit":"974701f",
+ "source":"solutions/round15_official.json",
+ "sha256":"3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+ "cores":1, "cpu":"Intel Core i7-10510U", "budget_cpu_s":90,
+ "seed":"deterministic",
+ "hypothesis":"Some integer offsets of center 5 with 2 and 11 fixed admit a supporting circle smaller than the leader without violating other fixed walls.",
+ "method":"Enumerate integer displacements up to 128 microsteps per coordinate, evaluate exact support bound and fixed walls, analyze necessary local moves using geometric cuts or linearized contact screening.",
+ "target":"2.9485269238856113",
+ "no_candidate_generation":true
+}

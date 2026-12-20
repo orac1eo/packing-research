@@ -84,6 +84,8 @@ def run(out, cfg, best, solver=Slices):
                     out / "progress.json",
                     {"counts": count, "best": best, "wall_s": time.perf_counter() - start},
                 )
+    if hasattr(model, "diagnostics"):
+        write_report(out / "diagnostics.json", model.diagnostics())
     return {
         "best_official_radius": best,
         "counts": count,

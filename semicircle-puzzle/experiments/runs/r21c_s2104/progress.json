@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "frames": 41501,
+    "nodes": 73538563,
+    "raw": 417,
+    "screened": 12,
+    "limited": 0,
+    "radius": 12
+  },
+  "best": 2.948526931599013,
+  "wall_s": 266.940705301
+}

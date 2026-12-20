@@ -1,0 +1,116 @@
+{
+  "runs": {
+    "A": {
+      "status": "optimal",
+      "cost": 5.3314364545171795,
+      "lower": 5.3314364545171795,
+      "pose0": [
+        -0.0,
+        1.0,
+        2.0
+      ]
+    },
+    "B": {
+      "status": "optimal",
+      "cost": 7.41947142507644,
+      "lower": 7.41947142507644,
+      "pose0": [
+        0.5481164329260607,
+        -2.27036871228404,
+        1.2741268869689304
+      ]
+    },
+    "C": {
+      "status": "optimal",
+      "cost": 1.5465991949664548,
+      "lower": 1.5465991949664548,
+      "pose0": [
+        -0.09281494120420782,
+        0.5463016914281045,
+        1.3740973839882265
+      ]
+    },
+    "AB": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "AC": {
+      "status": "optimal",
+      "cost": 434.0,
+      "lower": 434.0,
+      "pose0": [
+        -50.0,
+        211.0,
+        234.0
+      ]
+    },
+    "BC": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_0": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_2": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_3": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_4": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_5": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_6": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_7": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_10": {
+      "status": "limited",
+      "cost": null,
+      "lower": null
+    },
+    "release_11": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_12": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_13": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    },
+    "release_14": {
+      "status": "infeasible",
+      "cost": null,
+      "lower": null
+    }
+  },
+  "wall_s": 36.85877847699885,
+  "cpu_s": 37.3342327
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "kernel": "branch",
+    "nodes": 7563606,
+    "raw": 413,
+    "screened": 12,
+    "leaf_digest": "186d1a4030c9a626d772c0d4c2f5f9d8e82cbc2dc49932c8e6810fe2bcaf8606",
+    "wall_s": 9.473229781000555,
+    "cpu_s": 9.4557833
+  },
+  {
+    "kernel": "joint",
+    "nodes": 3280572,
+    "raw": 413,
+    "screened": 12,
+    "leaf_digest": "186d1a4030c9a626d772c0d4c2f5f9d8e82cbc2dc49932c8e6810fe2bcaf8606",
+    "wall_s": 7.003197333000571,
+    "cpu_s": 6.9982362999999985
+  },
+  {
+    "kernel": "joint",
+    "nodes": 3280572,
+    "raw": 413,
+    "screened": 12,
+    "leaf_digest": "186d1a4030c9a626d772c0d4c2f5f9d8e82cbc2dc49932c8e6810fe2bcaf8606",
+    "wall_s": 3.0747562810029194,
+    "cpu_s": 3.0744663999999986
+  },
+  {
+    "kernel": "branch",
+    "nodes": 7563606,
+    "raw": 413,
+    "screened": 12,
+    "leaf_digest": "186d1a4030c9a626d772c0d4c2f5f9d8e82cbc2dc49932c8e6810fe2bcaf8606",
+    "wall_s": 4.040060156999971,
+    "cpu_s": 4.039813000000002
+  }
+]

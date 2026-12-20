@@ -18,8 +18,8 @@ SIZE = 32
 
 
 @lru_cache
-def library():
-    path = Path(".cache/semipack") / f"branch_{sha256_file(CPP)[:16]}.so"
+def library(source=CPP):
+    path = Path(".cache/semipack") / f"branch_{sha256_file(source)[:16]}.so"
     path.parent.mkdir(exist_ok=True, parents=True)
     if not path.exists():
         with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as f:
@@ -33,7 +33,7 @@ def library():
                 "-fopenmp-simd",
                 "-shared",
                 "-fPIC",
-                CPP,
+                source,
                 "-o",
                 tmp,
             ],
@@ -48,7 +48,7 @@ def library():
     return kernel
 
 
-def explore(T, z, G, bias, radius, limit):
+def explore(T, z, G, bias, radius, limit, *, source=CPP):
     variance = np.zeros_like(G.T)
     variance[1:] = np.cumsum(G.T[:-1] ** 2, axis=0)
     args = [T, z, G.T, variance, bias]
@@ -57,7 +57,7 @@ def explore(T, z, G, bias, radius, limit):
             raise ValueError("Invalid branch input")
     out = np.empty((512, 32))
     nodes = ctypes.c_int()
-    count = library()(
+    count = library(source)(
         *[np.ascontiguousarray(a, dtype=float) for a in args],
         limit,
         len(out),
@@ -74,8 +74,10 @@ def unimodular(B):
 
 
 class Profile(Reference):
+    shift = SHIFT
+
     def __init__(self, spread, twist, mean, amplitude):
-        super().__init__(SHIFT)
+        super().__init__(self.shift)
         self.coef = np.array(json.loads((OUT / "result.json").read_text())["coefficients"])[:, :41]
         self.reg = np.array([0.010 / spread, 0.010 / (0.70 * spread), 0.010 / twist])
         self.modes[:, 2] = np.eye(45)[11] - np.eye(45)[2]

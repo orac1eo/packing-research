@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-20T14:44:10+00:00",
+  "seed": "deterministic",
+  "threads": 1,
+  "mip_limit_s": 6,
+  "checks": [
+    "release_10",
+    "AB",
+    "BC"
+  ],
+  "source": "experiments/runs/r22_projection/blocks/manifest.json",
+  "sha256": "c2202cc6d95d98766fa66bb36379ffe0b44fbfb6ee1cc82b1be52012a087c80b"
+}
