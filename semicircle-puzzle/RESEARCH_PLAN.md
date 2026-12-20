@@ -1,10 +1,10 @@
 # Research plan: packing 15 unit semicircles in a circle
 
-**Status:** six research rounds executed on 2026-12-11, with submission records
-in `solutions/SOURCES.md`. The current accepted score is 2.948528545771991,
-rank 14 of 49. All 71 project/upstream tests pass. Read README.md and
-`experiments/round6_report.md` for current results. Older working notes retain
-historical hypotheses that later rounds superseded.
+Twelve rounds are archived as of December 20, 2026. The
+[round 12 report](experiments/round12_report.md) records the accepted
+score of 2.9485271135723607, rank 6 of 50, and certified strict bounds
+of 2.7766 < R* ≤ 2.948680783872. Use [the preflight workflow](README.md#compare-validation-paths)
+for server comparisons. Earlier working notes retain historical hypotheses.
 
 ## 1. Research question and success criteria
 

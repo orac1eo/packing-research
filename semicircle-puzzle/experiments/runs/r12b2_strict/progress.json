@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "polished global phases": 643072,
+    "polished global feasible": 0,
+    "polished local phases": 643072,
+    "polished local feasible": 0,
+    "original global phases": 643072,
+    "original global feasible": 1,
+    "original local phases": 643072,
+    "original local feasible": 8,
+    "radius_rejected": 8,
+    "checked": 1,
+    "improved": 1
+  },
+  "best": 2.9486813311765308
+}

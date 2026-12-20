@@ -1,0 +1,31 @@
+{
+  "run_id": "r12b1_s1201",
+  "seed": 1201,
+  "status": "completed",
+  "search_wall_s": 478.05149877799977,
+  "search_cpu_s": 472.6578406,
+  "iterations": 4807,
+  "evaluations": 6737507,
+  "polished": 418,
+  "phase_attempts": 2,
+  "competitive_official": 0,
+  "min_proxy_radius": 2.9485582808479,
+  "min_continuous_positive_clearance_radius": 2.94868169974252,
+  "novel_checkpoints": 0,
+  "best_from": "start.json",
+  "official": {
+    "valid": true,
+    "score": 2.9486813439337256,
+    "mec": [
+      3.432143447116853e-07,
+      4.580981351726913e-08,
+      2.9486813439337256
+    ],
+    "errors": []
+  },
+  "strict_shape_status": "strict",
+  "candidate_sha256": "346d950346eeabaef86f26e0a45a070a955c053bfbf81a5648bc0361eabb6acd",
+  "min_pair_clearance": 2.1169674684059453e-09,
+  "post_search_validation_wall_s": 3.937089455000205,
+  "post_search_validation_cpu_s": 1.4820542999999589
+}

@@ -1,0 +1,62 @@
+{
+  "run_id": "r12b1_s1201",
+  "logged_trials": 4807,
+  "mode_counts": {
+    "open": {
+      "trials": 1625,
+      "positive_target_edges": 3285,
+      "positive_target_edges_open_beyond_0_025": 3285,
+      "continuous_polishes": 148,
+      "minimum_relaxed_proxy_radius": 2.9485582808479
+    },
+    "yield": {
+      "trials": 1612,
+      "positive_target_edges": 0,
+      "positive_target_edges_open_beyond_0_025": 0,
+      "continuous_polishes": 135,
+      "minimum_relaxed_proxy_radius": 2.948561232952803
+    },
+    "mixed": {
+      "trials": 1570,
+      "positive_target_edges": 1566,
+      "positive_target_edges_open_beyond_0_025": 1566,
+      "continuous_polishes": 135,
+      "minimum_relaxed_proxy_radius": 2.9485609241842035
+    }
+  },
+  "proxy_screen_below_2_955": 4473,
+  "heuristic_bank_novelty_events": 67,
+  "positive_clearance_continuous_polishes": 416,
+  "positive_clearance_continuous_polishes_below_2_9495": 410,
+  "continuous_radius_histogram_rounded_8_decimals": {
+    "2.94868170": 410,
+    "2.99697723": 2,
+    "2.99774683": 1,
+    "2.99777517": 1,
+    "3.03179366": 1,
+    "3.03839473": 1
+  },
+  "strict_phase_trials": 5,
+  "strict_phase_results": [
+    {
+      "trial": 1,
+      "strict_phases": 1,
+      "continuous_radius": 2.9486816997428718,
+      "continuous_clearance": 4.999999986821102e-07
+    },
+    {
+      "trial": 3,
+      "strict_phases": 4,
+      "continuous_radius": 2.9486816997426963,
+      "continuous_clearance": 4.999999980159764e-07
+    }
+  ],
+  "newly_serialized_phase_candidates_scored": 0,
+  "interpretation": "The continuous radii and graph novelty screening are numerical diagnostics, not official scores or verified distinct graphs. No new competitive strict checkpoint was retained.",
+  "raw_log_sha256": "9c9063fb4bec351c02a6741a9ecbeccd0d3e858428b90eaf2f7ff8513314d9ee",
+  "compressed_log_sha256": "752a1530d36c36cd663b3a58db24a2bf02c43610fb5537203d37cb35ed782c13",
+  "raw_log_bytes": 1655629,
+  "compressed_log_bytes": 267205,
+  "restore_command": "gzip -dc experiments/runs/r12b1_s1201/trials.jsonl.gz > experiments/runs/r12b1_s1201/trials.jsonl",
+  "raw_log_hash_command": "sha256sum experiments/runs/r12b1_s1201/trials.jsonl"
+}

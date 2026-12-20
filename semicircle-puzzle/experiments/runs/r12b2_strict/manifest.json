@@ -1,0 +1,82 @@
+{
+  "run_id": "r12b2_strict",
+  "created_utc": "2026-12-20T11:05:53+00:00",
+  "method": "Strict active-set with expanded angle assignment",
+  "hypothesis": "Polish the independent continuous state and sample 32-choice angle banks globally and near the round-11 phase to reduce the strict radius.",
+  "command": ".venv/bin/python experiments/r12_strict.py",
+  "source": "solutions/round11_strict.json",
+  "source_sha256": "346d950346eeabaef86f26e0a45a070a955c053bfbf81a5648bc0361eabb6acd",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "5e7b63eb2d15fb676a88f643dc7c9c11fd5910680c2e29e4cdc2315b0e12c41d",
+  "scripts": {
+    "experiments/r12_strict.py": "5c9e3823f90d19e157d0149e2467215fa23d8f797091f3039fa7c4b475d1e126",
+    "experiments/r11_recheck.py": "344cb9d3cfc142ef374f47937c91a501ba1bb8546484f94786aa1a030abbd975",
+    "experiments/r9_angles.py": "c6fca1db8eaab0d7aa9e4873d44339e4b439bf7b60140d337221fd1b7515a31c",
+    "experiments/r8_grid.py": "6feb2a5c51e5c6879ff13a56bd7057e592009c3b424b52afc1367cafabd8f0af",
+    "experiments/r8_joint.py": "0c4d71354c932bbc3a1b1748aace72e5a25803c7ae243a3ae95cddf40e7d666a",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r7_strict.py": "e0a1742ace2c55b3502a377e4020debb03318340d61cda0b7acedb5428e1cc2b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e",
+    "experiments/r5_area.py": "67de427c52f8aee67a9cdb1801b9607a860f7f01193216e817fe26c5378c5ba1",
+    "experiments/grid_csp.cpp": "8027bb3f1b3a82153080bd130d4d2c750c21da7ebd0dbdedd88d850a1add9de5",
+    "experiments/grid_csp.py": "c19e056b7790289ca9e3c3e2ce534611fcc6cbf2ad5b2ea8f551b6635873ea80"
+  },
+  "config": {
+    "seed": 1203,
+    "budget_s": 480,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "processes": 1,
+    "batch": 256,
+    "initial": "experiments/runs/r7a_strict/continuous_4.json",
+    "initial_sha256": "394dd6659a8885bc30013aa91f8394ecaed81b110c8e4379bfeab83fc1d9fd7a",
+    "signed_clearance_min": 1e-10,
+    "active_target": 5e-09,
+    "active_max_steps": 32,
+    "active_initial_trust_micro": 1.0,
+    "angle_turns": [
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "angle_error_targets_micro": [
+      -0.7,
+      -0.5,
+      -0.3,
+      -0.09999999999999998,
+      0.09999999999999998,
+      0.29999999999999993,
+      0.5,
+      0.7
+    ],
+    "choices": 32,
+    "node_budget": 100,
+    "local_angle_half_width_rad": 2e-05,
+    "phase_order": [
+      "polished global",
+      "polished local",
+      "original global",
+      "original local"
+    ],
+    "ceiling_slack_micro": 0.04
+  },
+  "config_sha256": "349e9c207861fe79cc9ee27bb8c305e521f8e6e47174b271d148610af0729889"
+}

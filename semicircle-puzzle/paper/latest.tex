@@ -13,7 +13,7 @@ searches used 1844.20 CPU seconds, excluding verification.
 
 \begin{table}[htbp]
 \centering\small
-\caption{Final comparison. The first four entries use the pinned local
+\caption{Comparison through round 11. The first four entries use the pinned local
 scorer. The last two are published server scores on 20 December 2026.
 The public comparison file was excluded from the independent search.}
 \begin{tabular}{lrl}
@@ -35,7 +35,7 @@ Leaderboard minimum~\cite{leaderboard} & 2.9485269238856113 & Poses unavailable 
 \centering
 \includegraphics[width=.48\textwidth]{figures/round11_strict.pdf}\hfill
 \includegraphics[width=.48\textwidth]{figures/round9_official.pdf}
-\caption{The latest strict construction (left) and best local competition
+\caption{The round-11 strict construction (left) and best local competition
 construction (right). Overlapping contacts are marked in red. The
 overlap depth is too small to judge from the picture alone.}
 \end{figure}
@@ -59,8 +59,7 @@ to check whether the submission endpoint agreed with preliminary
 validation. It rejected both for overlap. The reports identified
 five pairs for B and three for A, with pair $(8,9)$ common to both.
 Neither attempt received a score or submission identifier. Arm C
-remained ninth. These measurements do not identify the cause of the
-discrepancy between local and remote validation.
+remained ninth. Section~\ref{sec:twelve} examines these discrepancies.
 
 \paragraph{Reproduction.}
 From the project directory, use the pinned environment and a C++17
@@ -72,7 +71,7 @@ The verifier checks the distributed files and regenerates the two figures.
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/python experiments/r9_angles.py b --run-id replay9
 .venv/bin/python experiments/r11_recheck.py a --run-id replay11
-.venv/bin/python experiments/verify_final.py
+.venv/bin/python experiments/verify_final.py --round11
 .venv/bin/semipack validate solutions/round9_accepted.json
 .venv/bin/semipack validate solutions/round9_official.json
 .venv/bin/semipack validate solutions/round11_strict.json

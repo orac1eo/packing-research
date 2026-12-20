@@ -1,0 +1,64 @@
+{
+  "run_id": "r12b1_s1202",
+  "logged_trials": 4663,
+  "mode_counts": {
+    "open": {
+      "trials": 1534,
+      "positive_target_edges": 3073,
+      "positive_target_edges_open_beyond_0_025": 3073,
+      "continuous_polishes": 149,
+      "minimum_relaxed_proxy_radius": 2.948565504230902
+    },
+    "yield": {
+      "trials": 1526,
+      "positive_target_edges": 0,
+      "positive_target_edges_open_beyond_0_025": 0,
+      "continuous_polishes": 150,
+      "minimum_relaxed_proxy_radius": 2.948564969456448
+    },
+    "mixed": {
+      "trials": 1603,
+      "positive_target_edges": 1574,
+      "positive_target_edges_open_beyond_0_025": 1574,
+      "continuous_polishes": 130,
+      "minimum_relaxed_proxy_radius": 2.9485659504622985
+    }
+  },
+  "proxy_screen_below_2_955": 4581,
+  "heuristic_bank_novelty_events": 54,
+  "positive_clearance_continuous_polishes": 429,
+  "positive_clearance_continuous_polishes_below_2_9495": 400,
+  "continuous_radius_histogram_rounded_8_decimals": {
+    "2.94868170": 399,
+    "2.94868171": 1,
+    "2.95234101": 22,
+    "2.99697723": 2,
+    "2.99774683": 2,
+    "3.02176816": 1,
+    "3.03136432": 1,
+    "3.06179569": 1
+  },
+  "strict_phase_trials": 5,
+  "strict_phase_results": [
+    {
+      "trial": 3,
+      "strict_phases": 3,
+      "continuous_radius": 2.948681699742918,
+      "continuous_clearance": 4.999999143606715e-07
+    },
+    {
+      "trial": 12,
+      "strict_phases": 2,
+      "continuous_radius": 2.9486816997432808,
+      "continuous_clearance": 4.999999310140169e-07
+    }
+  ],
+  "newly_serialized_phase_candidates_scored": 0,
+  "interpretation": "The continuous radii and graph novelty screening are numerical diagnostics, not official scores or verified distinct graphs. No new competitive strict checkpoint was retained.",
+  "raw_log_sha256": "efeee034a026a16d031655aa4d1cbc413b5710efb970589047dc4bd5fff72647",
+  "compressed_log_sha256": "482ca50d6cbfd9194ddf331dc0d276f3b816ba056c6b264a62e3547e20cd94db",
+  "raw_log_bytes": 1609635,
+  "compressed_log_bytes": 259492,
+  "restore_command": "gzip -dc experiments/runs/r12b1_s1202/trials.jsonl.gz > experiments/runs/r12b1_s1202/trials.jsonl",
+  "raw_log_hash_command": "sha256sum experiments/runs/r12b1_s1202/trials.jsonl"
+}

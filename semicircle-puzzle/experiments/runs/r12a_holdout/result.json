@@ -1,0 +1,17 @@
+{
+  "cases": 18,
+  "errors": {
+    "pinned": {
+      "verdict": 11,
+      "pairs": 42,
+      "score": 2
+    },
+    "predicted": {
+      "verdict": 0,
+      "pairs": 0,
+      "score": 0
+    }
+  },
+  "online_wall_s": 50.37233380099951,
+  "online_cpu_s": 0.2105328000000002
+}

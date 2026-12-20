@@ -4,27 +4,45 @@ Place fifteen freely oriented unit semicircles in the smallest enclosing
 circle. This project compares strict nonoverlap with the polygon tolerance
 used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 
-[Read the English paper](paper/main.pdf) · [Final validation](experiments/final_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
+[Read the English paper](paper/main.pdf) · [Final validation](experiments/round12_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
 
-## Results after round 11
+## Results after round 12
 
-**Rank 9 of 50 on December 20, 2026.** The server accepted the
-[round 9 C construction](solutions/round9_accepted.json) with radius
-**2.948527267062812**. See the [redacted receipt](experiments/submissions/submission_20261220T104300Z_a8f716009975.json)
-and [post-submission standings](experiments/leaderboard_2026-12-20_after_r9c.json).
+**Rank 6 of 50 on December 20, 2026.** Paradigm accepted the independent
+[round 12 competition file](solutions/round12_official.json) at
+**2.9485271135723607**, up from ninth place. See the [redacted receipt](experiments/submissions/submission_20261220T112539Z_2d9bc4db9654.json),
+[standings](experiments/leaderboard_r12_end.json) and [round report](experiments/round12_report.md).
 
-| File or reference | Radius | Status |
+| File or reference | Radius | Interpretation |
 | --- | ---: | --- |
-| [Strict construction](solutions/round11_strict.json) | 2.9486813439337256 | Minimum numerical clearance +2.11697e-9 |
-| [Guarded competition file](solutions/round9_guarded.json) | 2.9485271915046716 | Local pass, formal submission rejected for overlap |
-| [Best local file](solutions/round9_official.json) | 2.948527007600558 | Local pass, formal submission rejected for overlap |
-| [Accepted competition file](solutions/round9_accepted.json) | 2.948527267062812 | Server rank 9 of 50, true overlap |
+| [Full-precision construction](solutions/round12_continuous.json) | ≤ 2.948680783872 | Certified strict upper bound, use the printed decimals verbatim |
+| [Six-decimal construction](solutions/round12_strict.json) | 2.9486813311765308 | Pinned score, strictly separated at certified radius 2.948681331177 |
+| [Accepted competition file](solutions/round12_official.json) | 2.9485271135723607 | Same pinned and server score, true overlap |
+| [Rejected round 9 B file](solutions/round9_official.json) | 2.948527007600558 | Pinned score only, five server overlap pairs |
 | [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
-| [Public leaderboard](experiments/leaderboard_2026-12-20_after_r9c.json) | 2.9485269238856113 | Leading score on December 20, 2026 |
+| [Leaderboard minimum](experiments/leaderboard_r12_end.json) | 2.9485269238856113 | Leading score at 11:26 UTC |
 
-The [annulus argument](paper/annulus.tex) proves a strict geometric
-lower bound above 2.7708. It rules out equality in the elementary
-area estimate of 2.7386127875. The optimal radius remains open.
+The [annulus and angular occupancy proof](experiments/r12_bound.md)
+and [rational certificates](experiments/r12_certificate.py) give
+**2.7766 < R* ≤ 2.948680783872** for disjoint interiors. The geometric
+optimum remains open. The server entry permits small polygon overlaps.
+
+## Compare validation paths
+
+`semipack validate` runs the frozen local scorer. For multi-turn angles
+it also warns on stderr about the predicted server result.
+`semipack preflight` reports both verdicts and the affected indices.
+The empirical model wraps each serialized angle to the signed principal
+range and rounds again to six decimals. It reproduced [18 of 18 held-out
+verdicts](experiments/runs/r12a_holdout/result.json), including the
+reported pairs. For an authoritative check, add `--online` to send
+the rounded poses to the [public validation endpoint](https://www.paradigm.xyz/puzzles/api-docs).
+This command never submits. Exit codes are 0 for success, 1 for a failed
+check and 2 for an unavailable preflight or a usage error.
+
+```bash
+.venv/bin/semipack preflight --online solutions/round12_official.json
+```
 
 ## Reproduce
 
@@ -35,14 +53,16 @@ From this directory run the following commands.
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/pytest -q tests vendor/official/tests
 .venv/bin/ruff check src tests experiments/*.py
-.venv/bin/semipack validate solutions/round9_accepted.json
-.venv/bin/semipack validate solutions/round9_official.json
-.venv/bin/semipack validate solutions/round11_strict.json
+python3 -I experiments/r12_bound_check.py
+python3 -I experiments/r12_certificate.py
+.venv/bin/semipack validate solutions/round12_strict.json
+.venv/bin/semipack preflight solutions/round12_official.json
+.venv/bin/python experiments/r12_replay.py experiments/runs/r12c_*
 .venv/bin/python experiments/verify_final.py
 ```
 
-The verifier checks upstream hashes, validates the three latest files and
-both controls, runs independent geometric audits and regenerates the
+The verifier checks upstream hashes, validates both round 12 grid files,
+the round 9 accepted file and both controls, runs geometric audits and regenerates the
 two latest figures. [Paper build instructions](paper/README.md) cover
 the compiled manuscript.
 
@@ -59,6 +79,8 @@ jointly solved active constraints. [Round 9](experiments/round9_report.md)
 tested angular choices. [Round 10](experiments/round10_report.md) and
 [round 11](experiments/round11_report.md) retained the primary incumbent,
 triggering the stopping rule. The strict solver improved again in round 11.
+[Round 12](experiments/round12_report.md) examined signed angles,
+contact changes, active constraints and angular occupancy.
 Use a new run ID for replay. Historical ceiling estimates in TOP1_BRIEF.md
 were withdrawn in [round 3](experiments/round3_ceiling.md).
 
@@ -67,7 +89,8 @@ were withdrawn in [round 3](experiments/round3_ceiling.md).
 The server accepted arm C of round 9 after arms B and A failed remote
 validation. Subsequent formal submissions of B and A were each rejected
 for overlap. The [attempt records](solutions/SOURCES.md#official-submission-on-december-20-2026)
-preserve the reported pairs. Arm C retained rank 9 of 50.
+preserve the reported pairs. Round 12 superseded C with a canonical
+six-decimal search. All four final candidates passed public validation.
 
 With the private environment variable
 `PARADIGM_PUZZLES_API_KEY` configured, the following command checks the

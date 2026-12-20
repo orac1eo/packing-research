@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "attempted": 11624448,
+    "assignments": 245,
+    "area_rejected": 6,
+    "checked": 6,
+    "improved": 6
+  },
+  "best_official_radius": 2.948527125848013,
+  "search_wall_s": 480.2286278190004,
+  "search_cpu_s": 471.6778056,
+  "source_official_radius": 2.948527267062812
+}

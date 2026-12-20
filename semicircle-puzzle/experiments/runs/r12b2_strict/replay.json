@@ -1,0 +1,13 @@
+[
+  {
+    "mode": "original global",
+    "phase": 394990,
+    "original_sha256": "a286baef462f38cefe511c0df2b3d052a6df6273eedb4bad109e5555735c3868",
+    "previous_radius": 2.9486813439337256,
+    "assignment_found": true,
+    "replay_sha256": "a286baef462f38cefe511c0df2b3d052a6df6273eedb4bad109e5555735c3868",
+    "byte_identical": true,
+    "replay_valid": true,
+    "replay_score": 2.9486813311765308
+  }
+]

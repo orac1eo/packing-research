@@ -2,7 +2,7 @@
 """Save a redacted snapshot of the public packing leaderboard.
 
 No credential is used.  Only rank, score, attempt count and creation time are
-stored; display names, authors and submission identifiers are dropped.
+stored. Entries are linked to our redacted receipts by score and creation time.
 """
 
 from __future__ import annotations
@@ -15,7 +15,23 @@ from pathlib import Path
 
 BASE = "https://www.paradigm.xyz/puzzles/api/v1"
 UA = "semipack-research/0.1 (python-urllib)"
-OURS = "basin hopping"
+
+
+def accepted_entries() -> set[tuple[float, str]]:
+    """Avoid guessing authorship from a strategy title shared by many submissions."""
+    receipts = Path(__file__).parent / "submissions"
+    entries = set()
+    for path in receipts.glob("submission_*.json"):
+        record = json.loads(path.read_text())
+        if record.get("score") is not None and record.get("server_created_at"):
+            entries.add((record["score"], record["server_created_at"]))
+    return entries
+
+
+def annotate(entries: list[dict]) -> None:
+    accepted = accepted_entries()
+    for row in entries:
+        row["ours"] = (row["score"], row["created_at"]) in accepted
 
 
 def main() -> None:
@@ -37,9 +53,9 @@ def main() -> None:
                 "score": row.get("score"),
                 "attempts": row.get("attempts"),
                 "created_at": sub.get("createdAt"),
-                "ours": sub.get("name") == OURS,
             }
         )
+    annotate(entries)
     snapshot = {
         "read_utc": __import__("time").strftime("%Y-%m-%dT%H:%M:%SZ", __import__("time").gmtime()),
         "endpoint": BASE + "/packing/leaderboard",

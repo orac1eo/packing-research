@@ -1,0 +1,668 @@
+{
+  "rows": [
+    {
+      "path": "experiments/runs/r9a_angles/incumbents/0000.json",
+      "candidate_sha256": "fd2d34a5d6df0cc9e8e476b44877749f12f7aaa18316c52454f32967f6a11afb",
+      "changed_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 2.948527340658531,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            10,
+            14
+          ]
+        ]
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r9a_angles/incumbents/0001.json",
+      "candidate_sha256": "f945f297df09d89d9017b9a3af7c5b62fa1eec9148a27d82fccba74af8f33541",
+      "changed_angles": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 2.948527305135619,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            13,
+            14
+          ]
+        ]
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r9a_angles/incumbents/0002.json",
+      "candidate_sha256": "12978ed97535c4490864668012bff4661e1aa84cd932aba98015e5014d85fafc",
+      "changed_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 2.948527274168484,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            12
+          ]
+        ]
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r9b_angles/incumbents/0000.json",
+      "candidate_sha256": "3f1a2c906ee485bb992c28271553fe4f663d9c384322bcc359e2e7c0b584da99",
+      "changed_angles": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 2.9485271665647064,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            6,
+            14
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            12,
+            13
+          ]
+        ]
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r9b_angles/incumbents/0001.json",
+      "candidate_sha256": "5e2ac5550520a8ecb810f6e0770f75bc57f6951a9e3ab46dc7782ff8576097cb",
+      "changed_angles": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 2.9485271230397543,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            11,
+            14
+          ]
+        ]
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r8b_joint/incumbents/0000.json",
+      "candidate_sha256": "28f499098260a04270b54b9c4ba17f05b5cdff77b3ef3637912f93b3f24e67ab",
+      "changed_angles": [],
+      "pinned": {
+        "valid": true,
+        "score": 2.9485277397452108,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": true,
+        "score": 2.9485277397452108,
+        "pairs": []
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r8b_joint/incumbents/0003.json",
+      "candidate_sha256": "855b97e3445d6ce04e661cd7d00bb17dafde631961d4cdd8c0eef655c57c1206",
+      "changed_angles": [],
+      "pinned": {
+        "valid": true,
+        "score": 2.9485275298733122,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": true,
+        "score": 2.9485275298733122,
+        "pairs": []
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r8b_joint/incumbents/0006.json",
+      "candidate_sha256": "1301a230e461155f4737a1b1ffe2c504cba7704b3354fe8e016f548f759e62d5",
+      "changed_angles": [],
+      "pinned": {
+        "valid": true,
+        "score": 2.9485273744933918,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": true,
+        "score": 2.9485273744933918,
+        "pairs": []
+      },
+      "server": null
+    },
+    {
+      "path": "solutions/round4_official.json",
+      "candidate_sha256": "ec7c810c1862b4dd074f3ab33a40d1b392025bdab3429777aa553d2370638a0f",
+      "changed_angles": [
+        5,
+        7,
+        9,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 2.9485287811255088,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            1,
+            9
+          ]
+        ]
+      },
+      "server": null
+    },
+    {
+      "path": "solutions/round7_official.json",
+      "candidate_sha256": "3e90ef8827301829e020e97d85bfdafa37745b64b4eef4f5d45fe121903f0271",
+      "changed_angles": [
+        5,
+        7,
+        9,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 2.948528357075777,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            1,
+            9
+          ]
+        ]
+      },
+      "server": null
+    },
+    {
+      "path": "solutions/round11_strict.json",
+      "candidate_sha256": "346d950346eeabaef86f26e0a45a070a955c053bfbf81a5648bc0361eabb6acd",
+      "changed_angles": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 2.9486813439337256,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": true,
+        "score": 2.9486814422250323,
+        "pairs": []
+      },
+      "server": null
+    },
+    {
+      "path": "vendor/official/solution.json",
+      "candidate_sha256": "c7b7ceeb4b325baca26bddb4ef8284b95f1c0f0e9a2e066483090a16c43d6950",
+      "changed_angles": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 3.5,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": true,
+        "score": 3.5,
+        "pairs": []
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r12a_holdout/control_-3.json",
+      "candidate_sha256": "cdf47e379728a9397a4063a826e80ac5831052a7a04807c4b810abf5c9ed538c",
+      "changed_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 2.9485272670628007,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": true,
+        "score": 2.948527267062812,
+        "pairs": []
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r12a_holdout/control_-2.json",
+      "candidate_sha256": "7099df085a93c801ebea4632a1b86a30ad97d387971236b036a28a46879e606b",
+      "changed_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            8,
+            9
+          ]
+        ]
+      },
+      "predicted": {
+        "valid": true,
+        "score": 2.948527267062812,
+        "pairs": []
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r12a_holdout/control_-1.json",
+      "candidate_sha256": "fd54cbdb087292105592b09e2430e2817c10aa771969a3f1520b0d2518908858",
+      "changed_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            1,
+            9
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            13,
+            14
+          ]
+        ]
+      },
+      "predicted": {
+        "valid": true,
+        "score": 2.948527267062812,
+        "pairs": []
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r12a_holdout/control_+1.json",
+      "candidate_sha256": "deb09978b6bac6338ade6775033d99aef4b3b8c767cbff91211441cb3c35993e",
+      "changed_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            3,
+            14
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            8,
+            9
+          ]
+        ]
+      },
+      "predicted": {
+        "valid": true,
+        "score": 2.948527267062812,
+        "pairs": []
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r12a_holdout/control_+2.json",
+      "candidate_sha256": "62f2a2e62d13ba932808abc240eff683d2d76965e3f9a9d7065a8d0a65329482",
+      "changed_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": false,
+        "score": null,
+        "pairs": [
+          [
+            1,
+            9
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            13,
+            14
+          ]
+        ]
+      },
+      "predicted": {
+        "valid": true,
+        "score": 2.948527267062812,
+        "pairs": []
+      },
+      "server": null
+    },
+    {
+      "path": "experiments/runs/r12a_holdout/control_+3.json",
+      "candidate_sha256": "53fe9850ee5677a70b11f6ca641418fb8bdbff1635945473543b2b25a3aef662",
+      "changed_angles": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pinned": {
+        "valid": true,
+        "score": 2.94852728359299,
+        "pairs": []
+      },
+      "predicted": {
+        "valid": true,
+        "score": 2.948527267062812,
+        "pairs": []
+      },
+      "server": null
+    }
+  ],
+  "wall_s": 27.7609052050002,
+  "cpu_s": 27.726511000000002
+}

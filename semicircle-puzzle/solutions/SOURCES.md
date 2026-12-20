@@ -170,7 +170,7 @@ two retained round-9 files, the public comparator and baseline.
 
 ## Official submission on December 20, 2026
 
-The primary server-accepted file is [round9_accepted.json](round9_accepted.json).
+The first server-accepted file on December 20 was [round9_accepted.json](round9_accepted.json).
 It is byte-identical to the independent [round 9 arm C result](../experiments/runs/r9c_angles/candidate.json).
 The pinned CLI and server returned 2.948527267062812. The file has
 SHA-256 `a8f7160099752c8e8fe443e9918bfbf92c20d6ca8c0cfd69a303a3597628d726`.
@@ -199,3 +199,35 @@ Neither response assigned a competition score or submission ID.
 The public leaderboard at 10:53:46 UTC still showed the accepted arm C
 score and creation timestamp at rank 9 of 50. Both rejected hashes are
 excluded from automated resubmission.
+
+## Round 12 on December 20, 2026
+
+The [accepted file](round12_official.json) is byte-identical to
+[the wider search with seed 1212](../experiments/runs/r12c_wide_s1212/candidate.json),
+phase 2215945. Its source is the independently optimized [round 9 B
+continuous state](../experiments/runs/r9b_angles/joint.json). No public
+coordinates were used in these searches. SHA-256 is
+`2d9bc4db965490d33d247aceb9d598c01a0a867e3fdd43a84209fe7e03da9c29`.
+The frozen scorer, [public validation](../experiments/runs/r12c_wide_s1212/server_validation.json)
+and [submission](../experiments/submissions/submission_20261220T112539Z_2d9bc4db9654.json)
+all returned 2.9485271135723607. Submission
+`4610e570-27c1-4151-a167-cc21b5c9097c` matched the [leaderboard](../experiments/leaderboard_r12_end.json)
+at rank 6 of 50 by score and creation time. This packing has geometric
+overlap despite passing the competition polygon test.
+
+The [six-decimal strict file](round12_strict.json) is byte-identical to
+[the strict search result](../experiments/runs/r12b2_strict/candidate.json)
+from round 7's independent continuous state. Original global phase 394990
+gave a pinned score of 2.9486813311765308. SHA-256 is
+`a286baef462f38cefe511c0df2b3d052a6df6273eedb4bad109e5555735c3868`.
+Its [certificate](../experiments/runs/r12b2_strict/certificate_strict.json)
+uses the printed angles and proves containment at 2.948681331177.
+Rewriting the angles to the signed grid loses strict separation.
+
+The [full-precision file](round12_continuous.json) contains the first
+placement array in [the strict continuous states](../experiments/runs/r12b2_strict/continuous.json),
+with named fields. SHA-256 is
+`4e8b1a35fba30f57150e490b4de455e152b6199bc138b6ecfb3b82304e7fac10`.
+Its [certificate](../experiments/runs/r12b2_strict/certificate_continuous.json)
+uses the origin and radius 2.948680783872. Use the [rational verifier](../experiments/r12_certificate.py)
+on the original decimals. Competition serialization changes this witness.

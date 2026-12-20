@@ -14,6 +14,8 @@ from semipack.io import sha256_file
 def verify_checkpoints(run: Path) -> None:
     records = []
     for path in sorted((run / "incumbents").glob("*.json")):
+        if path.name.endswith((".audit.json", ".validation.json")):
+            continue  # Skip audit and validation sidecars.
         cli = Path(sys.executable).with_name("semipack")
         result = subprocess.run([cli, "validate", path], capture_output=True, text=True, check=True)
         audit = audit_file(path)

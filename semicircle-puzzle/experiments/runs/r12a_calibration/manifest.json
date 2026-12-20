@@ -1,0 +1,67 @@
+{
+  "created_utc": "2026-12-20T11:04:46+00:00",
+  "inputs": {
+    "a": {
+      "path": "experiments/runs/r9a_angles/candidate.json",
+      "sha256": "01bb5b5aa443f1e547e2a0f9de047f5f3e67c7567b36551992ec85950f56b3ee",
+      "reported": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    },
+    "b": {
+      "path": "experiments/runs/r9b_angles/candidate.json",
+      "sha256": "9f64fdff5783ebc21f5c411bfb9eb9ec248dba047a83aa44490c764ca3ec5483",
+      "reported": [
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          14
+        ]
+      ]
+    },
+    "c": {
+      "path": "experiments/runs/r9c_angles/candidate.json",
+      "sha256": "a8f7160099752c8e8fe443e9918bfbf92c20d6ca8c0cfd69a303a3597628d726",
+      "reported": []
+    }
+  },
+  "seed": "deterministic",
+  "budget_s": 480,
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "method": "paired diagnostic",
+  "hypothesis": "Rotation, precision or tessellation reproduces the exact remote pair sets",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "source_sha256": "f8e20b1538ea77191a96a481c15114983effe68e8402e1db90aaeed07b32c08a",
+  "command": ".venv/bin/python experiments/r12_calibrate.py"
+}

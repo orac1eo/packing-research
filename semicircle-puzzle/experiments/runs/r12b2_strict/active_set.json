@@ -1,0 +1,98 @@
+[
+  {
+    "step": 0,
+    "trust_micro": 1.0,
+    "success": true,
+    "radius": 2.9486807838711657,
+    "min_clearance": 4.9995901641021375e-09,
+    "accepted": true
+  },
+  {
+    "step": 1,
+    "trust_micro": 1.5,
+    "success": true,
+    "radius": 2.948680783870916,
+    "min_clearance": 4.998047636910877e-09,
+    "accepted": false
+  },
+  {
+    "step": 2,
+    "trust_micro": 0.75,
+    "success": true,
+    "radius": 2.948680783870911,
+    "min_clearance": 4.99951181567497e-09,
+    "accepted": false
+  },
+  {
+    "step": 3,
+    "trust_micro": 0.375,
+    "success": true,
+    "radius": 2.9486807838709423,
+    "min_clearance": 4.999878122648867e-09,
+    "accepted": false
+  },
+  {
+    "step": 4,
+    "trust_micro": 0.1875,
+    "success": true,
+    "radius": 2.9486807838709663,
+    "min_clearance": 4.999969879206795e-09,
+    "accepted": false
+  },
+  {
+    "step": 5,
+    "trust_micro": 0.09375,
+    "success": true,
+    "radius": 2.948680783870981,
+    "min_clearance": 4.9999926195740424e-09,
+    "accepted": false
+  },
+  {
+    "step": 6,
+    "trust_micro": 0.046875,
+    "success": true,
+    "radius": 2.948680783870988,
+    "min_clearance": 4.999997861898298e-09,
+    "accepted": false
+  },
+  {
+    "step": 7,
+    "trust_micro": 0.0234375,
+    "success": true,
+    "radius": 2.948680783870993,
+    "min_clearance": 4.9999990814342254e-09,
+    "accepted": false
+  },
+  {
+    "step": 8,
+    "trust_micro": 0.01171875,
+    "success": true,
+    "radius": 2.948680783870995,
+    "min_clearance": 4.999999525523435e-09,
+    "accepted": false
+  },
+  {
+    "step": 9,
+    "trust_micro": 0.005859375,
+    "success": true,
+    "radius": 2.9486807838709947,
+    "min_clearance": 4.999999486804134e-09,
+    "accepted": false
+  },
+  {
+    "step": 10,
+    "trust_micro": 0.0029296875,
+    "success": true,
+    "radius": 2.948680783870996,
+    "min_clearance": 4.999999525523435e-09,
+    "accepted": false
+  },
+  {
+    "step": 11,
+    "trust_micro": 0.00146484375,
+    "success": true,
+    "radius": 2.9486807838709965,
+    "min_clearance": 4.999999508215241e-09,
+    "accepted": false
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "method": "Reduce each angle with math.remainder(theta, 2*pi), then write to six decimals",
+  "original_sha256": "a286baef462f38cefe511c0df2b3d052a6df6273eedb4bad109e5555735c3868",
+  "original_score": 2.9486813311765308,
+  "original_angles_outside_principal_range": 11,
+  "original_max_abs_angle_rad": 51.759615,
+  "canonical_sha256": "b338e81659f8db3799a91089a70bcf38cc35e1a6ab50df3f535af52634d7c272",
+  "canonical_official": {
+    "valid": true,
+    "score": 2.9486813311765308,
+    "mec": [
+      -3.8552430420140953e-07,
+      -6.86027425500043e-08,
+      2.9486813311765308
+    ],
+    "errors": []
+  },
+  "canonical_exact": {
+    "mec_center": [
+      -3.855243200775338e-07,
+      -6.860270116870142e-08
+    ],
+    "mec_radius": 2.9486813311766635,
+    "min_pair_clearance": -4.989695384506686e-07,
+    "strict_nonoverlap": false,
+    "max_overlap_area_lower_bound": 1.90463959685285e-07,
+    "max_overlap_area_upper_bound": 1.90463959709314e-07,
+    "containment_margin_min": 0.0
+  },
+  "canonical_strict_shape_status": "overlapping",
+  "postcheck_script_sha256": "8a7aacde8d89d89285b61e103a4e3837b36f239691b9a5772bb8998650cefdb0"
+}

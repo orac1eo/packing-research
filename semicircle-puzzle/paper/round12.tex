@@ -1,0 +1,167 @@
+\section{Server agreement and certified constructions}\label{sec:twelve}
+
+\subsection{Why the same coordinates received different verdicts}
+
+We compared 24 models of the validation path, using only the three
+round-9 decisions for calibration. The observations were the rejection
+sets, including the empty set for C. Changes in vertex count,
+coordinate precision, vertex quantization, or a dense geometric area
+test failed to recover all eight reported pair occurrences. Exactly
+one model matched all three files. Starting from the serialized
+six-decimal poses, keep $x,y$ fixed and evaluate the frozen scorer with
+\[
+ \widehat\theta=\operatorname{round}_6
+   \big(\operatorname{remainder}(\theta,2\pi)\big),
+ \qquad -\pi\le\operatorname{remainder}(\theta,2\pi)\le\pi.
+\]
+Here the remainder uses the nearest integer quotient. The rotation
+modulo a turn preserves the continuous shape. A second quantization
+can rotate it by up to half a microradian. At an active constraint
+this can reverse the polygon intersection test.
+
+We froze predictions for twelve archived files, including the baseline,
+and six controls obtained by adding one, two or three turns of either
+sign to C and reserializing. We then queried the public validation
+endpoint~\cite{api}. For each file we counted the size of the symmetric
+difference of the predicted and observed rejection sets.
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+Evaluation & Verdict errors & Pair errors & Score errors / comparable \\
+\midrule
+Frozen scorer & 11/18 & 42 & 2/7 \\
+Signed angles & 0/18 & 0 & 0/11 \\
+\bottomrule
+\end{tabular}
+\end{center}
+A score is comparable if both evaluations accept, with an error threshold
+of $10^{-10}$. All eleven signed predictions matched the returned scores
+exactly as parsed. The same rule recovers the first round's strict
+submission score of $2.948692617913918$. The controls are related,
+and the server implementation is private. This is a predictive rule
+with finite evidence. The public endpoint remains the final preflight
+check. We keep the upstream evaluator unchanged.
+
+\subsection{Search with bounded angle representatives}
+
+We used the independent continuous state from round 9 B. At each rigid
+phase, each body received a $3\times3\times3$ grid of positions and
+angles centered at the nearest integers in microunits. We excluded
+angles outside $[-3.141592,3.141592]$. The linearized polygon targets
+were $0.999997\cdot10^{-6}$. A bounded constraint search selected one
+assignment per feasible phase. For wall errors $e_j$ and outward normals
+$v_j$, the first-order effect of moving the enclosing center by $q$ is
+\[
+ \min_q\max_j(e_j-v_j\cdot q)=
+ \max_{\lambda\ge0,\ \sum_j\lambda_j=1,\ \sum_j\lambda_jv_j=0}
+ \sum_j\lambda_j e_j .
+\]
+This follows from linear programming duality. With three equality
+constraints, a basic solution uses at most three normals. We enumerated
+the balancing triples to screen assignments, then checked the polygon
+areas and recomputed the enclosing circle. Linearization and the
+branch limit make this search incomplete.
+
+\begin{table}[htbp]\centering\small
+\caption{Two wall ceilings in microunits with shared random seeds.
+Each trial could finish its current block of 8192 phases at the
+480-second limit. The radius in each row was reproduced by replaying
+the saved phase and by public validation.}
+\begin{tabular}{rrrrr}
+\toprule
+Ceiling & Seed & Phases & Assignments & Radius \\
+\midrule
+0.76 & 1211 & 11,288,576 & 233 & 2.9485271407930402 \\
+0.76 & 1212 & 11,624,448 & 245 & 2.948527125848013 \\
+1.04 & 1211 & 8,167,424 & 282,332 & 2.9485271258480132 \\
+1.04 & 1212 & 8,110,080 & 282,341 & 2.9485271135723607 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The wider ceiling admitted more assignments and processed fewer
+phases. Both seeds favored it, but two seeds do not establish a
+general advantage. Phase 2215945 of the wider search with seed 1212
+gave the best result. The server accepted it at $2.9485271135723607$
+on 20 December 2026. The 11:26 UTC leaderboard placed it sixth of 50,
+behind fifth by $3.6873\cdot10^{-9}$ and first by
+$1.8969\cdot10^{-7}$~\cite{leaderboard}. It remains above the public
+control by $1.6266\cdot10^{-7}$. There are six arc--arc, twenty
+mixed and four flat--flat contacts. The maximum polygon intersection
+is $9.99935889\cdot10^{-7}$, and the dense geometric estimate for
+the largest true intersection lies in
+$[1.0016175,1.0016280]\cdot10^{-6}$.
+
+\subsection{Strict search and rational witnesses}
+
+Two trials with different seeds temporarily opened selected contacts
+and relaxed the constraints again. Across 9470 perturbations and 847
+continuous polishes, neither retained a distinct competitive graph.
+A third trial used a linearized active set and a separate discrete
+search over 2576128 phases. The polished state improved the continuous
+bound, but yielded no feasible lattice assignment in the search.
+The original state yielded nine, including one strict improvement
+at phase 394990. These three trials and the four competition trials
+used 3302.56 CPU seconds in total, excluding diagnostics and audits.
+
+We certify both decimal witnesses directly. For each pair $i<j$ we
+publish an integer vector $u_{ij}$ suggested by the numerical
+clearance calculation. Let $H_i$ denote the support of the half disk
+translated to the origin. For each proposed direction and center $c$
+we check
+\[
+ (p_j-p_i)\cdot u_{ij}>H_i(u_{ij})+H_j(-u_{ij}),\qquad
+ |p_i-c|^2+1+2H_i(p_i-c)\le R^2 .
+\]
+The first inequality gives a separating line. The second bounds every
+point by expanding its squared norm. For $u\cdot n_i<0$ the support
+is $|u\cdot(-\sin\theta_i,\cos\theta_i)|$. In the other case, or if
+the sign is uncertain, $\|u\|$ is a safe upper bound.
+
+The checker parses the printed decimals as rationals. It encloses
+sines and cosines using degree 319 Taylor polynomials, flooring each
+term on a $10^{-40}$ grid and allowing one grid unit per term. The
+remainder bound $|\theta|^{320}/320!<10^{-40}$ is checked for every
+angle. Integer square roots give upward bounds for norms. No solver
+or floating-point trigonometry is needed to verify the 105 directions
+and 15 containment inequalities per file. The results are
+\begin{center}\small
+\begin{tabular}{lrr}
+\toprule
+Printed poses & Certified radius upper bound & Guaranteed minimum gap\\
+\midrule
+Full precision, center at origin & 2.948680783872 & $4.999590\cdot10^{-9}$\\
+Six decimals, original angles & 2.948681331177 & $5.621997\cdot10^{-9}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The second file has eleven angles outside the principal range.
+Applying the signed rewrite changes its minimum numerical clearance
+to $-4.99\cdot10^{-7}$. The certificate applies to the original
+decimal file. The continuous witness is independent of contest rounding.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.48\textwidth]{figures/round12_strict.pdf}\hfill
+\includegraphics[width=.48\textwidth]{figures/round12_official.pdf}
+\caption{Round 12. The six-decimal geometric witness (left) and
+the accepted competition file (right). Red contacts indicate overlap.
+The separation claims rely on the numerical data and certificates.}
+\end{figure}
+
+\paragraph{Reproduction.}
+Run from the project directory after installing the locked environment.
+The first two commands need only Python's standard library.
+The phase replay uses archived indices and runs offline. Adding
+\texttt{--online} to preflight requests public validation without a
+submission. The last two commands start new searches in fresh directories.
+\begingroup\small
+\begin{verbatim}
+python3 -I experiments/r12_bound_check.py
+python3 -I experiments/r12_certificate.py
+.venv/bin/python experiments/r12_replay.py experiments/runs/r12c_*
+.venv/bin/semipack preflight solutions/round12_official.json
+.venv/bin/python experiments/verify_final.py
+.venv/bin/python experiments/r12_strict.py --run-id replay12b
+.venv/bin/python experiments/r12_search.py 1212 wide --run-id replay12c
+\end{verbatim}
+\endgroup

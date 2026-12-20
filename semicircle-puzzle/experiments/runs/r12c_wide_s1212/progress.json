@@ -1,0 +1,12 @@
+{
+  "best": 2.9485271135723607,
+  "counts": {
+    "attempted": 8069120,
+    "assignments": 280904,
+    "radius_rejected": 18,
+    "area_rejected": 9,
+    "checked": 6,
+    "improved": 6
+  },
+  "wall_s": 478.0292068509998
+}

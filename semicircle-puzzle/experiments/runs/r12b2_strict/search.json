@@ -1,0 +1,20 @@
+{
+  "source_official_radius": 2.9486813439337256,
+  "best_official_radius": 2.9486813311765308,
+  "search_wall_s": 479.80908127600014,
+  "search_cpu_s": 477.2113148,
+  "counts": {
+    "polished global phases": 644096,
+    "polished global feasible": 0,
+    "polished local phases": 644096,
+    "polished local feasible": 0,
+    "original global phases": 644096,
+    "original global feasible": 1,
+    "original local phases": 643840,
+    "original local feasible": 8,
+    "radius_rejected": 8,
+    "checked": 1,
+    "improved": 1
+  },
+  "config_sha256": "349e9c207861fe79cc9ee27bb8c305e521f8e6e47174b271d148610af0729889"
+}

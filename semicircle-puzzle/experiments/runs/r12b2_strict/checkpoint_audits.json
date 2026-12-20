@@ -1,0 +1,29 @@
+[
+  {
+    "file": "experiments/runs/r12b2_strict/incumbents/0000.json",
+    "sha256": "a286baef462f38cefe511c0df2b3d052a6df6273eedb4bad109e5555735c3868",
+    "official": {
+      "valid": true,
+      "score": 2.9486813311765308,
+      "mec": [
+        -3.855243040617468e-07,
+        -6.860274292132462e-08,
+        2.9486813311765308
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        -3.855243197061438e-07,
+        -6.860270167936265e-08
+      ],
+      "mec_radius": 2.948681331176663,
+      "min_pair_clearance": 5.621997534177581e-09,
+      "strict_nonoverlap": true,
+      "max_overlap_area_lower_bound": 0.0,
+      "max_overlap_area_upper_bound": 0.0,
+      "containment_margin_min": -4.440892098500626e-16
+    },
+    "strict_shape_status": "strict"
+  }
+]

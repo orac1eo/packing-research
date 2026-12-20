@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-20T11:24:41+00:00",
+  "replay": {
+    "phase": 3458963,
+    "sha256": "6f3ea82d3caacb9466d8a042544a019d955248d2ee2ec4e6e95c7fe4933bc11a",
+    "byte_identical": true
+  },
+  "candidate_sha256": "6f3ea82d3caacb9466d8a042544a019d955248d2ee2ec4e6e95c7fe4933bc11a",
+  "changed_angles": [],
+  "pinned": {
+    "valid": true,
+    "score": 2.948527125848013,
+    "pairs": []
+  },
+  "predicted": {
+    "valid": true,
+    "score": 2.948527125848013,
+    "pairs": []
+  },
+  "server": {
+    "valid": true,
+    "score": 2.948527125848013,
+    "pairs": []
+  },
+  "wall_s": 2.0473538010000993,
+  "cpu_s": 0.5512967000000002
+}

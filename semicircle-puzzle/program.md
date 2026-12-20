@@ -1,12 +1,20 @@
 # MiniMax M4 AutoResearch Program
 
-This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. Rounds 1 through 11 are archived. Read the latest report before declaring a new round.
+This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. Rounds 1 through 12 are archived. Read the [latest report](experiments/round12_report.md) before declaring a new round.
 
 ## Objective and fixed evaluator
 
 Minimize the radius returned by the pinned organizer scorer for exactly 15 unit semicircles. The primary metric is the best **officially valid** radius of the serialized six-decimal JSON. The pinned scorer lives in `vendor/official/`; the adapter is `semipack validate FILE`. Record strict geometric status separately. Never rank invalid candidates by a surrogate objective.
 
-Known controls:
+Record the best pinned score and the best accepted score separately.
+Use `semipack preflight FILE` to inspect the empirical signed-angle
+verdict. Use `semipack preflight --online FILE` to validate the exact
+six-decimal poses before a server claim. Preserve the input bytes of
+strict witnesses because reducing angles and rounding can change
+separation. Use `python3 -I experiments/r12_certificate.py` to verify
+the two certified constructions.
+
+## Known controls
 
 - `vendor/official/solution.json`: official baseline, radius `3.5`.
 - `solutions/published_rorz.json`: attributed public witness, radius `2.948526950912552`; use as a seed or comparison only. The independent audit confirms positive-area intersection.

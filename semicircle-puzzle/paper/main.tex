@@ -16,20 +16,18 @@
 
 \begin{abstract}
 We study the minimum radius of a circle containing fifteen unit half disks.
-A bound on the area that one half disk can occupy near the container
-boundary gives $R>2.7708$, improving the elementary area estimate
-$\sqrt{15/2}$. An independent search yields a numerical construction
-with disjoint interiors at radius $2.94868134394$ and minimum signed
-clearance $2.12\times10^{-9}$. The Paradigm challenge rounds all poses
-to six decimal places and permits small intersections between inscribed
-polygons. Under this second standard we obtain a local score of
-\LatestRadius{}. The server accepted a separate candidate at
-$2.948527267062812$, ranked ninth among 50 entries. Both competition
-constructions have positive-area overlap. We derive an
-analytic signed-clearance calculation, compare two contact structures
-recovered from random starts, and coordinate rounding decisions with
-a finite-domain constraint solver. We report the geometric and scoring
-results separately and leave the global optimum open.
+We prove $2.7766<R_\ast\le 2.948680783872$ for the strict geometric
+problem. The lower bound combines annular area with a limit on the
+number of pieces occupying a common circular arc. The upper bound comes
+from an independently constructed packing with 105 rational separating
+directions and verified containment. We derive signed clearances,
+optimize contact constraints and coordinate discrete rounding. Under
+the Paradigm challenge rules, which permit small polygon intersections,
+the server accepted a separate construction at $2.9485271135723607$,
+sixth among 50 entries on 20 December 2026. Converting angles to signed
+principal values before a second rounding reproduced the server's
+overlap decisions on 18 held-out files. We distinguish these empirical
+scores from the certified geometric bounds. Global optimality remains open.
 \end{abstract}
 
 \section{Introduction}
@@ -55,7 +53,7 @@ compiled kernel, and exact enough to drive a final lattice search on the six-dec
 
 Our contributions are as follows.
 \begin{itemize}
-\item A lower bound from the area of an outer annulus (Section~\ref{sec:annulus}).
+\item An annular area and angular occupancy bound (Sections~\ref{sec:annulus} and~\ref{sec:occupancy}).
 \item An exact signed-clearance formula for two unit semicircles, with the subgradient cases that
   arise at flat-side contacts (Section~\ref{sec:geometry}).
 \item A penalty and augmented-Lagrangian model with a compiled kernel (C, called through
@@ -88,6 +86,7 @@ Translation of all shapes and of the container is a gauge freedom; the optimiser
 centre at the origin and re-centre on the exact MEC between stages.  The shapes are interchangeable.
 
 \input{annulus}
+\input{occupancy}
 
 \subsection{Official scoring and the two standards}\label{sec:standards}
 
@@ -525,10 +524,12 @@ hopping}: the strictly feasible one first (submission \StrictSubmissionId{}), th
 one after the ten-minute cooldown (submission \OfficialSubmissionId{}).  The server's validation
 endpoint scored the strict file at \ServerStrictScore{}, against \StrictRadius{} from the pinned
 local scorer, a difference of $1.19\times10^{-7}$; for the official file the two scores agree to
-all printed digits.  The source of this discrepancy remains uncertain.  The round-2 candidate was submitted as \RoundTwoSubmissionId{} after the
+all printed digits.  Section~\ref{sec:twelve} reproduces this difference.  The round-2 candidate was submitted as \RoundTwoSubmissionId{} after the
 server's validation endpoint accepted it, and the server score agrees with the local one to all
 printed digits.  An enclosing circle computed from sampled boundary points alone does
 not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Reported competition radii use the pinned scorer unless explicitly labeled as server scores.
+
+\input{round12}
 
 \section{Discussion and limitations}\label{sec:discussion}
 
@@ -536,9 +537,9 @@ not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Repor
 The public witness has positive-area overlap at all thirty contacts.
 The difference between its official polygon test and the true shape is
 measurable at the scale of leaderboard gaps. Our strict result gives
-a numerical geometric upper bound near $2.948682$. Each accepted
+a certified geometric upper bound of $2.948680783872$. Each accepted
 competition result bounds a separate optimization problem with rounding
-and overlap tolerance. Section~\ref{sec:annulus} leaves a substantial
+and overlap tolerance. Section~\ref{sec:occupancy} leaves a substantial
 gap between the geometric construction and the lower bound. Neither
 the best leaderboard score nor an unrounded stationary point establishes
 global optimality.
@@ -550,17 +551,20 @@ reused the alternate structure in rounds 7 and 8 failed to improve
 the competition incumbent. Wall-clock budgets, active-set selection
 and orientation discretization all limit these comparisons. Matching
 contact counts alone does not imply equal attainable radii.
-The signed-clearance audit is numerical. A rigorous certificate for a
-specific construction would additionally require outward rounding
-or interval bounds on all contacts and containment inequalities.
+For the two strict witnesses in Section~\ref{sec:twelve}, independent
+rational inequalities certify separation and containment. Other
+geometric audits are numerical. Those certificates give no local or
+global optimality guarantee.
 
-\textbf{Concurrency.}  The pilots ran eight at a time on eight logical cores, which halved their
-throughput.  The arms are comparable to each other but the absolute radii are pessimistic
-relative to a solo run.
+\textbf{Concurrency.} The first round used eight concurrent pilots on
+eight logical cores. The final comparison used one numerical thread
+per pilot, with up to four phase searches running concurrently.
+Throughput depends on concurrent load.
 
-\textbf{Server and local scores.}  The server's score for the strict file is $1.19\times10^{-7}$
-below the pinned scorer's, while the two agree exactly for the official file.  We did not
-determine the cause; it is small enough not to affect any comparison in this paper.
+\textbf{Server and local scores.} A local pass on a noncanonical
+angle file can disagree with the server on both score and validity.
+Our preflight tool exposes both results and reports online validation
+separately. The signed-angle model remains an empirical approximation.
 
 \textbf{Reproducibility.}  The kernel is deterministic and the search is seeded, but the compiled
 and the NumPy paths may differ in the last bits, so a rerun on another machine can follow a
@@ -588,12 +592,14 @@ The ledger \texttt{experiments/results.tsv} lists every run with its seed, budge
 time, official radius, validity, strict status, candidate hash and outcome.  The two round-1
 candidates carry submission identifiers \StrictSubmissionId{} and \OfficialSubmissionId{} in
 \texttt{experiments/submissions/}.  The latest exact-file checks and the search commands appear in
-Section~\ref{sec:joint}.
+Section~\ref{sec:twelve}.
 
+\begingroup\small
 \begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}\raggedright
 
 \bibitem{challenge}
-B.~Brady, \emph{shape-packing-challenge}, GitHub repository, commit
+B.~Brady, \emph{shape-packing-challenge}, commit
 \texttt{78a78626f098cd236f3a09bb2cb242f72951599d}.
 \url{https://github.com/benedictbrady/shape-packing-challenge}
 
@@ -629,5 +635,6 @@ J.~Nocedal and S.~J.~Wright, \emph{Numerical Optimization}, 2nd ed., Springer, 2
 K.~Bezdek, \emph{Miscellaneous problems about packing and covering}, arXiv:2202.11366.
 
 \end{thebibliography}
+\endgroup
 
 \end{document}

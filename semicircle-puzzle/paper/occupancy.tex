@@ -1,0 +1,102 @@
+\subsection{Angular occupancy improves the lower bound}\label{sec:occupancy}
+
+We now prove $R>2.7766$. A half disk covering a large area near the
+boundary must also occupy an arc of a common inner circle. This
+prevents all fifteen pieces from attaining the individual area bound.
+
+\paragraph{Classification.}
+Retain the notation above and reflect the second coordinate so that
+$n_y\ge0$. Call a piece large if
+\[
+ \rho-0.04<d\le\rho,\qquad n_x>0.12 n_y.
+\]
+We claim $A/B<0.650$ for every piece and $A/B<0.500$ for every
+piece outside this class.
+
+For $d\le\rho$, tighten the full disk integral by replacing $\sqrt{2z}$
+in its first term with $\sqrt{2z}(1-z/4)$, an upper bound for
+$\sqrt{2z-z^2}$. The resulting bound before the diameter cut is
+\[
+ A_{\rm full}/B\le 1-3h/20-\frac{(2-h)^{3/2}}{\sqrt{2}\alpha}
+ <1-0.021-0.329=0.650.
+\]
+Here $1.856^3>2(5.42)^2(0.329)^2$. If $d\le d_0=\rho-0.04$,
+comparison with the disk centered at $(d_0,0)$ gives
+\[
+ z<h_0=\frac{D-0.08R+0.0016}{2d_0},\qquad
+ \frac{h_0}{h}<\frac{0.28256}{0.5}\frac{1.738}{1.698}<0.58 .
+\]
+Integrating the entire width $2\sqrt{2z}$ up to $h_0$ gives
+$A/B<0.58^{3/2}<0.500$. If $n_x\le0.12n_y$, at most half the
+symmetric patch plus a negative-$y$ strip of width $0.12$ is available.
+The case $n_y=0$ then has no patch. Hence
+$A/B<0.325+0.12h/B<0.325+0.09/\sqrt{0.28}<0.500$.
+
+For $d>\rho$ and $a\ge3/5$, use the preceding width estimate only up
+to $z=ht$, where $t=\rho/(1+\rho)$. For larger $z$ put
+$Y=\sqrt{1-x^2}$ and $k=D-2\rho z$. Containment and the annulus imply
+$x^2+y^2>1-D+2dz$. As $y\ge0$, the width is bounded by
+$Y-\sqrt{\max(0,Y^2-k)}\le\sqrt{k}$. The two integrals give
+\[
+ A/B\le \tfrac12\sqrt{t}+\frac{\sqrt{h}\,t^2}{2\sqrt{2}}<0.46,
+ \qquad t<0.641.
+\]
+For $a<3/5$ retain the factor $s$ in the polar integral above, canceling
+the denominator in the angular width. Then
+\[
+ A\le\frac{1}{0.8d}\int_{1/\sqrt2}^1(s^2-1/2)\,ds,\qquad
+ A/B<\frac{3\sqrt{\rho}}{1.6D^{3/2}}
+      \left(\frac{1}{3\sqrt2}-\frac16\right)<0.500.
+\]
+This proves the classification.
+
+\paragraph{At most eleven large pieces.}
+Set $r=\sqrt{\rho^2+1}\in(2,2.043)$. For every $u\in[r,r+0.002]$
+a large piece contains an arc of the circle of radius $u$ spanning
+angles $[-0.0152,0.510]$ relative to its center direction in the
+reflected coordinates. The arc is even inside the scoring polygon.
+Indeed the polygon contains the half disk of radius $1-10^{-7}$
+because its chords have distance $\cos(\pi/8190)>1-10^{-7}$
+from the center. For the unit disk, the cosine threshold is
+$C(u)=(u^2+d^2-1)/(2ud)$, and
+\[
+ C(r)=\rho/r+(\rho-d)^2/(2rd)<0.87224,\qquad
+ C'(u)=\frac{u^2-d^2+1}{2du^2}<0.17.
+\]
+These estimates use $\rho/r<0.872$, $d>1.698$ and $u<2.045$.
+Shrinking the unit disk increases the threshold by less than
+$3\cdot10^{-8}$. The new threshold is below $0.872581$, while
+$\cos(0.510)$ exceeds this by the alternating Taylor bound through
+degree six. At nonnegative angles $\phi$ of the proposed arc,
+$x=u\cos\phi-d\ge rC(r)-d\ge0$ and $y\ge0$.
+At negative angles,
+\[
+ x\ge \frac{1}{r+\rho}-r(0.0152)^2/2>0.2607,\qquad
+ |y|<2.045(0.0152)<0.12(0.2607).
+\]
+Thus $n_xx+n_yy\ge0$ throughout.
+
+Twelve such arcs would have total angular measure $6.3024>2\pi$,
+impossible for disjoint interiors. Even allowing polygon intersections,
+the multiplicity $m$ of the twelve arcs satisfies $\binom m2\ge m-1$.
+Integrating this inequality over angle and radius forces a sum of
+intersection areas at least
+\[
+ 2(0.002)(6.3024-2\pi)>66\cdot10^{-6},
+\]
+exceeding the allowance for the $\binom{12}{2}$ pairs.
+
+\paragraph{Conclusion.}
+The total annular contribution is at most
+$[11(0.650)+4(0.500)]B=9.15B$. Using the preceding lower estimates
+for $U$ gives
+\[
+ R^2\ge U/\pi+0.5-\frac{6.1}{\pi}\left(\frac{0.5}{R-1}\right)^{3/2}.
+\]
+Use $U/\pi>7.499965$ and $6.1/\pi<1.943$. Starting at $2.738$,
+successive upper bounds for $0.5/(R-1)$ are $0.288,0.282,0.2815$,
+with square roots below $0.537,0.5311,0.5306$. They yield successive
+lower bounds $2.7747,2.7765,2.77661$. Even subtracting $10^{-9}$ for
+idealized containment leaves a reported radius above $2.7766$.
+The proof concerns exact areas. Floating-point decisions near a
+threshold require separate checks.

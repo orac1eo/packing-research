@@ -1,0 +1,43 @@
+{
+  "created_utc": "2026-12-20T11:06:50+00:00",
+  "budget_s": 480,
+  "hypothesis": "Wrapping all serialized angles to signed principal values and rounding reproduces server pairs and scores.",
+  "method": "Predictions frozen before remote validation. Six whole-turn controls from the accepted independent C pose.",
+  "seed": "deterministic",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "files": {
+    "experiments/runs/r9a_angles/incumbents/0000.json": "fd2d34a5d6df0cc9e8e476b44877749f12f7aaa18316c52454f32967f6a11afb",
+    "experiments/runs/r9a_angles/incumbents/0001.json": "f945f297df09d89d9017b9a3af7c5b62fa1eec9148a27d82fccba74af8f33541",
+    "experiments/runs/r9a_angles/incumbents/0002.json": "12978ed97535c4490864668012bff4661e1aa84cd932aba98015e5014d85fafc",
+    "experiments/runs/r9b_angles/incumbents/0000.json": "3f1a2c906ee485bb992c28271553fe4f663d9c384322bcc359e2e7c0b584da99",
+    "experiments/runs/r9b_angles/incumbents/0001.json": "5e2ac5550520a8ecb810f6e0770f75bc57f6951a9e3ab46dc7782ff8576097cb",
+    "experiments/runs/r8b_joint/incumbents/0000.json": "28f499098260a04270b54b9c4ba17f05b5cdff77b3ef3637912f93b3f24e67ab",
+    "experiments/runs/r8b_joint/incumbents/0003.json": "855b97e3445d6ce04e661cd7d00bb17dafde631961d4cdd8c0eef655c57c1206",
+    "experiments/runs/r8b_joint/incumbents/0006.json": "1301a230e461155f4737a1b1ffe2c504cba7704b3354fe8e016f548f759e62d5",
+    "solutions/round4_official.json": "ec7c810c1862b4dd074f3ab33a40d1b392025bdab3429777aa553d2370638a0f",
+    "solutions/round7_official.json": "3e90ef8827301829e020e97d85bfdafa37745b64b4eef4f5d45fe121903f0271",
+    "solutions/round11_strict.json": "346d950346eeabaef86f26e0a45a070a955c053bfbf81a5648bc0361eabb6acd",
+    "vendor/official/solution.json": "c7b7ceeb4b325baca26bddb4ef8284b95f1c0f0e9a2e066483090a16c43d6950",
+    "solutions/round9_accepted.json": "a8f7160099752c8e8fe443e9918bfbf92c20d6ca8c0cfd69a303a3597628d726",
+    "/home/leo/packing-research/semicircle-puzzle/experiments/r12_holdout.py": "1746f4a275f071b7b122c15c51558eb13d46de96c77b3e82a94c7483a9fd80ba",
+    "src/semipack/compatibility.py": "5ef4301deea0546df55a9e4e92653d0f39041630ae4c3c6367631ea796e163db"
+  },
+  "turns": [
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3
+  ],
+  "command": [
+    ".venv/bin/python experiments/r12_holdout.py freeze",
+    ".venv/bin/python experiments/r12_holdout.py check"
+  ]
+}
