@@ -1,0 +1,95 @@
+\subsection{A four-neighbor obstruction}\label{sec:neighbors}
+
+Consider any of the four rejected files above. Fix bodies 3, 7,
+12 and 14 in their printed poses. In the exact polygon model,
+there is no integer displacement $(x,y,h)$ of body 13 with
+$\max(|x|,|y|,|h|)\le 1024$ that brings all four intersections
+within the area tolerance. The other ten poses and the container
+are unrestricted. As before, units are millionths of length and
+microradians. This statement is invariant under a common translation
+of the named group. It does not cover roundoff in the pinned scorer.
+
+For each integer angle, the inner-polygon construction checks four
+corners of a rectangle covering translations violating a proposed
+contact inequality. Convexity of the overlap superlevel set then
+gives a necessary inequality. We use a new rotation of the inner
+vertices at every angle. On the interval $[-0.001024,0.001024]$
+the degree-seven Taylor remainder is bounded by
+$0.001024^8/8!$, below $0.004$ units of the $10^{26}$ vertex
+scale. The inward perturbation dominates the rounding error.
+Integer combinations of the resulting four inequalities bound
+each component in magnitude by 30. A second set of cuts on the
+width-64 box permits direct enumeration of $(x,h)$ and interval
+intersection for $y$. No integer survives on any rejected file.
+For the accepted grid the necessary conditions with the fifth
+neighbor, body 10, retain only $(0,0,0)$.
+
+A separate numerical test uses the common two-mode displacement
+to limit how much different constraints can benefit from curvature.
+For unassigned residual vector $u$ with $\|u\|\le r$, write the
+soft coordinates as $a+Bu$. Along any unit eigenvector the change
+is at most $\delta=r\|B\|_F$. For a signed eigenvalue $\lambda$
+and current projection $p$, lower bounds on the fitted contribution are
+\[
+ \begin{cases}
+ \lambda\max(0,|p|-\delta)^2,&\lambda\ge0,\\
+ \lambda(|p|+\delta)^2,&\lambda<0.
+ \end{cases}
+\]
+These bounds apply to the fitted quadratics only. The revised
+screen removed all 215 failed leaves from a common sample of
+202 frames at two references. It also visited more nodes than
+the earlier implementation, which included an additional linear
+test. Four timed searches visited 79,550 frames including repeats
+without a complete leaf. The positive controls recovered the
+accepted file. Certificate checks and numerical commands appear in
+\texttt{experiments/r29/README.md}.
+
+\subsection{Ranking by integer completion}\label{sec:ranking30}
+
+An orientation can have a low continuous cost and still require
+a large displacement to reach a feasible integer grid. For each
+of 535,947 core assignments and two tilts we estimate the cost of
+completing the other 31 integers. After triangularization, process
+one row at a time in reverse order. At every row, try the nearest
+conditional integer and both adjacent integers for each retained
+state. Let $E_k$ be the accumulated squared residual and $L_k$ the
+sum of squared negative parts of the 30 fitted slacks with all
+remaining residuals set to zero. Keep eight states of smallest
+$E_k+w_k L_k$, with weights 1, 3 and 12 on rows 30 to 11, 10 to 5
+and 4 to 0, respectively. Write $M_k$ for the smallest such value
+on row $k$. Sort by the cheaper tilt under the heuristic score
+\[
+ C_{\rm fixed}+2\sqrt{M_{14}}+4\sqrt{M_0}.
+\]
+The two minima can arise on different paths. This score only
+orders the work. The subsequent search is free to use integer
+completions discarded by the beam.
+
+The accepted assignment moved from position 36,842 under the
+fixed cost alone to position 61. All five distinct improving
+assignments logged in round 15 moved into the first 2,744 positions.
+These are retrospective controls. They share the reference geometry
+and do not measure discovery of new solutions.
+
+For a prospective comparison, extend the first 12,000 assignments
+of each schedule with both tilts and residual radius 0.078.
+The sets share 5,108 assignments. Continuous ordering produced
+234 leaves, 164 below the target radius before testing overlap.
+Integer ordering produced 225 leaves, 144 below target. Neither
+produced an area pass. The comparison used 121.37 and 117.81 CPU
+seconds, respectively, excluding preparation. Thus the historical
+rank gain did not translate into a new competition result on the
+matched sample. See \texttt{experiments/r30/README.md} for replay.
+
+Over the five pilots, 1,068 below-target leaves including repeats
+failed the area screen. The scorer rejected the best area case from
+each pilot, giving four distinct files. Consider one common set of
+bodies that we allow to move in separate attempts to repair these
+files. This set must cover the union of their offending pairs.
+Three disjoint edges $(0,7),(3,14),(12,13)$ require at least
+three bodies. In a cover of size three, vertex 13 is forced by
+its five neighbors. Edge $(7,12)$ then forces 7 since the three
+disjoint edges leave no room for 12. Both $\{3,7,13\}$ and
+$\{7,13,14\}$ cover all recorded pairs. These are the only
+minimum common covers. Coverage alone does not imply feasibility.

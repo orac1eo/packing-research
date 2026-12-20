@@ -1,0 +1,50 @@
+{
+  "run_id": "r29c_s2902",
+  "created_utc": "2026-12-20T16:08:28+00:00",
+  "method": "Coupled curvature",
+  "hypothesis": "Shifted charts extend a profiled assignment below the leader",
+  "command": ".venv/bin/python experiments/r29/pilot29.py 2902 experiments/runs/r29c_s2902",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/runs/r9b_angles/joint.json": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "experiments/r29/curve.cpp": "8bdfae5bbc266a638dec43ca1fed27f5810b3049e9ba63163a5cc0beeac730b2",
+    "experiments/runs/r23c_bank/pool.npy": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/r29/pilot29.py": "24f2015899938725d11bff431446d8556ec5fbe54bff1e898cc0f240b3b47ee0",
+    "experiments/r29/coupled.py": "559a6f300fa350c456755eff0d2a8ab931e1e5ed3afc5f1a5bc42464ef7753f7",
+    "experiments/r29/stress29.py": "f6486ae9f3bf689179fb38a0946f200aa167e8374d9fc6d324b8b720180f4765",
+    "experiments/r28/extend.py": "0a6208478a0cfd2615a94799ef6c83f4e55069e898be1c051958f462074a1488",
+    "experiments/r28/pilot28.py": "af70ff13f8124c67ecd1f054f3ffefa9ca2925a4d2fc301af9f65e58b8b736b5",
+    "experiments/r24/geometric.py": "4e0994cd1e4ac6a3c3771f604c9c67f75ff18b10ed59e1a06fd61527aaf97f38",
+    "experiments/r17b/project.py": "888bd63722d134b0a585efa02af3b31423531012cab04933e046f73efc9fee6a"
+  },
+  "config": {
+    "seed": 2902,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "budget_s": 180,
+    "target": 2.9485269238856113,
+    "chart": [
+      [
+        750,
+        270
+      ],
+      445,
+      0.0074,
+      800,
+      0.078
+    ],
+    "block": 24000,
+    "limit": 180000,
+    "reuse": 800,
+    "tilts": 2
+  },
+  "config_sha256": "ddd83ee7705a48c229c9431f01fc96497af189dba0b153c0e98486bf8a27b76c"
+}

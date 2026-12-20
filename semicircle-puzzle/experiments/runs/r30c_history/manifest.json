@@ -1,0 +1,21 @@
+{
+  "seed": "deterministic",
+  "created_utc": "2026-12-20T16:18:32+00:00",
+  "budget_cpu_s": 90,
+  "shared": "C controls",
+  "hypothesis": "Earlier improving assignments rank highly",
+  "inputs": {
+    "experiments/runs/r15b_s1501/grid.jsonl": "856d160609f75671c3ca051dc0ae02eec0cc49b66c34b9b0394d32c8e7015278",
+    "experiments/runs/r15b_s1502/grid.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/runs/r15b_s1503/grid.jsonl": "443a7a36a860a5387dbafc590b0a6b297f0b1a8b01dc7906bd6c65f7380ab45b",
+    "experiments/runs/r15c_s1511/grid.jsonl": "d80f96b4a438cbc0c710b6fd10d2c89a342a5de28c7c6ba90df50c84da1433f9",
+    "experiments/runs/r15c_s1512/grid.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/runs/r15c_s1513/grid.jsonl": "907e281cb40aae39b2a05fff889955ad9a33e1b739dbeafbc3d3e08d94e70ca8",
+    "experiments/runs/r30a_rank/integer.npy": "eb8be7d6ded941f4e951513363154efe107ffceea06cba56d4ee167b987644b2",
+    "experiments/runs/r30a_rank/continuous.npy": "3a273fb52b68b61f0f4d2634a38df0d4e3a87e30e405dbd1c49e029558bace7d",
+    "experiments/runs/r15a_bank/pool.npy": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "experiments/runs/r23c_bank/pool.npy": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "experiments/runs/r24a_bank/pool.npy": "28ed96acabee4057c7a053b8c1c422d61d7f7ebc18b78a05d8700ad37e78d687",
+    "experiments/r30/history30.py": "6a883d3d55b8ec109483de9c1a91c43fccd9fa1b263948b6b08380606197721f"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "seed": "deterministic",
+  "revision": "cb42172",
+  "budget_cpu_s": 150,
+  "threads": 1,
+  "hypothesis": "With every neighboring pose fixed, an integer motion of body 13 cannot clear all of its incident overlap errors.",
+  "cases": [
+    "solutions/round15_official.json",
+    "experiments/runs/r28b_s2801/rejected.json",
+    "experiments/runs/r28b_s2802/rejected.json",
+    "experiments/runs/r28b_s2803/rejected.json",
+    "experiments/runs/r28c_s2811/rejected.json"
+  ],
+  "method": "Inspect five-body contact normals. Use rational overlap witnesses at corners of translation boxes with bounded rotations, or fixed-angle cuts. Require the zero displacement on the incumbent. Report time limits and nonincident conflicts separately.",
+  "domain": "Local symmetric integer boxes in microunits up to half-width 1024 or smaller if limited by verification cost. Probe which neighbor subsets are decisive.",
+  "target": 2.9485269238856113,
+  "stage": "Extend the four-facet obstruction to 1024 by narrowing to 64",
+  "script_sha256": "c1f027b9255195505329141fc93a3b95258c262ac1a3d6c9d0d319daf67db86a",
+  "shared": "round29 B"
+}

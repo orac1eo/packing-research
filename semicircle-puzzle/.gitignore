@@ -45,3 +45,6 @@ experiments/runs/*/pool/pool_*.json
 /paper/*.fls
 /paper/*.fdb_latexmk
 /paper/*.synctex.gz
+
+# Rebuild intermediate costs with rank30.py. The two pilot schedules are archived.
+experiments/runs/r30a_rank/scores.npy

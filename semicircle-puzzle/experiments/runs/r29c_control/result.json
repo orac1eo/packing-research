@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "seed": 2901,
+      "radius": 0.083,
+      "recovered": true,
+      "nodes": 102634,
+      "leaves": 12
+    },
+    {
+      "seed": 2902,
+      "radius": 0.078,
+      "recovered": true,
+      "nodes": 40966,
+      "leaves": 12
+    },
+    {
+      "seed": 2903,
+      "radius": 0.078,
+      "recovered": true,
+      "nodes": 43178,
+      "leaves": 12
+    },
+    {
+      "seed": 2904,
+      "radius": 0.078,
+      "recovered": true,
+      "nodes": 21064,
+      "leaves": 12
+    }
+  ],
+  "wall_s": 0.5987939600017853,
+  "cpu_s": 0.6037702
+}

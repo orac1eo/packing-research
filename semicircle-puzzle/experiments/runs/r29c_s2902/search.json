@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "frames": 21680,
+    "nodes": 199405839,
+    "leaves": 0,
+    "limited": 0
+  },
+  "nearest": null,
+  "best_official_radius": 2.948526931599013,
+  "source_official_radius": 2.948526931599013,
+  "search_cpu_s": 177.49275250000002,
+  "search_wall_s": 178.01798251700166
+}

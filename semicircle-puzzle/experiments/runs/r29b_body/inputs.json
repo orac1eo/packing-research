@@ -1,0 +1,10 @@
+{
+  "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "experiments/runs/r28b_s2801/rejected.json": "dd6300e31675031d81134c4e07f510cff391de8b860cae51323e6cd7d3a40824",
+  "experiments/runs/r28b_s2802/rejected.json": "0f427ee321651ce480dfe38f6860950cbc628df6c1ec451fa8d4689f355975d0",
+  "experiments/runs/r28b_s2803/rejected.json": "4625b54f7279b182cdd69232b4cba65531c933538dfe73b904cb01eb5e4f8826",
+  "experiments/runs/r28c_s2811/rejected.json": "4653c0fc68a67c28de1001486635dfac4e29b0a33a644e226cb02b5151d942a4",
+  "experiments/r29/body13.py": "7324da0174aeb110050254e9e5197f6fa224da348e8174be320b56e765233a9b",
+  "experiments/r17c/geometry.py": "a723cfa450c7c496fd55a3c12cb6ce1009c42aec6e0549a22e2aea35fa5601b0",
+  "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d"
+}

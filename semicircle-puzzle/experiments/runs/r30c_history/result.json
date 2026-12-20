@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "index": 4920,
+      "bank": 5165,
+      "score": 2.9485269589346683,
+      "integer": 1626,
+      "continuous": 5232
+    },
+    {
+      "index": 17192,
+      "bank": 18114,
+      "score": 2.948526959918556,
+      "integer": 2744,
+      "continuous": 18342
+    },
+    {
+      "index": 25523,
+      "bank": 24511,
+      "score": 2.9485269535041687,
+      "integer": 490,
+      "continuous": 24796
+    },
+    {
+      "index": 37611,
+      "bank": 36445,
+      "score": 2.948526931599013,
+      "integer": 61,
+      "continuous": 36842
+    },
+    {
+      "index": 53307,
+      "bank": 56163,
+      "score": 2.9485269562045704,
+      "integer": 930,
+      "continuous": 56774
+    }
+  ],
+  "cpu_s": 0.18480160000000012,
+  "wall_s": 0.1834733019968553
+}

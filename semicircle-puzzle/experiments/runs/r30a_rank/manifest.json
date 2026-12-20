@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-12-20T16:13:45+00:00",
+  "seed": "deterministic",
+  "hypothesis": "Ranking by integer phase finds cheaper extensions",
+  "shared": "A",
+  "budget_cpu_s": 360,
+  "settings": [
+    [
+      450,
+      110
+    ],
+    470,
+    0.0075,
+    890
+  ],
+  "sources": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r23c_bank/pool.npy": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "experiments/runs/r24a_bank/pool.npy": "28ed96acabee4057c7a053b8c1c422d61d7f7ebc18b78a05d8700ad37e78d687",
+    "experiments/r30/beam.cpp": "37cc4c38bcd78b9fec387208fa97150a055b9b33a835f1ea34a337a1b3e6354f",
+    "experiments/r30/rank30.py": "2f52cc0c4879a60399b08ac56138501ac459b58d3a1a9098aa97106905d19be9",
+    "experiments/r28/extend.py": "0a6208478a0cfd2615a94799ef6c83f4e55069e898be1c051958f462074a1488"
+  }
+}

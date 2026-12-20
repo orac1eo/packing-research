@@ -12,6 +12,7 @@ and [extended center search](r20.tex) cover rounds 19 and 20.
 [Block projections and geometric checks](r23.tex) covers rounds 23 and 24.
 [Relative motion and flat contacts](r25.tex) covers rounds 25 and 26.
 [Complete wall screening](r27.tex) covers rounds 27 and 28.
+[Local obstruction and integer ranking](r29.tex) covers rounds 29 and 30.
 The bibliography is inline.
 
 From the puzzle directory, run the following in an environment with

@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "frames": 17288,
+    "nodes": 90557047,
+    "leaves": 229,
+    "limited": 0,
+    "smaller": 146,
+    "area_pass": 0
+  },
+  "nearest": {
+    "index": 20462,
+    "rank": 4111,
+    "branch": 1,
+    "angle8": 0,
+    "radius": 2.948526921547111,
+    "max_area": 1.0016841137622455e-06,
+    "bad": [
+      11,
+      12,
+      20,
+      28
+    ],
+    "sha256": "c6c773d7fdbccf8d17ab3c193a338dd8882bf06616672b8fb876020f11c1865e",
+    "valid": false,
+    "errors": [
+      "Semicircles 3 and 13 overlap",
+      "Semicircles 3 and 14 overlap",
+      "Semicircles 7 and 13 overlap",
+      "Semicircles 12 and 13 overlap"
+    ]
+  },
+  "source_official_radius": 2.948526931599013,
+  "best_official_radius": 2.948526931599013,
+  "search_cpu_s": 172.751971,
+  "search_wall_s": 179.40800384699833,
+  "official": {
+    "valid": true,
+    "score": 2.948526931599013,
+    "mec": [
+      1.8537434493716148e-05,
+      -7.063156753690366e-05,
+      2.948526931599013
+    ],
+    "errors": []
+  },
+  "candidate_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "max_official_area": 9.999051542612476e-07,
+  "strict_shape_status": "overlapping",
+  "improvement_vs_round5": 1.9055370090725887e-06,
+  "run_status": "discard"
+}

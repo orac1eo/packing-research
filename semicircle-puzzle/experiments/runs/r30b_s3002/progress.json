@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "frames": 8001,
+    "nodes": 145186087,
+    "leaves": 138,
+    "limited": 0,
+    "smaller": 84,
+    "area_pass": 0
+  },
+  "best": 2.948526931599013,
+  "nearest": {
+    "index": 20462,
+    "rank": 4111,
+    "branch": 1,
+    "angle8": 0,
+    "radius": 2.948526921547111,
+    "max_area": 1.0016841137622455e-06,
+    "bad": [
+      11,
+      12,
+      20,
+      28
+    ]
+  }
+}

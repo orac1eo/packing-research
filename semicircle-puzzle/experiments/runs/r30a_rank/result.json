@@ -1,0 +1,21 @@
+{
+  "ranks": {
+    "continuous": 36841,
+    "integer": 60
+  },
+  "size": 535947,
+  "cases": [
+    0,
+    100,
+    36445,
+    535946
+  ],
+  "wall_s": 266.17615723609924,
+  "cpu_s": 268.2,
+  "hashes": {
+    "continuous.npy": "3a273fb52b68b61f0f4d2634a38df0d4e3a87e30e405dbd1c49e029558bace7d",
+    "integer.npy": "eb8be7d6ded941f4e951513363154efe107ffceea06cba56d4ee167b987644b2",
+    "scores.npy": "1cd4d1d1d3319c23195091367ec0111298b94a32d69e22fc436dfd686d3a2875"
+  },
+  "note": "All arrays saved. JSON serialization failed on the final NumPy length. Converted it to int and rebuilt both rankings from scores. Exact equality verified. Elapsed time estimated from manifest and last array timestamps. CPU charged as wall plus two seconds. Last in-program checkpoint was 256.231 CPU seconds at 520191."
+}

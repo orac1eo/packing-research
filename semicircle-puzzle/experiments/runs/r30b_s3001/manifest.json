@@ -1,0 +1,50 @@
+{
+  "run_id": "r30b_s3001",
+  "created_utc": "2026-12-20T16:20:02+00:00",
+  "method": "Projected phase order",
+  "hypothesis": "Integer phase ranking improves extension yield",
+  "command": ".venv/bin/python experiments/r30/pilot30.py 3001 experiments/runs/r30b_s3001",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r9b_angles/joint.json": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "experiments/runs/r23c_bank/pool.npy": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "experiments/runs/r24a_bank/pool.npy": "28ed96acabee4057c7a053b8c1c422d61d7f7ebc18b78a05d8700ad37e78d687",
+    "experiments/r27/packed.cpp": "fed22341630e6237cf34a992967d181228c70471b42a7146bfea05fe1a732425",
+    "experiments/r27/angles.py": "27fe481a200c989fa00bdb185a02aecc666f9e978f81ac6e4381b991b9b80478",
+    "experiments/r28/extend.py": "0a6208478a0cfd2615a94799ef6c83f4e55069e898be1c051958f462074a1488",
+    "experiments/r30/rank30.py": "fcb4ead3d5a38771713daee9677faab2bdd75a2431b1120189d408ba1e0527cd",
+    "experiments/r30/pilot30.py": "15f759db1cf41d80ee8acf3d7dde79b6a28f7b1a0227f7289a41795047f46228",
+    "experiments/r24/geometric.py": "4e0994cd1e4ac6a3c3771f604c9c67f75ff18b10ed59e1a06fd61527aaf97f38",
+    "experiments/runs/r30a_rank/integer.npy": "eb8be7d6ded941f4e951513363154efe107ffceea06cba56d4ee167b987644b2"
+  },
+  "config": {
+    "seed": 3001,
+    "budget_s": 180,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "target": 2.9485269238856113,
+    "settings": [
+      [
+        450,
+        110
+      ],
+      470,
+      0.0075,
+      890
+    ],
+    "radius": 0.078,
+    "width": 2,
+    "limit": 220000,
+    "block": 12000,
+    "ranking": "experiments/runs/r30a_rank/integer.npy"
+  },
+  "config_sha256": "255d36ce49d4a944d3f5c3ec4adbfd15fd35f291fd00d0ac674e08680838a42c"
+}

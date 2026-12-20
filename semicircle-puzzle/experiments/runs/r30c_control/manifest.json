@@ -1,0 +1,86 @@
+{
+  "created_utc": "2026-12-20T16:15:04+00:00",
+  "seed": "deterministic",
+  "budget_cpu_s": 90,
+  "shared": "C controls",
+  "hypothesis": "Recover the known grid before comparing rankings",
+  "settings": {
+    "3001": [
+      [
+        [
+          450,
+          110
+        ],
+        470,
+        0.0075,
+        890
+      ],
+      0.078,
+      2
+    ],
+    "3011": [
+      [
+        [
+          450,
+          110
+        ],
+        470,
+        0.0075,
+        890
+      ],
+      0.078,
+      2
+    ],
+    "3002": [
+      [
+        [
+          450,
+          110
+        ],
+        470,
+        0.0075,
+        890
+      ],
+      0.094,
+      1
+    ],
+    "3003": [
+      [
+        [
+          140,
+          -70
+        ],
+        400,
+        0.0077,
+        800
+      ],
+      0.082,
+      2
+    ],
+    "3004": [
+      [
+        [
+          790,
+          -120
+        ],
+        405,
+        0.0074,
+        800
+      ],
+      0.079,
+      2
+    ]
+  },
+  "inputs": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r9b_angles/joint.json": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "experiments/runs/r23c_bank/pool.npy": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "experiments/runs/r24a_bank/pool.npy": "28ed96acabee4057c7a053b8c1c422d61d7f7ebc18b78a05d8700ad37e78d687",
+    "experiments/r27/packed.cpp": "fed22341630e6237cf34a992967d181228c70471b42a7146bfea05fe1a732425",
+    "experiments/r27/angles.py": "27fe481a200c989fa00bdb185a02aecc666f9e978f81ac6e4381b991b9b80478",
+    "experiments/r28/extend.py": "0a6208478a0cfd2615a94799ef6c83f4e55069e898be1c051958f462074a1488",
+    "experiments/r30/rank30.py": "2f52cc0c4879a60399b08ac56138501ac459b58d3a1a9098aa97106905d19be9",
+    "experiments/r30/pilot30.py": "15f759db1cf41d80ee8acf3d7dde79b6a28f7b1a0227f7289a41795047f46228",
+    "experiments/r24/geometric.py": "4e0994cd1e4ac6a3c3771f604c9c67f75ff18b10ed59e1a06fd61527aaf97f38"
+  }
+}
