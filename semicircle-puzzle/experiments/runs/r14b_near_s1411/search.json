@@ -1,0 +1,25 @@
+{
+  "best_official_radius": 2.948526963603269,
+  "counts": {
+    "anchors": 8192,
+    "nodes": 250478064,
+    "limited": 3,
+    "predicted": 1964,
+    "area_rejected": 1427,
+    "worst_0": 892,
+    "checked": 10,
+    "improved": 10,
+    "radius_rejected": 466,
+    "worst_12": 97,
+    "worst_28": 114,
+    "worst_29": 156,
+    "worst_18": 109,
+    "worst_11": 37,
+    "worst_19": 8,
+    "worst_25": 11,
+    "worst_2": 3
+  },
+  "search_wall_s": 195.33921918499982,
+  "search_cpu_s": 194.9071447,
+  "source_official_radius": 2.9485271135723607
+}

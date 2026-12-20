@@ -27,8 +27,10 @@ from an independently constructed packing with 105 rational separating
 directions and verified containment. We derive signed clearances,
 optimize contact constraints and coordinate discrete rounding. Under
 the Paradigm challenge rules, which permit small polygon intersections,
-the server accepted a separate construction at $2.9485271135723607$,
-sixth among 50 entries on 20 December 2026. Converting angles to signed
+a conditional mobility bound identifies five centers that barely move
+under infinitesimal flexes. Joint integer correction of the other
+poses gave an accepted radius of $2.948526963603269$, fourth among
+50 entries on 20 December 2026. Converting angles to signed
 principal values before a second rounding reproduced the server's
 overlap decisions on 18 held-out files. We distinguish these empirical
 scores from the certified geometric bounds. Global optimality remains open.
@@ -57,6 +59,8 @@ compiled kernel, and exact enough to drive a final lattice search on the six-dec
 
 Our contributions are as follows.
 \begin{itemize}
+\item A conditional contact mobility bound and its application to a
+  32-variable integer search (Section~\ref{sec:fourteen}).
 \item Annular bounds and a computer-assisted radial inequality, with
 two certificates showing where angular length tests lose information
 (Sections~\ref{sec:annulus}--\ref{sec:radial}).
@@ -539,6 +543,8 @@ not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Repor
 \input{round12}
 
 \input{stress}
+
+\input{round14}
 
 \section{Discussion and limitations}\label{sec:discussion}
 

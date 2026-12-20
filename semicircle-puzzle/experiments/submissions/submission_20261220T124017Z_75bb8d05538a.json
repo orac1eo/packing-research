@@ -1,0 +1,110 @@
+{
+  "submitted_utc": "2026-12-20T12:40:17Z",
+  "endpoint": "https://www.paradigm.xyz/puzzles/api/v1/packing/run-stream",
+  "request": {
+    "name": "Joint rounding 75bb8d0553",
+    "semicircles": [
+      {
+        "x": -1.905254,
+        "y": 0.408361,
+        "theta": 2.092845
+      },
+      {
+        "x": 0.333124,
+        "y": -2.753766,
+        "theta": 1.69119
+      },
+      {
+        "x": 1.944723,
+        "y": 0.1214,
+        "theta": -1.133293
+      },
+      {
+        "x": -1.628368,
+        "y": 0.56765,
+        "theta": -1.048748
+      },
+      {
+        "x": 1.624686,
+        "y": 1.075617,
+        "theta": -0.283743
+      },
+      {
+        "x": 0.788968,
+        "y": 1.781574,
+        "theta": 0.53895
+      },
+      {
+        "x": -1.830411,
+        "y": -0.668206,
+        "theta": -2.37884
+      },
+      {
+        "x": -1.445547,
+        "y": 1.306523,
+        "theta": 1.231677
+      },
+      {
+        "x": 1.556779,
+        "y": -1.171888,
+        "theta": -1.181964
+      },
+      {
+        "x": 0.767412,
+        "y": -1.495266,
+        "theta": 1.959605
+      },
+      {
+        "x": 0.407058,
+        "y": 0.471919,
+        "theta": -0.25375
+      },
+      {
+        "x": -1.232456,
+        "y": -1.509325,
+        "theta": -1.202737
+      },
+      {
+        "x": -0.445108,
+        "y": 1.896938,
+        "theta": 1.067153
+      },
+      {
+        "x": -0.539054,
+        "y": 0.807007,
+        "theta": -0.24256
+      },
+      {
+        "x": -0.819739,
+        "y": -0.278458,
+        "theta": -1.354502
+      }
+    ],
+    "authorization": "Bearer [redacted]"
+  },
+  "candidate_file": "experiments/runs/r14b_near_s1411/candidate.json",
+  "candidate_sha256": "75bb8d05538a22cfe899965c116ca7922b7f58182c709adbf2201ae734231430",
+  "http_status": 200,
+  "events": [
+    {
+      "event": "message",
+      "fields": {}
+    },
+    {
+      "event": "message",
+      "fields": {}
+    },
+    {
+      "event": "message",
+      "fields": {
+        "id": "bf847ee4-102d-43b0-a78c-83a2a29348f3",
+        "name": "Joint rounding 75bb8d0553",
+        "createdAt": "2026-12-20T12:40:16.958282Z",
+        "score": 2.948526963603269
+      }
+    }
+  ],
+  "submission_id": "bf847ee4-102d-43b0-a78c-83a2a29348f3",
+  "score": 2.948526963603269,
+  "server_created_at": "2026-12-20T12:40:16.958282Z"
+}

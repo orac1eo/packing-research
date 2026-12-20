@@ -23,7 +23,7 @@ HISTORICAL = {
 }
 
 
-CURRENT = {
+ROUND12 = {
     "round12_strict": "r12b2_strict",
     "round12_official": "r12c_wide_s1212",
     "round9_accepted": "r9c_angles",
@@ -34,11 +34,22 @@ CURRENT = {
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--round11", action="store_true", help="reproduce the historical checks")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--round12", action="store_true", help="reproduce the round 12 checks")
+    group.add_argument("--round11", action="store_true", help="reproduce the historical checks")
     args = parser.parse_args()
-    targets = HISTORICAL if args.round11 else CURRENT
+    targets = {
+        "round12_strict": "r12b2_strict",
+        "round14_official": "r14b_near_s1411",
+        "round12_official": "r12c_wide_s1212",
+        "published_rorz": None,
+        "baseline": None,
+    }
+    output = "round14_validation.json"
+    if args.round11 or args.round12:
+        targets = HISTORICAL if args.round11 else ROUND12
+        output = "final_validation.json" if args.round11 else "round12_validation.json"
     strict, competition = list(targets)[:2]
-    output = "final_validation.json" if args.round11 else "round12_validation.json"
     cli = Path(sys.executable).with_name("semipack")
     upstream = Path("vendor/official")
     sources = (
@@ -66,7 +77,7 @@ def main():
             result = json.loads((Path("experiments/runs") / run / "result.json").read_text())
             if result["candidate_sha256"] != digest or result["official"] != official:
                 raise RuntimeError(f"Mismatch with {run}")
-        if name == "round12_official":
+        if name in ("round12_official", "round14_official"):
             record = Path("experiments/runs") / run / "server_validation.json"
             check = json.loads(record.read_text())
             if (
@@ -89,7 +100,7 @@ def main():
             "exact": audit["exact"],
         }
         print(name, official["score"], audit["strict_shape_status"], flush=True)
-        if name in (strict, competition):
+        if name in (strict, competition) and (args.round11 or args.round12 or name == competition):
             title = "Strict geometry" if name == strict else "Competition geometry"
             draw_packing(path, Path("paper/figures") / (name + ".pdf"), title=title)
     data = {

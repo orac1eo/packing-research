@@ -1,0 +1,43 @@
+{
+  "run_id": "r14a_m3_s1401",
+  "created_utc": "2026-12-20T12:13:38+00:00",
+  "method": "Newton restoration and static subassembly ranking",
+  "hypothesis": "Two softest modes improve the viable assignment rate relative to three modes on matched phases",
+  "command": ".venv/bin/python experiments/r14a.py 1401 3",
+  "source": "solutions/round12_official.json",
+  "source_sha256": "2d9bc4db965490d33d247aceb9d598c01a0a867e3fdd43a84209fe7e03da9c29",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r14a_bank.cpp": "c88850db3409bb0b5520a01525c2d878f1a955546e41dca3752d9642c4debeb3",
+    "experiments/r13c_stress.json": "54b18214a6a0a9a78c72c2b0eaa21df475ad537d8841291360f7b3a282a72649",
+    "experiments/r14a.py": "d944084f949225f97a3891750565cec9028284d91825243d289eb2f3fa0cc851",
+    "experiments/r13c.cpp": "115d114e5136506fb9a50699774341ad1ce31e1e992835083c1c59a69f362f53",
+    "experiments/r13c.py": "c0fb800344834a7f6bbb7021092856cd3b1018a90c83b7dc3440f6996e5c151e",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7",
+    "experiments/r8_grid.py": "6feb2a5c51e5c6879ff13a56bd7057e592009c3b424b52afc1367cafabd8f0af",
+    "experiments/r8_joint.py": "0c4d71354c932bbc3a1b1748aace72e5a25803c7ae243a3ae95cddf40e7d666a",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e"
+  },
+  "config": {
+    "seed": 1401,
+    "modes": 3,
+    "anchor": 0.38,
+    "budget_s": 480,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "batch": 32768,
+    "ceiling": 0.97,
+    "threshold_micro": 0.7,
+    "pool": 98304,
+    "uniform_fraction": 0.25,
+    "initial": "experiments/runs/r9b_angles/joint.json",
+    "initial_sha256": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0"
+  },
+  "config_sha256": "29bfa02d4f41687441fb9824328159ebfe0e4697114df5580f871dc3f1ecad81"
+}

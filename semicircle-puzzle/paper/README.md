@@ -3,7 +3,7 @@
 [Read the compiled paper](main.pdf). The geometric lower bound appears
 in [radial.tex](radial.tex) with the previous arguments in [annulus.tex](annulus.tex) and [occupancy.tex](occupancy.tex). [joint.tex](joint.tex) and
 [latest.tex](latest.tex) describe contact optimization, numerical
-results and replay commands through round 11. [Round 12](round12.tex) gives the latest competition result, server calibration and the two geometric certificates. The [stress analysis](stress.tex) covers the latest competition experiments. The bibliography is inline.
+results and replay commands through round 11. [Round 12](round12.tex) gives the round 12 competition result, server calibration and the two geometric certificates. The [stress analysis](stress.tex) motivates the [integer search](round14.tex). The bibliography is inline.
 
 From the puzzle directory, run the following in an environment with
 pdfLaTeX, standard LaTeX packages and the repository dependencies.
@@ -21,5 +21,5 @@ pdflatex -halt-on-error main.tex
 pdflatex -halt-on-error main.tex
 ```
 
-The final verifier refreshes the two latest figures and the JSON check
+The final verifier refreshes the round 14 figure and the JSON check
 record. Earlier figures remain as the original historical exhibits.

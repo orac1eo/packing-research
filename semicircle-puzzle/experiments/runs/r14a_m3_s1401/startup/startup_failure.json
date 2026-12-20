@@ -1,0 +1,6 @@
+{
+  "status": "failed before search",
+  "reason": "Concurrent compiler processes in separate PID namespaces collided at the same temporary path during shared library build.",
+  "search_phases": 0,
+  "retry": "r14a_m3_s1401"
+}

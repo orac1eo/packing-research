@@ -1,0 +1,17 @@
+{
+  "best": 2.9485270210117824,
+  "counts": {
+    "orientations": 6283185,
+    "nodes": 16439859,
+    "leaves": 63715,
+    "node_limited": 616,
+    "phases": 12722176,
+    "predictions": 15788,
+    "checked": 8,
+    "improved": 8,
+    "area_rejected": 1,
+    "radius_rejected": 9
+  },
+  "floor": 2.9485270210117522,
+  "wall_s": 478.6562537919999
+}

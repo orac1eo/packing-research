@@ -1,0 +1,47 @@
+{
+  "run_id": "r14b_near_s1412",
+  "created_utc": "2026-12-20T12:24:39+00:00",
+  "method": "Integer corrections in projected contact coordinates",
+  "hypothesis": "Small joint stress losses can coexist with large tangential motion on the grid",
+  "command": ".venv/bin/python experiments/r14b/run.py 1412 near",
+  "source": "solutions/round12_official.json",
+  "source_sha256": "2d9bc4db965490d33d247aceb9d598c01a0a867e3fdd43a84209fe7e03da9c29",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "/home/leo/packing-research/semicircle-puzzle/experiments/r14b/pose.py": "a39767aab6903d4543e2122568cd083973ac5141334299f31999e76202f0abd9",
+    "/home/leo/packing-research/semicircle-puzzle/experiments/r14b/solver.py": "2de95151387c1422e7f9da0f60be42f3de87425dc39cf50bafc17db0c6648e45",
+    "/home/leo/packing-research/semicircle-puzzle/experiments/r14b/run.py": "b2ad17bef9b4d89f7e221a80f13bfdf36be9e36059ab9093829b157c79e4ed70",
+    "/home/leo/packing-research/semicircle-puzzle/experiments/r14b/assign.cpp": "eb20e830df9793667ec364e8448bb3b2aa5146cb416407e7331f001b8fdc458b",
+    "experiments/r14a.py": "d944084f949225f97a3891750565cec9028284d91825243d289eb2f3fa0cc851",
+    "experiments/r14c.py": "aa92db4f354523e8b34f2c18f00c392fefb1c6129165e6ddacf18d00987d8c60",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r13c_stress.json": "54b18214a6a0a9a78c72c2b0eaa21df475ad537d8841291360f7b3a282a72649",
+    "experiments/r8_grid.py": "6feb2a5c51e5c6879ff13a56bd7057e592009c3b424b52afc1367cafabd8f0af",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e",
+    "experiments/r5_area.py": "67de427c52f8aee67a9cdb1801b9607a860f7f01193216e817fe26c5378c5ba1"
+  },
+  "config": {
+    "seed": 1412,
+    "pool": "experiments/runs/r14c_s1422/pool.npy",
+    "pool_sha256": "0377db4a6e4f978d278650caef47f461856a34ff905fb9b7caa6dfea98e34b5d",
+    "profile_radius": 0.535,
+    "budget_s": 480,
+    "scale": [
+      160,
+      0.009,
+      0.086,
+      250000
+    ],
+    "target": 0.4,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    }
+  },
+  "config_sha256": "2a3c686071933b78191e9acb037459af2d13e6e144533e43caacbe69372c6996"
+}

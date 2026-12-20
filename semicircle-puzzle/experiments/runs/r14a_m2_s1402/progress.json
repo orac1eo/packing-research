@@ -1,0 +1,15 @@
+{
+  "best": 2.9485270503163115,
+  "counts": {
+    "phases": 14450688,
+    "leaves": 66994,
+    "node_limited": 3195,
+    "ranked_hits": 9242,
+    "ranked_area_rejected": 3770,
+    "uniform_hits": 299,
+    "uniform_area_rejected": 113,
+    "checked": 4,
+    "improved": 4
+  },
+  "block": 440
+}

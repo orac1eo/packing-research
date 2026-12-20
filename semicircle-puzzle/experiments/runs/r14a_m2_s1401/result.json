@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "phases": 15663104,
+    "leaves": 58655,
+    "node_limited": 2556,
+    "ranked_hits": 8476,
+    "uniform_hits": 292,
+    "ranked_area_rejected": 3439,
+    "uniform_area_rejected": 127,
+    "checked": 3,
+    "improved": 3
+  },
+  "cutoff": 0.10332268747614187,
+  "best_official_radius": 2.9485270510279515,
+  "search_wall_s": 480.293113710999,
+  "search_cpu_s": 445.8447387,
+  "source_official_radius": 2.9485271135723607,
+  "official": {
+    "valid": true,
+    "score": 2.9485270510279515,
+    "mec": [
+      4.849642745872156e-05,
+      -5.536917959167829e-05,
+      2.9485270510279515
+    ],
+    "errors": []
+  },
+  "candidate_sha256": "6a86f2c987eb44328f613d0bcc750fa1ab393dae9e5ffa761341279fcff2cd7e",
+  "max_official_area": 9.99993721854971e-07,
+  "strict_shape_status": "overlapping",
+  "improvement_vs_round5": 1.7861080703340804e-06,
+  "run_status": "keep"
+}

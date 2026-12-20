@@ -1,0 +1,98 @@
+{
+  "pool_sha256": "0377db4a6e4f978d278650caef47f461856a34ff905fb9b7caa6dfea98e34b5d",
+  "entries": [
+    {
+      "block": 23,
+      "index": 803,
+      "sha256": "b7a6e712b0fba0f9bc9c8f9ce732b0362fba814512ba54f557f45b5d0be5c943",
+      "byte_identical": true,
+      "coefficients_micro": [
+        -3.4953562891058994,
+        -113.4725267742859
+      ],
+      "profile_rank": 130,
+      "angle_1_anchor_microradians": -1559339,
+      "profile_cost": 0.13420077666999564
+    },
+    {
+      "block": 81,
+      "index": 4200,
+      "sha256": "c585bb57b82d29fdc5e8acbde770b43ba7863f3cfbd31780b3f578b8c6bf8ac8",
+      "byte_identical": true,
+      "coefficients_micro": [
+        -25.296167696230583,
+        -62.513447956521986
+      ],
+      "profile_rank": 73,
+      "angle_1_anchor_microradians": 904294,
+      "profile_cost": 0.12698372075766573
+    },
+    {
+      "block": 97,
+      "index": 2628,
+      "sha256": "4f1acf5faba55cc10bb5d6c29fc08c31613854a435673d5335f9f1327f7bd722",
+      "byte_identical": true,
+      "coefficients_micro": [
+        62.09536495713991,
+        117.67005052305595
+      ],
+      "profile_rank": 33,
+      "angle_1_anchor_microradians": -852083,
+      "profile_cost": 0.11597371490424171
+    },
+    {
+      "block": 135,
+      "index": 5749,
+      "sha256": "6f09bc912cfd8f38e653bce23bfe453b1c05e442a94caf5faff4b136fcc2d064",
+      "byte_identical": true,
+      "coefficients_micro": [
+        38.27766831674401,
+        -99.99217986134141
+      ],
+      "profile_rank": 126,
+      "angle_1_anchor_microradians": 2308229,
+      "profile_cost": 0.13348694839256708
+    },
+    {
+      "block": 136,
+      "index": 7668,
+      "sha256": "3cd9a42aaa3873aa44b668eb9ebb0743bcaf57788724d4b59245a7d6280fd640",
+      "byte_identical": true,
+      "coefficients_micro": [
+        -119.04510959569203,
+        89.68851655002263
+      ],
+      "profile_rank": 8076,
+      "angle_1_anchor_microradians": 3101158,
+      "profile_cost": 0.21059599170295532
+    },
+    {
+      "block": 450,
+      "index": 5608,
+      "sha256": "27148e1ef2b62a5b187a2b3c9bc4177e5ce19b9aa228dfca9efa08cc9a5f20f1",
+      "byte_identical": true,
+      "coefficients_micro": [
+        -102.84071751907919,
+        103.93633339449534
+      ],
+      "profile_rank": 228,
+      "angle_1_anchor_microradians": 543086,
+      "profile_cost": 0.14172078509125124
+    },
+    {
+      "block": 509,
+      "index": 4304,
+      "sha256": "6c88c0fe0ce5dc7a09fbd881a5702b5f7ba68210a61c86e3ce89f58867feb3fd",
+      "byte_identical": true,
+      "coefficients_micro": [
+        63.151204384116085,
+        124.43333838727173
+      ],
+      "profile_rank": 2485,
+      "angle_1_anchor_microradians": -2490125,
+      "profile_cost": 0.18325654829694618
+    }
+  ],
+  "retained": "experiments/runs/r14c_s1422/incumbents/0006.json",
+  "sha256": "6c88c0fe0ce5dc7a09fbd881a5702b5f7ba68210a61c86e3ce89f58867feb3fd"
+}

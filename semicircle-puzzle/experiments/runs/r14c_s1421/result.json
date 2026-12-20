@@ -1,0 +1,39 @@
+{
+  "best_official_radius": 2.9485270210117824,
+  "counts": {
+    "orientations": 6283185,
+    "nodes": 16493103,
+    "leaves": 63927,
+    "node_limited": 618,
+    "phases": 12763136,
+    "predictions": 15847,
+    "checked": 8,
+    "improved": 8,
+    "area_rejected": 1,
+    "radius_rejected": 9
+  },
+  "setup_s": 108.10061065099944,
+  "search_wall_s": 479.54524064,
+  "search_cpu_s": 440.6643488,
+  "pool_sha256": "a3d38a059de05550eda2eef6213c23046dc6bb617d6f65d62af06fb5efe369cf",
+  "pool_cost_range": [
+    0.08930503663887329,
+    0.2123830757150321
+  ],
+  "source_official_radius": 2.9485271135723607,
+  "official": {
+    "valid": true,
+    "score": 2.9485270210117824,
+    "mec": [
+      6.766665278535423e-05,
+      -2.9198015137245106e-05,
+      2.9485270210117824
+    ],
+    "errors": []
+  },
+  "candidate_sha256": "5b21c098960c75b984185c37c4419b4898dcd9f5921cad9b0116e0457d6ae254",
+  "max_official_area": 9.99977915291019e-07,
+  "strict_shape_status": "overlapping",
+  "improvement_vs_round5": 1.8161242394398869e-06,
+  "run_status": "keep"
+}

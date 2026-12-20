@@ -231,3 +231,15 @@ with named fields. SHA-256 is
 Its [certificate](../experiments/runs/r12b2_strict/certificate_continuous.json)
 uses the origin and radius 2.948680783872. Use the [rational verifier](../experiments/r12_certificate.py)
 on the original decimals. Competition serialization changes this witness.
+
+## Round 14 on December 20, 2026
+
+The [competition file](round14_official.json) has SHA-256
+`75bb8d05538a22cfe899965c116ca7922b7f58182c709adbf2201ae734231430`.
+It is byte-identical to the [near 1411 winner](../experiments/runs/r14b_near_s1411/candidate.json)
+and the other three integer-search winners. The round 9 B continuous
+state, round 13 derivatives and round 14 C orientation pools supplied
+the search inputs. The public control served only as a comparison.
+[Submission bf847ee4-102d-43b0-a78c-83a2a29348f3](../experiments/submissions/submission_20261220T124017Z_75bb8d05538a.json)
+scored 2.948526963603269 and placed fourth at 12:40 UTC. The signed grid
+angles passed unchanged. This placement has true overlap.

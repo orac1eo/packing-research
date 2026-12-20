@@ -1,0 +1,24 @@
+{
+  "best_official_radius": 2.948527038246304,
+  "counts": {
+    "orientations": 6283185,
+    "nodes": 39532343,
+    "leaves": 221458,
+    "node_limited": 16262,
+    "phases": 9363456,
+    "predictions": 29622,
+    "area_rejected": 13,
+    "checked": 7,
+    "improved": 7,
+    "radius_rejected": 3
+  },
+  "setup_s": 116.33222245100114,
+  "search_wall_s": 479.5252877490002,
+  "search_cpu_s": 442.345456,
+  "pool_sha256": "0377db4a6e4f978d278650caef47f461856a34ff905fb9b7caa6dfea98e34b5d",
+  "pool_cost_range": [
+    0.08651979536963762,
+    0.2109704253666001
+  ],
+  "source_official_radius": 2.9485271135723607
+}

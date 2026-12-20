@@ -160,7 +160,7 @@ python3 -I experiments/r12_bound_check.py
 python3 -I experiments/r12_certificate.py
 .venv/bin/python experiments/r12_replay.py experiments/runs/r12c_*
 .venv/bin/semipack preflight solutions/round12_official.json
-.venv/bin/python experiments/verify_final.py
+.venv/bin/python experiments/verify_final.py --round12
 .venv/bin/python experiments/r12_strict.py --run-id replay12b
 .venv/bin/python experiments/r12_search.py 1212 wide --run-id replay12c
 \end{verbatim}

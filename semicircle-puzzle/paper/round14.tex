@@ -1,0 +1,129 @@
+\section{Which coordinates should we round together?}\label{sec:fourteen}
+
+The preceding stress calculation makes two predictions that can be
+tested separately. First, exploring the third tangent direction should
+be expensive for a given displacement. Second, some coordinates should
+be nearly invariant under \emph{every} contact-preserving infinitesimal
+motion. The second observation permits a search over rigid frames
+before choosing integer corrections for the mobile pieces.
+
+\paragraph{A conditional mobility bound.}
+Fix the center and the angle of body 1. Append that angle constraint to
+the 41 active rows to form a matrix $A\in\mathbb R^{42\times46}$,
+printed to twelve decimals in the accompanying certificate. Let
+$|D_{ij}-A_{ij}|\le\varepsilon$ for all entries. For any unit vector
+$t$ in the kernel of $D$ and any multiplier $y$,
+\[
+ |t_k|=|(e_k-D^Ty)^Tt|
+ \le\left(\sum_j \bigl(|(e_k-A^Ty)_j|
+                    +\varepsilon\|y\|_1\bigr)^2\right)^{1/2}.
+\]
+This follows by subtracting $y^TDt=0$, applying Cauchy--Schwarz and
+bounding each component of the perturbation. We used least squares to
+choose $y$, then evaluated the right side with integers at
+$\varepsilon=10^{-9}$. Each position component of bodies 1, 2, 8, 9
+and 11 and the angle of 9 is bounded by $0.000061$. The radius component
+is bounded by $0.000028$. The largest position bound is
+$0.000060138901$. The numbers certify a statement about the printed
+matrix and its indicated neighborhood. The test does not enclose the
+true derivatives or control a finite displacement past a change of
+contact type.
+
+\paragraph{Restoring the contacts.}
+With center fixed let $v$ collect the poses and radius, $F$ the 42
+equalities, and $V$ the four orthonormal modes. We solve
+$F(v)=0$ and $V^T(v-v_0)=a$ using Newton correction. At a regular
+solution where $V$ spans $\ker DF$, the augmented derivative is
+invertible. Indeed its kernel consists of vectors $Vc$ with
+$V^TVc=c=0$. This gives a local chart on a smooth branch.
+We tested it with identical rigid phases and first two coefficients,
+either setting $a_3=0$ or sampling it in $[-6,6]$ microunits.
+The fourth coefficient stayed zero.
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$|a_3|$ in grid steps & Blocks & Two hits & Three hits & Predicted & Observed\\
+\midrule
+$[0,2)$ & 320 & 3744 & 3682 & 0.213 & 0.214\\
+$[2,4)$ & 279 & 3362 & 2982 & 1.565 & 1.575\\
+$[4,6)$ & 307 & 3618 & 2764 & 4.188 & 4.293\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last two columns give mean continuous radius increments in units
+of $10^{-9}$, comparing $g_3a_3+\lambda_3a_3^2/2$ with restoration.
+These strata are descriptive. A hit passed the local area tests with a
+projected radius less than $0.70$ microunits above its restored radius.
+Across 29,687,808 draws per treatment, the two-mode search gave
+13.75\% more hits. Repeated poses count. The moving threshold and
+the restriction to the nearest angle for body 8 prevent attributing the
+entire effect to curvature.
+
+\paragraph{Choosing discrete variables.}
+Scan all 6,283,185 canonical integer microradian angles for body 1.
+Given its offset, nearby choices for the relative pose of 9 separate
+the remaining choices of 2, 8 and 11 in an approximate eleven-row
+model. We price positive slacks $s_i$ by $w_i(s_i+s_i^2)$ and retain
+8,192 angles at each of two profile radii. Lock the five centers, the
+angles of 1 and 9, and the nearest angle of 8. This leaves 32 integer
+corrections. The mobility bound motivates this restriction, but cannot
+prove it lossless.
+
+Write $x+Dk$ for the pose errors in the original frame, with
+$k\in\mathbb Z^{32}$, $P$ and $C$ for the pose and center derivatives,
+$b$ for the allowances at a target radius, and $W=\mathrm{diag}(w)$.
+Let $H$ project onto the orthogonal complement of the columns of $WC$.
+We search small values of
+\[
+ \|H[W(b-P(x+Dk))-\mu\mathbf1]\|^2+
+ \|S[L^T(x+Dk)-a]\|^2.
+\]
+The three columns of $L$ measure the two soft displacements and
+the relative rotation of bodies 0 and 3. The diagonal scaling $S$
+penalizes the latter most strongly. For the resulting least squares
+problem $\|Bk-y\|^2$, we use an integer basis change $U$ from FLINT,
+then factor the unrounded $BU=QT$. Writing $k=Uq$ leaves
+$\|Tq-Q^Ty\|^2$ plus a constant. Fixing a suffix of $q$ leaves a
+squared error budget $E$. A contact slack whose remaining coefficient
+vector is $h$ can increase by at most $\sqrt E\|h\|$. We use this
+necessary condition to prune.
+
+Projection changes wall allowances by a center displacement. For
+wall allowances $u_i$ with normals $n_i$, the minimum extra radius
+equals the maximum of $-\lambda^Tu$ subject to
+$\lambda\ge0$, $\sum_i\lambda_i=1$ and $\sum_i\lambda_i n_i=0$.
+Linear programming duality gives this identity, and a vertex uses at
+most three normals. Every such sum cancels the center displacement.
+This explains why the projected linear screen can be followed by
+an exact center optimization in the linear model. Floating point,
+fixed choices and search caps leave the overall search heuristic.
+
+\paragraph{Results.}
+The restored search reached $2.9485270503163115$ and the five-center
+sampler with local grid assignment reached $2.9485270210117824$.
+All four joint integer searches found the same file, at profile ranks
+3,405 and 7,002 in the two lists. The largest correction was 491 grid
+steps. The radius predicted by the linear model was
+$2.9485269602709194$. The frozen scorer, public validator and submission
+agreed at $2.948526963603269$, fourth of 50 at 12:40 UTC on 20 December
+2026~\cite{leaderboard}. The public comparison file scored
+$2.948526950912552$. We used our independent round 9 state.
+The largest scored polygon intersection was $9.999696\times10^{-7}$.
+The dense audit found genuine overlap above $10^{-6}$.
+Of 18,681 failed area screens, 13,554 had the worst error on pair
+$(0,3)$. Enlarging the search scale gave the same score at greater cost.
+
+\paragraph{Reproduction.}
+The search uses the archived profiles and the following optional package.
+The integer certificate has no third-party dependency.
+\begingroup\small
+\begin{verbatim}
+python3 -I experiments/r14c_mobility.py
+uv pip install --target .cache/r14-geometry python-flint==0.8.0
+export PYTHONPATH=.cache/r14-geometry:experiments
+.venv/bin/python experiments/r14b/replay.py experiments/runs/r14b_*
+.venv/bin/semipack validate solutions/round14_official.json
+.venv/bin/python experiments/verify_final.py
+\end{verbatim}
+\endgroup

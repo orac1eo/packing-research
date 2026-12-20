@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "phases": 15073280,
+    "leaves": 50203,
+    "node_limited": 2204,
+    "ranked_hits": 7018,
+    "uniform_hits": 264,
+    "ranked_area_rejected": 2811,
+    "uniform_area_rejected": 113,
+    "checked": 5,
+    "improved": 5
+  },
+  "cutoff": 0.10332268747614187,
+  "best_official_radius": 2.9485270510279515,
+  "search_wall_s": 480.2569542000001,
+  "search_cpu_s": 440.2525799,
+  "source_official_radius": 2.9485271135723607
+}

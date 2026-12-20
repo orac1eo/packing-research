@@ -4,23 +4,26 @@ Place fifteen freely oriented unit semicircles in the smallest enclosing
 circle. This project compares strict nonoverlap with the polygon tolerance
 used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 
-[Read the English paper](paper/main.pdf) · [Round 13 report](experiments/round13_report.md) · [Candidate validation](experiments/round12_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
+[Read the English paper](paper/main.pdf) · [Round 14 report](experiments/round14_report.md) · [Candidate validation](experiments/round14_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
 
-## Results after round 13
+## Results after round 14
 
-**Rank 6 of 50 on December 20, 2026.** Paradigm accepted the independent
-[round 12 competition file](solutions/round12_official.json) at
-**2.9485271135723607**, up from ninth place. See the [redacted receipt](experiments/submissions/submission_20261220T112539Z_2d9bc4db9654.json),
-[latest standings](experiments/leaderboard_r13_end.json) and [round 12 report](experiments/round12_report.md). Round 13 retained this file after 76,402,688 phase attempts.
+**Rank 4 of 50 on December 20, 2026.** Paradigm accepted the independent
+[round 14 competition file](solutions/round14_official.json) at
+**2.948526963603269**, up from sixth. See the [receipt](experiments/submissions/submission_20261220T124017Z_75bb8d05538a.json)
+and [standings](experiments/leaderboard_r14_end.json). Four searches
+found identical grid poses. The [linear mobility certificate](experiments/r14c.md)
+motivates fixing five centers before solving the remaining
+[integer assignment](experiments/r14b/README.md).
 
 | File or reference | Radius | Interpretation |
 | --- | ---: | --- |
 | [Full-precision construction](solutions/round12_continuous.json) | ≤ 2.948680783872 | Certified strict upper bound, use the printed decimals verbatim |
 | [Six-decimal construction](solutions/round12_strict.json) | 2.9486813311765308 | Pinned score, strictly separated at certified radius 2.948681331177 |
-| [Accepted competition file](solutions/round12_official.json) | 2.9485271135723607 | Same pinned and server score, true overlap |
+| [Accepted competition file](solutions/round14_official.json) | 2.948526963603269 | Same pinned and server score, true overlap |
 | [Rejected round 9 B file](solutions/round9_official.json) | 2.948527007600558 | Pinned score only, five server overlap pairs |
 | [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
-| [Leaderboard minimum](experiments/leaderboard_r13_end.json) | 2.9485269238856113 | Leading score at 11:57 UTC |
+| [Leaderboard minimum](experiments/leaderboard_r14_end.json) | 2.9485269238856113 | Leading score at 12:40 UTC |
 
 The [weighted circle proof](paper/radial.tex) and [strict upper
 certificate](experiments/r12_certificate.py) give **2.833 < R* ≤ 2.948680783872**
@@ -48,7 +51,7 @@ This command never submits. Exit codes are 0 for success, 1 for a failed
 check and 2 for an unavailable preflight or a usage error.
 
 ```bash
-.venv/bin/semipack preflight --online solutions/round12_official.json
+.venv/bin/semipack preflight --online solutions/round14_official.json
 ```
 
 ## Reproduce
@@ -59,20 +62,20 @@ From this directory run the following commands.
 ```bash
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/pytest -q tests vendor/official/tests
-.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b
+.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b experiments/r14b
+python3 -I experiments/r14c_mobility.py
 c++ -O3 -std=c++17 -DINTEGER_ONLY experiments/r13a/check.cpp -o .cache/r13integer
 .cache/r13integer experiments/runs/r13a_radial/tangent_2833000_160.txt
 python3 -I experiments/r13b/verify.py
 python3 -I experiments/r12_certificate.py
 .venv/bin/semipack validate solutions/round12_strict.json
-.venv/bin/semipack preflight solutions/round12_official.json
+.venv/bin/semipack preflight solutions/round14_official.json
 .venv/bin/python experiments/r12_replay.py experiments/runs/r12c_*
 .venv/bin/python experiments/verify_final.py
 ```
 
-The verifier checks upstream hashes, validates both round 12 grid files,
-the round 9 accepted file and both controls, runs geometric audits and regenerates the
-two latest figures. [Paper build instructions](paper/README.md) cover
+The verifier checks upstream hashes, checks rounds 12 and 14 and both controls,
+runs geometric audits and regenerates the competition figure. [Paper build instructions](paper/README.md) cover
 the compiled manuscript.
 
 ## Continue the research

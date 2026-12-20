@@ -1,0 +1,19 @@
+{
+  "candidate_sha256": "75bb8d05538a22cfe899965c116ca7922b7f58182c709adbf2201ae734231430",
+  "changed_angles": [],
+  "pinned": {
+    "valid": true,
+    "score": 2.948526963603269,
+    "pairs": []
+  },
+  "predicted": {
+    "valid": true,
+    "score": 2.948526963603269,
+    "pairs": []
+  },
+  "server": {
+    "valid": true,
+    "score": 2.948526963603269,
+    "pairs": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "run_id": "r14c_s1421",
+  "created_utc": "2026-12-20T12:13:51+00:00",
+  "method": "Stress profile of five nearly fixed centers",
+  "hypothesis": "Conditioning on low-loss rotations of the nearly fixed centers improves the accepted grid",
+  "command": ".venv/bin/python experiments/r14c.py 1421",
+  "source": "solutions/round12_official.json",
+  "source_sha256": "2d9bc4db965490d33d247aceb9d598c01a0a867e3fdd43a84209fe7e03da9c29",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r14c.cpp": "5aa12c40ecaa1863574d85abc26255567c66e1e9be5944bab583b0c2fe3cbbb8",
+    "experiments/r13c_stress.json": "54b18214a6a0a9a78c72c2b0eaa21df475ad537d8841291360f7b3a282a72649",
+    "experiments/r14c.py": "aa92db4f354523e8b34f2c18f00c392fefb1c6129165e6ddacf18d00987d8c60",
+    "experiments/r13c.cpp": "115d114e5136506fb9a50699774341ad1ce31e1e992835083c1c59a69f362f53",
+    "experiments/r13c.py": "c0fb800344834a7f6bbb7021092856cd3b1018a90c83b7dc3440f6996e5c151e",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7",
+    "experiments/r8_grid.py": "6feb2a5c51e5c6879ff13a56bd7057e592009c3b424b52afc1367cafabd8f0af",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e",
+    "experiments/r5_area.py": "67de427c52f8aee67a9cdb1801b9607a860f7f01193216e817fe26c5378c5ba1"
+  },
+  "config": {
+    "seed": 1421,
+    "budget_s": 480,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "radii": [
+      0.455,
+      0.865
+    ],
+    "orientations": 6283185,
+    "keep": 8192,
+    "batch": 8192,
+    "initial": "experiments/runs/r9b_angles/joint.json",
+    "initial_sha256": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "max_amplitude_micro": 130
+  },
+  "config_sha256": "e74a75faa843d30da450f3f2997deaa64d2f44bdbf78e76e5f22c9b5b88978fb"
+}

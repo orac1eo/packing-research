@@ -1,0 +1,130 @@
+{
+  "measure": "Phase passed 0.70 microunit projected limit and polygon patch check (nonunique). Tighter estimates are descriptive post-analysis only.",
+  "reference": 2.9485265605410387,
+  "matched": [
+    {
+      "seed": 1401,
+      "matched_blocks": 460,
+      "uniform_per_mode": 3768320,
+      "ranked_per_mode": 11304960,
+      "counts": {
+        "blocks_three_more": 30,
+        "blocks_tied": 184,
+        "blocks_two_more": 246,
+        "both": 4055,
+        "three_only": 303,
+        "three_ranked": 4207,
+        "three_ranked_below_600e-9": 168,
+        "three_ranked_below_650e-9": 1056,
+        "three_uniform": 151,
+        "three_uniform_below_600e-9": 3,
+        "three_uniform_below_650e-9": 34,
+        "two_only": 944,
+        "two_ranked": 4841,
+        "two_ranked_below_600e-9": 199,
+        "two_ranked_below_650e-9": 1298,
+        "two_uniform": 158,
+        "two_uniform_below_600e-9": 3,
+        "two_uniform_below_650e-9": 39
+      },
+      "by_absolute_third_coordinate_micro": [
+        {
+          "lower": 0,
+          "upper": 2,
+          "blocks": 153,
+          "two": 1663,
+          "three": 1642,
+          "mean_restored_radius_delta_nanounits": 0.2052295675451107,
+          "mean_predicted_delta_nanounits": 0.20448404305406137,
+          "mean_absolute_error_nanounits": 0.007635679823675225
+        },
+        {
+          "lower": 2,
+          "upper": 4,
+          "blocks": 145,
+          "two": 1603,
+          "three": 1408,
+          "mean_restored_radius_delta_nanounits": 1.5474989902535417,
+          "mean_predicted_delta_nanounits": 1.550650652375317,
+          "mean_absolute_error_nanounits": 0.11881968525498471
+        },
+        {
+          "lower": 4,
+          "upper": 6,
+          "blocks": 162,
+          "two": 1733,
+          "three": 1308,
+          "mean_restored_radius_delta_nanounits": 4.316825862477949,
+          "mean_predicted_delta_nanounits": 4.175648974257602,
+          "mean_absolute_error_nanounits": 0.5310555238811117
+        }
+      ],
+      "minimum_restored_radius": [
+        2.948526549763755,
+        2.948526549906386
+      ]
+    },
+    {
+      "seed": 1402,
+      "matched_blocks": 446,
+      "uniform_per_mode": 3653632,
+      "ranked_per_mode": 10960896,
+      "counts": {
+        "blocks_three_more": 31,
+        "blocks_tied": 169,
+        "blocks_two_more": 246,
+        "both": 4721,
+        "three_only": 349,
+        "three_ranked": 4892,
+        "three_ranked_below_600e-9": 172,
+        "three_ranked_below_650e-9": 1163,
+        "three_uniform": 178,
+        "three_uniform_below_600e-9": 5,
+        "three_uniform_below_650e-9": 42,
+        "two_only": 1004,
+        "two_ranked": 5537,
+        "two_ranked_below_600e-9": 212,
+        "two_ranked_below_650e-9": 1428,
+        "two_uniform": 188,
+        "two_uniform_below_600e-9": 5,
+        "two_uniform_below_650e-9": 48
+      },
+      "by_absolute_third_coordinate_micro": [
+        {
+          "lower": 0,
+          "upper": 2,
+          "blocks": 167,
+          "two": 2081,
+          "three": 2040,
+          "mean_restored_radius_delta_nanounits": 0.22173663836525917,
+          "mean_predicted_delta_nanounits": 0.2209466646734023,
+          "mean_absolute_error_nanounits": 0.008370244592956365
+        },
+        {
+          "lower": 2,
+          "upper": 4,
+          "blocks": 134,
+          "two": 1759,
+          "three": 1574,
+          "mean_restored_radius_delta_nanounits": 1.604921181027801,
+          "mean_predicted_delta_nanounits": 1.579935209735544,
+          "mean_absolute_error_nanounits": 0.12524342084327916
+        },
+        {
+          "lower": 4,
+          "upper": 6,
+          "blocks": 145,
+          "two": 1885,
+          "three": 1456,
+          "mean_restored_radius_delta_nanounits": 4.2660436195101985,
+          "mean_predicted_delta_nanounits": 4.201449746344126,
+          "mean_absolute_error_nanounits": 0.5212722272777974
+        }
+      ],
+      "minimum_restored_radius": [
+        2.9485265497877413,
+        2.948526549889969
+      ]
+    }
+  ]
+}
