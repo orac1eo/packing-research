@@ -29,8 +29,10 @@ optimize contact constraints and coordinate discrete rounding. Under
 the Paradigm challenge rules, which permit small polygon intersections,
 a conditional mobility bound identifies five centers that barely move
 under infinitesimal flexes. Joint integer correction of the other
-poses gave an accepted radius of $2.948526963603269$, fourth among
-50 entries on 20 December 2026. Converting angles to signed
+poses gave an accepted radius of $2.948526931599013$, second among
+50 entries on 20 December 2026. Conditional on the pinned polygon
+decisions, we exclude a reduction of the true enclosing radius to
+$2.94852693159900$ in the full one-step grid neighborhood. Converting angles to signed
 principal values before a second rounding reproduced the server's
 overlap decisions on 18 held-out files. We distinguish these empirical
 scores from the certified geometric bounds. Global optimality remains open.
@@ -546,6 +548,8 @@ not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Repor
 
 \input{round14}
 
+\input{round15}
+
 \section{Discussion and limitations}\label{sec:discussion}
 
 \paragraph{What the score measures.}
@@ -607,7 +611,7 @@ The ledger \texttt{experiments/results.tsv} lists every run with its seed, budge
 time, official radius, validity, strict status, candidate hash and outcome.  The two round-1
 candidates carry submission identifiers \StrictSubmissionId{} and \OfficialSubmissionId{} in
 \texttt{experiments/submissions/}.  The latest checks and search commands appear in
-Sections~\ref{sec:twelve} and~\ref{sec:stress}.
+Sections~\ref{sec:twelve}--\ref{sec:fifteen}.
 
 \begingroup\small
 \begin{thebibliography}{9}

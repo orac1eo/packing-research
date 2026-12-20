@@ -1,0 +1,23 @@
+{
+  "run_id": "r15a_bank",
+  "created_utc": "2026-12-20T12:42:17+00:00",
+  "config": {
+    "seed": "deterministic",
+    "radius": 0.36334,
+    "shards": 6,
+    "budget_s_per_shard": 300,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "frames": 6283185
+  },
+  "config_sha256": "d0a5c2c603360112c62a6a80ae411ee4e5492b67c579c436a112babc9f3e01d4",
+  "scripts": {
+    "experiments/r15/profile.cpp": "4c5102bb7cd80f1ad21d7fcc7ac27e46f9da0e7dec2a4206735a426e123f25ef",
+    "experiments/r15/bank.py": "b405521fcd3017d299ec01a9e2fc30a2e528a8215ef05ce2f1ced8042683579b",
+    "experiments/r14c.py": "aa92db4f354523e8b34f2c18f00c392fefb1c6129165e6ddacf18d00987d8c60"
+  }
+}

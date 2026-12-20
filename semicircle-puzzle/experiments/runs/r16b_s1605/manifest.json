@@ -1,0 +1,51 @@
+{
+  "run_id": "r16b_s1605",
+  "created_utc": "2026-12-20T12:59:38+00:00",
+  "method": "Intermediate reference",
+  "hypothesis": "A wider integer search at an intermediate reference recovers a missing improvement",
+  "command": ".venv/bin/python experiments/r16_search.py 1605",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r16_search.py": "39bd850075ad0c65334ed5a1b38ff1b742a2a8d113138c4529281b0f72770777",
+    "experiments/r15/search.py": "a102d8add6f2a393d270c15509a01b72dffbd3e0ca93d728bf0c9d7a7ab8ebe7",
+    "experiments/r14b/pose.py": "a39767aab6903d4543e2122568cd083973ac5141334299f31999e76202f0abd9",
+    "experiments/r14b/run.py": "b2ad17bef9b4d89f7e221a80f13bfdf36be9e36059ab9093829b157c79e4ed70",
+    "experiments/r14b/assign.cpp": "eb20e830df9793667ec364e8448bb3b2aa5146cb416407e7331f001b8fdc458b",
+    "experiments/r14b/solver.py": "2de95151387c1422e7f9da0f60be42f3de87425dc39cf50bafc17db0c6648e45",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r13c_stress.json": "54b18214a6a0a9a78c72c2b0eaa21df475ad537d8841291360f7b3a282a72649",
+    "experiments/r14a.py": "d944084f949225f97a3891750565cec9028284d91825243d289eb2f3fa0cc851",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e",
+    "experiments/r5_area.py": "67de427c52f8aee67a9cdb1801b9607a860f7f01193216e817fe26c5378c5ba1"
+  },
+  "config": {
+    "seed": 1605,
+    "slice": 4,
+    "budget_s": 210,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "pool_sha256": "b793b3f3dd2989fe04607b40f051efd4ef933b989e1808a7701029dd7cc71472",
+    "initial_sha256": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "shift": [
+      245,
+      65
+    ],
+    "scale": [
+      285,
+      0.008,
+      0.084,
+      115000
+    ],
+    "target": 0.362
+  },
+  "config_sha256": "d2a6ff9739e1470dae86e7355fe66f61bd20c09f5fcfd6fbf93d81a9ed2217c9"
+}

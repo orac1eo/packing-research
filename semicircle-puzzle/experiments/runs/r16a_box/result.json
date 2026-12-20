@@ -1,0 +1,12 @@
+{
+  "witness": null,
+  "counts": {
+    "nodes": 38,
+    "wall_prunes": 7,
+    "pair_prunes": 28
+  },
+  "cuts": 55,
+  "closest_to_area_threshold": 1.7851218082670563e-11,
+  "search_wall_s": 82.07807586099989,
+  "search_cpu_s": 73.6714951
+}

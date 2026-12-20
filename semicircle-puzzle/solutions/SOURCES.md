@@ -243,3 +243,15 @@ the search inputs. The public control served only as a comparison.
 [Submission bf847ee4-102d-43b0-a78c-83a2a29348f3](../experiments/submissions/submission_20261220T124017Z_75bb8d05538a.json)
 scored 2.948526963603269 and placed fourth at 12:40 UTC. The signed grid
 angles passed unchanged. This placement has true overlap.
+
+## Round 15 on December 20, 2026
+
+The [competition file](round15_official.json) has SHA-256
+`3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399`.
+The [winning run](../experiments/runs/r15b_s1501/result.json) used
+the independent round 9 B continuous geometry and a profiled angular
+frame, ranked 37,612. The previous round supplied the cutoff.
+[Submission d2981e0b-8ab3-4200-add4-c562ed4dca95](../experiments/submissions/submission_20261220T125546Z_3faebd23c662.json)
+scored 2.948526931599013 and placed second at 12:56 UTC, with the same
+score as third place. This file improves on the published comparison
+file. It has true positive-area intersections.

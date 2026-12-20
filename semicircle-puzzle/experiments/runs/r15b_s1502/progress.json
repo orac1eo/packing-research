@@ -1,0 +1,15 @@
+{
+  "best": 2.948526963603269,
+  "counts": {
+    "anchors": 57001,
+    "nodes": 187507216,
+    "limited": 0,
+    "predicted": 55,
+    "area_rejected": 55,
+    "worst_20": 18,
+    "worst_0": 23,
+    "worst_29": 10,
+    "worst_19": 4
+  },
+  "wall_s": 417.85525747999964
+}

@@ -35,6 +35,7 @@ ROUND12 = {
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     group = parser.add_mutually_exclusive_group()
+    group.add_argument("--round14", action="store_true", help="reproduce the round 14 checks")
     group.add_argument("--round12", action="store_true", help="reproduce the round 12 checks")
     group.add_argument("--round11", action="store_true", help="reproduce the historical checks")
     args = parser.parse_args()
@@ -46,6 +47,13 @@ def main():
         "baseline": None,
     }
     output = "round14_validation.json"
+    if not (args.round14 or args.round12 or args.round11):
+        targets = {
+            "round12_strict": "r12b2_strict",
+            "round15_official": "r15b_s1501",
+            **targets,
+        }
+        output = "round15_validation.json"
     if args.round11 or args.round12:
         targets = HISTORICAL if args.round11 else ROUND12
         output = "final_validation.json" if args.round11 else "round12_validation.json"
@@ -77,7 +85,7 @@ def main():
             result = json.loads((Path("experiments/runs") / run / "result.json").read_text())
             if result["candidate_sha256"] != digest or result["official"] != official:
                 raise RuntimeError(f"Mismatch with {run}")
-        if name in ("round12_official", "round14_official"):
+        if name in ("round12_official", "round14_official", "round15_official"):
             record = Path("experiments/runs") / run / "server_validation.json"
             check = json.loads(record.read_text())
             if (

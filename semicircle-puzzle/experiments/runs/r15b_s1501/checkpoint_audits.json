@@ -1,0 +1,29 @@
+[
+  {
+    "file": "experiments/runs/r15b_s1501/incumbents/0000.json",
+    "sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "official": {
+      "valid": true,
+      "score": 2.948526931599013,
+      "mec": [
+        1.8537434493716148e-05,
+        -7.063156753690366e-05,
+        2.948526931599013
+      ],
+      "errors": []
+    },
+    "exact": {
+      "mec_center": [
+        1.8537435335941248e-05,
+        -7.063156761909903e-05
+      ],
+      "mec_radius": 2.948526931599131,
+      "min_pair_clearance": -0.0009943307619427466,
+      "strict_nonoverlap": false,
+      "max_overlap_area_lower_bound": 1.0006658941144762e-06,
+      "max_overlap_area_upper_bound": 1.0006724720692611e-06,
+      "containment_margin_min": -4.440892098500626e-16
+    },
+    "strict_shape_status": "overlapping"
+  }
+]

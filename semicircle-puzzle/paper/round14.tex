@@ -124,6 +124,6 @@ uv pip install --target .cache/r14-geometry python-flint==0.8.0
 export PYTHONPATH=.cache/r14-geometry:experiments
 .venv/bin/python experiments/r14b/replay.py experiments/runs/r14b_*
 .venv/bin/semipack validate solutions/round14_official.json
-.venv/bin/python experiments/verify_final.py
+.venv/bin/python experiments/verify_final.py --round14
 \end{verbatim}
 \endgroup

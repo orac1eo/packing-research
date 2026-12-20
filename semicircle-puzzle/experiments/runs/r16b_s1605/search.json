@@ -1,0 +1,13 @@
+{
+  "search_wall_s": 209.53423902400027,
+  "search_cpu_s": 189.7605824,
+  "best_official_radius": 2.948526931599013,
+  "source_official_radius": 2.948526931599013,
+  "counts": {
+    "anchors": 5197,
+    "nodes": 232525774,
+    "limited": 12,
+    "predicted": 0
+  },
+  "reference_radius": 2.9485265510485013
+}

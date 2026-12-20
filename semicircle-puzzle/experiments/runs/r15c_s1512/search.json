@@ -1,0 +1,17 @@
+{
+  "best_official_radius": 2.948526963603269,
+  "reference_radius": 2.9485265512081034,
+  "counts": {
+    "anchors": 57223,
+    "nodes": 180894405,
+    "limited": 0,
+    "predicted": 85,
+    "area_rejected": 85,
+    "worst_11": 2,
+    "worst_0": 24,
+    "worst_19": 59
+  },
+  "search_wall_s": 419.50118646699957,
+  "search_cpu_s": 419.1326411,
+  "source_official_radius": 2.948526963603269
+}

@@ -1,0 +1,151 @@
+\section{Optimizing the translation of a five-center block}\label{sec:fifteen}
+
+The winning angle of the preceding section ranked thousands of places
+below the lowest surrogate cost. To cover more orientations we removed
+a discrete choice from the ranking rule. Consider a fixed assignment of
+the five centers relative to body 1. Let $N$ have the five wall normals
+as rows, $u$ be the wall allowances before translation, and $w$ be the
+five corresponding stresses. Standard linear programming duality gives
+\[
+ \min_{Nd\le u} w^T(u-Nd)
+ =\max_{\lambda\ge0,\ N^T\lambda=N^Tw}(w-\lambda)^Tu.
+\]
+Indeed, maximize $(N^Tw)^Td$ over the same feasible translations, then
+subtract its value from $w^Tu$. The five normals lie in an open
+semicircle, so translation sufficiently far in a common inward
+direction is feasible. The primal objective is nonnegative.
+A dual vertex uses at most two positive entries. For these normals
+there are six eligible pairs, making the right side a maximum of six
+linear forms.
+
+We added the six weighted contact allowances and minimized over a
+restricted grid of relative offsets. Only the two dominant angle
+terms of body 9 enter the price. We scanned all 6,283,185 canonical
+grid angles of body 1, retained the best 200,000 and searched three
+interleaved slices of that list per reference. The new price is exact
+for the stated translation problem. The assignment restrictions and
+the neglected couplings remain heuristic.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Reference & Frames & Predictions & Area failures & Best radius\\
+\midrule
+Original & 171634 & 99 & 85 & 2.948526931599013\\
+Restored & 171489 & 220 & 193 & 2.948526953504169\\
+\bottomrule
+\end{tabular}
+\end{center}
+The restored reference moved 550 and 250 microunits in the two soft
+directions. Its continuous radius fell by $9.33\times10^{-9}$, yet the
+best rounded score was worse. The two arms used adaptive cutoffs.
+The experiment supports ranking a broad set of discrete assignments
+even when a continuous improvement is available.
+
+At rank 37,612 of the new list, the angle $2.137960$ of body 1 gave
+a correction of at most 140 grid steps. This angle was absent from
+both earlier lists. The enlarged list and the new price changed
+together. The predicted radius was $2.9485269315789306$. Both public
+validation and submission returned $2.948526931599013$, second among
+50 entries at 12:56 UTC on 20 December 2026~\cite{leaderboard}, tied
+in score with the third entry. It improved upon the published
+comparison file by $1.93\times10^{-8}$. The leader remained
+$7.71\times10^{-9}$ ahead.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.59\textwidth]{figures/round15_official.pdf}
+\caption{Second-place grid solution. Its largest scored polygon
+intersection was $9.99905\times10^{-7}$. The dense geometric audit
+found an intersection above $1.00066\times10^{-6}$.}
+\end{figure}
+
+\subsection{A geometric obstruction for this particular grid}
+
+Let $p_i$ be the printed centers, $i\in I=\{2,5,11\}$, indexed from
+zero. Their circumcenter $o$ has positive barycentric coordinates
+$\alpha\simeq(0.140369,0.389059,0.470572)$. Write
+$\rho=\|p_i-o\|$ and $v_i=(p_i-o)/\rho$. The rational check in
+\texttt{r15\_support.py} certifies that each $v_i$ has dot product
+above $0.36$ with its half disk's unit normal. Since a unit normal
+moves at speed one per radian, each point $p_i+v_i$ remains available
+through any angle change of magnitude at most $0.36$ radians.
+All fifteen original half disks fit at radius $1+\rho$. For the
+inward-facing piece the check uses the support bound from
+Section~\ref{sec:twelve}.
+
+If the centers move by $d_i$ while these directions remain available,
+write $\bar d=\sum_{i\in I}\alpha_i d_i$. Any new enclosing radius
+$R'$ must satisfy
+\[
+ (R')^2\ge (1+\rho)^2
+ +2(1+\rho)\sum_{i\in I}\alpha_i v_i^T d_i
+ +\sum_{i\in I}\alpha_i\|d_i-\bar d\|^2 .
+\]
+To see this, average the squared distances of the three displaced
+points to the new circle center and minimize over that center. The
+minimum occurs at $o+\bar d$, and $\sum_i\alpha_i v_i=0$.
+At zero displacement this proves the matching lower bound. Thus
+\[
+ 2.94852693159913 < 1+\rho < 2.94852693159914 .
+\]
+In particular, keeping those three relative centers fixed precludes
+a reduction in true enclosing radius under the stated angle changes,
+regardless of the other twelve pieces. The difference from the
+reported score is about $1.18\times 10^{-13}$. This certificate
+concerns containment of an overlapping configuration.
+
+\subsection{Simultaneous changes of one grid step}\label{sec:sixteen}
+
+For each piece, independently add $-1$, $0$ or $1$ grid step to
+each of its three printed coordinates. This gives $27^{15}$ joint
+assignments. We computed compatibility tables on 30 pairs by
+intersecting the pinned polygons for each of $27^2$ state pairs.
+Dropping all other pair constraints enlarges the feasible set.
+
+For each of eleven wall contacts choose an integer vector $n_j$ with
+$\|n_j\|\le M=10^{15}$. For each pose choice $a$ on that body,
+compute a lower bound $L_j(a)$ for $n_j^Tx$ at some point $x$ of the
+half disk. At an arc use the radial point in direction $n_j$ and
+bound the radial contribution below by $\|n_j\|^2/M$. The verifier
+checks the direction against the normal. At an endpoint use the
+signed perpendicular unit vector with the rational trigonometric
+bounds. A containing circle of radius $r$ and center $c$ requires
+$L_j(a)\le n_j^Tc+Mr$. Hence each nonnegative balancing triple
+$\sum_j b_j n_j=0$ yields the necessary inequality
+\[
+ \sum_j b_j L_j(a_j)\le Mr\sum_j b_j .
+\]
+The implementation multiplies all lengths by $10^6$ and rounds each
+lower bound down to an integer. Determinants give the triple weights
+exactly.
+
+We removed a pose whenever a neighbor had no compatible pose or
+a triple failed even with its other terms minimized separately.
+Branching on a smallest remaining domain exhausted the tree in 38
+nodes. The 55 wall cuts closed seven nodes and the pair tables
+closed 28. Thus conditional on the recorded polygon decisions, no
+assignment in this box attains a true enclosing radius at most
+$2.94852693159900$. The closest computed area was
+$1.785\times10^{-11}$ from the cutoff. Wall pruning uses integer
+arithmetic, whereas the polygon tables depend on the pinned numerical
+implementation. The result does not exclude a smaller change within
+the remaining radius interval, a numerical scorer discrepancy, or
+improvements outside the box.
+
+An additional six interleaved searches at the intermediate mode
+coordinates $(245,65)$ checked 30,927 frames with a wider error ball.
+All ten projected improvements failed the nonlinear area check, and
+the submitted radius remained unchanged.
+
+\paragraph{Reproduction.}
+Use the optional dependency from Section~\ref{sec:fourteen}.
+\begingroup\small
+\begin{verbatim}
+export PYTHONPATH=.cache/r14-geometry:experiments:experiments/r14b
+.venv/bin/python experiments/r15/search.py 1501 --replay
+.venv/bin/semipack validate solutions/round15_official.json
+python3 experiments/r15_support.py
+.venv/bin/python experiments/r16_verify.py --rebuild-pairs
+\end{verbatim}
+\endgroup
