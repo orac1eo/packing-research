@@ -1,0 +1,88 @@
+\subsection{A partial reflection gives two strict constructions}\label{sec:switch36}
+
+We revisited the independent seed 44 branch discarded after the
+round 8 constrained search. A fixed-contact Newton iteration stalled
+at $2.9485312064$ with residual tangent slope norm $0.00337$.
+Solving the polygon inequalities in a new box and recentering it gave
+$2.9485265497327133$, within $2.7\cdot10^{-11}$ of the earlier
+continuous fit on the other graph. As a comparison, 12,434 random,
+sector-exchange and twist trials yielded 173 distinct signatures of
+wall-colored threshold graphs. Their best checked printed control
+scored $2.9619490365268555$. This contrast motivated a direct
+geometric comparison of the two dense branches.
+
+\paragraph{A switch with a small interface.}
+In the ordering of the strict round 12 witness, fix $F=\{3,6,8\}$.
+Let $u=p_6/\|p_6\|$ with the container centered at the origin and
+$H=2uu^\top-I$. Replace $(p_i,n_i)$ by $(Hp_i,Hn_i)$ for
+$i\notin F$. Since $H$ is orthogonal, containment is unchanged and
+pair distances are preserved within both groups. Only the
+$3\cdot12=36$ cross pairs can change their separation. We checked
+all 105 pairs of the resulting decimal construction by rational
+support bounds. It retains the old radius $2.948680783872$.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.93\linewidth]{figures/switch36.pdf}
+\caption{Two certified strict packings in a common labeling. The
+orange bodies stay fixed during reflection across the dashed line.
+Both constructions subsequently undergo small independent adjustments.}
+\label{fig:partial}
+\end{figure}
+
+\paragraph{Certified improvement.}
+The available gap exceeded $4.9995\cdot10^{-9}$. We multiplied all
+centers by $1-2.49\cdot10^{-9}$, then independently minimized the
+linearized radius under contact and wall constraints with a nominal
+clearance of $2\cdot10^{-12}$. The final decimals in both cases
+satisfy the rational separation and containment checks of the earlier
+strict construction, with minimum gap at least $1.996\cdot10^{-12}$.
+This gives
+\[
+                  2.834 < R_\ast \le 2.948680774624 .
+\]
+The gain comes from using available slack. The reflection supplies
+a second configuration at the same certified upper bound.
+
+\paragraph{Noncongruence.}
+Connect two closed bodies if their distance is below $10^{-4}$.
+For each edge we exhibit two rational points within this distance,
+one inside each half disk. For each nonedge a separating axis
+certifies a larger distance. Each graph has 30 edges. The second
+replaces $\{3,13\}$ by $\{3,9\}$. The degree multisets coincide,
+but the isomorphism invariant
+$\sum_{\{i,j\}\in E} \deg(i)\deg(j)$ equals 583 and 584,
+respectively. Thus no rigid motion and permutation identifies
+the two packings. This statement concerns near neighbors of
+strictly separated bodies.
+
+\paragraph{The printed grid.}
+In the grid labeling the two relaxed branches agree within
+$5\cdot10^{-10}$ per coordinate on the five supported centers
+after alignment. The directions of bodies 2 and 11 differ by
+approximately $0.142824$ radians. For signed tangential offset $v$
+the effective common width of the opposed diameters is $w=2-|v|$.
+Integrating the positive part of the linearized penetration over
+this interval gives the unit-area threshold in microunits
+\[
+ h(\phi,v)=-\tfrac12\phi v+
+ \begin{cases}
+ 1/w & |\phi|w^2\le 2,\\
+ \sqrt{2|\phi|}-|\phi|w/2 & |\phi|w^2>2 .
+ \end{cases}
+\]
+This form accommodates either sign of $v$. We recomputed the
+profile of the five centers over all 6,283,185 signed grid angles.
+Searching the best 200,000 assignments with two relative tilts
+gave 30 leaves. Six beat the leading radius before overlap checks.
+All failed. The closest replay at $2.9485268982654116$ violated
+three disjoint pair constraints. A narrower displacement scale,
+three tilts and a looser cutoff yielded 27 area passes in 77,411
+assignments. The best verified alternate grid scored
+$2.948526950268147$, above our accepted value. The two grids
+and the strict witnesses solve different feasibility problems.
+
+\paragraph{Verification.}
+Run \texttt{python3 -I experiments/r36/graph\_certificate.py}
+from the puzzle directory to verify both geometric bounds,
+the threshold graphs and their degree-product sums.

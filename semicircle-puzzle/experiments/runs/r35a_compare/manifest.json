@@ -1,0 +1,12 @@
+{
+  "method": "Gauge-normalized tangent Newton",
+  "hypothesis": "Seed 44 can change the continuous ordering after polishing.",
+  "budget_cpu_s": 160,
+  "started": "2026-12-20T17:11:49+00:00",
+  "inputs": {
+    "experiments/runs/r8a_joint/joint_1.json": "20d25c886a73803afa5cea1b8121829aa1c354a1b486ae8a62f0980186998c42",
+    "experiments/runs/r9b_angles/joint.json": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0"
+  },
+  "source_sha256": "caa14be11371dc595dd8069f6f644cac40df3795e0e813b33c544faff49920a4",
+  "cap": 9.99997e-07
+}

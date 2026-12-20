@@ -1,0 +1,14 @@
+{
+  "radius": 2.9485268982654116,
+  "max_area": 1.00034477174242e-06,
+  "sha256": "eb99bfc463cf777deae2f874e6e36dded024b1ae44884554981842d4c7f54a33",
+  "valid": false,
+  "errors": [
+    "Semicircles 0 and 4 overlap",
+    "Semicircles 3 and 10 overlap",
+    "Semicircles 6 and 11 overlap"
+  ],
+  "trials": 6,
+  "cpu_s": 1.8421611000000002,
+  "wall_s": 1.8295297810000193
+}

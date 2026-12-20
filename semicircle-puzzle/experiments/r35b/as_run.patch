@@ -1,0 +1,58 @@
+--- search.py
++++ search.py
+@@ -7 +7 @@
+-from datetime import UTC, datetime
++from datetime import datetime, timezone
+@@ -68,10 +68,10 @@
+-        {
+-            "timestamp_utc": datetime.now(UTC).isoformat(),
+-            "seed": seed,
+-            "threads": 1,
+-            "budget_s": 210,
+-            "steps": steps,
+-            "source": digest,
+-            "hypothesis": "Recombining caps and temporarily changing pair margins can yield competitive distinct contact graphs",
+-            "start": "random",
+-        },
++        dict(
++            timestamp_utc=datetime.now(timezone.utc).isoformat(),
++            seed=seed,
++            threads=1,
++            budget_s=210,
++            steps=steps,
++            source=digest,
++            hypothesis="Recombining caps and temporarily changing pair margins can yield competitive distinct contact graphs",
++            start="random",
++        ),
+@@ -119,7 +119,7 @@
+-                    {
+-                        "placements": np.column_stack((p, t)).tolist(),
+-                        "center": ev.center,
+-                        "radius": ev.radius,
+-                        "min_clearance": ev.min_clearance,
+-                        "trial": n,
+-                    },
++                    dict(
++                        placements=np.column_stack((p, t)).tolist(),
++                        center=ev.center,
++                        radius=ev.radius,
++                        min_clearance=ev.min_clearance,
++                        trial=n,
++                    ),
+@@ -130,8 +130,8 @@
+-        {
+-            "wall_s": time.monotonic() - start,
+-            "cpu_s": time.process_time() - cpu,
+-            "trials": n,
+-            "moves": counts,
+-            "layouts": layouts,
+-            "elite_trials": [v[3] for v in pool],
+-        },
++        dict(
++            wall_s=time.monotonic() - start,
++            cpu_s=time.process_time() - cpu,
++            trials=n,
++            moves=counts,
++            layouts=layouts,
++            elite_trials=[v[3] for v in pool],
++        ),

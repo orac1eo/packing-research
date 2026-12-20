@@ -1,0 +1,36 @@
+{
+  "run_id": "r36c_s3612",
+  "created_utc": "2026-12-20T17:20:52+00:00",
+  "method": "Alternate graph extension",
+  "hypothesis": "The alternate graph admits a better printed grid.",
+  "command": ".venv/bin/python experiments/r36/grid36.py 3612 experiments/runs/r36c_s3612",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r36/grid36.py": "7c07642abe3e30d7634c778f525ce0b12f46d2aae27f1d31e789acecc61e8ca1",
+    "experiments/runs/r35c_recenter/layout_0.json": "d013fa5984aa79e87927d680a3ccca14a5d8a03ea915bbace78e20fae5dbed41",
+    "experiments/r27/packed.cpp": "fed22341630e6237cf34a992967d181228c70471b42a7146bfea05fe1a732425",
+    "experiments/r36/alternate.py": "238b20300954ce89e9b72455d4afd234f9cb37e765bc56ba13dcd16defd33389",
+    "experiments/r28/extend.py": "0a6208478a0cfd2615a94799ef6c83f4e55069e898be1c051958f462074a1488"
+  },
+  "config": {
+    "seed": 3612,
+    "budget_s": 180,
+    "target": 2.948526962,
+    "bank_sha256": "40145c984aac238fe9c9e6c7e12de3941699e1c0ee51314cf7ee1349401fb00c",
+    "settings": [
+      250,
+      0.008,
+      0.0018
+    ],
+    "radius": 0.08,
+    "part": 1,
+    "workers": 4,
+    "tilts": 3,
+    "block": 16000,
+    "limit": 120000
+  },
+  "config_sha256": "98b3ae2e9f659562007dca373b568fc09cd159d393e4f53a570661da725b60ab"
+}

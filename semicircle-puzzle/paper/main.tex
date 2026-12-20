@@ -16,14 +16,14 @@
 
 \begin{abstract}
 We study the minimum radius of a circle containing fifteen unit half disks.
-We prove $2.834<R_\ast\le 2.948680783872$ for the strict geometric
+We prove $2.834<R_\ast\le 2.948680774624$ for the strict geometric
 problem. A discrete measure on 206 concentric circles yields the lower
 bound by integer interval arithmetic. At radius 2.837 a fractional
 construction defeats every common additive point measure. At 2.865
 we give an integral list of radial profiles satisfying all angular
 capacities and rule it out using cyclic order on just two circles.
 The upper bound comes
-from an independently constructed packing with 105 rational separating
+from two noncongruent packings related by a partial reflection and local refinement. Each has 105 rational separating
 directions and verified containment. We derive signed clearances,
 optimize contact constraints and coordinate discrete rounding. Under
 the Paradigm challenge rules, which permit small polygon intersections,
@@ -561,6 +561,7 @@ not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Repor
 \input{r29}
 \input{r31}
 \input{r33}
+\input{r35}
 
 \section{Discussion and limitations}\label{sec:discussion}
 
@@ -568,7 +569,7 @@ not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Repor
 The public witness has positive-area overlap at all thirty contacts.
 The difference between its official polygon test and the true shape is
 measurable at the scale of leaderboard gaps. Our strict result gives
-a certified geometric upper bound of $2.948680783872$. Each accepted
+a certified geometric upper bound of $2.948680774624$. Each accepted
 competition result bounds a separate optimization problem with rounding
 and overlap tolerance. Section~\ref{sec:radial} leaves a substantial
 gap between the geometric construction and the lower bound. Neither
@@ -623,7 +624,7 @@ The ledger \texttt{experiments/results.tsv} lists every run with its seed, budge
 time, official radius, validity, strict status, candidate hash and outcome.  The two round-1
 candidates carry submission identifiers \StrictSubmissionId{} and \OfficialSubmissionId{} in
 \texttt{experiments/submissions/}.  The latest checks and search commands appear in
-Sections~\ref{sec:twelve}--\ref{sec:box34}.
+Sections~\ref{sec:twelve}--\ref{sec:switch36}.
 
 \begingroup\small
 \begin{thebibliography}{9}

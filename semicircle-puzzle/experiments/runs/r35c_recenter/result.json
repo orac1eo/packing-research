@@ -1,0 +1,48 @@
+{
+  "cpu_s": 14.3466272,
+  "wall_s": 14.28963040400049,
+  "results": [
+    {
+      "status": "Optimization terminated successfully",
+      "updates": 4,
+      "radius": 2.9485265497327133,
+      "max_area": 9.99997356755572e-07,
+      "active": 30
+    },
+    {
+      "status": "Optimization terminated successfully",
+      "updates": 1,
+      "radius": 2.9485265497327133,
+      "max_area": 9.99997356755572e-07,
+      "active": 30
+    },
+    {
+      "status": "Optimization terminated successfully",
+      "updates": 1,
+      "radius": 2.9485265497327133,
+      "max_area": 9.99997356755572e-07,
+      "active": 30
+    },
+    {
+      "status": "Optimization terminated successfully",
+      "updates": 2,
+      "radius": 2.9617240052405935,
+      "max_area": 9.999970426004526e-07,
+      "active": 29
+    },
+    {
+      "status": "Optimization terminated successfully",
+      "updates": 6,
+      "radius": 2.961720662805556,
+      "max_area": 9.999975104201476e-07,
+      "active": 29
+    },
+    {
+      "status": "Optimization terminated successfully",
+      "updates": 2,
+      "radius": 2.961719336900013,
+      "max_area": 9.999987938132602e-07,
+      "active": 29
+    }
+  ]
+}

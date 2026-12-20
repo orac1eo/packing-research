@@ -1,0 +1,66 @@
+{
+  "records": [
+    {
+      "file": "experiments/runs/r36b_control/incumbents/0000.json",
+      "sha256": "94de60647d88c13ecf165cb94f3e5c9de7bb12bfed3f563cba9cbc68f1b35dbb",
+      "cli": {
+        "valid": true,
+        "score": 2.948527039789744,
+        "mec": [
+          -6.538188848236179e-07,
+          8.676538757935335e-07,
+          2.948527039789744
+        ],
+        "errors": []
+      },
+      "strict": "overlapping"
+    },
+    {
+      "file": "experiments/runs/r36c_s3611/incumbents/0000.json",
+      "sha256": "7387da0bb44e4f51bb1e1ea73126491af8b29c0ccf32c4d978367609f80572ed",
+      "cli": {
+        "valid": true,
+        "score": 2.948526955359943,
+        "mec": [
+          -7.609231445046655e-08,
+          7.009651659986218e-07,
+          2.948526955359943
+        ],
+        "errors": []
+      },
+      "strict": "overlapping"
+    },
+    {
+      "file": "experiments/runs/r36c_s3612/incumbents/0000.json",
+      "sha256": "5160ec3fbde848c20cfd10f67465eeeb3358b8096497eff687bf603e2e0cbd11",
+      "cli": {
+        "valid": true,
+        "score": 2.9485269502681475,
+        "mec": [
+          1.7271913525391763e-08,
+          -8.500411866981445e-07,
+          2.9485269502681475
+        ],
+        "errors": []
+      },
+      "strict": "overlapping"
+    },
+    {
+      "file": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "sha256": "72f8882ab44d380263635746b424ec54d39f166986e742d0527cbe91d8f6fc07",
+      "cli": {
+        "valid": true,
+        "score": 2.948526950268147,
+        "mec": [
+          1.7271913640524822e-08,
+          -8.500411866320463e-07,
+          2.948526950268147
+        ],
+        "errors": []
+      },
+      "strict": "overlapping"
+    }
+  ],
+  "cpu_s": 14.9263503,
+  "wall_s": 20.020433183999558
+}

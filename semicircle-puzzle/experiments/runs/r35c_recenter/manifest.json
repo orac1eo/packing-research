@@ -1,0 +1,11 @@
+{
+  "method": "Recentered inequality fit",
+  "hypothesis": "The previous step box constrained the best alternate graph.",
+  "budget_cpu_s": 32,
+  "started": "2026-12-20T17:14:10+00:00",
+  "inputs": {
+    "experiments/runs/r35c_inequalities/layout_0.json": "f99c630f4ca4d1c9a27f8a1a6268faf6a4631add05b7d2d7e22bddebba1683e6",
+    "experiments/runs/r35b_s3502/layout_6010.json": "cd85711923d2b98365bf526a69e19163a8b5b2ab0f5b10f8bfa1ae88668928ac"
+  },
+  "source_sha256": "35242d2edb3c822db3bb7e730caa22eba6ca0dfa8505aa9db8f3f492ecffe84c"
+}

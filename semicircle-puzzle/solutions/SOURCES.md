@@ -255,3 +255,15 @@ frame, ranked 37,612. The previous round supplied the cutoff.
 scored 2.948526931599013 and placed second at 12:56 UTC, with the same
 score as third place. This file improves on the published comparison
 file. It has true positive-area intersections.
+
+## Round 36 strict constructions
+
+[Branch A](../experiments/runs/r36a_strict/a.json) contracts and refines
+the independent round 12 full-precision witness. [Branch B](../experiments/runs/r36a_strict/b.json)
+first reflects twelve bodies about the radial line of body 6 and then
+undergoes a separate fit. The final decimals in each file certify
+R ≤ 2.948680774624 with positive separation. Do not round these files.
+The [verifier](../experiments/r36/graph_certificate.py) checks both
+proofs and distinguishes the two near-neighbor graphs. See the
+[report](../experiments/round36_report.md) for the separate six-decimal
+competition results. The accepted file remains round15_official.json.

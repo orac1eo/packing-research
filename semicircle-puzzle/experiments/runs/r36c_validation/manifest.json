@@ -1,0 +1,13 @@
+{
+  "method": "Grid revalidation",
+  "hypothesis": "The alternate scores survive serialization and geometric audit.",
+  "budget_cpu_s": 80,
+  "started": "2026-12-20T17:24:02+00:00",
+  "source": "29c3a98877ba5d054c5399dc0f8348ea4579063109e0d6062b428825138abfd6",
+  "inputs": {
+    "experiments/runs/r36b_control/incumbents/0000.json": "94de60647d88c13ecf165cb94f3e5c9de7bb12bfed3f563cba9cbc68f1b35dbb",
+    "experiments/runs/r36c_s3611/incumbents/0000.json": "7387da0bb44e4f51bb1e1ea73126491af8b29c0ccf32c4d978367609f80572ed",
+    "experiments/runs/r36c_s3612/incumbents/0000.json": "5160ec3fbde848c20cfd10f67465eeeb3358b8096497eff687bf603e2e0cbd11",
+    "experiments/runs/r36c_s3612/incumbents/0001.json": "72f8882ab44d380263635746b424ec54d39f166986e742d0527cbe91d8f6fc07"
+  }
+}

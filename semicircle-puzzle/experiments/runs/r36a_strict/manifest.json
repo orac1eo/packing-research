@@ -1,0 +1,11 @@
+{
+  "hypothesis": "Both strict branches can be contracted.",
+  "budget_cpu_s": 30,
+  "method": "Contact LP and rational axes",
+  "started": "2026-12-20T17:19:27+00:00",
+  "inputs": {
+    "solutions/round12_continuous.json": "4e8b1a35fba30f57150e490b4de455e152b6199bc138b6ecfb3b82304e7fac10",
+    "experiments/runs/r36a_switch/continuous.json": "28137d3bdc230e48f66c2a797c7280775c34be2e47c0a116df4d35e8cd0838a9",
+    "experiments/r36/tighten.py": "5850ea8356952ee82829a85ac4b619bddfa4501d61d4726fa79fb55f8eb7e6a7"
+  }
+}

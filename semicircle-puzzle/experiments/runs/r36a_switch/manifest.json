@@ -1,0 +1,8 @@
+{
+  "hypothesis": "The two branches are related by a partial reflection.",
+  "method": "Radial reflection and rational support verification",
+  "budget_cpu_s": 60,
+  "source": "4e8b1a35fba30f57150e490b4de455e152b6199bc138b6ecfb3b82304e7fac10",
+  "code": "484b877d34f2d66ebc7aab5e95e3ae3425d40cf701216ab73222a44e18d7675d",
+  "started": "2026-12-20T17:18:22+00:00"
+}

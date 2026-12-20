@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "frames": 33001,
+    "nodes": 78426487,
+    "leaves": 10,
+    "capped": 0,
+    "area_pass": 0,
+    "below_leader": 0
+  },
+  "best": 2.948526931599013,
+  "nearest": {
+    "index": 1832,
+    "branch": 0,
+    "angle8": 0,
+    "mec": 2.9485269261336975,
+    "max_area": 1.199990724842781e-06,
+    "bad": [
+      0,
+      15
+    ]
+  }
+}

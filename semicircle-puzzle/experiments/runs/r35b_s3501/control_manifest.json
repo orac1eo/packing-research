@@ -1,0 +1,9 @@
+{
+  "source": "62a810834f10185b15151d9cae4084370bac565119945f67480784a80d26d08b",
+  "timestamp_utc": "2026-12-20T17:13:18.556109+00:00",
+  "reference": "4e8b1a35fba30f57150e490b4de455e152b6199bc138b6ecfb3b82304e7fac10",
+  "input": "3959b346aa401e12803e871b466999d5fcf98cd1b715d72a907129c6deec09e8",
+  "budget_cpu_s": 30,
+  "ablation": "first ten random starts, replace temporary margins by zero",
+  "selection": "smallest MEC with pair penetration at most 1e-6"
+}

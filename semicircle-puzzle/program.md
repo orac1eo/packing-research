@@ -1,6 +1,6 @@
 # MiniMax M4 AutoResearch Program
 
-This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. Rounds 1 through 34 are archived. Read the [latest report](experiments/round34_report.md) before declaring a new round.
+This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. Rounds 1 through 36 are archived. Read the [latest report](experiments/round36_report.md) before declaring a new round.
 
 ## Objective and fixed evaluator
 
@@ -12,7 +12,9 @@ verdict. Use `semipack preflight --online FILE` to validate the exact
 six-decimal poses before a server claim. Preserve the input bytes of
 strict witnesses because reducing angles and rounding can change
 separation. Use `python3 -I experiments/r12_certificate.py` to verify
-the two certified constructions.
+the historical round 12 witnesses. Run
+`python3 -I experiments/r36/graph_certificate.py` to check both new
+strict constructions and their noncongruence.
 
 ## Known controls
 

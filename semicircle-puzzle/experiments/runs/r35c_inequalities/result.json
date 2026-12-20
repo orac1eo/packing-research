@@ -1,0 +1,210 @@
+{
+  "cpu_s": 65.0213427,
+  "wall_s": 65.06611685799726,
+  "results": [
+    {
+      "path": "experiments/runs/r35a_compare/a.json",
+      "initial": 2.9485312064145623,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 3,
+        "radius": 2.9485270935677543,
+        "max_area": 9.999997723782855e-07,
+        "active": 30
+      },
+      "cpu_s": 3.1228787999999996,
+      "same_as_reference": [
+        false,
+        false
+      ],
+      "same_graph": true
+    },
+    {
+      "path": "experiments/runs/r35a_compare/b.json",
+      "initial": 2.948526549759249,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 1,
+        "radius": 2.9485265497592485,
+        "max_area": 9.99997028060717e-07,
+        "active": 30
+      },
+      "cpu_s": 0.46744459999999943,
+      "same_as_reference": [
+        true,
+        true
+      ],
+      "same_graph": true
+    },
+    {
+      "path": "experiments/runs/r4a_pool_diverse/state_00000.json",
+      "initial": 2.948486515412761,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 1,
+        "radius": 2.9485416080265634,
+        "max_area": 9.999977333825653e-07,
+        "active": 30
+      },
+      "cpu_s": 6.5571784,
+      "same_as_reference": [
+        false,
+        true
+      ],
+      "same_graph": false
+    },
+    {
+      "path": "experiments/runs/r4a_pool_diverse/state_00004.json",
+      "initial": 2.948539615304598,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 1,
+        "radius": 2.9485589751746315,
+        "max_area": 9.99997310258717e-07,
+        "active": 30
+      },
+      "cpu_s": 7.757623999999998,
+      "same_as_reference": [
+        false,
+        true
+      ],
+      "same_graph": false
+    },
+    {
+      "path": "experiments/runs/r4a_pool_diverse/state_00006.json",
+      "initial": 2.9485461629359904,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 3,
+        "radius": 2.948559057884682,
+        "max_area": 9.999970651175334e-07,
+        "active": 29
+      },
+      "cpu_s": 9.604010200000001,
+      "same_as_reference": [
+        false,
+        false
+      ],
+      "same_graph": false
+    },
+    {
+      "path": "experiments/runs/r4a_pool_diverse/state_00009.json",
+      "initial": 2.948541164367437,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 1,
+        "radius": 2.948550084542838,
+        "max_area": 9.99997007062327e-07,
+        "active": 30
+      },
+      "cpu_s": 4.0478381,
+      "same_as_reference": [
+        false,
+        true
+      ],
+      "same_graph": false
+    },
+    {
+      "path": "experiments/runs/r35b_s3501/layout_172.json",
+      "initial": 2.9634990410446553,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 8,
+        "radius": 2.96321298462946,
+        "max_area": 9.99997431304056e-07,
+        "active": 29
+      },
+      "cpu_s": 5.443183699999999,
+      "same_as_reference": [
+        false,
+        false
+      ],
+      "same_graph": true
+    },
+    {
+      "path": "experiments/runs/r35b_s3501/layout_2204.json",
+      "initial": 2.9655802780673213,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 5,
+        "radius": 2.965313615238104,
+        "max_area": 9.999979418384339e-07,
+        "active": 31
+      },
+      "cpu_s": 4.1267092000000005,
+      "same_as_reference": [
+        false,
+        false
+      ],
+      "same_graph": true
+    },
+    {
+      "path": "experiments/runs/r35b_s3501/layout_4946.json",
+      "initial": 2.9670639683609674,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 2,
+        "radius": 2.9667212170985047,
+        "max_area": 9.999973224691927e-07,
+        "active": 30
+      },
+      "cpu_s": 2.6551094000000006,
+      "same_as_reference": [
+        false,
+        false
+      ],
+      "same_graph": true
+    },
+    {
+      "path": "experiments/runs/r35b_s3502/layout_5728.json",
+      "initial": 2.9619522057480707,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 6,
+        "radius": 2.9617278202096013,
+        "max_area": 9.999993633228029e-07,
+        "active": 29
+      },
+      "cpu_s": 7.720535700000006,
+      "same_as_reference": [
+        false,
+        false
+      ],
+      "same_graph": true
+    },
+    {
+      "path": "experiments/runs/r35b_s3502/layout_5694.json",
+      "initial": 2.961964719829383,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 6,
+        "radius": 2.961724238691701,
+        "max_area": 9.999972330584556e-07,
+        "active": 29
+      },
+      "cpu_s": 6.730197799999999,
+      "same_as_reference": [
+        false,
+        false
+      ],
+      "same_graph": false
+    },
+    {
+      "path": "experiments/runs/r35b_s3502/layout_5479.json",
+      "initial": 2.9631731477930394,
+      "0": {
+        "status": "Optimization terminated successfully",
+        "updates": 2,
+        "radius": 2.9629429216886134,
+        "max_area": 9.999971217422656e-07,
+        "active": 29
+      },
+      "cpu_s": 6.728510100000008,
+      "same_as_reference": [
+        false,
+        false
+      ],
+      "same_graph": false
+    }
+  ]
+}

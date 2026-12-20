@@ -15,6 +15,8 @@ and [extended center search](r20.tex) cover rounds 19 and 20.
 [Local obstruction and integer ranking](r29.tex) covers rounds 29 and 30.
 [Area sensitivity and signed angles](r31.tex) covers rounds 31 and 32.
 [Opposed diameters and translation bounds](r33.tex) covers rounds 33 and 34.
+[Partial reflection and strict certificates](r35.tex) covers rounds 35 and 36.
+Run `python3 -I experiments/r36/graph_certificate.py` from the puzzle root to verify the new upper bound and noncongruence.
 The bibliography is inline.
 
 From the puzzle directory, run the following in an environment with

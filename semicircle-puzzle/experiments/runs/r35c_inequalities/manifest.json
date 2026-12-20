@@ -1,0 +1,22 @@
+{
+  "method": "SLSQP with changing active set",
+  "hypothesis": "Releasing contact equalities makes a different branch competitive.",
+  "budget_cpu_s": 220,
+  "started": "2026-12-20T17:13:06+00:00",
+  "inputs": {
+    "experiments/runs/r35a_compare/a.json": "47b6ce7de050c61926cdb31ce19a3b28e19bcac94e7e5e9f0e51487a0811dff4",
+    "experiments/runs/r35a_compare/b.json": "ce559f09551c26ac6f89f38207febf435c03c0c71af76d00192edbb8b8f11084",
+    "experiments/runs/r4a_pool_diverse/state_00000.json": "13c16c7122d49669c983199891c1e139efdf6eaea4c68c68896ea21ca5506167",
+    "experiments/runs/r4a_pool_diverse/state_00004.json": "c7f2ea0241b2a33272d7229d4b58683284752221250a22b9182c59e1182794c9",
+    "experiments/runs/r4a_pool_diverse/state_00006.json": "f7fff6b309e63c06943a6e9d7fe3aaee4c28ce7079a1c491f71ba0f3aed8693f",
+    "experiments/runs/r4a_pool_diverse/state_00009.json": "3e069021da815cf27f65855adeaa6129a6d8be7c9412c45e10eed2265e56e925",
+    "experiments/runs/r35b_s3501/layout_172.json": "f7cbe730aaf96dfededdc64a4ece7304ac0707eadc357b5768818483e52de06d",
+    "experiments/runs/r35b_s3501/layout_2204.json": "c8383316df809b15b1a8bf8ce44394f1f63c733344e3216a48245c90a1e73eee",
+    "experiments/runs/r35b_s3501/layout_4946.json": "c8b04c040d023c90cfbd0ab975a39a748712b72b8f1fdc4a323c7c5bf22bfed9",
+    "experiments/runs/r35b_s3502/layout_5728.json": "d37bf8b24b98bcc50da316510e7d767843ddbb28bfdc067dd1f7d33dd09e1118",
+    "experiments/runs/r35b_s3502/layout_5694.json": "9ff75e798d1ac3d9216cc01381ab58331feb2dd1145616508d9ac8cbca1f4805",
+    "experiments/runs/r35b_s3502/layout_5479.json": "a837e7b8662682d294c32d6eb3e7445f163fe62489544f6d1d6d18379659c3a7"
+  },
+  "source_sha256": "f82d76878b94be05b9225084d387d0e41a6aa7da723ff1df4af2dd560c487a22",
+  "cap": 9.99997e-07
+}

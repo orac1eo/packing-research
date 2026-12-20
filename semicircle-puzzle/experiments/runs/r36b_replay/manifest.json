@@ -1,0 +1,9 @@
+{
+  "hypothesis": "The closest sub-leader leaf survives the full scorer.",
+  "method": "Uncached basis replay",
+  "budget_cpu_s": 20,
+  "frame": 9353,
+  "started": "2026-12-20T17:21:53+00:00",
+  "source": "9e41f8098f6efcad1dd94755af5ce2be1159d440faeed9a5c6a3286f2cdb8a3c",
+  "bank": "40145c984aac238fe9c9e6c7e12de3941699e1c0ee51314cf7ee1349401fb00c"
+}

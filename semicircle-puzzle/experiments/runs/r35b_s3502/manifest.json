@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-12-20T17:09:49.011543+00:00",
+  "seed": 3502,
+  "threads": 1,
+  "budget_s": 210,
+  "steps": null,
+  "source": "f1764d44943c97e70e3423379209d721a24aa5acd2c7ea31b6b39fbfbc5082f1",
+  "hypothesis": "Recombining caps and temporarily changing pair margins can yield competitive distinct contact graphs",
+  "start": "random"
+}
