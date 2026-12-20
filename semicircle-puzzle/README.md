@@ -8,14 +8,19 @@ used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 
 ## Results after round 11
 
+**Rank 9 of 50 on December 20, 2026.** The server accepted the
+[round 9 C construction](solutions/round9_accepted.json) with radius
+**2.948527267062812**. See the [redacted receipt](experiments/submissions/submission_20261220T104300Z_a8f716009975.json)
+and [post-submission standings](experiments/leaderboard_2026-12-20_after_r9c.json).
+
 | File or reference | Radius | Status |
 | --- | ---: | --- |
 | [Strict construction](solutions/round11_strict.json) | 2.9486813439337256 | Minimum numerical clearance +2.11697e-9 |
-| [Guarded competition file](solutions/round9_guarded.json) | 2.9485271915046716 | Local pass, true overlap below 1e-6 per pair |
-| [Best competition file](solutions/round9_official.json) | 2.948527007600558 | Local pass, true overlap above 1e-6 for at least one pair |
-| [Last accepted file](solutions/round6_official.json) | 2.948528545771991 | Server rank 14 of 50 on December 20 |
+| [Guarded competition file](solutions/round9_guarded.json) | 2.9485271915046716 | Local pass, rejected by server validation |
+| [Best local file](solutions/round9_official.json) | 2.948527007600558 | Local pass, rejected by server validation |
+| [Accepted competition file](solutions/round9_accepted.json) | 2.948527267062812 | Server rank 9 of 50, true overlap |
 | [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
-| [Public leaderboard](experiments/leaderboard_2026-12-20_final.json) | 2.9485269238856113 | Leading score on December 20, 2026 |
+| [Public leaderboard](experiments/leaderboard_2026-12-20_after_r9c.json) | 2.9485269238856113 | Leading score on December 20, 2026 |
 
 The [annulus argument](paper/annulus.tex) proves a strict geometric
 lower bound above 2.7708. It rules out equality in the elementary
@@ -30,6 +35,7 @@ From this directory run the following commands.
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/pytest -q tests vendor/official/tests
 .venv/bin/ruff check src tests experiments/*.py
+.venv/bin/semipack validate solutions/round9_accepted.json
 .venv/bin/semipack validate solutions/round9_official.json
 .venv/bin/semipack validate solutions/round11_strict.json
 .venv/bin/python experiments/verify_final.py
@@ -58,8 +64,8 @@ were withdrawn in [round 3](experiments/round3_ceiling.md).
 
 ## Submission status
 
-The last confirmed server receipt is for round 6. Later files require
-server validation. With the private environment variable
+The server accepted arm C of round 9 after arms B and A failed remote
+validation. Only arm C was submitted. With the private environment variable
 `PARADIGM_PUZZLES_API_KEY` configured, the following command checks the
 verified queue and submits the best server-validated improvement.
 

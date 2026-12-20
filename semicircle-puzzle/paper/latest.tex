@@ -25,7 +25,7 @@ Guarded, round 9 & 2.9485271915046716 & Overlap \\
 Polygon target, round 9 & 2.948527007600558 & Overlap \\
 Public witness~\cite{rorz} & 2.948526950912552 & Overlap \\
 \midrule
-Accepted, round 6 & 2.948528545771991 & Overlap \\
+Accepted, round 9 C & 2.948527267062812 & Overlap \\
 Leaderboard minimum~\cite{leaderboard} & 2.9485269238856113 & Poses unavailable \\
 \bottomrule
 \end{tabular}
@@ -46,8 +46,13 @@ largest true intersection is $[1.0011737,1.0011843]\times10^{-6}$.
 The guarded file reduces the upper endpoint to below
 $9.99853\times10^{-7}$. Both have genuine overlap. The difference from
 the leading score is $8.3715\times10^{-8}$ for the polygon-target
-file. A local result cannot establish an online rank. The last confirmed
-server submission remains the round-6 file.
+file. Remote validation rejected the two locally better files from
+round 9, arms B and A. In particular, the dense guard alone did not
+predict server acceptance. Only arm C was submitted. On 20 December
+2026 the server confirmed its local radius of $2.948527267062812$.
+The leaderboard at 10:43 UTC placed it ninth among 50 entries, up from
+fourteenth. Its gap to the leader was $3.4317721\times10^{-7}$.
+The accepted file has genuine geometric overlap.
 
 \paragraph{Reproduction.}
 From the project directory, use the pinned environment and a C++17
@@ -60,6 +65,7 @@ uv sync --locked --cache-dir .cache/uv
 .venv/bin/python experiments/r9_angles.py b --run-id replay9
 .venv/bin/python experiments/r11_recheck.py a --run-id replay11
 .venv/bin/python experiments/verify_final.py
+.venv/bin/semipack validate solutions/round9_accepted.json
 .venv/bin/semipack validate solutions/round9_official.json
 .venv/bin/semipack validate solutions/round11_strict.json
 \end{verbatim}

@@ -167,3 +167,21 @@ seed-44 derivative. Phase 2390899 produced a pinned score of
 SHA-256 `346d950346eeabaef86f26e0a45a070a955c053bfbf81a5648bc0361eabb6acd`.
 The [final checks](../experiments/final_validation.json) also cover the
 two retained round-9 files, the public comparator and baseline.
+
+## Official submission on December 20, 2026
+
+The primary server-accepted file is [round9_accepted.json](round9_accepted.json).
+It is byte-identical to the independent [round 9 arm C result](../experiments/runs/r9c_angles/candidate.json).
+The pinned CLI and server returned 2.948527267062812. The file has
+SHA-256 `a8f7160099752c8e8fe443e9918bfbf92c20d6ca8c0cfd69a303a3597628d726`.
+The largest pinned polygon intersection is 9.992842629184793e-7 and
+the independent dense geometric upper estimate is 9.99884006282511e-7.
+The half disks overlap.
+
+Server validation rejected the two lower local scores from arms B
+and A. Neither was submitted. Arm C passed and was submitted once.
+The [redacted receipt](../experiments/submissions/submission_20261220T104300Z_a8f716009975.json)
+records ID `e062e0ac-df03-4c9b-9356-95b4bbc8d95a`. The
+[leaderboard at 10:43 UTC](../experiments/leaderboard_2026-12-20_after_r9c.json)
+matched its score and creation time at rank 9 of 50. The previous
+accepted radius was 2.948528545771991, ranked 14 of 50 before this submission.
