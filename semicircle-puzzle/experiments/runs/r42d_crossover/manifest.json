@@ -1,0 +1,15 @@
+{
+  "started": "2026-12-27T16:56:39+00:00",
+  "method": "Matched metric comparison and suffix replay",
+  "hypothesis": "Conditional whitening decreases the tree size at fixed limits.",
+  "budget_cpu_s": 80,
+  "inputs": {
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a",
+    "experiments/r42/compare42.py": "865e923fbfd0ed49647318936f3562c507c2ec13332ab47c4a184ab8bcf1ec0d",
+    "experiments/r42/metric42.py": "9b624f81e6891bf989ccf7bd3742263ec7c97c52915167c4f462d2e56c71fe35",
+    "experiments/runs/r41d_s4113/visited.npy": "34d72e20dc0203e2b34ea1329156aef0c7fcb3b4b10552244327a4c7a9d7c30a",
+    "experiments/runs/r42a_recover/result.json": "9ae2faa392f399eb7b911a3566fd73127f757d99125ea7aa5a021471896a4569",
+    "experiments/runs/r41d_s4113/manifest.json": "90ce3c4e7f2106b73a66c6a3ce6f24a56e421706260f3d8f5799e9022331c3d4",
+    "experiments/r41/batch41.py": "1d704dd08f59d2deb759367d93d7cced02975750488c2ce25b04df80b48b88a3"
+  }
+}

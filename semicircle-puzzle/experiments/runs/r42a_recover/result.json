@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "tasks": 22528,
+    "nodes": 21294470,
+    "leaves": 66,
+    "below_leader": 42,
+    "valid": 0
+  },
+  "complete": false,
+  "center_sets": 2,
+  "indices": [
+    985,
+    1023,
+    1169,
+    1570,
+    4439,
+    6762,
+    9237
+  ],
+  "cpu_s": 152.2709443,
+  "wall_s": 172.11050755999895
+}

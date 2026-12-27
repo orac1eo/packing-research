@@ -1,0 +1,111 @@
+{
+  "combined": {
+    "tasks": 32768,
+    "nodes": 30017788,
+    "leaves": 66,
+    "below_leader": 42,
+    "valid": 0
+  },
+  "crossed": [
+    {
+      "seed": 4212,
+      "method": "Shell",
+      "tasks": 258,
+      "nodes": 354081,
+      "leaves": 0,
+      "max_visits": 5025,
+      "angles": []
+    },
+    {
+      "seed": 4212,
+      "method": "Metric",
+      "tasks": 258,
+      "nodes": 588829,
+      "leaves": 0,
+      "max_visits": 10266,
+      "angles": []
+    },
+    {
+      "seed": 4214,
+      "method": "Shell",
+      "tasks": 258,
+      "nodes": 1273628,
+      "leaves": 12,
+      "max_visits": 18349,
+      "angles": [
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960
+      ]
+    },
+    {
+      "seed": 4214,
+      "method": "Metric",
+      "tasks": 258,
+      "nodes": 2352057,
+      "leaves": 12,
+      "max_visits": 41219,
+      "angles": [
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960,
+        2137960
+      ]
+    },
+    {
+      "seed": 4211,
+      "method": "Shell",
+      "tasks": 263,
+      "nodes": 322740,
+      "leaves": 0,
+      "max_visits": 3131,
+      "angles": []
+    },
+    {
+      "seed": 4211,
+      "method": "Metric",
+      "tasks": 263,
+      "nodes": 541231,
+      "leaves": 0,
+      "max_visits": 6142,
+      "angles": []
+    },
+    {
+      "seed": 4213,
+      "method": "Shell",
+      "tasks": 263,
+      "nodes": 1166276,
+      "leaves": 0,
+      "max_visits": 11400,
+      "angles": []
+    },
+    {
+      "seed": 4213,
+      "method": "Metric",
+      "tasks": 263,
+      "nodes": 2158562,
+      "leaves": 0,
+      "max_visits": 26037,
+      "angles": []
+    }
+  ],
+  "cpu_s": 37.5409223,
+  "wall_s": 39.68703952999931
+}

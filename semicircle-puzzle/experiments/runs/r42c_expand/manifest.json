@@ -1,0 +1,53 @@
+{
+  "run_id": "r42c_expand",
+  "created_utc": "2026-12-27T16:53:55+00:00",
+  "method": "Expanded shell around rejected core",
+  "hypothesis": "An alternate residual or tilt survives both wall and area filters.",
+  "command": ".venv/bin/python experiments/r42/expand42.py",
+  "source": "solutions/round40_official.json",
+  "source_sha256": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r42/expand42.py": "f890501147b18f9c35cbd5f3d6e539a3ce2aa00d3aabadd3ad9944faab4a1059",
+    "experiments/r42/metric42.py": "9b624f81e6891bf989ccf7bd3742263ec7c97c52915167c4f462d2e56c71fe35",
+    "experiments/r41/batch41.py": "1d704dd08f59d2deb759367d93d7cced02975750488c2ce25b04df80b48b88a3",
+    "experiments/r41/pilot41.py": "c5b392ba2d55d2f9b44ce3c8d560a06eef5e3313a4d80e1c6b5a46c71558e202",
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a",
+    "experiments/runs/r40b_corrected/volume0.npy": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "experiments/runs/r41d_s4113/result.json": "c8a6d2eeeb08a0347911aff4a649c5c2adeaaa554063439900c3dece34501cf0"
+  },
+  "config": {
+    "seed": "deterministic",
+    "budget_s": 220,
+    "configs": [
+      [
+        false,
+        480,
+        0.091
+      ],
+      [
+        true,
+        240,
+        0.096
+      ],
+      [
+        true,
+        137,
+        0.112
+      ],
+      [
+        false,
+        720,
+        0.125
+      ]
+    ],
+    "limit": 3600000,
+    "trust": 2250,
+    "target": 2.9485269243856114,
+    "pad": 0.004,
+    "reuse": 0,
+    "branch": 0
+  },
+  "config_sha256": "82209226a8207b870b0fbebc1878f29af61668e6a3cf07ca3af73c355a311fea"
+}

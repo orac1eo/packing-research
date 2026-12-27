@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-27T16:51:13+00:00",
+  "budget_cpu_s": 65,
+  "seed": "deterministic",
+  "threads": 1,
+  "target": "2.9485269238856113",
+  "width": 7,
+  "method": "Inner-polygon corners and wall normals for the detected contacts",
+  "hypothesis": "The width-seven certificate method transfers to the alternate contact graph.",
+  "sources": {
+    "experiments/runs/r41d_s4113/rejected.json": "e6fbeda747245e4d09a134321509ce550d390263515def43248128aa4c8a7e69",
+    "experiments/r41a/check41.py": "6269a5cd568c2421575efaefc8c81086609e9ad25ffeda1fc738ea334a8185dd",
+    "experiments/r41a/prove41.py": "8d1fe54ff8aa27b9565ea0b44468ae9ba4f43dc74f24370db255db3f53905b40",
+    "experiments/r41a/branch41.py": "c7373b4db804c8c6f7a9f5fe2fe90a46cc47d8ecad7414ebc11b38d288830ad2",
+    "experiments/r31b/repair31.py": "65b7632fec40ab16a2d84a07f24382314c8bd60ae8c6528cd967497a0309cd59",
+    "experiments/r29/body13.py": "c1f027b9255195505329141fc93a3b95258c262ac1a3d6c9d0d319daf67db86a",
+    "experiments/r25/box.py": "7f3724a6623c4b7c203959149c8dd36be89e56f08aa07ca6bad631a0ad2b198f",
+    "experiments/r17c/proof.py": "b9b0a0c97a31d79ad01bd8d576bbb409d7c7631508a69f40ca78c7e2dc87a20f",
+    "experiments/r17c/geometry.py": "a723cfa450c7c496fd55a3c12cb6ce1009c42aec6e0549a22e2aea35fa5601b0",
+    "experiments/r13c_stress.py": "5e2546eb2dd9c890eb62ab2466dbdfb25412d597c232cd873c65445c2e7b775d",
+    "experiments/r16_box.py": "3059cad263acca6538fbce0a853b4dfe1d5159f397d3025694825987429124a9",
+    "experiments/r12_certificate.py": "90f69f7c71bf161746e8638719439ea546d475344671c783bd252c693bc177aa",
+    "experiments/r42b/generate42.py": "a14777b7e590b33945e4a9cf64668528afa463673a209a8026cb853dd504906a"
+  }
+}

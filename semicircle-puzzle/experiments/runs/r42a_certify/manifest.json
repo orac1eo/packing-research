@@ -1,0 +1,14 @@
+{
+  "method": "Exact inward polygon intersection",
+  "hypothesis": "The angular conflicts survive exact area tests on wider domains.",
+  "started": "2026-12-27T16:56:13+00:00",
+  "width": 20,
+  "budget_cpu_s": 43,
+  "inputs": {
+    "experiments/runs/r42a_recover/trial_000.json": "54ad3fa079c8a06c4c02c6100e3ed8ad5beaa3994e46a3ca1076cdfcedc33af0",
+    "experiments/runs/r42a_recover/trial_054.json": "eb99bfc463cf777deae2f874e6e36dded024b1ae44884554981842d4c7f54a33",
+    "experiments/r42/certify42.py": "dd9eed0a03c9be51a34099ec5beda580db3922766e55c41d1eae9efb6422c540",
+    "experiments/r17c/geometry.py": "a723cfa450c7c496fd55a3c12cb6ce1009c42aec6e0549a22e2aea35fa5601b0",
+    "experiments/r12_certificate.py": "90f69f7c71bf161746e8638719439ea546d475344671c783bd252c693bc177aa"
+  }
+}

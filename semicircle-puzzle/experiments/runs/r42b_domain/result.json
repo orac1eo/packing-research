@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "width": 2,
+      "span": 0,
+      "rows": 221,
+      "sha256": "c2dbbed02a0e02b87a5fe5faa3ab8d34fd8d7c9748b1d7d9b0c18487d6760514",
+      "nodes": 121,
+      "status": "excluded",
+      "cpu_s": 0.023552999999999713,
+      "wall_s": 0.05085406099897227
+    },
+    {
+      "width": 3,
+      "span": 0,
+      "rows": 221,
+      "sha256": "3b260c4f44a1be5bd58d675e1ac3bb890aa3fb8e6a0a39590aa29113f02b851a",
+      "nodes": 6959,
+      "status": "excluded",
+      "cpu_s": 1.1870787000000007,
+      "wall_s": 1.5680218190009327
+    },
+    {
+      "width": 4,
+      "span": 0,
+      "rows": 221,
+      "sha256": "3703ede59a6aa3a00c73be50db1579c257a1d3dd01877ee43543568b4582de88",
+      "status": "limited",
+      "cpu_s": 16.3019296,
+      "wall_s": 20.036574351001036
+    },
+    {
+      "width": 2,
+      "span": 4,
+      "rows": 221,
+      "sha256": "1b2a8454ab3ed73df7226437232fdf2be5342e6fd47f8707bc96d7de63b757a6",
+      "nodes": 4503,
+      "status": "excluded",
+      "cpu_s": 1.019750100000003,
+      "wall_s": 1.1013308500005223
+    },
+    {
+      "width": 5,
+      "span": 0,
+      "rows": 221,
+      "sha256": "70a93a9c468d062fc324f435048f7afd9d58f29beaaef180c56bfe9396853c39",
+      "status": "limited",
+      "cpu_s": 14.300999499999996,
+      "wall_s": 18.021712666000894
+    }
+  ],
+  "wall_s": 61.36498193300031,
+  "cpu_s": 51.536429
+}

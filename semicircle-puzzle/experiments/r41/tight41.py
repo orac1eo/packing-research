@@ -31,6 +31,9 @@ def main():
         raise RuntimeError("Assertions must be enabled")
     if OUT.exists():
         r = json.loads((OUT / "result.json").read_bytes())
+        if "sha256" not in r:
+            print("No exclusion certificate", r["cases"])
+            return
         blob = (OUT / "tight.bin.gz").read_bytes()
         assert sha256(blob).hexdigest() == r["sha256"]
         assert recheck(r["target"], blob) == r["nodes"]

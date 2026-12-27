@@ -83,8 +83,10 @@ def run(out, cfg, extra=(), model=Shell, selector=None):
         out,
         BASE,
         cfg,
-        "Batched conditional search",
-        "Separate tilt priorities yield new complete grids below the incumbent.",
+        cfg.get("method", "Batched conditional search"),
+        cfg.get(
+            "hypothesis", "Separate tilt priorities yield new complete grids below the incumbent."
+        ),
         [CPP, DATA, HERE / "batch41.py", HERE / "priority41.py", HERE / "pilot41.py", *extra],
     )
     start, cpu = time.perf_counter(), time.process_time()

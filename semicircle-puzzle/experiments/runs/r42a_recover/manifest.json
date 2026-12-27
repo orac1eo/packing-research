@@ -1,0 +1,16 @@
+{
+  "method": "Replay and group printed centers",
+  "hypothesis": "The sub-leader rejected vectors have distinct center sets.",
+  "started": "2026-12-27T16:52:23+00:00",
+  "seed": 4113,
+  "budget_cpu_s": 155,
+  "inputs": {
+    "experiments/runs/r41d_s4113/visited.npy": "34d72e20dc0203e2b34ea1329156aef0c7fcb3b4b10552244327a4c7a9d7c30a",
+    "experiments/runs/r41d_s4113/manifest.json": "90ce3c4e7f2106b73a66c6a3ce6f24a56e421706260f3d8f5799e9022331c3d4",
+    "experiments/runs/r41d_s4113/result.json": "c8a6d2eeeb08a0347911aff4a649c5c2adeaaa554063439900c3dece34501cf0",
+    "experiments/r42/recover42.py": "866b0cb86fe5d49dbe203c79743ee84749ee1e28c515faa164df6de7b0e073a0",
+    "experiments/r41/batch41.py": "1d704dd08f59d2deb759367d93d7cced02975750488c2ce25b04df80b48b88a3",
+    "experiments/r41/pilot41.py": "c5b392ba2d55d2f9b44ce3c8d560a06eef5e3313a4d80e1c6b5a46c71558e202",
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a"
+  }
+}

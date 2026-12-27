@@ -30,6 +30,7 @@ def batch_module(monkeypatch):
         "r39",
         "r40",
         "r41",
+        "r42",
     ):
         monkeypatch.syspath_prepend("experiments/" + folder)
     monkeypatch.syspath_prepend(".cache/r14-geometry")
@@ -97,3 +98,33 @@ def test_partition_keeps_exact_task_identity(batch_module):
 def test_rejects_bad_native_shape(batch_module):
     with pytest.raises(ValueError):
         batch_module.solve([np.ones((1, 31, 30))] * 6, 100, 0.05, 200)
+
+
+def test_inconsistent_angle_cycle_needs_branching(batch_module):
+    from angles42 import core, solve
+
+    different = ~np.eye(2, dtype=bool)
+    edges = [(0, 1, different), (1, 2, different), (0, 2, different)]
+    domains = np.ones((3, 2), dtype=bool)
+    assert solve(edges, domains) is None
+    assert len(core(edges, domains)) == 3
+    assert solve(edges[:-1], domains).tolist() == [0, 1, 0]
+    assert domains.all()
+
+
+def test_metric_moments_on_opposite_isotropic_contacts(batch_module):
+    from metric42 import covariance, inverse_root
+
+    # For an isotropic loss +r², the variance is 30/31 in the chosen units.
+    eye = np.eye(2)
+    values = np.zeros((30, 2, 2))
+    values[:2] = [eye, -eye]
+    cov, drift = covariance(values)
+    assert drift[0] == pytest.approx(1 / 31)
+    assert cov[0, 0] == pytest.approx(1 + 30 / 31)
+    assert cov[0, 1] == pytest.approx(-30 / 31)
+    transform = inverse_root(cov)
+    np.testing.assert_allclose(transform @ cov @ transform, np.eye(30), atol=1e-13)
+    shifted, new_drift = covariance(values + 2 * eye)
+    np.testing.assert_allclose(new_drift, drift, atol=1e-13)
+    np.testing.assert_allclose(shifted, cov, atol=1e-13)

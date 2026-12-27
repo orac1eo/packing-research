@@ -132,6 +132,8 @@ def prepare(g, tasks, target, reuse):
     rhs[:, 30:] += (target - g.model.state.radius) * 1e6
     translation, _ = g.translations(rhs[:, FIXED])
     weight = (rhs - translation @ g.a[:, 45:47].T) * g.w - g.mean
+    if hasattr(g, "residual_metric"):
+        weight = g.residual_metric(weight)
     y = np.hstack((weight, -delta @ g.fit_scale.T))
     z = (y[:, None, :] @ q[ids])[:, 0]
     bias = rhs - (z[:, None, :] @ jac[ids])[:, 0]

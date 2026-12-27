@@ -1,0 +1,42 @@
+{
+  "run_id": "r42d_s4213",
+  "created_utc": "2026-12-27T16:51:53+00:00",
+  "method": "Conditional covariance search",
+  "hypothesis": "Whitening the conditional displacements recovers a smaller solution.",
+  "command": ".venv/bin/python experiments/r42/metric42.py 4213",
+  "source": "solutions/round40_official.json",
+  "source_sha256": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/r41/batch41.py": "1d704dd08f59d2deb759367d93d7cced02975750488c2ce25b04df80b48b88a3",
+    "experiments/r41/priority41.py": "35d5cde3908d3d2e3d70cb679749ab6170a4422f316386d71f3ae92c652dd2ce",
+    "experiments/r41/pilot41.py": "c5b392ba2d55d2f9b44ce3c8d560a06eef5e3313a4d80e1c6b5a46c71558e202",
+    "experiments/r42/metric42.py": "9b624f81e6891bf989ccf7bd3742263ec7c97c52915167c4f462d2e56c71fe35",
+    "experiments/r40/volume40.py": "5656ef2e5f71e2dcdb6808e5ae80695e8f83b0a1d6648de4919cdffe189f384f"
+  },
+  "config": {
+    "seed": 4213,
+    "branch": 0,
+    "part": 0,
+    "workers": 1,
+    "block": 18000,
+    "budget_s": 240,
+    "target": 2.9485269313990123,
+    "radius": 0.078,
+    "spread": 160,
+    "trust": 1950,
+    "limit": 240000,
+    "reuse": 1300,
+    "pad": 0.0038,
+    "method": "Conditional covariance search",
+    "hypothesis": "Whitening the conditional displacements recovers a smaller solution.",
+    "metric": "centered second moments",
+    "spread_unit": "0.001 slack",
+    "bank_sha256": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "schedule_sha256": "1ba09f4ea5daa6dcd70c03ff58ad15539a0bbd13294ba51884fc8a3fa12e6ce9"
+  },
+  "config_sha256": "eff901d03fbcd6c7aaeb09367e025b815d4e1003dcb9d2ae1da9fd41b5e80fbd"
+}

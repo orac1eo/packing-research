@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "single_pair_blocks": [],
+      "shifts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "width": 12,
+      "spread": 0,
+      "files": [
+        "round40_official.json"
+      ]
+    },
+    {
+      "single_pair_blocks": [
+        [
+          9,
+          14,
+          1.0002345131214115e-06
+        ]
+      ],
+      "core": [
+        [
+          9,
+          14
+        ]
+      ],
+      "width": 13,
+      "spread": 1,
+      "files": [
+        "trial_000.json",
+        "trial_001.json",
+        "trial_002.json",
+        "trial_003.json",
+        "trial_004.json",
+        "trial_005.json",
+        "trial_006.json",
+        "trial_007.json",
+        "trial_008.json",
+        "trial_009.json",
+        "trial_010.json",
+        "trial_011.json",
+        "trial_012.json",
+        "trial_013.json",
+        "trial_014.json",
+        "trial_015.json",
+        "trial_016.json",
+        "trial_017.json",
+        "trial_018.json",
+        "trial_019.json",
+        "trial_020.json",
+        "trial_021.json",
+        "trial_022.json",
+        "trial_023.json",
+        "trial_024.json",
+        "trial_025.json",
+        "trial_026.json",
+        "trial_027.json",
+        "trial_028.json",
+        "trial_029.json"
+      ]
+    },
+    {
+      "single_pair_blocks": [],
+      "core": [
+        [
+          6,
+          11
+        ],
+        [
+          11,
+          14
+        ]
+      ],
+      "width": 13,
+      "spread": 1,
+      "files": [
+        "trial_054.json",
+        "trial_055.json",
+        "trial_056.json",
+        "trial_057.json",
+        "trial_058.json",
+        "trial_059.json",
+        "trial_060.json",
+        "trial_061.json",
+        "trial_062.json",
+        "trial_063.json",
+        "trial_064.json",
+        "trial_065.json"
+      ]
+    }
+  ],
+  "counts": {
+    "checked": 1
+  },
+  "center_sets": 2,
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.9485269315990124,
+  "search_cpu_s": 14.0061641,
+  "search_wall_s": 16.9412841379999,
+  "official": {
+    "valid": true,
+    "score": 2.9485269315990124,
+    "mec": [
+      5.374344942261325e-07,
+      3.6843246302951636e-07,
+      2.9485269315990124
+    ],
+    "errors": []
+  },
+  "candidate_sha256": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+  "max_official_area": 9.999051542607028e-07,
+  "strict_shape_status": "overlapping",
+  "improvement_vs_round5": 1.905537009516678e-06,
+  "run_status": "discard"
+}

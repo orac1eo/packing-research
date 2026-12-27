@@ -1,0 +1,1775 @@
+[
+  {
+    "file": "trial_000.json",
+    "sha256": "54ad3fa079c8a06c4c02c6100e3ed8ad5beaa3994e46a3ca1076cdfcedc33af0",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_001.json",
+    "sha256": "0e9985e33b083280be175a1c90008a98b8679056d48eabb779480d42cbfd157f",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_002.json",
+    "sha256": "e6fbeda747245e4d09a134321509ce550d390263515def43248128aa4c8a7e69",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_003.json",
+    "sha256": "614c24243e2e042e1e1fb3293d01d81c308c2c7a85bcfef0506c86c34d98d30d",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_004.json",
+    "sha256": "d3c9f9258b9690ef37536108583c1ab8262cce78d0f569f20f69fcbaa7fcbc95",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_005.json",
+    "sha256": "e673b804710c094ae68a5ec2bb27bf170b274bbe26d67c16cc549e13a06d1b9d",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_006.json",
+    "sha256": "72cdd879afc6e8feace4f0371f651c35570f104fc276515815a613e8862a6a97",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_007.json",
+    "sha256": "3fff3f30425a26c88fcad5054e0398b1452b0ccb5f3124a1bf2dfa7f79b58de5",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_008.json",
+    "sha256": "681404f584ec60aad7aab9a34fb0c43d5c58268554b8fb16dc6eea5b11ba08a9",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_009.json",
+    "sha256": "c2b073553164267cbc98a29d24eebc3a4d11265cb87e4684131bb1bee5880be2",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_010.json",
+    "sha256": "6e58862bfd779cabb6734bff3843592f745dac98770d9cb96c0b50c38f8d5afc",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_011.json",
+    "sha256": "d973c0d656dafe8f1e3215072b2e8c6a0ac2c9cd8b3de773fa590681d96f95be",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_012.json",
+    "sha256": "732ef29660bf491e85271adb272ee2af10974969aa1e5a0f6ac03777c33bd786",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_013.json",
+    "sha256": "d3d1a916ebeada45d37638ae6db3243d32fed7e786f2dc4ba295508c72ff6a34",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_014.json",
+    "sha256": "f3a35485c28d4281c2a82a858542fe90d3703836d3816d1811cc8ad4c0c3dad7",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_015.json",
+    "sha256": "e57e3edda1e540d2ab3b8763e256bfe3c8c25e27d8586ab0833a00e779f3970b",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_016.json",
+    "sha256": "8980239a4ee4fed8c7d7b9a559e33937d7eca30a72a393ede82a530f6e8b3c71",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_017.json",
+    "sha256": "c5a4114fa99e68c86c04056c0f3121fdca4937a92d16d0703dbc9cc29beb3148",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "priority_index": 1023,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_018.json",
+    "sha256": "76fbfdb8f4da895bf916fa7abd312f3bd8701ab3f661b333836f2737e37737c4",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_019.json",
+    "sha256": "1b95016c859660c8be9936d4c43abeb36f31f6ab4a5a853ef495f4cae63ca05d",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_020.json",
+    "sha256": "37baffec6dfe32ad5f42bf1c4e36da514ac0b79c2de8b3cc39aa5ba557129d3a",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_021.json",
+    "sha256": "8f22c806a896b2796534074debec30e4acd468db83691c4ab58e11f86f6deb36",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_022.json",
+    "sha256": "94917feb9477e1f4e8ceba933e9e7f5923bd28b7d1aff3bf22a084b0a2adee6b",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_023.json",
+    "sha256": "e8edb006312d9eeafe02099a5bc07c13b08e95c502d3f73fe1a6bd90a40fb3be",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.9485269048383635,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_024.json",
+    "sha256": "6483a011d5ba38e5f88c681774ff8c5fbdd8ffb8ebd1d456d681b890beaf763b",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_025.json",
+    "sha256": "11bbe080bd73a9d717777699369ded10d7424c3acbc8c739736c77f075d45c13",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_026.json",
+    "sha256": "cb0b8d9ec9849a8b8517806565af23de67df1dc28b8aa108e7a1d2a716b9ceda",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_027.json",
+    "sha256": "ed8b93b5166862baa791c9aba579b1dae539ac4721c818bf6f50a617783494ec",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_028.json",
+    "sha256": "c8f1ad7bf0243bc9a02741d1509db29089b8b28b2106bc38019d78a91f2bb34a",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_029.json",
+    "sha256": "5e4dbaa4cd4f72a64f48be4f09133371838c2098ed60e7c24e7a3e764746c316",
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      1,
+      1
+    ],
+    "priority_index": 1570,
+    "radius": 2.948526904838364,
+    "valid": false,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 6 and 11 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  {
+    "file": "trial_030.json",
+    "sha256": "acf609fcc4119e7841cd6f48ca97fd461c0ef533f23637490f46ea19c2febf65",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      0,
+      1
+    ],
+    "priority_index": 985,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_031.json",
+    "sha256": "42c58cb38b12b816d25cee6fcb2e0dcffe58d752292aa4ba5746604553acbeb3",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      0,
+      1
+    ],
+    "priority_index": 985,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_032.json",
+    "sha256": "de533c55da8e6aca5633fa76e48f0ab5c55f3ccd22c5df99b6b08979cb954f5a",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      0,
+      1
+    ],
+    "priority_index": 985,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_033.json",
+    "sha256": "bffb3cb5b1059a674dbc1d99dfbc1b4bd2c37cc689648f1ded6e673b9f547d2a",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      0,
+      1
+    ],
+    "priority_index": 985,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_034.json",
+    "sha256": "0f5382d7644bcd1d8de1e3f83aa0e0d3ece592095a6d007ca802d923467f87b2",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      0,
+      1
+    ],
+    "priority_index": 985,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_035.json",
+    "sha256": "b5c4f2357fe818367070cee1d1485dc474c6eaca48f9a132233288f87b9d607e",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      0,
+      1
+    ],
+    "priority_index": 985,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_036.json",
+    "sha256": "483c7f1a30f22c276a7830614a137a69bb5b38960d58b34d4d4417f078976046",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      0,
+      1
+    ],
+    "priority_index": 985,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_037.json",
+    "sha256": "bc45ee7e69f3887fa7aa4b7ee7593e5c406474e374fe5d2a027ed625e9735f2a",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      0,
+      1
+    ],
+    "priority_index": 985,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_038.json",
+    "sha256": "29cf1f6e2bd75061a7354cc363f820c11fc708186f0047403a00513bfb9f6904",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_039.json",
+    "sha256": "943d1d6de1fe8e34bb1f7899ca2fa624e7cac1f59069f67814c7a84464b7f619",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_040.json",
+    "sha256": "058c26f72859ad4c5e1c0ebdd91304a28f9871ad5e6f100241fbf4f04a3fd809",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_041.json",
+    "sha256": "3c6a9c03d7d860e8ac954f296ec80ad916651ddd62a3a2a768185d07870424b0",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_042.json",
+    "sha256": "52173090908eb1403accc99704c573c1149630dd2d247434800ae794da6dd8f1",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.9485269312944955,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_043.json",
+    "sha256": "37c6bb13e0f73a7bb77a79b24465a3d101e818da482c48b1f163ab733d6e7d49",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.9485269312944955,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_044.json",
+    "sha256": "3dde165cec5735a4936a1d76064f7ef85eecc43a2b538e38cad9e591ac573a2a",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.9485269312944955,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_045.json",
+    "sha256": "84f0cc96e4f49d28cc44e13a2b3935308a679e125ba323207da681f3b1cb10db",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.9485269312944955,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap",
+      "Semicircles 7 and 13 overlap"
+    ]
+  },
+  {
+    "file": "trial_046.json",
+    "sha256": "800455fd2beb25cfea54b4330d082885fd2c56cc0aff39957025ff3b8c5219e2",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_047.json",
+    "sha256": "fd798681abd4c9d70a7ebf26c9d10f271638d6f229c14961b8dad33feb78676e",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_048.json",
+    "sha256": "a429c678201e0cf37f8d67457f130620e14a5aed38dde342bc4c3659d2ae33d5",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_049.json",
+    "sha256": "de56f2abd5082884f355dea8095f3e88430bb80eb50c75b7b84681d3c52ec6df",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.948526931294496,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_050.json",
+    "sha256": "89b03ca46a8f4d60eda8593e8705166666c50d24271d22198fbdaecccfebc9b4",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.9485269312944955,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_051.json",
+    "sha256": "59e823c9577e9fed39db0aeffa2d946dbd4ca5ce5984cd3557ece5c045a995d2",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.9485269312944955,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_052.json",
+    "sha256": "95c7234c96311d92dcc8ba0f125dba4fa73e1033784b5e4395db38162dd2d61f",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.9485269312944955,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_053.json",
+    "sha256": "7486bebb3f4f3dffec00f508c08a1061209c7d02741311637f98a374357264e0",
+    "row": [
+      2842909,
+      -1970575,
+      2642095,
+      -947063,
+      1761460,
+      -1773815,
+      -923717,
+      -972876,
+      908813,
+      3111324,
+      1,
+      1
+    ],
+    "priority_index": 1169,
+    "radius": 2.9485269312944955,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 3 overlap",
+      "Semicircles 3 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 5 and 13 overlap",
+      "Semicircles 7 and 12 overlap"
+    ]
+  },
+  {
+    "file": "trial_054.json",
+    "sha256": "eb99bfc463cf777deae2f874e6e36dded024b1ae44884554981842d4c7f54a33",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      0,
+      1
+    ],
+    "priority_index": 4439,
+    "radius": 2.9485268982654116,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_055.json",
+    "sha256": "1f1aa1f4a9cfde04d5d971916ae84a7e7996ddc6a28263457d348636a4437f00",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      0,
+      1
+    ],
+    "priority_index": 4439,
+    "radius": 2.948526898265411,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 0 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_056.json",
+    "sha256": "53e7fc464bba03cbb806fbfcc139a027da78cd866722c2a83e27fbe2d9c0117d",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      0,
+      1
+    ],
+    "priority_index": 4439,
+    "radius": 2.9485268982654116,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_057.json",
+    "sha256": "cb81ba03e32e6fad6a4f9b290f3016a4952de12dc3181a26a7f5d493cf56bc7c",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      0,
+      1
+    ],
+    "priority_index": 4439,
+    "radius": 2.948526898265411,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 0 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_058.json",
+    "sha256": "9cb71189c26f6816e28c289713c231828f3844580f3505d65480004d516ce9fe",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      1,
+      1
+    ],
+    "priority_index": 6762,
+    "radius": 2.9485268982654116,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_059.json",
+    "sha256": "47df5fa6b5a51cf778cdc3884fb1b52cfbab2669c0124f60548559c25a04bee6",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      1,
+      1
+    ],
+    "priority_index": 6762,
+    "radius": 2.9485268982654125,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_060.json",
+    "sha256": "7ca0a8bcbbd7f949638439718d055836f4255c858e9a0183dc81564f9aa550f4",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      1,
+      1
+    ],
+    "priority_index": 6762,
+    "radius": 2.948526898265411,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 0 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_061.json",
+    "sha256": "ec59d70504324aaff2524ce7cea0be6e6e5137fc32355acbf87f9a8db7ad6391",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      1,
+      1
+    ],
+    "priority_index": 6762,
+    "radius": 2.9485268982654116,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_062.json",
+    "sha256": "a6f0bf8e2471ac50105a9cf78e3e32966a215fe06754521ab8c459ad54b8f90c",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      1,
+      1
+    ],
+    "priority_index": 6762,
+    "radius": 2.9485268982654125,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_063.json",
+    "sha256": "0deb84b439b91aa036a8e66ad7abe2f6d11f881557fd009f24df6c4ead250c42",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      1,
+      1
+    ],
+    "priority_index": 6762,
+    "radius": 2.948526898265411,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 0 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_064.json",
+    "sha256": "e360897cea0a606d06c091cfd1a8e13605ea6d5f3467784f7c555d4cd20381cd",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      2,
+      1
+    ],
+    "priority_index": 9237,
+    "radius": 2.948526898265411,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 0 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  },
+  {
+    "file": "trial_065.json",
+    "sha256": "6f27aba38c0af005a88ddc1dce3809b25b5172a93aa92ea1624c5dcdfb4f508d",
+    "row": [
+      3016484,
+      -2397268,
+      2262066,
+      -1237045,
+      1571429,
+      -1587630,
+      -1216183,
+      -1115214,
+      727137,
+      -2998286,
+      2,
+      1
+    ],
+    "priority_index": 9237,
+    "radius": 2.948526898265411,
+    "valid": false,
+    "errors": [
+      "Semicircles 0 and 4 overlap",
+      "Semicircles 0 and 5 overlap",
+      "Semicircles 3 and 10 overlap",
+      "Semicircles 6 and 11 overlap"
+    ]
+  }
+]
