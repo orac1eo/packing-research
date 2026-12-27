@@ -1,0 +1,16 @@
+{
+  "best": 2.9485269315990124,
+  "counts": {
+    "frames": 16001,
+    "outside": 355,
+    "nodes": 27277704,
+    "leaves": 12,
+    "caps": 0,
+    "smaller": 0,
+    "below_leader": 0,
+    "patch_pass": 12,
+    "checked": 12,
+    "improved": 1
+  },
+  "nearest": null
+}

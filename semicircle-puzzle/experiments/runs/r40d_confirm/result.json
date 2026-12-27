@@ -1,0 +1,173 @@
+{
+  "relative_changes": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "repeats": [
+    2.9485269315990124,
+    2.9485269315990124,
+    2.9485269315990124
+  ],
+  "scores": {
+    "2.948526931599013": 8,
+    "2.9485269315990124": 4
+  },
+  "distinct_relative_centers": 1,
+  "tests": [
+    {
+      "seed": 4002,
+      "file": "solutions/round40_official.json",
+      "tilt_rank": 2,
+      "skip": 0,
+      "target": 2.948526931499013,
+      "nodes": 3503,
+      "leaves": 12,
+      "matches": 1
+    },
+    {
+      "seed": 4002,
+      "file": "solutions/round40_official.json",
+      "tilt_rank": 2,
+      "skip": 2,
+      "target": 2.948526931499013,
+      "nodes": 3245,
+      "leaves": 0,
+      "matches": 0
+    },
+    {
+      "seed": 4002,
+      "file": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "tilt_rank": 3,
+      "skip": 0,
+      "target": 2.9485269572045705,
+      "nodes": 2762,
+      "leaves": 0,
+      "matches": 0
+    },
+    {
+      "seed": 4002,
+      "file": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "tilt_rank": 3,
+      "skip": 2,
+      "target": 2.9485269572045705,
+      "nodes": 2628,
+      "leaves": 2,
+      "matches": 1
+    },
+    {
+      "seed": 4012,
+      "file": "solutions/round40_official.json",
+      "tilt_rank": 2,
+      "skip": 0,
+      "target": 2.948526931499013,
+      "nodes": 11059,
+      "leaves": 12,
+      "matches": 1
+    },
+    {
+      "seed": 4012,
+      "file": "solutions/round40_official.json",
+      "tilt_rank": 2,
+      "skip": 2,
+      "target": 2.948526931499013,
+      "nodes": 9897,
+      "leaves": 0,
+      "matches": 0
+    },
+    {
+      "seed": 4012,
+      "file": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "tilt_rank": 3,
+      "skip": 0,
+      "target": 2.9485269572045705,
+      "nodes": 10198,
+      "leaves": 0,
+      "matches": 0
+    },
+    {
+      "seed": 4012,
+      "file": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "tilt_rank": 3,
+      "skip": 2,
+      "target": 2.9485269572045705,
+      "nodes": 9276,
+      "leaves": 2,
+      "matches": 1
+    }
+  ],
+  "cpu_s": 4.2501655,
+  "wall_s": 4.462909226998818
+}

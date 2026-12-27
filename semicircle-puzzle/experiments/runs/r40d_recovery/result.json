@@ -1,0 +1,102 @@
+{
+  "records": [
+    {
+      "seed": 4001,
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "score": 2.948526950268147,
+      "nodes": 2172,
+      "leaves": 4,
+      "matches": 1
+    },
+    {
+      "seed": 4011,
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "score": 2.948526950268147,
+      "nodes": 8060,
+      "leaves": 10,
+      "matches": 1
+    },
+    {
+      "seed": 4002,
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "score": 2.948526931599013,
+      "nodes": 3503,
+      "leaves": 12,
+      "matches": 1
+    },
+    {
+      "seed": 4002,
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "score": 2.948526959918556,
+      "nodes": 3866,
+      "leaves": 2,
+      "matches": 1
+    },
+    {
+      "seed": 4002,
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "score": 2.9485269589346683,
+      "nodes": 3342,
+      "leaves": 4,
+      "matches": 1
+    },
+    {
+      "seed": 4002,
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "score": 2.9485269562045704,
+      "nodes": 2762,
+      "leaves": 0,
+      "matches": 0
+    },
+    {
+      "seed": 4002,
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "score": 2.9485269535041687,
+      "nodes": 1838,
+      "leaves": 9,
+      "matches": 1
+    },
+    {
+      "seed": 4012,
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "score": 2.948526931599013,
+      "nodes": 11142,
+      "leaves": 12,
+      "matches": 1
+    },
+    {
+      "seed": 4012,
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "score": 2.948526959918556,
+      "nodes": 15211,
+      "leaves": 2,
+      "matches": 1
+    },
+    {
+      "seed": 4012,
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "score": 2.9485269589346683,
+      "nodes": 15054,
+      "leaves": 4,
+      "matches": 1
+    },
+    {
+      "seed": 4012,
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "score": 2.9485269562045704,
+      "nodes": 10198,
+      "leaves": 0,
+      "matches": 0
+    },
+    {
+      "seed": 4012,
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "score": 2.9485269535041687,
+      "nodes": 5759,
+      "leaves": 9,
+      "matches": 1
+    }
+  ],
+  "cpu_s": 2.0340873000000004,
+  "wall_s": 3.5110988399992493
+}

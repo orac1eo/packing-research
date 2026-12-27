@@ -1,0 +1,38 @@
+{
+  "run_id": "r40c_s4005",
+  "created_utc": "2026-12-27T16:10:43+00:00",
+  "method": "Conditional shell enumeration",
+  "hypothesis": "Additional tilt slices or phase-ranked assignments complete below the incumbent.",
+  "command": ".venv/bin/python experiments/r40/pilot40.py 4005",
+  "source": "solutions/round15_official.json",
+  "source_sha256": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r38/curved.cpp": "93ec3d7c349c477612c27419b460ece14f45c56e333020d9afa82d22d6dfcd20",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/runs/r40b_corrected/periodic0.npy": "184f77399525ff9a84aeaf15398a39258c2224d377e20927b2b954c4c208f4fd",
+    "experiments/r40/pilot40.py": "e857ba576e7d8315b745ea49aeb85de5c7ab0cab89568d3da519ec4a99f63d68",
+    "experiments/r40/volume40.py": "5656ef2e5f71e2dcdb6808e5ae80695e8f83b0a1d6648de4919cdffe189f384f",
+    "experiments/r38/curved.py": "ede5df361b4b61c081558da69cd0cd1b7df055f091f750873272aad40a8b7252"
+  },
+  "config": {
+    "seed": 4005,
+    "branch": 0,
+    "tilts": 2,
+    "skip": 2,
+    "budget_s": 300,
+    "schedule": "periodic",
+    "outside": false,
+    "spread": 390,
+    "trust": 1150,
+    "radius": 0.065,
+    "pad": 0.0028,
+    "target": 2.948526931499013,
+    "block": 14000,
+    "limit": 100000,
+    "reuse": 1450,
+    "bank_sha256": "184f77399525ff9a84aeaf15398a39258c2224d377e20927b2b954c4c208f4fd"
+  },
+  "config_sha256": "1f9a743abcf7045412d1485defa20de788ec6f699ebee80676cf704708c6bf8d"
+}

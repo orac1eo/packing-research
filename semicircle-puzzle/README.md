@@ -4,15 +4,20 @@ Place fifteen freely oriented unit semicircles in the smallest enclosing
 circle. This project compares strict nonoverlap with the polygon tolerance
 used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 
-[Read the English paper](paper/main.pdf) · [Round 39 report](experiments/round39_report.md) · [Candidate validation](experiments/round15_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
+[Read the English paper](paper/main.pdf) · [Round 40 report](experiments/round40_report.md) · [Candidate validation](experiments/round40_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
 
-## Results after round 39
+## Results after round 40
 
-**Rank 2 of 50 at 18:15 UTC on December 20, 2026.** Paradigm accepted
+**Rank 4 of 52 at 16:24 UTC on December 27, 2026.** The independent
+[round 40 grid](solutions/round40_official.json) scored
+**2.9485269315990124** in [public validation](experiments/runs/r40c_s4002/server_validation.json),
+matching second place. It is queued for submission. A
+[rational certificate](experiments/runs/r40d_equality/result.json) proves
+that the true enclosing radius is unchanged. Paradigm accepted
 the independent [round 15 competition file](solutions/round15_official.json)
 at **2.948526931599013**. The third entry has the same score. The gap
 to the leader is 7.71 × 10⁻⁹. See the [receipt](experiments/submissions/submission_20261220T125546Z_3faebd23c662.json)
-and [standings](experiments/leaderboard_r39_end.json).
+and [standings](experiments/leaderboard_r40_end.json).
 
 The [linear mobility bound](experiments/r14c.md) motivates fixing five
 centers before a [joint integer correction](experiments/r14b/README.md).
@@ -74,15 +79,20 @@ found no new valid grid.
 coordinates. At two relaxed targets, the same orientation admitted
 multiple valid core layouts. Near the leader, none of the 117,770
 orientation and branch visits yielded a full grid.
+[Round 40](experiments/round40_report.md) estimates the volume of
+feasible shell coordinates and measures how the integer grid changes
+the ranking. Two support triangles eliminate all twelve incumbent
+paths at the leading radius.
 
 | File or reference | Radius | Interpretation |
 | --- | ---: | --- |
 | [Strict A](experiments/runs/r36a_strict/a.json) and [strict B](experiments/runs/r36a_strict/b.json) | ≤ 2.948680774624 | Certified strict upper bound, use the printed decimals verbatim |
 | [Six-decimal construction](solutions/round12_strict.json) | 2.9486813311765308 | Pinned score, strictly separated at certified radius 2.948681331177 |
+| [Publicly validated grid](solutions/round40_official.json) | 2.9485269315990124 | One binary64 step lower, same geometric radius, true overlap |
 | [Accepted competition file](solutions/round15_official.json) | 2.948526931599013 | Same pinned and server score, true overlap |
 | [Rejected round 9 B file](solutions/round9_official.json) | 2.948527007600558 | Pinned score only, five server overlap pairs |
 | [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
-| [Leaderboard minimum](experiments/leaderboard_r39_end.json) | 2.9485269238856113 | Leading score at 18:15 UTC |
+| [Leaderboard minimum](experiments/leaderboard_r40_end.json) | 2.9485269238856113 | Leading score at 16:24 UTC |
 
 The [206-circle proof](paper/r17bound.tex) and [strict upper
 certificate](experiments/r36/verify36.py) give **2.834 < R* ≤ 2.948680774624**
@@ -110,7 +120,7 @@ This command never submits. Exit codes are 0 for success, 1 for a failed
 check and 2 for an unavailable preflight or a usage error.
 
 ```bash
-.venv/bin/semipack preflight --online solutions/round15_official.json
+.venv/bin/semipack preflight --online solutions/round40_official.json
 ```
 
 ## Reproduce
@@ -121,7 +131,7 @@ From this directory run the following commands.
 ```bash
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/pytest -q tests vendor/official/tests
-.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b experiments/r14b experiments/r15 experiments/r17a experiments/r17b experiments/r17c experiments/r18 experiments/r19 experiments/r20 experiments/r21 experiments/r23 experiments/r24 experiments/r25 experiments/r26 experiments/r27 experiments/r28 experiments/r29 experiments/r30 experiments/r31 experiments/r31b experiments/r32 experiments/r33 experiments/r33a experiments/r34 experiments/r34a experiments/r35 experiments/r35b experiments/r36 experiments/r37 experiments/r37c experiments/r38 experiments/r39 experiments/r39c experiments/runs/r19d_diagnostic
+.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b experiments/r14b experiments/r15 experiments/r17a experiments/r17b experiments/r17c experiments/r18 experiments/r19 experiments/r20 experiments/r21 experiments/r23 experiments/r24 experiments/r25 experiments/r26 experiments/r27 experiments/r28 experiments/r29 experiments/r30 experiments/r31 experiments/r31b experiments/r32 experiments/r33 experiments/r33a experiments/r34 experiments/r34a experiments/r35 experiments/r35b experiments/r36 experiments/r37 experiments/r37c experiments/r38 experiments/r39 experiments/r39c experiments/r40 experiments/r40a experiments/runs/r19d_diagnostic
 python3 experiments/r15_support.py
 .venv/bin/python experiments/r16_verify.py --rebuild-pairs
 python3 -I experiments/r14c_mobility.py
@@ -137,7 +147,7 @@ python3 -I experiments/r36/graph_certificate.py
 .venv/bin/python experiments/verify_final.py
 ```
 
-The verifier checks upstream hashes, checks rounds 12, 14 and 15 and both controls,
+The verifier checks upstream hashes, checks rounds 12, 14, 15 and 40 and both controls,
 runs geometric audits and regenerates the competition figure. [Paper build instructions](paper/README.md) cover
 the compiled manuscript.
 
@@ -167,6 +177,7 @@ for overlap. The [attempt records](solutions/SOURCES.md#official-submission-on-d
 preserve the reported pairs. Round 12 superseded C with a canonical
 six-decimal search. All four final candidates passed public validation.
 
+The round 40 grid passed public validation and is in the verified queue.
 With the private environment variable
 `PARADIGM_PUZZLES_API_KEY` configured, the following command checks the
 verified queue and submits the best server-validated improvement.

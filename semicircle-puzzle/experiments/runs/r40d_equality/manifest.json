@@ -1,0 +1,11 @@
+{
+  "method": "Rational active triangle and endpoint enclosure",
+  "hypothesis": "Both printed grids have exactly equal true enclosing radius.",
+  "started": "2026-12-27T16:25:39.916886+00:00",
+  "budget_cpu_s": 10,
+  "inputs": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "solutions/round40_official.json": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+    "experiments/r40/equality40.py": "16be5d9676847358b610abbb0a60b271b394ae315bbfe9aab807536e738af340"
+  }
+}

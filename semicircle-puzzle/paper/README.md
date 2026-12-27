@@ -20,6 +20,9 @@ and [extended center search](r20.tex) cover rounds 19 and 20.
 [Reproduction commands](../experiments/r38/README.md) include both branch controls.
 [Round 39](r39.tex) releases the core coordinates and tests several
 assignments at the same orientation. See the [replay instructions](../experiments/r39/README.md).
+[Round 40](r40.tex) derives the conditional shell volume and proves
+the two best printed grids have identical geometric radii. The
+[reproduction guide](../experiments/r40/README.md) includes a stand-alone rational check.
 Run `python3 -I experiments/r36/graph_certificate.py` from the puzzle root to verify the new upper bound and noncongruence.
 The bibliography is inline.
 

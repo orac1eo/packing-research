@@ -1,0 +1,14 @@
+--- volume40.py
++++ launch.py
+@@ -35 +35 @@
+-ROOT = RUNS / "r40b_corrected"
++ROOT = RUNS / "r40b_volume"
+@@ -66 +66 @@
+-        EMBED.T
++        EMBED.T[:, :]
+@@ -103 +103 @@
+-        center = pose.reshape(-1, 45)[:, FREE][:, FREE != 11]
++        center = pose.reshape(-1, 45)[:, FREE][:, np.any(LIFT, axis=1)]
+@@ -137 +137 @@
+-            def quadratic(arr, rot=rot):
++            def quadratic(arr):

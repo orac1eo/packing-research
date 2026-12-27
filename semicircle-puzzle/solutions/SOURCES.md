@@ -267,3 +267,16 @@ The [verifier](../experiments/r36/graph_certificate.py) checks both
 proofs and distinguishes the two near-neighbor graphs. See the
 [report](../experiments/round36_report.md) for the separate six-decimal
 competition results. The accepted file remains round15_official.json.
+
+## Round 40 on December 27, 2026 UTC
+
+The [new competition grid](round40_official.json) is byte-identical to
+[trial 0006](../experiments/runs/r40c_s4002/incumbents/0006.json).
+Its SHA-256 is `adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1`.
+The independent established model, phase ranking and second opposed
+tilt produced this grid. No public seed was used. The pinned scorer and
+[public validation](../experiments/runs/r40c_s4002/server_validation.json)
+agree at 2.9485269315990124. No formal submission was sent. Round 15
+remains the accepted entry. The [exact radius check](../experiments/runs/r40d_equality/result.json)
+proves equality with the round 15 geometric radius. Both grids have
+true overlap. After common translation, only angles 3 and 7 differ.

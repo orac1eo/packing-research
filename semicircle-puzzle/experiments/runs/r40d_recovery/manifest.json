@@ -1,0 +1,17 @@
+{
+  "started": "2026-12-27T16:13:22+00:00",
+  "budget_cpu_s": 90,
+  "method": "Conditional shell replay at printed radius plus one nanounit",
+  "hypothesis": "The wider window recovers all six old grids at their own score.",
+  "inputs": {
+    "experiments/r40/recover40.py": "22e441428ee2f98432ca45540b73675dabd0db6f2a36449d548a9b352224c36b",
+    "experiments/r40/pilot40.py": "e857ba576e7d8315b745ea49aeb85de5c7ab0cab89568d3da519ec4a99f63d68",
+    "experiments/r40/wide40.py": "28fc0c2f3bff3621db745d3cdfcf1ed9d282e3fbfc667df1fe5f544762c711d6",
+    "experiments/runs/r15b_s1501/incumbents/0000.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r15c_s1513/incumbents/0000.json": "a6852ad08597e2e1739a74f75cd8c6b2b7f72da7844fbeabccf1ac33e24a8819",
+    "experiments/runs/r15c_s1511/incumbents/0000.json": "beb40be2321c7fbb2be1bdfef359f0c6286f6e8e085adabc1c2a4eb121c130da",
+    "experiments/runs/r15c_s1511/incumbents/0001.json": "469ea170493107d6ffef59df338c8c3eb3ebf1f19dbbb6d9a18e3e88c303bcdf",
+    "experiments/runs/r15c_s1513/incumbents/0001.json": "b5beb12a10265fa008309df34aa550ebc876763f85dacf5944d27ffc736238e4",
+    "experiments/runs/r36c_s3612/incumbents/0001.json": "72f8882ab44d380263635746b424ec54d39f166986e742d0527cbe91d8f6fc07"
+  }
+}

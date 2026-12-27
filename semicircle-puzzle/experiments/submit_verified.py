@@ -15,6 +15,7 @@ from semipack.official import score_file
 RECORDS = Path("experiments/submissions")
 # Only these original competition runs are eligible. The public control is excluded.
 RUNS = (
+    "r40c_s4002",
     "r15b_s1501",
     "r15b_s1502",
     "r15b_s1503",

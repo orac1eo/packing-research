@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-27T16:08:33+00:00",
+  "method": "Slack simplex volume and integer phases",
+  "hypothesis": "Periodic phase corrections improve the rank of the known solutions.",
+  "budget_cpu_s": 240,
+  "inputs": {
+    "experiments/runs/r23c_bank/pool.npy": "d4c84d479410c0884907f00abf59bf9f45d1543514c7c32b0120e84cbcebefbe",
+    "experiments/runs/r36a_bank/pool.npy": "40145c984aac238fe9c9e6c7e12de3941699e1c0ee51314cf7ee1349401fb00c",
+    "experiments/runs/r24a_bank/pool.npy": "28ed96acabee4057c7a053b8c1c422d61d7f7ebc18b78a05d8700ad37e78d687",
+    "experiments/runs/r9b_angles/joint.json": "35785dd83ad805b972805ec1ea90449e39450893dd18dbb2dc22fd0f1f8d65a0",
+    "experiments/runs/r37a_pair/cores.npy": "03c376e3ed74776f54ef0985e0edbe4f196911a975af90d05a2d505409cb1607",
+    "experiments/runs/r35c_recenter/layout_0.json": "d013fa5984aa79e87927d680a3ccca14a5d8a03ea915bbace78e20fae5dbed41",
+    "experiments/runs/r35a_compare/b.json": "ce559f09551c26ac6f89f38207febf435c03c0c71af76d00192edbb8b8f11084",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/runs/r30c_history/result.json": "7138b6c9bbf611c70f03379ba899886f2f21bc0e6fa88eda598e7cc6a3d658f1",
+    "experiments/r40/volume40.py": "5656ef2e5f71e2dcdb6808e5ae80695e8f83b0a1d6648de4919cdffe189f384f"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "Fresh-basis replay, score repeats and tilt ablation",
+  "started": "2026-12-27T16:24:40+00:00",
+  "budget_cpu_s": 75,
+  "hypothesis": "The winner is reproducible and the missing control requires a third tilt.",
+  "inputs": {
+    "solutions/round40_official.json": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r15c_s1511/incumbents/0001.json": "469ea170493107d6ffef59df338c8c3eb3ebf1f19dbbb6d9a18e3e88c303bcdf",
+    "experiments/r40/confirm40.py": "5e63185c8043201daf51b25a7776d6f8e358e9f36b7a98004243fa97109e3e7c",
+    "experiments/r40/recover40.py": "22e441428ee2f98432ca45540b73675dabd0db6f2a36449d548a9b352224c36b",
+    "experiments/runs/r40c_s4002/grid.jsonl": "e7850908b3858f88e39ca6447fcfb1f3d67adca321464e76e0df6b9aa2ab2d15",
+    "experiments/runs/r40b_corrected/periodic1.npy": "96d486d3b3a527790409790b9f8ddc40aa8a1914eacc245368a836d4906f3130"
+  }
+}

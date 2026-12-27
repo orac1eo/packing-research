@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "frames": 17915,
+    "outside": 521,
+    "nodes": 30036458,
+    "leaves": 12,
+    "caps": 0,
+    "smaller": 0,
+    "below_leader": 0,
+    "patch_pass": 12,
+    "checked": 12,
+    "improved": 1
+  },
+  "nearest": null,
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.948526931599013,
+  "search_wall_s": 298.0265636570002,
+  "search_cpu_s": 205.1270949
+}

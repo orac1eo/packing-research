@@ -1,0 +1,4026 @@
+{
+  "records": [
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05503625308632017,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.001687904913064127,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05486656043437482,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0016879049130641302,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05560394219972469,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0016879049130641302,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 0,
+      "matches_control": true,
+      "angle8_adjustment": 1,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.0542911606739751,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.001687904913064127,
+          "direct_radius": 2.9485269315991314
+        }
+      ],
+      "max_area": 9.999051542623551e-07,
+      "direct_radius": 2.948526931599131,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05282150476731496,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0016879049130641038,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.053587034380336046,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0016879049130641038,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05363875848772814,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0016879049130641038,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.054392788304558494,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0016879049130641038,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.053412739864186536,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.001687904913064107,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05416991393192735,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.001687904913064107,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.054221082176852474,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.001687904913064107,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05496712351638924,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.001687904913064107,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526932599013
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05508787804597783,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0005879048220496701,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.054918344910657536,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0005879048220496732,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.055655040580143,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0005879048220496732,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 0,
+      "matches_control": true,
+      "angle8_adjustment": 1,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05434349345739949,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0005879048220496701,
+          "direct_radius": 2.9485269315991314
+        }
+      ],
+      "max_area": 9.999051542623551e-07,
+      "direct_radius": 2.948526931599131,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05287371163388356,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0005879048220496938,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.0536384961547107,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0005879048220496938,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.053690170684813666,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0005879048220496938,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05444348845917307,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.0005879048220496938,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05346436940485559,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.000587904822049697,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05422082248963043,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.000587904822049697,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05427194273737201,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.000587904822049697,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.05501729440571926,
+      "walls_and_violations": [
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": 0.000587904822049697,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05545773994236442,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.00023071240698993378,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.006725496617951487,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05528934092239064,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0002307124069900137,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.0067254966179514835,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05602115809124049,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0002307124069900137,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.0067254966179514835,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 0,
+      "matches_control": true,
+      "angle8_adjustment": 1,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.054718387156976925,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.00023071240698993378,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.006725496617951487,
+          "direct_radius": 2.9485269315991314
+        }
+      ],
+      "max_area": 9.999051542623551e-07,
+      "direct_radius": 2.948526931599131,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05324851895291172,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.00023071240698990396,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.006725496617951446,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.054007996245689756,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.00023071240698990396,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.006725496617951446,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.054059317577083314,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.00023071240698990396,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.006725496617951446,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.0548075617441575,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.00023071240698990396,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.006725496617951446,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05383506463815552,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0002307124069899839,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.006725496617951443,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.054586380903917216,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0002307124069899839,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.006725496617951443,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.054637159124757854,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0002307124069899839,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.006725496617951443,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05537759540158015,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0002307124069899839,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.006725496617951443,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.0554738926127602,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318120385,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773583,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05530554277583277,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318121184,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773579,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.056037148356968415,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318121184,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773579,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 0,
+      "matches_control": true,
+      "angle8_adjustment": 1,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05473475801680267,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318120385,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773583,
+          "direct_radius": 2.9485269315991314
+        }
+      ],
+      "max_area": 9.999051542623551e-07,
+      "direct_radius": 2.948526931599131,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.053264913683852354,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318121005,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773558,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.054024160498281536,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318121005,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773558,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05407546648869146,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318121005,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773558,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05482349025198304,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318121005,
+          "direct_radius": 2.9485269268100436
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773558,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.053851280798733345,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318121804,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773555,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.0546023739342639,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318121804,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773555,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.0546531372959847,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318121804,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773555,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69,
+        "bodies": [
+          2,
+          5,
+          11
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 9,
+        "reason": "wall",
+        "row": 61
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 15,
+        "reason": "wall",
+        "row": 69
+      },
+      "without_violated": null,
+      "residual": 0.05539335999495567,
+      "walls_and_violations": [
+        {
+          "row": 61,
+          "bodies": [
+            0,
+            2,
+            11
+          ],
+          "slack": -0.0005307124318121804,
+          "direct_radius": 2.948526926810043
+        },
+        {
+          "row": 69,
+          "bodies": [
+            2,
+            5,
+            11
+          ],
+          "slack": -0.007025496642773555,
+          "direct_radius": 2.948526931599131
+        }
+      ],
+      "max_area": 9.999051542618935e-07,
+      "direct_radius": 2.9485269315991305,
+      "branch": 1,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.06313088307336727,
+      "walls_and_violations": [
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": 0.002117275187265701,
+          "direct_radius": 2.948526949815239
+        }
+      ],
+      "max_area": 9.99983207592815e-07,
+      "direct_radius": 2.9485269502683464,
+      "branch": 0,
+      "target": 2.948526951268147
+    },
+    {
+      "tilt": 0,
+      "matches_control": true,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.06341468176430087,
+      "walls_and_violations": [
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": 0.002117275187265701,
+          "direct_radius": 2.948526949815239
+        }
+      ],
+      "max_area": 9.99983207592815e-07,
+      "direct_radius": 2.948526950268346,
+      "branch": 0,
+      "target": 2.948526951268147
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.0635645177514667,
+      "walls_and_violations": [
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": 0.0021172751872657555,
+          "direct_radius": 2.948526949815239
+        }
+      ],
+      "max_area": 1.00707101513553e-06,
+      "direct_radius": 2.948526950268346,
+      "branch": 0,
+      "target": 2.948526951268147
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": null,
+      "without_worst": null,
+      "without_walls": null,
+      "without_pairs": null,
+      "without_violated": null,
+      "residual": 0.06504561670549912,
+      "walls_and_violations": [
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": 0.0021172751872657555,
+          "direct_radius": 2.948526949815239
+        }
+      ],
+      "max_area": 1.00707101513553e-06,
+      "direct_radius": 2.9485269502683464,
+      "branch": 0,
+      "target": 2.948526951268147
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06443296086306148,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.001610389112813358,
+          "direct_radius": 2.948526936417551
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.009711655041409554,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.009406053605460998,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.015574670350120149,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.009955475294675407,
+          "direct_radius": 2.9485269450269245
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.013882905345921806,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.008428916221875337,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.017651859142284565,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.017291879164095653,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.017181312248262207,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.015175335759235516,
+          "direct_radius": 2.9485269494253696
+        }
+      ],
+      "max_area": 9.99983207592815e-07,
+      "direct_radius": 2.9485269502683464,
+      "branch": 0,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 0,
+      "matches_control": true,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06471104937508892,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.001610389112813358,
+          "direct_radius": 2.9485269364175504
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.009711655041409554,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.009406053605460998,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.015574670350120149,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.009955475294675407,
+          "direct_radius": 2.948526945026925
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.013882905345921806,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.008428916221875337,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.017651859142284565,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.017291879164095653,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.017181312248262207,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.015175335759235516,
+          "direct_radius": 2.9485269494253687
+        }
+      ],
+      "max_area": 9.99983207592815e-07,
+      "direct_radius": 2.948526950268346,
+      "branch": 0,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06483472996045916,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.001610389112813415,
+          "direct_radius": 2.9485269364175504
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.00971165504140952,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.009406053605460993,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.015574670350120225,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.009955475294675362,
+          "direct_radius": 2.948526945026925
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.013882905345921842,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.008428916221875452,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.017651859142284555,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.01729187916409566,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.017181312248262273,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.015175335759235497,
+          "direct_radius": 2.9485269494253687
+        }
+      ],
+      "max_area": 1.00707101513553e-06,
+      "direct_radius": 2.948526950268346,
+      "branch": 0,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06628745390092941,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.001610389112813415,
+          "direct_radius": 2.948526936417551
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.00971165504140952,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.009406053605460993,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.015574670350120225,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.009955475294675362,
+          "direct_radius": 2.9485269450269245
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.013882905345921842,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.008428916221875452,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.017651859142284555,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.01729187916409566,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.017181312248262273,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.015175335759235497,
+          "direct_radius": 2.9485269494253696
+        }
+      ],
+      "max_area": 1.00707101513553e-06,
+      "direct_radius": 2.9485269502683464,
+      "branch": 0,
+      "target": 2.948526931499013
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06498443884631115,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.00892379055281451,
+          "direct_radius": 2.948526936417551
+        },
+        {
+          "row": 32,
+          "bodies": [
+            1,
+            0,
+            6
+          ],
+          "slack": -0.0069339628171552845,
+          "direct_radius": 2.948526933994597
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.01702505648141069,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.01671945504546221,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.022888071790121315,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.017268876734676558,
+          "direct_radius": 2.9485269450269245
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.021196306785922974,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.015742317661876504,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.0249652605822857,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.024605280604096825,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 68,
+          "bodies": [
+            2,
+            6,
+            7
+          ],
+          "slack": -0.0030191494968860606,
+          "direct_radius": 2.948526927997508
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.024494713688263413,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 75,
+          "bodies": [
+            4,
+            6,
+            11
+          ],
+          "slack": -0.003108819514064033,
+          "direct_radius": 2.9485269279692985
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.02248873719923669,
+          "direct_radius": 2.9485269494253696
+        }
+      ],
+      "max_area": 9.99983207592815e-07,
+      "direct_radius": 2.9485269502683464,
+      "branch": 0,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 0,
+      "matches_control": true,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06526017742708289,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.00892379055281451,
+          "direct_radius": 2.9485269364175504
+        },
+        {
+          "row": 32,
+          "bodies": [
+            1,
+            0,
+            6
+          ],
+          "slack": -0.0069339628171552845,
+          "direct_radius": 2.948526933994597
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.01702505648141069,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.01671945504546221,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.022888071790121315,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.017268876734676558,
+          "direct_radius": 2.948526945026925
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.021196306785922974,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.015742317661876504,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.0249652605822857,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.024605280604096825,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 68,
+          "bodies": [
+            2,
+            6,
+            7
+          ],
+          "slack": -0.0030191494968860606,
+          "direct_radius": 2.948526927997508
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.024494713688263413,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 75,
+          "bodies": [
+            4,
+            6,
+            11
+          ],
+          "slack": -0.003108819514064033,
+          "direct_radius": 2.9485269279692985
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.02248873719923669,
+          "direct_radius": 2.9485269494253687
+        }
+      ],
+      "max_area": 9.99983207592815e-07,
+      "direct_radius": 2.948526950268346,
+      "branch": 0,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06537432099060896,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.008923790552814436,
+          "direct_radius": 2.9485269364175504
+        },
+        {
+          "row": 32,
+          "bodies": [
+            1,
+            0,
+            6
+          ],
+          "slack": -0.006933962817155169,
+          "direct_radius": 2.948526933994597
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.017025056481410762,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.016719455045462243,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.0228880717901213,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.017268876734676683,
+          "direct_radius": 2.948526945026925
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.021196306785922863,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.0157423176618764,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.02496526058228564,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.024605280604096762,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 68,
+          "bodies": [
+            2,
+            6,
+            7
+          ],
+          "slack": -0.003019149496885979,
+          "direct_radius": 2.948526927997508
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.024494713688263316,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 75,
+          "bodies": [
+            4,
+            6,
+            11
+          ],
+          "slack": -0.00310881951406404,
+          "direct_radius": 2.9485269279692985
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.022488737199236726,
+          "direct_radius": 2.9485269494253687
+        }
+      ],
+      "max_area": 1.00707101513553e-06,
+      "direct_radius": 2.948526950268346,
+      "branch": 0,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06681531396772268,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.008923790552814436,
+          "direct_radius": 2.948526936417551
+        },
+        {
+          "row": 32,
+          "bodies": [
+            1,
+            0,
+            6
+          ],
+          "slack": -0.006933962817155169,
+          "direct_radius": 2.948526933994597
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.017025056481410762,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.016719455045462243,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.0228880717901213,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.017268876734676683,
+          "direct_radius": 2.9485269450269245
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.021196306785922863,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.0157423176618764,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.02496526058228564,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.024605280604096762,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 68,
+          "bodies": [
+            2,
+            6,
+            7
+          ],
+          "slack": -0.003019149496885979,
+          "direct_radius": 2.948526927997508
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.024494713688263316,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 75,
+          "bodies": [
+            4,
+            6,
+            11
+          ],
+          "slack": -0.00310881951406404,
+          "direct_radius": 2.9485269279692985
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.022488737199236726,
+          "direct_radius": 2.9485269494253696
+        }
+      ],
+      "max_area": 1.00707101513553e-06,
+      "direct_radius": 2.9485269502683464,
+      "branch": 0,
+      "target": 2.9485269241856114
+    },
+    {
+      "tilt": 0,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.0650078411554387,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.009223790577636599,
+          "direct_radius": 2.948526936417551
+        },
+        {
+          "row": 32,
+          "bodies": [
+            1,
+            0,
+            6
+          ],
+          "slack": -0.007233962841977368,
+          "direct_radius": 2.948526933994597
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.01732505650623278,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.017019455070284295,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.02318807181494355,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.01756887675949863,
+          "direct_radius": 2.9485269450269245
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.02149630681074501,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.016042317686698566,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.02526526060710784,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.024905280628918884,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 68,
+          "bodies": [
+            2,
+            6,
+            7
+          ],
+          "slack": -0.0033191495217081233,
+          "direct_radius": 2.948526927997508
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.024794713713085566,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 75,
+          "bodies": [
+            4,
+            6,
+            11
+          ],
+          "slack": -0.003408819538886218,
+          "direct_radius": 2.9485269279692985
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.02278873722405869,
+          "direct_radius": 2.9485269494253696
+        }
+      ],
+      "max_area": 9.99983207592815e-07,
+      "direct_radius": 2.9485269502683464,
+      "branch": 0,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 0,
+      "matches_control": true,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06528348089168604,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.009223790577636599,
+          "direct_radius": 2.9485269364175504
+        },
+        {
+          "row": 32,
+          "bodies": [
+            1,
+            0,
+            6
+          ],
+          "slack": -0.007233962841977368,
+          "direct_radius": 2.948526933994597
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.01732505650623278,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.017019455070284295,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.02318807181494355,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.01756887675949863,
+          "direct_radius": 2.948526945026925
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.02149630681074501,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.016042317686698566,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.02526526060710784,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.024905280628918884,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 68,
+          "bodies": [
+            2,
+            6,
+            7
+          ],
+          "slack": -0.0033191495217081233,
+          "direct_radius": 2.948526927997508
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.024794713713085566,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 75,
+          "bodies": [
+            4,
+            6,
+            11
+          ],
+          "slack": -0.003408819538886218,
+          "direct_radius": 2.9485269279692985
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.02278873722405869,
+          "direct_radius": 2.9485269494253687
+        }
+      ],
+      "max_area": 9.99983207592815e-07,
+      "direct_radius": 2.948526950268346,
+      "branch": 0,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06539723527787727,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.009223790577636663,
+          "direct_radius": 2.9485269364175504
+        },
+        {
+          "row": 32,
+          "bodies": [
+            1,
+            0,
+            6
+          ],
+          "slack": -0.007233962841977455,
+          "direct_radius": 2.948526933994597
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.017325056506232794,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.01701945507028426,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.023188071814943412,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.017568876759498614,
+          "direct_radius": 2.948526945026925
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.02149630681074506,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.01604231768669864,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.025265260607107792,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.02490528062891888,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 68,
+          "bodies": [
+            2,
+            6,
+            7
+          ],
+          "slack": -0.003319149521708129,
+          "direct_radius": 2.948526927997508
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.024794713713085496,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 75,
+          "bodies": [
+            4,
+            6,
+            11
+          ],
+          "slack": -0.0034088195388861445,
+          "direct_radius": 2.9485269279692985
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.02278873722405869,
+          "direct_radius": 2.9485269494253687
+        }
+      ],
+      "max_area": 1.00707101513553e-06,
+      "direct_radius": 2.948526950268346,
+      "branch": 0,
+      "target": 2.9485269238856113
+    },
+    {
+      "tilt": 1,
+      "matches_control": false,
+      "angle8_adjustment": 0,
+      "first": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40,
+        "bodies": [
+          1,
+          4,
+          6
+        ]
+      },
+      "without_worst": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_walls": null,
+      "without_pairs": {
+        "remaining_variables": 18,
+        "reason": "wall",
+        "row": 40
+      },
+      "without_violated": null,
+      "residual": 0.06683773423457903,
+      "walls_and_violations": [
+        {
+          "row": 31,
+          "bodies": [
+            1,
+            0,
+            5
+          ],
+          "slack": -0.009223790577636663,
+          "direct_radius": 2.948526936417551
+        },
+        {
+          "row": 32,
+          "bodies": [
+            1,
+            0,
+            6
+          ],
+          "slack": -0.007233962841977455,
+          "direct_radius": 2.948526933994597
+        },
+        {
+          "row": 36,
+          "bodies": [
+            1,
+            2,
+            5
+          ],
+          "slack": -0.017325056506232794,
+          "direct_radius": 2.9485269445030884
+        },
+        {
+          "row": 39,
+          "bodies": [
+            1,
+            4,
+            5
+          ],
+          "slack": -0.01701945507028426,
+          "direct_radius": 2.948526943824695
+        },
+        {
+          "row": 40,
+          "bodies": [
+            1,
+            4,
+            6
+          ],
+          "slack": -0.023188071814943412,
+          "direct_radius": 2.9485269477470384
+        },
+        {
+          "row": 43,
+          "bodies": [
+            1,
+            5,
+            8
+          ],
+          "slack": -0.017568876759498614,
+          "direct_radius": 2.9485269450269245
+        },
+        {
+          "row": 59,
+          "bodies": [
+            0,
+            2,
+            6
+          ],
+          "slack": -0.02149630681074506,
+          "direct_radius": 2.948526946754892
+        },
+        {
+          "row": 62,
+          "bodies": [
+            0,
+            6,
+            8
+          ],
+          "slack": -0.01604231768669864,
+          "direct_radius": 2.948526942124368
+        },
+        {
+          "row": 65,
+          "bodies": [
+            2,
+            4,
+            6
+          ],
+          "slack": -0.025265260607107792,
+          "direct_radius": 2.948526949815239
+        },
+        {
+          "row": 66,
+          "bodies": [
+            2,
+            5,
+            6
+          ],
+          "slack": -0.02490528062891888,
+          "direct_radius": 2.9485269502683473
+        },
+        {
+          "row": 68,
+          "bodies": [
+            2,
+            6,
+            7
+          ],
+          "slack": -0.003319149521708129,
+          "direct_radius": 2.948526927997508
+        },
+        {
+          "row": 74,
+          "bodies": [
+            4,
+            6,
+            8
+          ],
+          "slack": -0.024794713713085496,
+          "direct_radius": 2.94852694935082
+        },
+        {
+          "row": 75,
+          "bodies": [
+            4,
+            6,
+            11
+          ],
+          "slack": -0.0034088195388861445,
+          "direct_radius": 2.9485269279692985
+        },
+        {
+          "row": 79,
+          "bodies": [
+            5,
+            6,
+            8
+          ],
+          "slack": -0.02278873722405869,
+          "direct_radius": 2.9485269494253696
+        }
+      ],
+      "max_area": 1.00707101513553e-06,
+      "direct_radius": 2.9485269502683464,
+      "branch": 0,
+      "target": 2.9485269238856113
+    }
+  ],
+  "cpu_s": 5.418487,
+  "wall_s": 5.6460915400002705
+}

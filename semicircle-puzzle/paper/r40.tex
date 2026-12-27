@@ -1,0 +1,100 @@
+\subsection{Slack volume, directional support and an exact tie}
+\label{sec:volume40}
+
+\paragraph{A conditional volume formula.}
+Fix a printed core, one opposed angle difference for bodies 0 and 3,
+and a translation minimizing the weighted slack at the five fixed
+walls. We measure distances in grid steps. Removing six fixed contacts
+and five fixed walls leaves 30 inequalities in 31 integer coordinates.
+For ranking only, let $x\in\mathbb R^{31}$ be the corresponding
+continuous displacement. Write $P=I-\mathbf1\mathbf1^\top/30$
+for projection onto the zero-sum hyperplane, $W$ for the diagonal
+stress weights and $A$ for the remaining constraint matrix.
+With $S$ the sum of the weighted linear slacks at the reference,
+use the following approximation to the slack vector:
+\[
+ y=P W(b-Ax),\qquad
+ u=Fx,\qquad
+ s=y+\tfrac{1}{30}(S-\|u\|^2)\mathbf1 .
+\]
+Constant offsets can be absorbed in the coordinates. The two rows of
+$F$ express the fitted total quadratic cost in the soft directions
+as a squared norm. The model distributes this cost equally across
+weighted slacks. The actual search retains individual pair corrections.
+
+Let $J$ be the product of the 31 singular values of the stacked map
+$(-PWA,F)$, with $J>0$. The volume in $x$ for which every $s_i\ge0$
+is exactly
+\[
+             V(S)=\frac{\pi\sqrt{30}}{30!\,J}\max(S,0)^{30}.
+\]
+Indeed, at fixed $u$ the allowed $y$ form a translated simplex of
+side parameter $a=S-\|u\|^2$. For $a\ge0$ its 29-dimensional volume
+is $\sqrt{30}\,a^{29}/29!$, since eliminating the last coordinate
+gives a Gram determinant of 30. Integrating in polar coordinates
+with area element $\pi\,d(\|u\|^2)$ and dividing by $J$ gives the
+formula. For example, reducing positive slack by ten percent leaves
+only $0.9^{30}\simeq0.0424$ of this model volume.
+
+\paragraph{The role of integer phases.}
+For a uniform point of this model, the 30 slacks and $\|u\|^2$
+divided by $S>0$ are uniform on the unit simplex. Hence
+$\operatorname{Cov}(y)=S^2P/(31\cdot32)$ and
+$\operatorname{Cov}(u)=SI_2/62$. Pull these covariances back to
+the printed lattice. For an integer linear form with mean $\mu$
+and variance $v$, approximate its density at integer values by
+\[
+ 1+2e^{-2\pi^2v}\cos(2\pi\mu)+2e^{-8\pi^2v}\cos(4\pi\mu).
+\]
+This truncates the Fourier series of a wrapped normal. We multiply
+the positive, floored factors on a reduced dual basis and weight
+by $V(S)$. Both Gaussianity and independence are heuristics.
+
+On 536,166 previously generated assignments, the five historical
+improvements on the established graph moved from ranks
+5,146, 18,011, 24,852, 36,919 and 56,298 to
+3,706, 8,976, 1,137, 4,815 and 11,432.
+The alternate control improved from 1,774 to 1,424
+on its own graph. The two wider searches on each graph produced no
+leaf in either matched prefix of 1,500 assignments.
+In six main searches we obtained twelve leaves in 128,786 visits.
+All came from the established orientation $2.137960$. A separate
+replay missed one of six controls under both window widths. Allowing
+the third ranked tilt recovered it.
+
+\paragraph{Which inequalities eliminate the old solution?}
+In the released search, the twelve paths first failed the wall
+triple $(2,5,11)$ at the leading target. Removing that row exposed
+$(0,2,11)$. Removing both let all twelve pass. For a radial arc
+let $p_i$ be its center and $r_i=1$. For a diameter endpoint take
+$p_i$ equal to that endpoint and $r_i=0$. If $n_i$ are unit vectors
+with $p_i+r_i n_i$ in each body and nonnegative weights sum to one
+with $\sum_i w_i n_i=0$, projection gives
+$R\ge\sum_i w_i(n_i^\top p_i+r_i)$. To update a triple's normals
+use $n_i=(p_i-o)/\|p_i-o\|$ after one Newton step for equal distances
+from $o$. Check arc membership and rebalance the weights.
+On eight saved grids the largest absolute discrepancy from a
+numerical enclosing radius decreased from $2.84\times10^{-9}$ to
+$5.69\times10^{-14}$. This observation is specific to these grids.
+
+\paragraph{A smaller printed score with identical geometric radius.}
+Four of the twelve leaves scored $2.9485269315990124$ under the
+pinned evaluator. The public validation endpoint agreed on the saved
+file. Its relative centers match round 15. Only angles 3 and 7
+change, by $-10^{-6}$ radians each. Both true radii equal
+\[
+  1+\sqrt{\frac{152035219761542931325720762153912453}
+                     {40043440132205539351520450000000000}} .
+\]
+To verify this equality, compute the circumcenter of centers
+$2,5,11$ using rational arithmetic. Positive barycentric coordinates
+balance the radial normals. The radial points lie on their respective
+arcs, so the projection bound gives one plus the circumradius.
+All other full disks fit except the disk of body 1. Its outward
+radial direction lies outside its arc and both endpoints fit.
+The checks use Taylor polynomials of degree 27 for sine and cosine
+with remainder at most $|t|^{28}/28!$. Thus the score changed by
+one binary64 step with no decrease in geometric radius. This proves
+containment only. Both grids have positive intersection area.
+The verifier and replay commands are in
+\texttt{experiments/r40/README.md}.

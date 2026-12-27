@@ -1,0 +1,11 @@
+{
+  "best": 2.948526931599013,
+  "counts": {
+    "frames": 20001,
+    "outside": 734,
+    "nodes": 30139311,
+    "leaves": 0,
+    "caps": 0
+  },
+  "nearest": null
+}

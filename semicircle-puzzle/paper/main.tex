@@ -9,7 +9,7 @@
 
 \title{Computational Search for Dense Packings of Fifteen Unit Semicircles in a Circle}
 \author{Semicircle Packing Research Project}
-\date{20 December 2026}
+\date{27 December 2026}
 
 \begin{document}
 \maketitle
@@ -30,7 +30,7 @@ the Paradigm challenge rules, which permit small polygon intersections,
 a conditional mobility bound identifies five centers that barely move
 under infinitesimal flexes. Joint integer correction of the other
 poses gave an accepted radius of $2.948526931599013$, second among
-50 entries on 20 December 2026. In the exact polygon model we
+50 entries on 20 December 2026. A later validated grid scores one floating-point step lower with provably equal true radius. In the exact polygon model we
 exclude a true enclosing radius at most $2.94852693159900$ for all
 $7^{45}$ grid changes of up to three steps per coordinate. Converting angles to signed
 principal values before a second rounding reproduced the server's
@@ -564,6 +564,7 @@ not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Repor
 \input{r35}
 \input{r37}
 \input{r39}
+\input{r40}
 
 \section{Discussion and limitations}\label{sec:discussion}
 
@@ -626,7 +627,7 @@ The ledger \texttt{experiments/results.tsv} lists every run with its seed, budge
 time, official radius, validity, strict status, candidate hash and outcome.  The two round-1
 candidates carry submission identifiers \StrictSubmissionId{} and \OfficialSubmissionId{} in
 \texttt{experiments/submissions/}.  The latest checks and search commands appear in
-Sections~\ref{sec:twelve}--\ref{sec:release39}.
+Sections~\ref{sec:twelve}--\ref{sec:volume40}.
 
 \begingroup\small
 \begin{thebibliography}{9}
