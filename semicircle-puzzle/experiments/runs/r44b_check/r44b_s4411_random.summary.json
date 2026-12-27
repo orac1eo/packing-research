@@ -1,0 +1,63 @@
+{
+  "screen": [
+    {
+      "step": 505,
+      "soft": 2.964224410619622,
+      "radius": 2.963933428125608,
+      "clearance": 1.9999723654962054e-08,
+      "contacts": 30,
+      "matches": [],
+      "fit": "Optimization terminated successfully"
+    },
+    {
+      "step": 501,
+      "soft": 2.964985223975369,
+      "radius": 2.9639334281236707,
+      "clearance": 1.999997049132445e-08,
+      "contacts": 30,
+      "matches": [],
+      "fit": "Optimization terminated successfully"
+    },
+    {
+      "step": 506,
+      "soft": 2.966070474127838,
+      "radius": 2.9639334281241774,
+      "clearance": 1.9999828904104788e-08,
+      "contacts": 30,
+      "matches": [],
+      "fit": "Optimization terminated successfully"
+    },
+    {
+      "step": 499,
+      "soft": 2.969135478180512,
+      "radius": 2.9639334281237555,
+      "clearance": 1.9999953693172756e-08,
+      "contacts": 30,
+      "matches": [],
+      "fit": "Optimization terminated successfully"
+    }
+  ],
+  "projection": [
+    {
+      "step": 0,
+      "max_polygon_area": 9.379911833293459e-07,
+      "fit": "Optimization terminated successfully"
+    }
+  ],
+  "strict_radius": 2.9639334281236707,
+  "matches": [],
+  "printed": {
+    "valid": true,
+    "score": 2.963759141419656,
+    "mec": [
+      -5.557048675679205e-09,
+      -7.92716006823734e-08,
+      2.963759141419656
+    ],
+    "errors": [],
+    "candidate_sha256": "8fd3e35e1ce967c34ce42453bed3f2405e236bd9b28a17b4de0fea8fb3088127",
+    "stderr": "",
+    "strict_shape_status": "overlapping"
+  },
+  "cpu_s": 28.68730940000001
+}

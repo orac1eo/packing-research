@@ -1,0 +1,150 @@
+{
+  "records": [
+    {
+      "seed": 4431,
+      "model": "Shell",
+      "case": "prefix",
+      "tasks": 192,
+      "nodes": 895889,
+      "leaves": 0,
+      "caps": 0
+    },
+    {
+      "seed": 4431,
+      "model": "Floating",
+      "case": "prefix",
+      "tasks": 192,
+      "nodes": 1592101,
+      "leaves": 0,
+      "caps": 0
+    },
+    {
+      "seed": 4431,
+      "model": "Shell",
+      "case": "control",
+      "tasks": 7,
+      "nodes": 29992,
+      "leaves": 66,
+      "caps": 0
+    },
+    {
+      "seed": 4431,
+      "model": "Floating",
+      "case": "control",
+      "tasks": 7,
+      "nodes": 62530,
+      "leaves": 66,
+      "caps": 0
+    },
+    {
+      "seed": 4432,
+      "model": "Shell",
+      "case": "prefix",
+      "tasks": 192,
+      "nodes": 956079,
+      "leaves": 0,
+      "caps": 0
+    },
+    {
+      "seed": 4432,
+      "model": "Floating",
+      "case": "prefix",
+      "tasks": 192,
+      "nodes": 1769547,
+      "leaves": 0,
+      "caps": 0
+    },
+    {
+      "seed": 4432,
+      "model": "Shell",
+      "case": "control",
+      "tasks": 2,
+      "nodes": 15190,
+      "leaves": 12,
+      "caps": 0
+    },
+    {
+      "seed": 4432,
+      "model": "Floating",
+      "case": "control",
+      "tasks": 2,
+      "nodes": 13332,
+      "leaves": 12,
+      "caps": 0
+    },
+    {
+      "seed": 4433,
+      "model": "Shell",
+      "case": "prefix",
+      "tasks": 192,
+      "nodes": 171583,
+      "leaves": 0,
+      "caps": 0
+    },
+    {
+      "seed": 4433,
+      "model": "Floating",
+      "case": "prefix",
+      "tasks": 192,
+      "nodes": 299036,
+      "leaves": 0,
+      "caps": 0
+    },
+    {
+      "seed": 4433,
+      "model": "Shell",
+      "case": "control",
+      "tasks": 7,
+      "nodes": 8488,
+      "leaves": 66,
+      "caps": 0
+    },
+    {
+      "seed": 4433,
+      "model": "Floating",
+      "case": "control",
+      "tasks": 7,
+      "nodes": 16375,
+      "leaves": 66,
+      "caps": 0
+    },
+    {
+      "seed": 4434,
+      "model": "Shell",
+      "case": "prefix",
+      "tasks": 192,
+      "nodes": 205618,
+      "leaves": 0,
+      "caps": 0
+    },
+    {
+      "seed": 4434,
+      "model": "Floating",
+      "case": "prefix",
+      "tasks": 192,
+      "nodes": 357042,
+      "leaves": 0,
+      "caps": 0
+    },
+    {
+      "seed": 4434,
+      "model": "Shell",
+      "case": "control",
+      "tasks": 2,
+      "nodes": 4626,
+      "leaves": 12,
+      "caps": 0
+    },
+    {
+      "seed": 4434,
+      "model": "Floating",
+      "case": "control",
+      "tasks": 2,
+      "nodes": 5453,
+      "leaves": 12,
+      "caps": 0
+    }
+  ],
+  "cpu_s": 48.572515499999994,
+  "wall_s": 116.81417301199872
+}

@@ -1,0 +1,81 @@
+{
+  "screen": [
+    {
+      "step": 284,
+      "soft": 2.9701130022550815,
+      "radius": 2.9692602204439402,
+      "clearance": 1.999967656114092e-08,
+      "contacts": 30,
+      "matches": [],
+      "fit": "Optimization terminated successfully"
+    },
+    {
+      "step": 250,
+      "soft": 2.970127168607575,
+      "radius": 2.970054561189769,
+      "clearance": 1.9999673221318584e-08,
+      "contacts": 29,
+      "matches": [],
+      "fit": "Optimization terminated successfully"
+    },
+    {
+      "step": 282,
+      "soft": 2.9703955637570054,
+      "radius": 2.9692602204417846,
+      "clearance": 1.9999625483656312e-08,
+      "contacts": 30,
+      "matches": [],
+      "fit": "Optimization terminated successfully"
+    },
+    {
+      "step": 238,
+      "soft": 2.970683658422238,
+      "radius": 2.970515606978226,
+      "clearance": 1.9999642212360486e-08,
+      "contacts": 29,
+      "matches": [],
+      "fit": "Optimization terminated successfully"
+    },
+    {
+      "step": 247,
+      "soft": 2.9718294809513006,
+      "radius": 2.9700545611897335,
+      "clearance": 1.9999688611622e-08,
+      "contacts": 29,
+      "matches": [],
+      "fit": "Optimization terminated successfully"
+    },
+    {
+      "step": 228,
+      "soft": 2.9723043631109594,
+      "radius": 2.9705156069780894,
+      "clearance": 1.9999908676606726e-08,
+      "contacts": 29,
+      "matches": [],
+      "fit": "Optimization terminated successfully"
+    }
+  ],
+  "projection": [
+    {
+      "step": 0,
+      "max_polygon_area": 9.395988768632102e-07,
+      "fit": "Optimization terminated successfully"
+    }
+  ],
+  "strict_radius": 2.9692602204417846,
+  "matches": [],
+  "printed": {
+    "valid": true,
+    "score": 2.969010069383003,
+    "mec": [
+      2.936039964875519e-07,
+      -2.6142307660273526e-07,
+      2.969010069383003
+    ],
+    "errors": [],
+    "candidate_sha256": "a764c1579dd6f2e3827a559fc513df709ea78b2e47832bdbc24920a2164b83e9",
+    "stderr": "",
+    "strict_shape_status": "overlapping"
+  },
+  "cpu_s": 22.326410699999997
+}

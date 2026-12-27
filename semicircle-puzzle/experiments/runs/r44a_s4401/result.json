@@ -1,0 +1,24 @@
+{
+  "status": "failed",
+  "error": "No refined state passed both the distance and clearance gates. Empty selector raised ValueError.",
+  "search_cpu_s": null,
+  "search_wall_s": null,
+  "charged_wall_s": 300,
+  "stats": {
+    "2": {
+      "cells": 256,
+      "nodes": 22294,
+      "hits": 240,
+      "unique": 31,
+      "queue": 169
+    },
+    "4": {
+      "cells": 63232,
+      "nodes": 115593913,
+      "hits": 62480,
+      "unique": 2181,
+      "queue": 12055
+    }
+  },
+  "trials": 88
+}

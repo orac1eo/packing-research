@@ -1,7 +1,7 @@
 # Research plan: packing 15 unit semicircles in a circle
 
-Forty-three rounds are archived as of December 27, 2026. The
-[round 43 report](experiments/round43_report.md) records the accepted
+Forty-four rounds are archived as of December 27, 2026. The
+[round 44 report](experiments/round44_report.md) records the accepted
 score of 2.9485269315990124, rank 2 of 52, and certified strict bounds
 of 2.834 < R* ≤ 2.948680774624. Use [the preflight workflow](README.md#compare-validation-paths)
 for server comparisons. Earlier working notes retain historical hypotheses.
@@ -114,6 +114,9 @@ Use small typed functions, explicit units and angle conventions, deterministic r
 
 ## 7. Paper plan and claim discipline
 
+Manuscript work is paused after round 43 until official first place.
+Keep the experimental records and provenance current.
+
 Working title: **Computational Search for Dense Packings of Fifteen Unit Semicircles in a Circle**.
 
 1. Abstract: numerical upper bound, validation standard, search budget, and main insight.
@@ -132,5 +135,5 @@ Use the words **construction** and **upper bound** for a validated candidate. A 
 1. Read the agent instructions and verify the locked environment, pinned upstream tests, baseline, and published candidate.
 2. Audit the published candidate's actual overlap and contact geometry, then predeclare round 1 hypotheses and budgets.
 3. Execute the bounded pilot sequence in `program.md`; preserve every result and report the round to the user.
-4. Continue evidence-led rounds, independently verify the best original candidate, and write the English paper.
+4. Continue evidence-led rounds, independently verify the best original candidate, and resume the English paper once first place is confirmed.
 5. Submit the independently generated final candidate if the user-provided Paradigm credential and official API are available; record the result without exposing the key. Never submit the attributed public witness as a new result.

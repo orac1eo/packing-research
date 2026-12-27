@@ -1,0 +1,304 @@
+{
+  "methods": {
+    "experiments/runs/r44b_s4411/fan.json": {
+      "screen": [
+        {
+          "step": 427,
+          "soft": 2.969115729910008,
+          "radius": 2.969097262707925,
+          "clearance": 1.9999987394440304e-08,
+          "contacts": 29,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 438,
+          "soft": 2.9696423003038204,
+          "radius": 2.9690972626955956,
+          "clearance": 1.9999928993994756e-08,
+          "contacts": 29,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 455,
+          "soft": 2.970085808557391,
+          "radius": 2.969097262695467,
+          "clearance": 1.999998393364998e-08,
+          "contacts": 29,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        }
+      ],
+      "projection": [
+        {
+          "step": 0,
+          "max_polygon_area": 9.372876451080166e-07,
+          "fit": "Optimization terminated successfully"
+        }
+      ],
+      "strict_radius": 2.969097262695467,
+      "matches": [],
+      "printed": {
+        "valid": true,
+        "score": 2.968885579851128,
+        "mec": [
+          -5.362261873839023e-08,
+          1.3588419698365076e-07,
+          2.968885579851128
+        ],
+        "errors": [],
+        "candidate_sha256": "d2f3fa37dd2f752ed6a14dab02abf918099ae5a84e92d652d83c37cddeab3ae7",
+        "stderr": "",
+        "strict_shape_status": "overlapping"
+      },
+      "cpu_s": 34.969933999999995
+    },
+    "experiments/runs/r44b_s4411/random.json": {
+      "screen": [
+        {
+          "step": 505,
+          "soft": 2.964224410619622,
+          "radius": 2.963933428125608,
+          "clearance": 1.9999723654962054e-08,
+          "contacts": 30,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 501,
+          "soft": 2.964985223975369,
+          "radius": 2.9639334281236707,
+          "clearance": 1.999997049132445e-08,
+          "contacts": 30,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 506,
+          "soft": 2.966070474127838,
+          "radius": 2.9639334281241774,
+          "clearance": 1.9999828904104788e-08,
+          "contacts": 30,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 499,
+          "soft": 2.969135478180512,
+          "radius": 2.9639334281237555,
+          "clearance": 1.9999953693172756e-08,
+          "contacts": 30,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        }
+      ],
+      "projection": [
+        {
+          "step": 0,
+          "max_polygon_area": 9.379911833293459e-07,
+          "fit": "Optimization terminated successfully"
+        }
+      ],
+      "strict_radius": 2.9639334281236707,
+      "matches": [],
+      "printed": {
+        "valid": true,
+        "score": 2.963759141419656,
+        "mec": [
+          -5.557048675679205e-09,
+          -7.92716006823734e-08,
+          2.963759141419656
+        ],
+        "errors": [],
+        "candidate_sha256": "8fd3e35e1ce967c34ce42453bed3f2405e236bd9b28a17b4de0fea8fb3088127",
+        "stderr": "",
+        "strict_shape_status": "overlapping"
+      },
+      "cpu_s": 28.68730940000001
+    },
+    "experiments/runs/r44b_s4412/fan.json": {
+      "screen": [
+        {
+          "step": 937,
+          "soft": 2.961817127888516,
+          "radius": 2.962007293611864,
+          "clearance": 1.9999761019803482e-08,
+          "contacts": 30,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 437,
+          "soft": 2.963255431030229,
+          "radius": 2.963498993365684,
+          "clearance": 1.9999826289309716e-08,
+          "contacts": 29,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 1016,
+          "soft": 2.9637889017187335,
+          "radius": 2.9624743502336983,
+          "clearance": 1.9999181340401184e-08,
+          "contacts": 28,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 1012,
+          "soft": 2.963960654052516,
+          "radius": 2.9624743502244524,
+          "clearance": 1.9999862580433697e-08,
+          "contacts": 28,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 957,
+          "soft": 2.9648100751263606,
+          "radius": 2.96403080352739,
+          "clearance": 1.9999882587710375e-08,
+          "contacts": 29,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        }
+      ],
+      "projection": [
+        {
+          "step": 0,
+          "max_polygon_area": 9.359369818061995e-07,
+          "fit": "Optimization terminated successfully"
+        }
+      ],
+      "strict_radius": 2.962007293611864,
+      "matches": [],
+      "printed": {
+        "valid": true,
+        "score": 2.9618341416103844,
+        "mec": [
+          2.2295095744811738e-07,
+          -3.033591608723955e-07,
+          2.9618341416103844
+        ],
+        "errors": [],
+        "candidate_sha256": "2841bd67bfcfd6a105dba946c85f075e86473c2f741b227be5ed2d51642708ee",
+        "stderr": "",
+        "strict_shape_status": "overlapping"
+      },
+      "cpu_s": 26.63848519999999
+    },
+    "experiments/runs/r44b_s4412/random.json": {
+      "screen": [
+        {
+          "step": 284,
+          "soft": 2.9701130022550815,
+          "radius": 2.9692602204439402,
+          "clearance": 1.999967656114092e-08,
+          "contacts": 30,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 250,
+          "soft": 2.970127168607575,
+          "radius": 2.970054561189769,
+          "clearance": 1.9999673221318584e-08,
+          "contacts": 29,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 282,
+          "soft": 2.9703955637570054,
+          "radius": 2.9692602204417846,
+          "clearance": 1.9999625483656312e-08,
+          "contacts": 30,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 238,
+          "soft": 2.970683658422238,
+          "radius": 2.970515606978226,
+          "clearance": 1.9999642212360486e-08,
+          "contacts": 29,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 247,
+          "soft": 2.9718294809513006,
+          "radius": 2.9700545611897335,
+          "clearance": 1.9999688611622e-08,
+          "contacts": 29,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        },
+        {
+          "step": 228,
+          "soft": 2.9723043631109594,
+          "radius": 2.9705156069780894,
+          "clearance": 1.9999908676606726e-08,
+          "contacts": 29,
+          "matches": [],
+          "fit": "Optimization terminated successfully"
+        }
+      ],
+      "projection": [
+        {
+          "step": 0,
+          "max_polygon_area": 9.395988768632102e-07,
+          "fit": "Optimization terminated successfully"
+        }
+      ],
+      "strict_radius": 2.9692602204417846,
+      "matches": [],
+      "printed": {
+        "valid": true,
+        "score": 2.969010069383003,
+        "mec": [
+          2.936039964875519e-07,
+          -2.6142307660273526e-07,
+          2.969010069383003
+        ],
+        "errors": [],
+        "candidate_sha256": "a764c1579dd6f2e3827a559fc513df709ea78b2e47832bdbc24920a2164b83e9",
+        "stderr": "",
+        "strict_shape_status": "overlapping"
+      },
+      "cpu_s": 22.326410699999997
+    }
+  },
+  "blocks": {
+    "r44b_s4411": {
+      "complete_pairs": 4,
+      "fan_wins": 2,
+      "median_soft": [
+        2.984574426356261,
+        2.990194325336644
+      ],
+      "fan_initial_wins": 2,
+      "median_initial": [
+        3.031186078387943,
+        3.0464091594597447
+      ]
+    },
+    "r44b_s4412": {
+      "complete_pairs": 4,
+      "fan_wins": 2,
+      "median_soft": [
+        2.9673951822616917,
+        2.974094280776168
+      ],
+      "fan_initial_wins": 3,
+      "median_initial": [
+        3.034359978352674,
+        3.054025324824499
+      ]
+    }
+  },
+  "cpu_s": 112.7308531,
+  "wall_s": 165.69060361799893
+}

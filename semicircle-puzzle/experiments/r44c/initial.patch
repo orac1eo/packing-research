@@ -1,0 +1,9 @@
+--- current
++++ original
+@@ -10 +9,0 @@
+-from r44c.search import SOURCES, base, library, save
+@@ -11,0 +11 @@
++from r44c.search import SOURCES, base, library, save
+@@ -84 +84 @@
+-        "reused": sum(len({j // (2 * n) for j in q}) < 15 for q in solutions),
++        "reused": sum(len(set(j // (2 * n) for j in q)) < 15 for q in solutions),

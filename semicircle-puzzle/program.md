@@ -1,6 +1,10 @@
 # MiniMax M4 AutoResearch Program
 
-This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. Rounds 1 through 43 are archived. Read the [latest report](experiments/round43_report.md) before declaring a new round.
+This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. Rounds 1 through 44 are archived. Read the [latest report](experiments/round44_report.md) before declaring a new round.
+
+The user has prioritized reaching first place on the official leaderboard.
+Defer writing, editing and rebuilding the paper until first place is
+confirmed. Continue recording reproducible runs and short round reports.
 
 ## Objective and fixed evaluator
 
@@ -34,4 +38,4 @@ Round 1 began by reproducing the baseline and public witness, auditing the publi
 
 ## Final gate
 
-When gains plateau across two rounds or the declared compute budget is exhausted, independently revalidate the best original candidate from a clean environment, create a plot, complete the English paper, and submit automatically if the conditions in `AGENTS.md` are met. Report the exact API outcome. If no original valid candidate is found, report that result and do not submit the attributed public witness as your own work.
+When gains plateau across two rounds or the declared compute budget is exhausted, independently revalidate the best original candidate from a clean environment, preserve the validation record and submit automatically if the conditions in `AGENTS.md` are met. Report the exact API outcome. If no original valid candidate is found, report that result and do not submit the attributed public witness as your own work.

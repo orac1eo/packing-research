@@ -1,0 +1,23 @@
+{
+  "hypothesis": "An infeasible first cut can lead to a different competitive packing after a second cut.",
+  "method": "Four-label pair search, then free L-BFGS and augmented Lagrangian",
+  "seed": 4401,
+  "created_utc": "2026-12-27T17:34:48+00:00",
+  "threads": 1,
+  "budget_s": 300,
+  "angles": 256,
+  "squared_cap": 0.52,
+  "first_required_penetration": 0.025,
+  "minimum_changed": 3,
+  "anchor": 0,
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "sources": {
+    "experiments/r44/actions.cpp": "3675205dbb11e4fbb2a2a9c2c3bdcc64ef4c8ec79abc1244c566141b2ece96cc",
+    "experiments/r44/actions44.py": "89ea98170fcd5091786c9faa0640a91eb6042303ccdf393d8b6e4cb5b442d9f7",
+    "experiments/r44/joint44.py": "a651395fc6d72970d7fe694c0bba3fe4c2596bcaa5d4ff1aa3fa54a3b17cd67b",
+    "experiments/r35b/control.py": "62a810834f10185b15151d9cae4084370bac565119945f67480784a80d26d08b",
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "method": "Matched common wall subspace comparison",
+  "hypothesis": "Doubling the translation axes adds solutions at a similar traversal cost.",
+  "seed": "deterministic",
+  "created_utc": "2026-12-27T17:43:59+00:00",
+  "budget_cpu_s": 68,
+  "sources": {
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a",
+    "experiments/r44/matched44.py": "f2495925aa4d29446d9ac4cb61dedfa60feebe87c9d9d72eb43d516adb5fe55b",
+    "experiments/r44/float44.py": "c7ef1f3978a8bd82e8ec283caca60c6b1d441b4b8ed937f81be89851c16514a2",
+    "experiments/r41/batch41.py": "1d704dd08f59d2deb759367d93d7cced02975750488c2ce25b04df80b48b88a3",
+    "experiments/runs/r40b_corrected/volume0.npy": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "experiments/runs/r41c_priorities/tasks0.npy": "1ba09f4ea5daa6dcd70c03ff58ad15539a0bbd13294ba51884fc8a3fa12e6ce9",
+    "experiments/runs/r41d_s4113/visited.npy": "34d72e20dc0203e2b34ea1329156aef0c7fcb3b4b10552244327a4c7a9d7c30a",
+    "experiments/runs/r40b_corrected/volume1.npy": "49085ca7d10767a0191bd10a40a3d5ebe29b2f1a2333a634c16e4d1c99f7534d",
+    "experiments/runs/r41c_priorities/tasks1.npy": "ce31cc754506464075c099c78c2b72c9bcd4fb445ec5b228470643a91e8e87de",
+    "experiments/runs/r41d_s4114/visited.npy": "3101188a4d624e9900a48d2e3048aa7e4f9b589f16509c480e5d4c2d53065c51"
+  },
+  "prefix": 192,
+  "controls": [
+    985,
+    1023,
+    1169,
+    1570,
+    4439,
+    6762,
+    9237,
+    4870,
+    8843
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "method": "Screen different masks and refit by SLSQP",
+  "hypothesis": "Some of the new shapes survive exact clearance polishing.",
+  "budget_cpu_s": 150,
+  "created_utc": "2026-12-27T17:40:41+00:00",
+  "seed": "deterministic",
+  "sources": {
+    "experiments/runs/r44a_s4401/actions2.npy": "ff97df8813efe1df0790de64cf4add0048757d1879642efa0ebfada77a035ac9",
+    "experiments/runs/r44a_s4401/actions4.npy": "4fc0c0dd13989f25105ec9e78d365400107150630479307fef513267e9b14cf2",
+    "experiments/runs/r44a_s4402/actions2.npy": "69d413bd0a101e67c7f208c38dadc5343b6499e36a41bce5bbd986aab5fe7b28",
+    "experiments/runs/r44a_s4402/actions4.npy": "a9ce282a461684faa664ea1277593ac811617e36b2c48d108398774f2e5148c5",
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19",
+    "experiments/r44/actions.cpp": "3675205dbb11e4fbb2a2a9c2c3bdcc64ef4c8ec79abc1244c566141b2ece96cc",
+    "experiments/r44/actions44.py": "89ea98170fcd5091786c9faa0640a91eb6042303ccdf393d8b6e4cb5b442d9f7",
+    "experiments/r44/joint44.py": "4bb06b900bc787a8fd7e40b00e05c6b6de09c3c001101be3a2ff71cb0d0018d6",
+    "experiments/r44/refit44.py": "7d872504769e9acc4f1055acf38ad3b46ba94ca97411ef5d32bbb9dd596ad847",
+    "experiments/r7_strict.py": "e0a1742ace2c55b3502a377e4020debb03318340d61cda0b7acedb5428e1cc2b",
+    "experiments/r35b/control.py": "62a810834f10185b15151d9cae4084370bac565119945f67480784a80d26d08b"
+  }
+}

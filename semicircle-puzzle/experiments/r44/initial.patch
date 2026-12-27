@@ -1,0 +1,119 @@
+--- current
++++ original
+@@ -4,0 +5 @@
++from pathlib import Path
+@@ -66,7 +67,3 @@
+-        stats[labels] = {
+-            "cells": ticks,
+-            "nodes": nodes,
+-            "hits": len(rows),
+-            "unique": len(grouped),
+-            "queue": len(queue),
+-        }
++        stats[labels] = dict(
++            cells=ticks, nodes=nodes, hits=len(rows), unique=len(grouped), queue=len(queue)
++        )
+@@ -96,7 +93 @@
+-    sources = [
+-        CPP,
+-        HERE / "actions44.py",
+-        HERE / "joint44.py",
+-        HERE.parent / "r35b/control.py",
+-        *REFS,
+-    ]
++    sources = [CPP, HERE / "actions44.py", Path(__file__), HERE.parent / "r35b/control.py", *REFS]
+@@ -105,16 +96,16 @@
+-        {
+-            "hypothesis": "An infeasible first cut can lead to a different competitive packing after a second cut.",
+-            "method": "Four-label pair search, then free L-BFGS and augmented Lagrangian",
+-            "seed": seed,
+-            "created_utc": now_utc(),
+-            "threads": 1,
+-            "budget_s": 300,
+-            "angles": N,
+-            "squared_cap": CAP,
+-            "first_required_penetration": 0.025,
+-            "minimum_changed": 3,
+-            "anchor": 0,
+-            "scorer_commit": SCORER_COMMIT,
+-            "solver_revision": solver_digest(),
+-            "sources": {str(p): sha256_file(p) for p in sources},
+-        },
++        dict(
++            hypothesis="An infeasible first cut can lead to a different competitive packing after a second cut.",
++            method="Four-label pair search, then free L-BFGS and augmented Lagrangian",
++            seed=seed,
++            created_utc=now_utc(),
++            threads=1,
++            budget_s=300,
++            angles=N,
++            squared_cap=CAP,
++            first_required_penetration=0.025,
++            minimum_changed=3,
++            anchor=0,
++            scorer_commit=SCORER_COMMIT,
++            solver_revision=solver_digest(),
++            sources={str(p): sha256_file(p) for p in sources},
++        ),
+@@ -169,14 +160,14 @@
+-                            rec = {
+-                                "actions": labels,
+-                                "index": i,
+-                                "row": np.array(row).tolist(),
+-                                "noise": noise,
+-                                "repeat": repeat,
+-                                "placements": layout.tolist(),
+-                                "radius": ev.radius,
+-                                "center": ev.center,
+-                                "min_clearance": ev.min_clearance,
+-                                "distance": d,
+-                                "graph": graph,
+-                                "first_gap": first,
+-                            }
++                            rec = dict(
++                                actions=labels,
++                                index=i,
++                                row=np.array(row).tolist(),
++                                noise=noise,
++                                repeat=repeat,
++                                placements=layout.tolist(),
++                                radius=ev.radius,
++                                center=ev.center,
++                                min_clearance=ev.min_clearance,
++                                distance=d,
++                                graph=graph,
++                                first_gap=first,
++                            )
+@@ -190,12 +181 @@
+-    if not best:
+-        write_report(
+-            out / "result.json",
+-            {
+-                "stats": stats,
+-                "status": "no distinct fit",
+-                "search_wall_s": time.monotonic() - start,
+-                "search_cpu_s": time.process_time() - cpu,
+-            },
+-        )
+-        return
+-    _, x, chosen = min(best.values(), key=lambda a: a[0])
++    radius, x, chosen = min(best.values(), key=lambda a: a[0])
+@@ -208,9 +188,9 @@
+-    report = {
+-        "stats": stats,
+-        "search_wall_s": time.monotonic() - start,
+-        "search_cpu_s": time.process_time() - cpu,
+-        "chosen": chosen,
+-        "best": {k: v[2] for k, v in best.items()},
+-        "source_official_radius": BEST,
+-        "best_official_radius": verdict.score,
+-    }
++    report = dict(
++        stats=stats,
++        search_wall_s=time.monotonic() - start,
++        search_cpu_s=time.process_time() - cpu,
++        chosen=chosen,
++        best={k: v[2] for k, v in best.items()},
++        source_official_radius=BEST,
++        best_official_radius=verdict.score,
++    )

@@ -1,0 +1,12 @@
+--- current
++++ original
+@@ -11 +11 @@
+-from datetime import UTC, datetime
++from datetime import datetime, timezone
+@@ -130 +130,2 @@
+-        row["best"] = min(row["best"], score)
++        if score < row["best"]:
++            row["best"] = score
+@@ -171 +172 @@
+-            "started": datetime.now(UTC).isoformat(),
++            "started": datetime.now(timezone.utc).isoformat(),

@@ -1,0 +1,15 @@
+{
+  "method": "Continuous polygon constraints on three newly fitted geometries",
+  "hypothesis": "The tolerance gain on a different graph can close its strict radius deficit.",
+  "seed": "deterministic",
+  "budget_cpu_s": 144,
+  "created_utc": "2026-12-27T17:46:27+00:00",
+  "sources": {
+    "experiments/runs/r44a_refit/candidate.json": "b1cc4fb7d6212dd94cc86a88578c29cb675d8806a30816e197b00e230e09e0ff",
+    "experiments/runs/r44c_refine/distinct.json": "4f9f6ee78378586d3ac76b636b2ab7ff3d6b0cf46612595082a94f10dd233db4",
+    "experiments/runs/r44b_check/r44b_s4412_fan.json": "2841bd67bfcfd6a105dba946c85f075e86473c2f741b227be5ed2d51642708ee",
+    "experiments/r44/transfer44.py": "6571651c9834935d7007793506c1f019c875e424b97321450afce0ac29b37307",
+    "experiments/r35/branch.py": "d5bae73899faecd123589f4374cdabdade56e80075a8d31583d606c64bce2264",
+    "experiments/r44/joint44.py": "4bb06b900bc787a8fd7e40b00e05c6b6de09c3c001101be3a2ff71cb0d0018d6"
+  }
+}

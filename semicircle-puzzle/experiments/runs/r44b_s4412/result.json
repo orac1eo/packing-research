@@ -1,0 +1,9 @@
+{
+  "steps_per_method": 1130,
+  "wall_s": 296.1546559719991,
+  "cpu_s": 178.9242511,
+  "modes": [
+    "fan",
+    "random"
+  ]
+}

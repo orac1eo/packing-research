@@ -1,0 +1,29 @@
+{
+  "timestamp_utc": "2026-12-27T17:36:18.870372+00:00",
+  "hypothesis": "Smaller dihedral dictionaries yield no repeated-template 15-clique at very low penetration.",
+  "method": "Bitset clique enumeration with inverse-action anchoring and greedy coloring",
+  "source": "0af61aa48dae39fe3413271af157e03714f97ee967f2a905a7f0a1cd649ab723",
+  "hashes": {
+    "experiments/r44c/cliques.py": "0af61aa48dae39fe3413271af157e03714f97ee967f2a905a7f0a1cd649ab723",
+    "experiments/r44c/search.py": "2b3561187ecdb37009886c83d5e0d9f5b66d572404c2640ae6d338bc4512758f",
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19",
+    "src/semipack/geometry.py": "ba0a68086ea721c69f150e92708ff2b4b2d51f19a79f9eefd391089e0d3354de"
+  },
+  "seed": "deterministic",
+  "grids": [
+    4,
+    6,
+    8,
+    12,
+    16
+  ],
+  "depths": [
+    1e-08,
+    0.015
+  ],
+  "max_cpu_s_per_case": 2,
+  "max_anchored": 500,
+  "threads": 1,
+  "budget_cpu_s": 22
+}

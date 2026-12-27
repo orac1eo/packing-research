@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-27T17:41:03.701877+00:00",
+  "threads": 1,
+  "seed": "deterministic",
+  "hypothesis": "The four close checkpoints approach the original graphs under further strict polishing.",
+  "method": "Up to 24 linearized contact steps with 0.002 trust. Also print the best eligible repeated-template checkpoint with different graph.",
+  "budget_cpu_s": 40,
+  "source": "1f8bb3a0a00c78b020fe9660e12bd1c0dd3779dd72e82a9e49acc6402f7a3afc",
+  "hashes": {
+    "experiments/runs/r44c_check4421/result.json": "59fd63c8334c3028e6e58b990b90e62355c16c6c04f68b8293c5e0f16220949d",
+    "experiments/runs/r44c_check4422/result.json": "95cee31d2f2e9ad38e589f5c001649c8566b83c473833d251fb20987553f26b2",
+    "experiments/r44c/refine.py": "1f8bb3a0a00c78b020fe9660e12bd1c0dd3779dd72e82a9e49acc6402f7a3afc",
+    "experiments/r44c/compare.py": "0fd569b2fe5bb50704e84a78730f844691509c395fd559132e2d14a1fbbb2662",
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19"
+  }
+}

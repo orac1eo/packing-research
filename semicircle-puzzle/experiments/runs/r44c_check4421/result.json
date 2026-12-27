@@ -1,0 +1,1163 @@
+{
+  "input": "experiments/runs/r44c_s4421",
+  "references": [
+    [
+      "be7546d3aa7175cc231d",
+      30,
+      10
+    ],
+    [
+      "162924d3efd8fcd20345",
+      30,
+      10
+    ]
+  ],
+  "stats": {
+    "paired_trials": 50,
+    "reuse_lower_energy": 48,
+    "fixed_lower_energy": 2,
+    "modes": {
+      "reuse": {
+        "median_depth": 0.16578616856915407,
+        "minimum_depth": 0.046407974560523035,
+        "graph_signatures": 41,
+        "near_different": []
+      },
+      "fixed": {
+        "median_depth": 0.2561628424038961,
+        "minimum_depth": 0.1399800641261547,
+        "graph_signatures": 33,
+        "near_different": []
+      }
+    }
+  },
+  "selected": {
+    "reuse": "reuse_12.json",
+    "fixed": "fixed_19.json",
+    "different": "reuse_12.json"
+  },
+  "checked": {
+    "reuse_12.json": {
+      "path": "experiments/runs/r44c_check4421/reuse_12.json",
+      "sha256": "b5e10a90584196483538c147f583dc705ae14c1ba66f603ef0517f92262613b5",
+      "official": {
+        "valid": true,
+        "score": 2.948737498700006,
+        "mec": [
+          1.639653863334382e-07,
+          -1.6126110980686183e-07,
+          2.948737498700006
+        ],
+        "errors": []
+      },
+      "strict_shape_status": "overlapping",
+      "exact": {
+        "mec_center": [
+          1.639660057502794e-07,
+          -1.612610204016713e-07
+        ],
+        "mec_radius": 2.9487374987002317,
+        "min_pair_clearance": -8.51647322420962e-07,
+        "strict_nonoverlap": false,
+        "max_overlap_area_lower_bound": 4.1197453762544034e-07,
+        "max_overlap_area_upper_bound": 4.119745379408541e-07,
+        "containment_margin_min": -1.4210854715202004e-14
+      }
+    },
+    "fixed_19.json": {
+      "path": "experiments/runs/r44c_check4421/fixed_19.json",
+      "sha256": "79c1f762cb0b0cad36b3891fbac49ed797024dab770da924726889033a323aaa",
+      "official": {
+        "valid": true,
+        "score": 2.9487116297537184,
+        "mec": [
+          1.2780576816177152e-07,
+          2.157960696189678e-08,
+          2.9487116297537184
+        ],
+        "errors": []
+      },
+      "strict_shape_status": "overlapping",
+      "exact": {
+        "mec_center": [
+          1.2780578031730653e-07,
+          2.157959283164957e-08
+        ],
+        "mec_radius": 2.9487116297537233,
+        "min_pair_clearance": -7.559578649729559e-07,
+        "strict_nonoverlap": false,
+        "max_overlap_area_lower_bound": 6.4662387779315655e-09,
+        "max_overlap_area_upper_bound": 6.466238823034376e-09,
+        "containment_margin_min": -1.509903313490213e-14
+      }
+    }
+  },
+  "table": [
+    {
+      "file": "fixed_19.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 2.9487113216910728,
+      "min_clearance": -1.9949583085487888e-07,
+      "distance": 0.012469240889502409,
+      "signature": [
+        "be7546d3aa7175cc231d",
+        30,
+        10
+      ],
+      "different_graph": false
+    },
+    {
+      "file": "reuse_12.json",
+      "mode": "reuse",
+      "types": 13,
+      "radius": 2.9487371300836283,
+      "min_clearance": -6.219549034082844e-08,
+      "distance": 0.017873640723105044,
+      "signature": [
+        "be7546d3aa7175cc231d",
+        30,
+        10
+      ],
+      "different_graph": false
+    },
+    {
+      "file": "reuse_29.json",
+      "mode": "reuse",
+      "types": 13,
+      "radius": 2.948742661446382,
+      "min_clearance": -1.3743543747501974e-07,
+      "distance": 0.014486593176443296,
+      "signature": [
+        "be7546d3aa7175cc231d",
+        30,
+        10
+      ],
+      "different_graph": false
+    },
+    {
+      "file": "reuse_17.json",
+      "mode": "reuse",
+      "types": 10,
+      "radius": 2.954520849765402,
+      "min_clearance": -1.1084530029184524e-07,
+      "distance": 0.19656449614252525,
+      "signature": [
+        "bdcd6fec6962a8994131",
+        30,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_14.json",
+      "mode": "reuse",
+      "types": 13,
+      "radius": 2.958210181874268,
+      "min_clearance": -7.262726697820909e-07,
+      "distance": 0.22602312066259556,
+      "signature": [
+        "23a2496fad6ae7bd8e72",
+        29,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_11.json",
+      "mode": "reuse",
+      "types": 13,
+      "radius": 2.959939081698652,
+      "min_clearance": -6.422899596625342e-07,
+      "distance": 0.10344432385680502,
+      "signature": [
+        "e3f142b46e217b05e1cd",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_22.json",
+      "mode": "reuse",
+      "types": 12,
+      "radius": 2.9600561631606817,
+      "min_clearance": -8.316705813461404e-08,
+      "distance": 0.11136560473056178,
+      "signature": [
+        "e3f142b46e217b05e1cd",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_36.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 2.9608675098804174,
+      "min_clearance": -1.507933241606807e-07,
+      "distance": 0.13416412931236232,
+      "signature": [
+        "f6620d4d0852a5291306",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_37.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 2.9674132539827487,
+      "min_clearance": -1.2619574829564328e-07,
+      "distance": 0.37319380544094116,
+      "signature": [
+        "2da1ee7efeab36b27ce8",
+        28,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_13.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 2.9714095557807942,
+      "min_clearance": -3.3271739885432083e-07,
+      "distance": 0.1842649649962942,
+      "signature": [
+        "5016102516018eb20890",
+        28,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_10.json",
+      "mode": "reuse",
+      "types": 10,
+      "radius": 2.975941856518145,
+      "min_clearance": -8.892927825243646e-07,
+      "distance": 0.22707438189139317,
+      "signature": [
+        "081f6baf5e60f7c26cf0",
+        29,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_9.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 2.9764046528590864,
+      "min_clearance": -2.580679041574996e-07,
+      "distance": 0.12355931722812219,
+      "signature": [
+        "345e61f84f3f4922ad13",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_24.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 2.977359079333543,
+      "min_clearance": -9.444627057098032e-07,
+      "distance": 0.27791664535669236,
+      "signature": [
+        "1ee796bb616cc4a100ea",
+        26,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_50.json",
+      "mode": "reuse",
+      "types": 14,
+      "radius": 2.977572723832725,
+      "min_clearance": -2.3706413110335944e-07,
+      "distance": 0.18348994825852216,
+      "signature": [
+        "53635fc261e4f2f2d26a",
+        30,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_19.json",
+      "mode": "reuse",
+      "types": 8,
+      "radius": 2.9788701135808267,
+      "min_clearance": -2.4916796644186254e-06,
+      "distance": 0.18130091892531341,
+      "signature": [
+        "fd8d228d80b3a35c3097",
+        28,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_4.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 2.9804357084686104,
+      "min_clearance": -3.874827851024776e-06,
+      "distance": 0.17779853652232447,
+      "signature": [
+        "8cd0462f3cb2808993ee",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_33.json",
+      "mode": "reuse",
+      "types": 13,
+      "radius": 2.9807698418170276,
+      "min_clearance": -1.5117116784902405e-07,
+      "distance": 0.2480745233430448,
+      "signature": [
+        "0892bbc76a99b1a9260a",
+        28,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_33.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 2.983216072123052,
+      "min_clearance": -9.323762113488954e-07,
+      "distance": 0.1564765582289387,
+      "signature": [
+        "30351e21ed801829f3cc",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_30.json",
+      "mode": "reuse",
+      "types": 13,
+      "radius": 2.983362854508403,
+      "min_clearance": -2.511346886002741e-07,
+      "distance": 0.215745943195508,
+      "signature": [
+        "6fdd33cf393c2636ca97",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_2.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 2.9839748379208153,
+      "min_clearance": -1.7848395279518314e-06,
+      "distance": 0.1804932555724843,
+      "signature": [
+        "5ff3f8506557d41b72ad",
+        28,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_50.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 2.9846036814721435,
+      "min_clearance": -1.4987015340907605e-07,
+      "distance": 0.12713706166581362,
+      "signature": [
+        "38ddb1f45207cb20c37d",
+        30,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_8.json",
+      "mode": "reuse",
+      "types": 12,
+      "radius": 2.988623927846567,
+      "min_clearance": -3.012728209128568e-07,
+      "distance": 0.30574321240692637,
+      "signature": [
+        "25c32db80da37fbb57f3",
+        27,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_36.json",
+      "mode": "reuse",
+      "types": 8,
+      "radius": 2.990151183791675,
+      "min_clearance": -3.6112737233917613e-07,
+      "distance": 0.26829087758161174,
+      "signature": [
+        "edec8832024fd25b965d",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_31.json",
+      "mode": "reuse",
+      "types": 11,
+      "radius": 2.991726666164158,
+      "min_clearance": -1.1337513394771292e-07,
+      "distance": 0.3305659338651328,
+      "signature": [
+        "487109a7d9d8d6f81cbf",
+        30,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_39.json",
+      "mode": "reuse",
+      "types": 13,
+      "radius": 2.992736364388765,
+      "min_clearance": -2.648012475847672e-06,
+      "distance": 0.22158592071050265,
+      "signature": [
+        "223188bf410385fdd130",
+        30,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_46.json",
+      "mode": "reuse",
+      "types": 11,
+      "radius": 2.9929544886701462,
+      "min_clearance": -1.868091408230299e-07,
+      "distance": 0.25482942466396796,
+      "signature": [
+        "c13dbc60cbd54f12378c",
+        29,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_34.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 2.9939868415683843,
+      "min_clearance": -4.5628337197456403e-07,
+      "distance": 0.20766852020178028,
+      "signature": [
+        "c6fcb90879cb89148a25",
+        25,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_27.json",
+      "mode": "reuse",
+      "types": 11,
+      "radius": 2.9956522108777253,
+      "min_clearance": -2.273562740295887e-07,
+      "distance": 0.4039627336909879,
+      "signature": [
+        "4d4d9909b070d9691831",
+        28,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_32.json",
+      "mode": "reuse",
+      "types": 11,
+      "radius": 2.9967425196574866,
+      "min_clearance": -8.616926194804364e-07,
+      "distance": 0.17687587469099908,
+      "signature": [
+        "1b53aecd68e5f67f5e17",
+        29,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_32.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 2.9969409263146574,
+      "min_clearance": -6.681957351872825e-07,
+      "distance": 0.30643829786609,
+      "signature": [
+        "2afc35a977757c8d2c09",
+        26,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_49.json",
+      "mode": "reuse",
+      "types": 10,
+      "radius": 2.9970108033160208,
+      "min_clearance": -3.908071917191336e-07,
+      "distance": 0.2721298430164274,
+      "signature": [
+        "78be726549878183f050",
+        28,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_40.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 2.9970205094565454,
+      "min_clearance": -2.368968310850761e-06,
+      "distance": 0.23118843224391172,
+      "signature": [
+        "79c45d82f35c6473f5b2",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_39.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 2.9990276048443687,
+      "min_clearance": -2.3230447874222904e-06,
+      "distance": 0.19328945854351653,
+      "signature": [
+        "e681ab13875271138d36",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_42.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 3.0009821681344158,
+      "min_clearance": -8.067045655923977e-07,
+      "distance": 0.24033138825458122,
+      "signature": [
+        "73e3a24b4bff9afbee35",
+        25,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_7.json",
+      "mode": "reuse",
+      "types": 11,
+      "radius": 3.0028359804783844,
+      "min_clearance": -4.0375542962290104e-07,
+      "distance": 0.2465352529942133,
+      "signature": [
+        "066d23442e0eda6f4c3e",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_28.json",
+      "mode": "reuse",
+      "types": 10,
+      "radius": 3.0029532880791017,
+      "min_clearance": -3.546167837154002e-07,
+      "distance": 0.33404965314962753,
+      "signature": [
+        "99724af9cd1a06542db8",
+        25,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_7.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0029718999937383,
+      "min_clearance": -1.8483676800240545e-07,
+      "distance": 0.16921425958520775,
+      "signature": [
+        "c5db808733b1283105ff",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_16.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0034616180297786,
+      "min_clearance": -2.2577655500732874e-07,
+      "distance": 0.27798612452287186,
+      "signature": [
+        "06d036dd2305dbb582bb",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_11.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0035659345886483,
+      "min_clearance": -1.9369482560094298e-06,
+      "distance": 0.18705502475255065,
+      "signature": [
+        "87e7d238c5ad5d35eb03",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_43.json",
+      "mode": "reuse",
+      "types": 11,
+      "radius": 3.00463329911056,
+      "min_clearance": -1.0121595346441042e-06,
+      "distance": 0.25451277898637725,
+      "signature": [
+        "3b9720a09e5f2e77d9fc",
+        25,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_6.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.005367320135986,
+      "min_clearance": -2.6644184392132786e-07,
+      "distance": 0.2605329488002712,
+      "signature": [
+        "2cf1a16880b36f38db6b",
+        27,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_26.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 3.0053738776882275,
+      "min_clearance": -3.7888795410001563e-06,
+      "distance": 0.21555235750957014,
+      "signature": [
+        "fe39f1fd50d412318108",
+        25,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_44.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0099300224446397,
+      "min_clearance": -3.17586210885068e-07,
+      "distance": 0.23591772270911138,
+      "signature": [
+        "070728a5f1c16dc2b973",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_38.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 3.01052484644186,
+      "min_clearance": -3.954812306972144e-06,
+      "distance": 0.22516043296195232,
+      "signature": [
+        "03e9de7d12ee4c098668",
+        25,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_20.json",
+      "mode": "reuse",
+      "types": 13,
+      "radius": 3.0111394978899457,
+      "min_clearance": -3.2801098182044797e-07,
+      "distance": 0.2584069630675958,
+      "signature": [
+        "2729cc7cf43a7a72e8e3",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_10.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.012253745236783,
+      "min_clearance": -1.6109508920170157e-06,
+      "distance": 0.3369272816659161,
+      "signature": [
+        "10d68897d057cee8736c",
+        27,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_1.json",
+      "mode": "reuse",
+      "types": 10,
+      "radius": 3.0122666757950536,
+      "min_clearance": -1.78725949617764e-06,
+      "distance": 0.21610106690703468,
+      "signature": [
+        "d2b82b7e99f110b2bf25",
+        26,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_26.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0124851921685845,
+      "min_clearance": -5.231131416927326e-07,
+      "distance": 0.18210962718740875,
+      "signature": [
+        "7a3abed03a720f4e3342",
+        30,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_48.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0142792767653077,
+      "min_clearance": -3.234277000663255e-06,
+      "distance": 0.20246083411644245,
+      "signature": [
+        "8df40d88c873ff28a3d8",
+        30,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_35.json",
+      "mode": "reuse",
+      "types": 12,
+      "radius": 3.015366064997281,
+      "min_clearance": -4.085361708927593e-07,
+      "distance": 0.27315596681514753,
+      "signature": [
+        "8c4755c4d19e4a035e83",
+        28,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_9.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0173422854839616,
+      "min_clearance": -4.44747292127623e-06,
+      "distance": 0.18401925169604727,
+      "signature": [
+        "7305f2aa946bb69e2654",
+        30,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_45.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0176045313199733,
+      "min_clearance": -1.3208208821269128e-07,
+      "distance": 0.3750082806448556,
+      "signature": [
+        "d8030f280d7bc9524cf3",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_6.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 3.0178857429545003,
+      "min_clearance": -8.206708688174302e-07,
+      "distance": 0.2656664542921776,
+      "signature": [
+        "77ed3117fedadf320998",
+        26,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_20.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.017987605512324,
+      "min_clearance": -2.8270343510605755e-07,
+      "distance": 0.2519882451393456,
+      "signature": [
+        "1db20ba642e1539c24ec",
+        30,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_23.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0184514840636525,
+      "min_clearance": -4.162548852271186e-07,
+      "distance": 0.2676415825293659,
+      "signature": [
+        "17529df533a44a364b5b",
+        28,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_13.json",
+      "mode": "reuse",
+      "types": 11,
+      "radius": 3.021107310253164,
+      "min_clearance": -6.45901196971721e-07,
+      "distance": 0.2876844588732905,
+      "signature": [
+        "92c6613c47da71b89e7f",
+        25,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_21.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 3.0221320320057163,
+      "min_clearance": -4.8551877103175656e-06,
+      "distance": 0.2859038031699468,
+      "signature": [
+        "21ad8a5cac72269aca68",
+        26,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_27.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0228956071020123,
+      "min_clearance": -2.6017971954672703e-07,
+      "distance": 0.26075130873665664,
+      "signature": [
+        "72b475b507dc235011e7",
+        28,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_3.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 3.0251390257768556,
+      "min_clearance": -3.0983428167541405e-07,
+      "distance": 0.2448154325882692,
+      "signature": [
+        "0ce8706ea29fe69a6b1d",
+        23,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_4.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0261944232562907,
+      "min_clearance": -2.9616554435349366e-07,
+      "distance": 0.25914101464877914,
+      "signature": [
+        "0d547170a7112ec21b0f",
+        28,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_18.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.027292449604547,
+      "min_clearance": -1.532728592934518e-07,
+      "distance": 0.28896662253522853,
+      "signature": [
+        "5dbdbebf60c0c1a1d4ff",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_2.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.028533455647892,
+      "min_clearance": -2.6733269918066974e-07,
+      "distance": 0.2692831065153469,
+      "signature": [
+        "9219daa5f6ed4486e651",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_38.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0288494357177855,
+      "min_clearance": -1.4067420595065272e-07,
+      "distance": 0.212465389866626,
+      "signature": [
+        "ac0d190284d2c2b7049b",
+        28,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_8.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0295680409978827,
+      "min_clearance": -3.1683191877851513e-06,
+      "distance": 0.23583160154923677,
+      "signature": [
+        "6c0a217e01c535070234",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_31.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0296891041866907,
+      "min_clearance": -2.89043466272787e-07,
+      "distance": 0.23463878760222778,
+      "signature": [
+        "e03888b4f7f0bd8b6571",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_5.json",
+      "mode": "reuse",
+      "types": 10,
+      "radius": 3.032591781004376,
+      "min_clearance": -2.1423349139126913e-07,
+      "distance": 0.37661676701886293,
+      "signature": [
+        "96d8cbc90aaf6458ec0b",
+        23,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_15.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0328491456736026,
+      "min_clearance": -2.3079873079367985e-07,
+      "distance": 0.2052402459349807,
+      "signature": [
+        "aa1c0bdf7eb08116d871",
+        26,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_29.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.033813876568179,
+      "min_clearance": -7.353110150647794e-07,
+      "distance": 0.19373691015351735,
+      "signature": [
+        "b415723c22d1b4d515ac",
+        30,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_18.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 3.033850343952737,
+      "min_clearance": -2.3841370563982075e-06,
+      "distance": 0.38243674139751827,
+      "signature": [
+        "6ef32d10d6ea4df27029",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_25.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 3.034167684800395,
+      "min_clearance": -3.622118924795359e-07,
+      "distance": 0.4357984449098584,
+      "signature": [
+        "b767255e7a671ad94c43",
+        25,
+        11
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_21.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0357001626797664,
+      "min_clearance": -8.228745596028375e-08,
+      "distance": 0.3405641706935083,
+      "signature": [
+        "2fca80e7c73a7a2b96c9",
+        29,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_16.json",
+      "mode": "reuse",
+      "types": 12,
+      "radius": 3.0398130194159916,
+      "min_clearance": -1.005049371505251e-06,
+      "distance": 0.25584044265520633,
+      "signature": [
+        "817bc3d3ea08fec908ce",
+        25,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_15.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 3.0462787276639047,
+      "min_clearance": -1.5553980086124852e-06,
+      "distance": 0.27209918884144635,
+      "signature": [
+        "2325be846a64a3d8acd8",
+        27,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "reuse_23.json",
+      "mode": "reuse",
+      "types": 9,
+      "radius": 3.050732096897176,
+      "min_clearance": -5.341327391075758e-07,
+      "distance": 0.32910018906147975,
+      "signature": [
+        "4d795c8e5257b38a2b3b",
+        24,
+        9
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_12.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.051032557865378,
+      "min_clearance": -7.06049886667337e-07,
+      "distance": 0.28674378444514614,
+      "signature": [
+        "8ee79d1f67a15c7511de",
+        25,
+        10
+      ],
+      "different_graph": true
+    },
+    {
+      "file": "fixed_5.json",
+      "mode": "fixed",
+      "types": 15,
+      "radius": 3.0515438172355593,
+      "min_clearance": -2.5152818772244956e-07,
+      "distance": 0.25485141859401006,
+      "signature": [
+        "e265d364564828845b6c",
+        23,
+        10
+      ],
+      "different_graph": true
+    }
+  ],
+  "cpu_s": 34.054818299999994,
+  "wall_s": 54.190675691999786
+}

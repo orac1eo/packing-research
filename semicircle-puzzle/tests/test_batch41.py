@@ -175,3 +175,21 @@ def test_contact_bias_preserves_slack_and_length(batch_module):
         assert vector.sum() == pytest.approx(0)
         assert (vector[g.fixed_pairs + FIXED] == 0).all()
         assert [tuple(x) for x in g.model.edges[vector[:30] > 0]] == pairs
+
+
+def test_translation_metric_leaves_every_other_direction_unchanged(batch_module, monkeypatch):
+    monkeypatch.syspath_prepend("experiments/r44")
+    from float44 import metric
+    from paired import FIXED
+    from pilot41 import Shell
+
+    model = Shell(1)
+    m = metric(model.a, model.w, 0.5)
+    eig = np.linalg.eigvalsh(m)
+    np.testing.assert_allclose(eig, [0.5] * 2 + [1] * 39, atol=1e-12)
+    free_motion = model.a[:, 45:47] * model.w[:, None]
+    free_motion[:30] = 0
+    free_motion[FIXED] = 0
+    np.testing.assert_allclose(m @ free_motion, 0.5 * free_motion, atol=1e-12)
+    unchanged = list(range(30)) + FIXED
+    np.testing.assert_allclose(m[unchanged], np.eye(41)[unchanged], atol=1e-12)

@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-12-27T17:34:34.532642+00:00",
+  "hypothesis": "Allowing repeated templates yields a different polished layout within 0.0003 of the strict record.",
+  "method": "Matched dihedral dictionary exchanges with and without template conservation, then free relaxation",
+  "expected": "New centroid distance fingerprint and graph at radius below 2.948981",
+  "input": "experiments/runs/r36a_strict/a.json",
+  "seed": 4421,
+  "source": "2b3561187ecdb37009886c83d5e0d9f5b66d572404c2640ae6d338bc4512758f",
+  "hashes": {
+    "experiments/r44c/search.py": "2b3561187ecdb37009886c83d5e0d9f5b66d572404c2640ae6d338bc4512758f",
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19",
+    "src/semipack/__init__.py": "67069591d754526a6a0a31a8dfd2c00430f1a3ec7c468086405dddd85609645f",
+    "src/semipack/_kernel.c": "3d4e2179bf80ce6cbc98c42f90cf2970b3e0369de637d288db37526a74251e43",
+    "src/semipack/audit.py": "107e8b35eafb725028bf1b86975b58bbc85278d27ed2a7cf43751f1f2f8aa263",
+    "src/semipack/caps.py": "cd96b686e8c2f922fdc8c758741515eb631afd8f3ca5c1b5fd3b0c647ebac38a",
+    "src/semipack/cli.py": "f63ef19cb7045bd543708963547c9ef1a3136b746952922f74e184bb89046d98",
+    "src/semipack/compatibility.py": "5ef4301deea0546df55a9e4e92653d0f39041630ae4c3c6367631ea796e163db",
+    "src/semipack/fast.py": "9594cea9acc41c4c61e9e3d1a4479e359b3707e42e10ca54860ef2eb9df47a85",
+    "src/semipack/geometry.py": "ba0a68086ea721c69f150e92708ff2b4b2d51f19a79f9eefd391089e0d3354de",
+    "src/semipack/io.py": "1e73182ad4e62eb98b448c6e7b2942a320e698943d9066b3058fb422b6ea428a",
+    "src/semipack/lattice.py": "500787c1d3b50677c95cfd65da1a2a5210c4235374835f63d3114d088795ee08",
+    "src/semipack/model.py": "a6454466af1b4f66996a2219497f6e3a9885c4eb3adcd88504e8fbfb471c4829",
+    "src/semipack/official.py": "efd7a296c23ca1d599086cf66f578525eb5d4ff03477eec2e92054358ae9d693",
+    "src/semipack/official_search.py": "177cb823ce8127489caca395836243d44b3604b9a0e39ed128638adebfce38e2",
+    "src/semipack/plot.py": "204ae98be437294d360366c05aadee35b01d5dfcd6f5db4469a6aba2cd56dd65",
+    "src/semipack/relax.py": "b4791742156c3c45ccc906642141e5a44d6bcaf8c04777ec4a729347f784243a",
+    "src/semipack/search.py": "4c8bc766730c90920b6c8061467556decc1b927e13e25e6dc5b8c6806ea396ab",
+    "src/semipack/submit.py": "09742812773a8fa34bcb9c574afb88b2209bd796311bc699662c40e6c17e51c7",
+    "src/semipack/tolerance.py": "661ca7ecedab3e437ab8cdd436d0d8859d6eeea2931e7825fd44cd01b6db2455"
+  },
+  "hardware": "x86_64",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "budget_s": 300,
+  "pairs_limit": null,
+  "rotations": 144,
+  "max_penetration": 0.32,
+  "proxy_limit": 2.955,
+  "command": [
+    ".venv/bin/python",
+    "experiments/r44c/search.py",
+    "4421",
+    "experiments/runs/r44c_s4421"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "method": "Matched numbers of two-axis fits with a larger minimum distance",
+  "hypothesis": "Requiring distance above 0.13 after penalty relaxation preserves a different graph after polishing.",
+  "seed": "deterministic",
+  "budget_cpu_s": 136,
+  "created_utc": "2026-12-27T17:49:13+00:00",
+  "sources": {
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19",
+    "experiments/runs/r44a_s4401/actions4.npy": "4fc0c0dd13989f25105ec9e78d365400107150630479307fef513267e9b14cf2",
+    "experiments/runs/r44a_s4402/actions4.npy": "a9ce282a461684faa664ea1277593ac811617e36b2c48d108398774f2e5148c5",
+    "experiments/runs/r44a_refit/relaxed.tsv": "8695c98d4f9e7efbf43b4e44466c400f5f0989ed0b00b8861e7d027c12539a55",
+    "experiments/runs/r44a_refit/result.json": "d28cf1c3c7421a2e31ccb633bb89b02eafbcb9b245094970150efea5e19537dc",
+    "experiments/r44/distance44.py": "c5b994686e1e4b405d0fb0247b8eb8022d8e780038e1493afc1c63e93a469573",
+    "experiments/r44/joint44.py": "4bb06b900bc787a8fd7e40b00e05c6b6de09c3c001101be3a2ff71cb0d0018d6",
+    "experiments/r44/refit44.py": "7d872504769e9acc4f1055acf38ad3b46ba94ca97411ef5d32bbb9dd596ad847",
+    "experiments/r44/actions44.py": "89ea98170fcd5091786c9faa0640a91eb6042303ccdf393d8b6e4cb5b442d9f7",
+    "experiments/r35/branch.py": "d5bae73899faecd123589f4374cdabdade56e80075a8d31583d606c64bce2264",
+    "experiments/r7_strict.py": "e0a1742ace2c55b3502a377e4020debb03318340d61cda0b7acedb5428e1cc2b",
+    "experiments/r35b/control.py": "62a810834f10185b15151d9cae4084370bac565119945f67480784a80d26d08b"
+  }
+}

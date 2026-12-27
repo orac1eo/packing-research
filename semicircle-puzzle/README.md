@@ -4,15 +4,15 @@ Place fifteen freely oriented unit semicircles in the smallest enclosing
 circle. This project compares strict nonoverlap with the polygon tolerance
 used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 
-[Read the English paper](paper/main.pdf) · [Round 43 report](experiments/round43_report.md) · [Candidate validation](experiments/round40_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
+[Round 44 report](experiments/round44_report.md) · [English paper through round 43](paper/main.pdf) · [Candidate validation](experiments/round40_validation.json) · [Provenance](solutions/SOURCES.md) · [Ledger](experiments/results.tsv)
 
-## Results after round 43
+## Results after round 44
 
-**Rank 2 of 52 at 17:18 UTC on December 27, 2026.** Paradigm accepted
+**Rank 2 of 52 at 17:49 UTC on December 27, 2026.** Paradigm accepted
 the independent [round 40 grid](solutions/round40_official.json) at
 **2.9485269315990124**, tied with the third entry and 7.71 × 10⁻⁹
 above the leader. See the [receipt](experiments/submissions/submission_20261227T163721Z_adf79c98faff.json)
-and [official standings](experiments/leaderboard_r43_end.json).
+and [official standings](experiments/leaderboard_r44_end.json).
 A [rational certificate](experiments/runs/r40d_equality/result.json)
 proves that the true enclosing radius is unchanged from round 15.
 
@@ -92,6 +92,11 @@ partial reflection of three fixed strict packings can yield only the
 two known near-neighbor graphs. Projecting a rotating simplex found
 39,751 additional core assignments across the two branches. Six tilt
 choices per assignment yielded no complete grid in the narrow search.
+[Round 44](experiments/round44_report.md) tested two radial cuts,
+new wall arrangements and unrestricted exchanges of pose templates.
+A stricter diversity filter led to layouts with 31 near pairs, one
+more than the accepted family. Their larger radii persisted under
+polygon fitting. Manuscript updates are paused until official first place.
 
 | File or reference | Radius | Interpretation |
 | --- | ---: | --- |
@@ -101,7 +106,7 @@ choices per assignment yielded no complete grid in the narrow search.
 | [Previous accepted grid](solutions/round15_official.json) | 2.948526931599013 | Same pinned and server score, true overlap |
 | [Rejected round 9 B file](solutions/round9_official.json) | 2.948527007600558 | Pinned score only, five server overlap pairs |
 | [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
-| [Leaderboard minimum](experiments/leaderboard_r43_end.json) | 2.9485269238856113 | Leading score at 17:18 UTC |
+| [Leaderboard minimum](experiments/leaderboard_r44_end.json) | 2.9485269238856113 | Leading score at 17:49 UTC |
 
 The [206-circle proof](paper/r17bound.tex) and [strict upper
 certificate](experiments/r36/verify36.py) give **2.834 < R* ≤ 2.948680774624**
@@ -140,7 +145,7 @@ From this directory run the following commands.
 ```bash
 uv sync --locked --cache-dir .cache/uv
 .venv/bin/pytest -q tests vendor/official/tests
-.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b experiments/r14b experiments/r15 experiments/r17a experiments/r17b experiments/r17c experiments/r18 experiments/r19 experiments/r20 experiments/r21 experiments/r23 experiments/r24 experiments/r25 experiments/r26 experiments/r27 experiments/r28 experiments/r29 experiments/r30 experiments/r31 experiments/r31b experiments/r32 experiments/r33 experiments/r33a experiments/r34 experiments/r34a experiments/r35 experiments/r35b experiments/r36 experiments/r37 experiments/r37c experiments/r38 experiments/r39 experiments/r39c experiments/r40 experiments/r40a experiments/r41 experiments/r41a experiments/r42 experiments/r42b experiments/r43 experiments/r43b experiments/runs/r19d_diagnostic
+.venv/bin/ruff check src tests experiments/*.py experiments/r13a experiments/r13b experiments/r14b experiments/r15 experiments/r17a experiments/r17b experiments/r17c experiments/r18 experiments/r19 experiments/r20 experiments/r21 experiments/r23 experiments/r24 experiments/r25 experiments/r26 experiments/r27 experiments/r28 experiments/r29 experiments/r30 experiments/r31 experiments/r31b experiments/r32 experiments/r33 experiments/r33a experiments/r34 experiments/r34a experiments/r35 experiments/r35b experiments/r36 experiments/r37 experiments/r37c experiments/r38 experiments/r39 experiments/r39c experiments/r40 experiments/r40a experiments/r41 experiments/r41a experiments/r42 experiments/r42b experiments/r43 experiments/r43b experiments/r44 experiments/r44b experiments/r44c experiments/runs/r19d_diagnostic
 python3 experiments/r15_support.py
 .venv/bin/python experiments/r16_verify.py --rebuild-pairs
 python3 -I experiments/r14c_mobility.py
