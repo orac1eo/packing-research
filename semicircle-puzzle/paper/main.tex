@@ -29,10 +29,13 @@ optimize contact constraints and coordinate discrete rounding. Under
 the Paradigm challenge rules, which permit small polygon intersections,
 a conditional mobility bound identifies five centers that barely move
 under infinitesimal flexes. Joint integer correction of the other
-poses gave an accepted radius of $2.948526931599013$, second among
-50 entries on 20 December 2026. A later validated grid scores one floating-point step lower with provably equal true radius. In the exact polygon model we
-exclude a true enclosing radius at most $2.94852693159900$ for all
-$7^{45}$ grid changes of up to three steps per coordinate. Converting angles to signed
+poses led to an accepted radius of $2.9485269315990124$, second among
+52 entries on 27 December 2026. Its true radius equals that of our
+previous grid. In the ideal polygon model, integer certificates rule
+out matching the leader's radius within seven relative position steps
+and six angle steps of the accepted grid. On a smaller rejected
+configuration, a minimal pair of conflicting contacts explains why
+a local repair fails. Converting angles to signed
 principal values before a second rounding reproduced the server's
 overlap decisions on 18 held-out files. We distinguish these empirical
 scores from the certified geometric bounds. Global optimality remains open.
@@ -61,8 +64,9 @@ compiled kernel, and exact enough to drive a final lattice search on the six-dec
 
 Our contributions are as follows.
 \begin{itemize}
-\item An exclusion for all simultaneous three-step changes to the accepted
-  file in the exact polygon model (Section~\ref{sec:multistep}).
+\item Local exclusions in the exact polygon model and a conditional
+  conflict between two contact inequalities
+  (Sections~\ref{sec:multistep}, \ref{sec:joint41} and~\ref{sec:repair42}).
 \item A conditional contact mobility bound and its application to a
   32-variable integer search (Section~\ref{sec:fourteen}).
 \item Annular bounds and a computer-assisted radial inequality, with
@@ -565,6 +569,8 @@ not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Repor
 \input{r37}
 \input{r39}
 \input{r40}
+\input{r41}
+\input{r42}
 
 \section{Discussion and limitations}\label{sec:discussion}
 
@@ -627,7 +633,7 @@ The ledger \texttt{experiments/results.tsv} lists every run with its seed, budge
 time, official radius, validity, strict status, candidate hash and outcome.  The two round-1
 candidates carry submission identifiers \StrictSubmissionId{} and \OfficialSubmissionId{} in
 \texttt{experiments/submissions/}.  The latest checks and search commands appear in
-Sections~\ref{sec:twelve}--\ref{sec:volume40}.
+Sections~\ref{sec:twelve}--\ref{sec:repair42}.
 
 \begingroup\small
 \begin{thebibliography}{9}

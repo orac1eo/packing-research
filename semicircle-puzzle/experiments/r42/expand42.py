@@ -44,17 +44,17 @@ def main():
     bank = np.load(input_bank(0))
     assert np.array_equal(bank[np.argmin(abs(bank[:, 0] - ref[0])), :10], ref[:10])
     configs = [(False, 480, 0.091), (True, 240, 0.096), (True, 137, 0.112), (False, 720, 0.125)]
-    cfg = dict(
-        seed="deterministic",
-        budget_s=220,
-        configs=configs,
-        limit=3600000,
-        trust=2250,
-        target=SUPPORT + 5e-10,
-        pad=0.004,
-        reuse=0,
-        branch=0,
-    )
+    cfg = {
+        "seed": "deterministic",
+        "budget_s": 220,
+        "configs": configs,
+        "limit": 3600000,
+        "trust": 2250,
+        "target": SUPPORT + 5e-10,
+        "pad": 0.004,
+        "reuse": 0,
+        "branch": 0,
+    }
     begin(
         OUT,
         BASE,
@@ -76,9 +76,12 @@ def main():
         (Metric if metric else Shell)(0, spread, cfg["trust"]) for metric, spread, _ in configs
     ]
     counts = Counter()
-    state = dict(
-        counts=counts, best_official_radius=BEST, source_official_radius=BEST, nearest=None
-    )
+    state = {
+        "counts": counts,
+        "best_official_radius": BEST,
+        "source_official_radius": BEST,
+        "nearest": None,
+    }
     logs = []
     with (OUT / "grid.jsonl").open("w") as log:
         for i, tasks in enumerate(groups(bank, ref)):
@@ -88,7 +91,12 @@ def main():
                 g.pad[:] = cfg["pad"]
                 g.pad[g.fixed_pairs] = 0.00035
                 stats, trials = complete(g, tasks, {**cfg, "radius": r})
-                row = dict(group=i, profile=j, core=tasks[0, :10].tolist(), stats=stats.tolist())
+                row = {
+                    "group": i,
+                    "profile": j,
+                    "core": tasks[0, :10].tolist(),
+                    "stats": stats.tolist(),
+                }
                 logs.append(row)
                 counts.update(
                     tasks=len(tasks),

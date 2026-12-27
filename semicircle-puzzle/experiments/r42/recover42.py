@@ -35,14 +35,14 @@ def main():
     ]
     write_report(
         RECOVER / "manifest.json",
-        dict(
-            method="Replay and group printed centers",
-            hypothesis="The sub-leader rejected vectors have distinct center sets.",
-            started=now_utc(),
-            seed=4113,
-            budget_cpu_s=155,
-            inputs={str(p): sha256_file(p) for p in files},
-        ),
+        {
+            "method": "Replay and group printed centers",
+            "hypothesis": "The sub-leader rejected vectors have distinct center sets.",
+            "started": now_utc(),
+            "seed": 4113,
+            "budget_cpu_s": 155,
+            "inputs": {str(p): sha256_file(p) for p in files},
+        },
     )
     wall, cpu = time.perf_counter(), time.process_time()
     g = Shell(0, cfg["spread"], cfg["trust"])
@@ -64,15 +64,15 @@ def main():
             result = score_file(path)
             counts.update(below_leader=int(r < SUPPORT), valid=int(result.valid))
             info.append(
-                dict(
-                    file=path.name,
-                    sha256=sha,
-                    row=tasks[j].tolist(),
-                    priority_index=int(ids[j]),
-                    radius=r,
-                    valid=result.valid,
-                    errors=result.errors,
-                )
+                {
+                    "file": path.name,
+                    "sha256": sha,
+                    "row": tasks[j].tolist(),
+                    "priority_index": int(ids[j]),
+                    "radius": r,
+                    "valid": result.valid,
+                    "errors": result.errors,
+                }
             )
         if trials:
             write_report(RECOVER / "leaves.json", info)
@@ -82,14 +82,14 @@ def main():
         for q in info
         if q["radius"] < SUPPORT
     }
-    r = dict(
-        counts=counts,
-        complete=counts["tasks"] == len(visits),
-        center_sets=len(centers),
-        indices=sorted({p["priority_index"] for p in info}),
-        cpu_s=time.process_time() - cpu,
-        wall_s=time.perf_counter() - wall,
-    )
+    r = {
+        "counts": counts,
+        "complete": counts["tasks"] == len(visits),
+        "center_sets": len(centers),
+        "indices": sorted({p["priority_index"] for p in info}),
+        "cpu_s": time.process_time() - cpu,
+        "wall_s": time.perf_counter() - wall,
+    }
     write_report(RECOVER / "result.json", r)
     print(r)
 

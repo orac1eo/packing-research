@@ -1,0 +1,65 @@
+\subsection{Joint support changes and a seven-step exclusion}
+\label{sec:joint41}
+
+Let $L=2.9485269238856113$ denote the leading score at the close
+of round 41. Measure printed displacements in millionths of length
+and microradians. If $d_i$ is the change of center $i$, use
+$z_i=d_i-d_1$ and let $h_i$ be the change in angle.
+
+\paragraph{Local exclusion.}
+In the ideal polygon model of Section~\ref{sec:multistep}, a true
+containing radius of at most $L$ is impossible around the round 15 grid
+when
+\[
+        \max_i\|z_i\|_\infty\le 7,\qquad
+        \max_i |h_i|\le 7 .
+\]
+The search allows every relative center to change. Around round 40
+the same conclusion holds with angle widths six for bodies 3 and 7
+and seven for the rest. Indeed, the change of origin cancels and just
+those two angles have moved down a step. The statement concerns true
+containment and exact polygon areas. It gives no bound on the rounding
+error of the competition code.
+
+\paragraph{Proof by integer certificates.}
+Use translation invariance to choose a representative with $d_1=0$.
+Generate the verified pair and wall inequalities as in
+Section~\ref{sec:multistep} with width seven and include 17 additional
+slopes for the opposed diameters of 0 and 3. The rows used here are
+independent of $h_8$ and valid throughout its interval. Write the
+result as $Ax\le b$ with integer entries. For a node $l\le x\le r$,
+a solver proposes a nonnegative integer vector $w$. With $c=w^\top A$,
+the inequality
+\[
+              \sum_j \min(c_j l_j,c_j r_j)> w^\top b
+\]
+excludes every point of that box. Otherwise the traversal can partition
+one integer interval at $p,p+1$, or reject a singleton by a violated
+row. The verifier reconstructs all cuts, checks the two children at
+each partition and evaluates every sum with arbitrary precision
+integers. The archived tree has 28,325 nodes. This proves the claim.
+The larger boxes tried for absolute widths four and seven exceeded
+the time limits, as did the stronger radius $2.94852693159900$ in
+the relative seven-step box.
+
+\paragraph{Effect of joint conditioning.}
+As a separate diagnostic fix $h_1,z_2,z_{11}$ at zero. For either
+$i=0$ or $5$, comparing the squared circumradius of centers
+$(i,2,11)$ with $(L-1)^2$ leaves 112 of 225 choices of $z_i$.
+The joint row system eliminates 12,467 of $112^2$ combinations
+before integer branching. It closes the remaining 77 in 3,637 nodes.
+This diagnostic tests a radial support hypothesis. The preceding
+proof bypasses the circumradius filter entirely.
+
+\paragraph{Computational cost.}
+We reused factorizations for adjacent tilts of the same core and
+batched the search across cores. Five warmed comparisons on 640
+ordered tasks per sample gave median times of 2.497 and 0.812 seconds
+from setup through decoding. All per-task counts and the 16 printed
+outputs agreed. Enumeration including the language bridge took 0.536
+and 0.274 seconds respectively. The measurements exclude disk access,
+compilation and judging. Ordering six tilts separately on both graphs
+gave 1,043,520 distinct tasks with no complete vector at the tighter
+settings. Loosening the contact screen exposed smaller rejected grids.
+See the reproduction guides in \texttt{experiments/r41a} and
+\texttt{experiments/r41}.

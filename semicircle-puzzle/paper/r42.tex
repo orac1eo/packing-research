@@ -1,0 +1,83 @@
+\subsection{Why the smaller circles fail}
+\label{sec:repair42}
+
+The server accepted the round 40 grid at $2.9485269315990124$.
+It ranked second of 52 at 16:57 UTC on 27 December 2026, tied with
+the third entry. Replaying the relaxed search produced 66 distinct
+grids with smaller computed enclosing circles. All 66 failed the
+pinned evaluator. Among them, 42 were below $L$. These represented
+only two sets of centers on the alternate graph.
+
+\paragraph{Fixed centers.}
+Let $a_{ij}(s,t)$ be a certified lower bound on the intersection area
+for angle increments $s,t$ at the printed centers of bodies $i,j$.
+We used inner polygons and downward rounded rational clipping as in
+Section~\ref{sec:multistep}. With every angle increment in
+$\{-20,\ldots,20\}$ about the first file of each group, the following
+bounds hold. For the 30 variants of the first center set, at orientation
+$2.673484$,
+\[
+          \min_{s,t} a_{9,14}(s,t)>10^{-6}+2.34\times10^{-10}.
+\]
+For the 12 variants of the second set, at orientation $3.016484$,
+\[
+ \min_t\max\left\{
+     \min_s a_{6,11}(s,t),\ \min_u a_{14,11}(u,t)
+ \right\}>10^{-6}+6.86\times 10^{-11}.
+\]
+The shared angle of body 11 cannot satisfy both contacts. Each
+group's other observed angles differ by at most one step from its
+reference. The constraints above hold irrespective of the remaining
+angles. They apply to the indicated center sets only.
+
+\paragraph{Allowing joint motion changes the obstruction.}
+Consider the saved first-group rejection of numerical radius
+$2.948526904838364$. It violates the three pairs
+$(4,10),(9,14),(12,14)$. Rebuild the 30 pair rows, 55 balanced wall
+triples and 24 extra slope inequalities for the new graph. In particular,
+the angle of 8 now occurs in the rows for $(8,9)$. Two implementations
+enumerating allowed poses per body eliminated all corrections with
+$\max_i\|z_i\|_\infty\le3$, $\max_i|h_i|\le7$ and true radius at most $L$.
+The respective node counts were 46,363 and 166,865.
+
+Set both widths to three and retain the other necessary conditions.
+Even after deleting $(9,14)$, the system is infeasible. Deleting
+$(4,10)$ or $(12,14)$ instead admits a checked integer vector violating
+only the deleted inequality. All derived projections were recomputed
+after deletion. Thus the latter two rows form a minimal conflicting
+subset among the three failed contacts, conditional on the other rows.
+The vectors witness feasibility of the relaxed inequalities only.
+The largest fixed-center obstacle alone would have misdirected a search
+for joint changes.
+
+\paragraph{A second moment model for search.}
+The approximation of Section~\ref{sec:volume40} admits a refinement.
+Replace the equal distribution of quadratic loss by the individual
+losses $u^\top B_i u$ in normalized soft coordinates. Assume that they
+sum to $\|u\|^2$. Write $C_i=B_i-\sum_j B_j/30$ and let $P$ denote
+centering. The projected linear slack is now $Y=P s+q$ with
+$q_i=u^\top C_i u$. Translating each simplex at fixed $u$ leaves
+the conditional volume unchanged. Under the uniform model
+\[
+ \mathbb E Y_i=\frac{S}{62}\operatorname{tr}C_i,\qquad
+ \frac{31\cdot32}{S^2}\operatorname{Cov}(Y_i,Y_j)
+ =P_{ij}+\tfrac12\operatorname{tr}(C_i C_j)
+      -\frac{\operatorname{tr}C_i\operatorname{tr}C_j}{124}.
+\]
+Indeed, the conditional mean of $P s$ vanishes, while
+$\mathbb E\|u\|^4=2S^2/(31\cdot32)$. Averaging the product of the
+two quadratic forms over the unit circle gives
+$(\operatorname{tr} C_i\operatorname{tr} C_j+
+2\operatorname{tr}(C_iC_j))/8$. Subtracting the product of the means
+gives the stated covariance.
+
+We used the mean for phase ranking in round 41 and the inverse square
+root of the covariance on the centered subspace for enumeration in
+round 42. The fitted matrices and the representative slack values make
+this a heuristic for the actual grid. On four matched task lists
+the modified search visited 1.66 to 1.85 times as many nodes as the
+original metric. Both recovered the same leaf counts. The four longer
+pilots returned only 12 familiar grids in 235,824 visits. We retain
+the original metric for further searches. Reproduction instructions
+and the precise search windows appear in \texttt{experiments/r42}
+and \texttt{experiments/r42b}.

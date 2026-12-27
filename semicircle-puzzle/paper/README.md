@@ -23,6 +23,11 @@ assignments at the same orientation. See the [replay instructions](../experiment
 [Round 40](r40.tex) derives the conditional shell volume and proves
 the two best printed grids have identical geometric radii. The
 [reproduction guide](../experiments/r40/README.md) includes a stand-alone rational check.
+[Round 41](r41.tex) proves a seven-step relative exclusion and
+[round 42](r42.tex) identifies the two-row conflict after releasing
+the centers. See the [integer verifier](../experiments/r41a/README.md),
+[fixed-center certificates](../experiments/r42/README.md) and
+[pose domains](../experiments/r42b/README.md) for reproduction.
 Run `python3 -I experiments/r36/graph_certificate.py` from the puzzle root to verify the new upper bound and noncongruence.
 The bibliography is inline.
 
