@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "tasks": 115392,
+    "nodes": 48468739,
+    "leaves": 0,
+    "outside": 115392,
+    "caps": 0
+  },
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.9485269315990124,
+  "nearest": null,
+  "by_tilt": [
+    19231,
+    19219,
+    19238,
+    19224,
+    19229,
+    19251
+  ]
+}

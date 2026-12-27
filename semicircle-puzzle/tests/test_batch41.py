@@ -31,6 +31,7 @@ def batch_module(monkeypatch):
         "r40",
         "r41",
         "r42",
+        "r43",
     ):
         monkeypatch.syspath_prepend("experiments/" + folder)
     monkeypatch.syspath_prepend(".cache/r14-geometry")
@@ -128,3 +129,49 @@ def test_metric_moments_on_opposite_isotropic_contacts(batch_module):
     shifted, new_drift = covariance(values + 2 * eye)
     np.testing.assert_allclose(new_drift, drift, atol=1e-13)
     np.testing.assert_allclose(shifted, cov, atol=1e-13)
+
+
+def test_projected_search_matches_controls_and_ignores_metadata(batch_module):
+    from domains43 import polytope, scan
+    from filter43 import contains, price
+    from pilot41 import Shell, input_bank
+    from scan43 import LIMIT, PAD
+
+    g = Shell(0)
+    raw, vertices = polytope(g, LIMIT, PAD)
+    controls = np.load(input_bank(0), mmap_mode="r")[:10]
+    scores, offsets = price(g, raw, controls)
+    plain, delta = price(g, raw, controls[:, :10])
+    np.testing.assert_array_equal(scores, plain)
+    np.testing.assert_array_equal(offsets, delta)
+    assert max(scores) < LIMIT
+    for row in controls:
+        angle = int(row[0])
+        trials, counts = scan(raw, vertices, angle, angle + 1)
+        assert counts[0] == 1
+        assert contains(trials, row[None]).item()
+
+
+def test_rotating_support_covers_entire_bin(batch_module):
+    from domains43 import planes, turn
+
+    v = np.random.default_rng(43).normal(size=(12, 9))
+    basis, inverse, bounds, _ = planes(v, 2100000, 0.0025)
+    np.testing.assert_array_equal(basis @ inverse, np.eye(9))
+    for angle in np.linspace(2097500, 2102500, 17):
+        z = turn(v, angle) @ basis.T
+        assert (z @ bounds[:, :-1].T <= bounds[:, -1]).all()
+
+
+def test_contact_bias_preserves_slack_and_length(batch_module):
+    from bias43 import CONTACTS, shift
+    from paired import FIXED
+    from pilot41 import Shell
+
+    g = Shell(0)
+    for pairs in CONTACTS.values():
+        vector = shift(g, pairs, 0.021)
+        assert np.linalg.norm(vector) == pytest.approx(0.021)
+        assert vector.sum() == pytest.approx(0)
+        assert (vector[g.fixed_pairs + FIXED] == 0).all()
+        assert [tuple(x) for x in g.model.edges[vector[:30] > 0]] == pairs

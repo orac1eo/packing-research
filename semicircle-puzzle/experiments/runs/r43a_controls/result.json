@@ -1,0 +1,98 @@
+{
+  "cases": [
+    {
+      "seed": 4301,
+      "file": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "target": 2.948526951268147,
+      "pad": 0.0115,
+      "nodes": 20524,
+      "leaves": 12,
+      "matches": [
+        0
+      ],
+      "caps": 0
+    },
+    {
+      "seed": 4301,
+      "file": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "target": 2.948526951268147,
+      "pad": 0.018,
+      "nodes": 22907,
+      "leaves": 12,
+      "matches": [
+        0
+      ],
+      "caps": 0
+    },
+    {
+      "seed": 4301,
+      "file": "experiments/runs/r41d_s4113/rejected.json",
+      "target": 2.9485269310990123,
+      "pad": 0.0115,
+      "nodes": 23674,
+      "leaves": 0,
+      "matches": [],
+      "caps": 0
+    },
+    {
+      "seed": 4301,
+      "file": "experiments/runs/r41d_s4113/rejected.json",
+      "target": 2.9485269310990123,
+      "pad": 0.018,
+      "nodes": 25583,
+      "leaves": 30,
+      "matches": [
+        0
+      ],
+      "caps": 0
+    },
+    {
+      "seed": 4302,
+      "file": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "target": 2.948526951268147,
+      "pad": 0.0115,
+      "nodes": 19188,
+      "leaves": 12,
+      "matches": [
+        0
+      ],
+      "caps": 0
+    },
+    {
+      "seed": 4302,
+      "file": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "target": 2.948526951268147,
+      "pad": 0.018,
+      "nodes": 20443,
+      "leaves": 12,
+      "matches": [
+        0
+      ],
+      "caps": 0
+    },
+    {
+      "seed": 4302,
+      "file": "experiments/runs/r41d_s4113/rejected.json",
+      "target": 2.9485269310990123,
+      "pad": 0.0115,
+      "nodes": 21106,
+      "leaves": 0,
+      "matches": [],
+      "caps": 0
+    },
+    {
+      "seed": 4302,
+      "file": "experiments/runs/r41d_s4113/rejected.json",
+      "target": 2.9485269310990123,
+      "pad": 0.018,
+      "nodes": 22658,
+      "leaves": 30,
+      "matches": [
+        0
+      ],
+      "caps": 0
+    }
+  ],
+  "cpu_s": 0.39256499999999983,
+  "wall_s": 0.4178086379997694
+}

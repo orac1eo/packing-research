@@ -1,7 +1,7 @@
 # Research plan: packing 15 unit semicircles in a circle
 
-Forty-two rounds are archived as of December 27, 2026. The
-[round 42 report](experiments/round42_report.md) records the accepted
+Forty-three rounds are archived as of December 27, 2026. The
+[round 43 report](experiments/round43_report.md) records the accepted
 score of 2.9485269315990124, rank 2 of 52, and certified strict bounds
 of 2.834 < R* ≤ 2.948680774624. Use [the preflight workflow](README.md#compare-validation-paths)
 for server comparisons. Earlier working notes retain historical hypotheses.

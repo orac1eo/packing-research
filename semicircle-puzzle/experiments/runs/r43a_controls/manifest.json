@@ -1,0 +1,13 @@
+{
+  "method": "Direct recovery at equal contact shift length",
+  "hypothesis": "Both settings retain the alternate control and the relaxed rejection.",
+  "budget_cpu_s": 40,
+  "started": "2026-12-27T17:07:05+00:00",
+  "inputs": {
+    "experiments/r43/bias43.py": "eaf763811388fcec7862dbba79005dc7eaf38bf07698cdb42e3d538e7473b378",
+    "experiments/runs/r41d_s4113/rejected.json": "e6fbeda747245e4d09a134321509ce550d390263515def43248128aa4c8a7e69",
+    "experiments/runs/r36c_s3612/incumbents/0001.json": "72f8882ab44d380263635746b424ec54d39f166986e742d0527cbe91d8f6fc07",
+    "experiments/r41/batch41.py": "1d704dd08f59d2deb759367d93d7cced02975750488c2ce25b04df80b48b88a3",
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a"
+  }
+}

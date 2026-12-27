@@ -73,10 +73,9 @@ def try_pose(g, p, task, rank, state, log, out):
             state["best_official_radius"] = checkpoint(out, p, best, counts, log, info)
 
 
-def run(out, cfg, extra=(), model=Shell, selector=None):
+def run(out, cfg, extra=(), model=Shell, selector=None, *, schedule_files=None):
     k = cfg["branch"]
-    bank_path = input_bank(k)
-    rank_path = OUT / f"tasks{k}.npy"
+    bank_path, rank_path = schedule_files or (input_bank(k), OUT / f"tasks{k}.npy")
     cfg["bank_sha256"] = sha256_file(bank_path)
     cfg["schedule_sha256"] = sha256_file(rank_path)
     begin(
@@ -96,7 +95,7 @@ def run(out, cfg, extra=(), model=Shell, selector=None):
         rank = selector(rank, bank, cfg)
     g = model(k, cfg["spread"], cfg["trust"])
     g.pad[:] = cfg["pad"]
-    g.pad[g.fixed_pairs] = 0.00035
+    g.pad[g.fixed_pairs] = cfg.get("fixed_pad", 0.00035)
     counts = Counter()
     state = {
         "counts": counts,

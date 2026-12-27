@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "error": "Tried to compare eleven input columns including two annotations with nine physical offsets.",
+  "wall_s": null,
+  "cpu_s": null,
+  "charged_cpu_s": 46,
+  "retry": "r43d_filter1"
+}

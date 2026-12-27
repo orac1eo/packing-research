@@ -1,0 +1,12 @@
+--- current
++++ original
+@@ -25,3 +24,0 @@
+-    if len(data) > 6000:
+-        chunks = [price(g, raw, b) for b in np.array_split(data, (len(data) + 5999) // 6000)]
+-        return tuple(np.concatenate(a) for a in zip(*chunks, strict=True))
+@@ -35 +32 @@
+-    offset = abs(data[:, 1:10] - np.rint(data[:, 1:10] - distance)).max(axis=1)
++    offset = abs(data[:, 1:] - np.rint(data[:, 1:] - distance)).max(axis=1)
+@@ -49 +46 @@
+-    out = RUNS / f"r43d_filter{k}"
++    out = RUNS / f"r43c_filter{k}"

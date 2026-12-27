@@ -1,0 +1,118 @@
+{
+  "records": [
+    {
+      "seed": 4301,
+      "enlarged": "baseline",
+      "tasks": 775,
+      "nodes": 3571720,
+      "caps": 0,
+      "leaves": 0,
+      "per_priority": {}
+    },
+    {
+      "seed": 4301,
+      "enlarged": "one",
+      "tasks": 775,
+      "nodes": 3581790,
+      "caps": 0,
+      "leaves": 0,
+      "per_priority": {}
+    },
+    {
+      "seed": 4301,
+      "enlarged": "two",
+      "tasks": 775,
+      "nodes": 3615507,
+      "caps": 0,
+      "leaves": 0,
+      "per_priority": {}
+    },
+    {
+      "seed": 4301,
+      "enlarged": "three",
+      "tasks": 775,
+      "nodes": 3625769,
+      "caps": 0,
+      "leaves": 15,
+      "per_priority": {
+        "1023": 9,
+        "1570": 6
+      }
+    },
+    {
+      "seed": 4301,
+      "enlarged": "all",
+      "tasks": 775,
+      "nodes": 3928289,
+      "caps": 0,
+      "leaves": 66,
+      "per_priority": {
+        "1023": 18,
+        "1570": 12,
+        "985": 8,
+        "1169": 16,
+        "4439": 4,
+        "6762": 6,
+        "9237": 2
+      }
+    },
+    {
+      "seed": 4302,
+      "enlarged": "baseline",
+      "tasks": 775,
+      "nodes": 3148390,
+      "caps": 0,
+      "leaves": 0,
+      "per_priority": {}
+    },
+    {
+      "seed": 4302,
+      "enlarged": "one",
+      "tasks": 775,
+      "nodes": 3176798,
+      "caps": 0,
+      "leaves": 0,
+      "per_priority": {}
+    },
+    {
+      "seed": 4302,
+      "enlarged": "two",
+      "tasks": 775,
+      "nodes": 3164102,
+      "caps": 0,
+      "leaves": 0,
+      "per_priority": {}
+    },
+    {
+      "seed": 4302,
+      "enlarged": "three",
+      "tasks": 775,
+      "nodes": 3192818,
+      "caps": 0,
+      "leaves": 15,
+      "per_priority": {
+        "1023": 9,
+        "1570": 6
+      }
+    },
+    {
+      "seed": 4302,
+      "enlarged": "all",
+      "tasks": 775,
+      "nodes": 3458385,
+      "caps": 0,
+      "leaves": 66,
+      "per_priority": {
+        "1023": 18,
+        "1570": 12,
+        "985": 8,
+        "1169": 16,
+        "4439": 4,
+        "6762": 6,
+        "9237": 2
+      }
+    }
+  ],
+  "cpu_s": 66.743342,
+  "wall_s": 146.58352217599895
+}

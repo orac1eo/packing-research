@@ -28,6 +28,9 @@ the two best printed grids have identical geometric radii. The
 the centers. See the [integer verifier](../experiments/r41a/README.md),
 [fixed-center certificates](../experiments/r42/README.md) and
 [pose domains](../experiments/r42b/README.md) for reproduction.
+[Round 43](r43.tex) covers single partial reflections and the projected
+simplex search. See the [proof replay](../experiments/r43b/README.md)
+and [numerical replay](../experiments/r43/README.md).
 Run `python3 -I experiments/r36/graph_certificate.py` from the puzzle root to verify the new upper bound and noncongruence.
 The bibliography is inline.
 

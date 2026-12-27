@@ -1,0 +1,140 @@
+\subsection{The limits of a single partial reflection}
+\label{sec:reflection43}
+
+Can another partial reflection yield a third graph? Consider reflecting
+a subset of the half disks about a common line through the enclosure
+center. Changing the subset to its complement produces a congruent
+configuration. The following test handles a continuum of lines.
+
+\paragraph{Conflict graph.}
+For a fixed reflection $H$ put an edge between $i$ and $j$ when
+$H(S_i)$ and $S_j$ violate the pair condition. The test is symmetric
+since $H$ is an isometric involution. The reflected subset must be a
+union of connected components. Conversely, for an initially feasible
+packing and an exact conflict graph, any such union works. Pairs with
+equal decisions retain their original intersection area, and the
+container is invariant. For an exclusion it suffices to certify a
+forest of conflicts. This direction does not require feasibility of
+the initial configuration.
+
+\paragraph{A finite certificate for every axis.}
+After centering, all radial reflections occur in two charts
+\[
+ H_s(t)=\frac{s}{1+t^2}
+       \begin{pmatrix}1-t^2&2t\\2t&t^2-1\end{pmatrix},
+ \qquad -1\le t\le1,\quad s\in\{-1,1\}.
+\]
+On each closed dyadic interval, an edge witness is a point $q$
+with the same disk of radius $r$ inside both bodies. Test $x=q$ in
+body $j$ and $x=H_s(t)q$ in body $i$. For a unit half disk with
+center $p$ and unit inward normal $n$ the tests are
+\[
+ (1-r)^2-\|p\|^2-\|q\|^2+2p^\top x>0,\qquad
+ n^\top(x-p)>r .
+\]
+Multiplying by $1+t^2$ gives quadratics. Check their endpoints and
+any interior minimum with integers, allowing the Taylor error in $n$.
+With $r=0$ this proves common interior. The verifier checks the
+endpoints and adjacency of the intervals in both charts.
+
+\paragraph{Strict witnesses.}
+For the unrounded round 12 witness and the two round 36 strict
+witnesses, the only proper nonempty subsets left by this test, up
+to complement, are $\{3\}$ and $\{3,6,8\}$ in their original
+indexing. The cover has 370 intervals and 5,168 edge witnesses.
+At distance threshold $10^{-4}$, any strictly feasible outcome
+has one of the two known near-neighbor graphs. To check this last
+claim, choose a congruent complement when needed. Each component
+of every center and normal is within $10^{-5}$ of the corresponding
+component of a reference graph throughout the remaining intervals.
+Thus pair distances change by at most $4\sqrt{2}\,10^{-5}$. The
+reference edges have distance below $2\,10^{-5}$, and nonedges
+above $1.8\,10^{-4}$. The exact line through body 6 of round 12
+recovers the known switch with certified minimum clearance at least
+$4.999589\,10^{-9}$.
+
+\paragraph{Stability under perturbation.}
+Consider instead both round 35 reference grids, the accepted round
+40 file and the saved round 41 rejection, centered as archived.
+Allow every pose after reflection or identity to move independently
+by $\|\Delta p_i\|_2+|\Delta\theta_i|\le0.025$. In the exact
+polygon model the only possible smaller sides of a proper cut are
+$\{1\}$ and $\{1,8,9\}$, replacing 9 by 6 on the first round 35
+reference. Here we use the original file indexing of each input.
+A certificate with 414 intervals and 5,774 edge witnesses uses
+$r=0.025+0.000566$. Every unit-direction support value changes by
+at most the pose budget by the triangle inequality. The maximum
+loss in passing from arc to polygon is bounded by
+$\pi^2/(8\cdot4095^2)<10^{-7}$. Thus each conflicting pair of
+polygons still contains a common disk of radius $0.000565$, of area
+greater than $10^{-6}$. This result limits the choice of reflected
+subset. It leaves open changes of the graph under perturbations,
+sequences of moves and other starting configurations.
+
+\subsection{A rotating simplex of printed cores}
+\label{sec:project43}
+
+The old schedules often restricted the four relative centers to
+offsets of at most two grid units per coordinate from the rotated,
+rounded reference. We replaced that cutoff with a bound derived
+from the linear price. At a given angle of body 1, take the eight
+relative position coordinates of bodies $2,8,11,9$, the angle of
+body 9 and two continuous translation coordinates. Work in the
+reference frame. For the six core contacts and five walls write
+the eleven linear slacks as $s=b-Mx$. Here $b$ includes a fixed
+contact reserve of $0.0015$ grid units. Given positive weights $w_i$
+and an invertible $M$, the region
+\[
+              s\ge0,\qquad w^\top s\le C
+\]
+is exactly the convex hull of $M^{-1}b$ and the eleven points
+$M^{-1}(b-C e_i/w_i)$. This follows by taking the affine image
+of the nonnegative weighted simplex. Dropping the translation
+coordinates commutes with taking the hull. Some vertices at
+$C=0.165$ move a relative center by over eleven grid units.
+
+We rotate the projected vertices to a bin midpoint, choose a
+unimodular basis for the printed lattice, and propose support
+directions on prefixes of the transformed coordinates. To bound a
+direction $a$ on a bin of angular half-width $h$, let $v$ be a
+midpoint vertex, $v_p$ its positional part with zero angular
+component, and $J$ a quarter turn on each positional block. Use
+\[
+   \max_v \left(a^\top v+h|a^\top Jv_p|
+                         +\tfrac12 h^2|a^\top v_p|\right).
+\]
+The sine and cosine remainder bounds imply this outer inequality
+regardless of how $a$ was selected. Intersect these inequalities
+with already chosen integer coordinates, enumerate the remaining
+integer interval at each depth, then reprice at the actual angle.
+The hull argument is exact for its linear model. We use floating
+point with outward numerical padding in the enumeration. The linear
+model omits weak couplings, and no global exclusion follows.
+
+Scanning 6,283,185 signed angles per graph recovered every archived
+row within the same linear cutoff. On the alternate and established
+graphs the respective counts were 132,911 and 140,614. A further
+19,461 and 20,290 printed keys were absent from those banks, of
+which 14,908 and 15,537 exceeded the old two-step window. These
+counts are per graph. They do not count complete packings. Full
+replication commands and the branch-specific diagnostics appear in
+\texttt{experiments/r43} and \texttt{experiments/r43b}.
+
+For each new key we tried six relative tilts at target radius
+$L+6\times 10^{-10}$, where $L$ denotes the leading score.
+All 238,506 tasks finished. A second search with a larger residual
+ball tested 66,672 of those tasks at the incumbent score minus
+$10^{-10}$. Neither search reached a complete vector. On nine
+archived grids, the largest absolute error in the six approximate
+contact slacks was $0.01054$ grid units. It occurred on a slack
+above $1.87$. The reserve is therefore a heuristic.
+
+On the earlier alternate graph schedule we also shifted the center
+of the weighted residual ball by $0.021$ toward either $(9,14)$
+or both $(4,10)$ and $(12,14)$, keeping the sum of free residuals
+fixed. Neither choice produced a vector on the same 79,872 tasks.
+In a comparison on 775 tasks including previous rejections, widening
+the screening margin on either group alone gave zero vectors.
+Widening it on all three contacts simultaneously gave 15 vectors
+with either center. A weaker screen can thus admit more complete
+vectors without improving the competition score.

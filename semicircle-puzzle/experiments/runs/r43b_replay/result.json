@@ -1,0 +1,52 @@
+{
+  "40": {
+    "r43b_robust": {
+      "milli": 2,
+      "intervals": 70,
+      "edges": 975
+    },
+    "r43b_refine": {
+      "milli": 25,
+      "intervals": 109,
+      "edges": 1521
+    }
+  },
+  "41": {
+    "r43b_robust": {
+      "milli": 10,
+      "intervals": 69,
+      "edges": 960
+    },
+    "r43b_refine": {
+      "milli": 25,
+      "intervals": 95,
+      "edges": 1326
+    }
+  },
+  "35a": {
+    "r43b_robust": {
+      "milli": 10,
+      "intervals": 68,
+      "edges": 945
+    },
+    "r43b_refine": {
+      "milli": 25,
+      "intervals": 98,
+      "edges": 1367
+    }
+  },
+  "35b": {
+    "r43b_robust": {
+      "milli": 2,
+      "intervals": 69,
+      "edges": 962
+    },
+    "r43b_refine": {
+      "milli": 25,
+      "intervals": 112,
+      "edges": 1560
+    }
+  },
+  "cpu_s": 2.2677825,
+  "wall_s": 4.53487721700003
+}

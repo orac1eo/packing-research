@@ -1,0 +1,52 @@
+{
+  "run_id": "r43a_s4302",
+  "created_utc": "2026-12-27T17:07:07+00:00",
+  "method": "Directed slack transfer on the alternate graph",
+  "hypothesis": "Targeting both moving conflicts produces more verified improvements.",
+  "command": ".venv/bin/python experiments/r43/bias43.py 4302",
+  "source": "solutions/round40_official.json",
+  "source_sha256": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/r41/batch41.py": "1d704dd08f59d2deb759367d93d7cced02975750488c2ce25b04df80b48b88a3",
+    "experiments/r41/priority41.py": "35d5cde3908d3d2e3d70cb679749ab6170a4422f316386d71f3ae92c652dd2ce",
+    "experiments/r41/pilot41.py": "c5b392ba2d55d2f9b44ce3c8d560a06eef5e3313a4d80e1c6b5a46c71558e202",
+    "experiments/r43/bias43.py": "eaf763811388fcec7862dbba79005dc7eaf38bf07698cdb42e3d538e7473b378",
+    "experiments/runs/r41d_s4113/rejected.json": "e6fbeda747245e4d09a134321509ce550d390263515def43248128aa4c8a7e69",
+    "experiments/runs/r36c_s3612/incumbents/0001.json": "72f8882ab44d380263635746b424ec54d39f166986e742d0527cbe91d8f6fc07"
+  },
+  "config": {
+    "seed": 4302,
+    "branch": 0,
+    "part": 0,
+    "workers": 1,
+    "block": 24000,
+    "budget_s": 300,
+    "target": 2.9485269309990123,
+    "radius": 0.077,
+    "spread": 425,
+    "trust": 1510,
+    "limit": 270000,
+    "reuse": 1700,
+    "pad": 0.0115,
+    "contacts": [
+      [
+        4,
+        10
+      ],
+      [
+        12,
+        14
+      ]
+    ],
+    "shift": 0.021,
+    "method": "Directed slack transfer on the alternate graph",
+    "hypothesis": "Targeting both moving conflicts produces more verified improvements.",
+    "bank_sha256": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "schedule_sha256": "1ba09f4ea5daa6dcd70c03ff58ad15539a0bbd13294ba51884fc8a3fa12e6ce9"
+  },
+  "config_sha256": "d8c21aa52e0b456f903f0a8eb34c3be2e1e4fffb524ea8525c4b0ed905cfbfa8"
+}

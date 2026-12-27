@@ -1,0 +1,14 @@
+{
+  "started": "2026-12-27T17:10:14+00:00",
+  "method": "Exact-key difference of two projected schedules",
+  "hypothesis": "New keys outside the five-by-five window carry non-negligible shell volume.",
+  "budget_cpu_s": 46,
+  "inputs": {
+    "experiments/runs/r43c_scan1/projected.npy": "08a1df882ace9d818b99ae308e8d1fcbfc509f48ee8716641aa2c2dec9cc9b05",
+    "experiments/r43/filter43.py": "7f94c14c7b5cd9e17044344a815b92473f10074de0d73ca2f321d00c223a4c4a",
+    "experiments/r43/domains43.py": "888f76a6ab2b1b030258bc70a08d6874adf09b0ac5738eb9fb9913df4171e220",
+    "experiments/r41/priority41.py": "35d5cde3908d3d2e3d70cb679749ab6170a4422f316386d71f3ae92c652dd2ce",
+    "experiments/runs/r40b_corrected/volume1.npy": "49085ca7d10767a0191bd10a40a3d5ebe29b2f1a2333a634c16e4d1c99f7534d"
+  },
+  "branch": 1
+}

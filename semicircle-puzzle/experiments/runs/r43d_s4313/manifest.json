@@ -1,0 +1,42 @@
+{
+  "run_id": "r43d_s4313",
+  "created_utc": "2026-12-27T17:13:03+00:00",
+  "method": "Complete previously omitted cores",
+  "hypothesis": "Integer grids omitted by the old offset or price cuts improve the score.",
+  "command": ".venv/bin/python experiments/r43/pilot43.py 4313",
+  "source": "solutions/round40_official.json",
+  "source_sha256": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/r41/batch41.py": "1d704dd08f59d2deb759367d93d7cced02975750488c2ce25b04df80b48b88a3",
+    "experiments/r41/priority41.py": "35d5cde3908d3d2e3d70cb679749ab6170a4422f316386d71f3ae92c652dd2ce",
+    "experiments/r41/pilot41.py": "c9f4e5c5798ab92f77c1ea2ff61a5c1c057bfd94a24858e4168155ae382f4cdc",
+    "experiments/r43/pilot43.py": "2e3fe0483963ca3157da00c3f7e61fc4584d76aa87d7c9401ae52bbe8e30b255",
+    "experiments/r43/filter43.py": "33ca4f98d01bbd89b3ba0e621f555dc77bba1809c549e23a449354db05c56481",
+    "experiments/runs/r43d_filter0/result.json": "eef13e0226b27f4947dd2e03104a449249d9dc4b72702e1a0bd9cf2feef9996b"
+  },
+  "config": {
+    "seed": 4313,
+    "branch": 0,
+    "part": 0,
+    "workers": 1,
+    "block": 18000,
+    "budget_s": 300,
+    "target": 2.9485269314990123,
+    "radius": 0.079,
+    "spread": 485,
+    "trust": 1750,
+    "limit": 250000,
+    "reuse": 1700,
+    "pad": 0.009,
+    "fixed_pad": 0.0015,
+    "method": "Complete previously omitted cores",
+    "hypothesis": "Integer grids omitted by the old offset or price cuts improve the score.",
+    "bank_sha256": "266c819c15e715491358c5c5f4caa22600aaa153753b012aebb63b9cf0c7f65d",
+    "schedule_sha256": "9358ac960e0a9c882d79ae835fed83eb19cf2cbe29ad717bb4376c0fa35d0f2a"
+  },
+  "config_sha256": "d2dbb5109eaf16e4fa404cbe5be856550474f9e47a1893ebd2e846fc469e2674"
+}

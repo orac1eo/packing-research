@@ -1,0 +1,19 @@
+{
+  "started": "2026-12-27T17:16:17+00:00",
+  "method": "Matched replay with individual contact masks",
+  "hypothesis": "On the same tasks, the two failed rows explain the loss of whole completions.",
+  "budget_cpu_s": 88,
+  "inputs": {
+    "experiments/r43/bias43.py": "eaf763811388fcec7862dbba79005dc7eaf38bf07698cdb42e3d538e7473b378",
+    "experiments/runs/r41d_s4113/rejected.json": "e6fbeda747245e4d09a134321509ce550d390263515def43248128aa4c8a7e69",
+    "experiments/runs/r36c_s3612/incumbents/0001.json": "72f8882ab44d380263635746b424ec54d39f166986e742d0527cbe91d8f6fc07",
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a",
+    "experiments/r43/ablate43.py": "3cd81d5f1fc69a8e1f0e8002ba1a35528f27554e4f189b6956024988f54d43a0",
+    "experiments/runs/r40b_corrected/volume0.npy": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "experiments/runs/r41c_priorities/tasks0.npy": "1ba09f4ea5daa6dcd70c03ff58ad15539a0bbd13294ba51884fc8a3fa12e6ce9"
+  },
+  "seed_pair": [
+    4301,
+    4302
+  ]
+}

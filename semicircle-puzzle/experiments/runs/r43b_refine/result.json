@@ -1,0 +1,48 @@
+{
+  "40": {
+    "source": "experiments/runs/r43b_centers/40.json",
+    "sha256": "e79e9ba493807a17dd136a65ccdd80175a46f3b70959ad93b593af64e18761c6",
+    "attempts": [
+      {
+        "level": 25,
+        "unresolved_example": null
+      }
+    ],
+    "milli": 25
+  },
+  "41": {
+    "source": "experiments/runs/r43b_centers/41.json",
+    "sha256": "d80abc011e4ef987647893715f251047682d36aecfad020f9ba4727b285d3d75",
+    "attempts": [
+      {
+        "level": 25,
+        "unresolved_example": null
+      }
+    ],
+    "milli": 25
+  },
+  "35a": {
+    "source": "experiments/runs/r35a_compare/a.json",
+    "sha256": "a6c140510c708ae3280311613fd354688dbeda624147c6862c3d2fad7565e3c9",
+    "attempts": [
+      {
+        "level": 25,
+        "unresolved_example": null
+      }
+    ],
+    "milli": 25
+  },
+  "35b": {
+    "source": "experiments/runs/r35a_compare/b.json",
+    "sha256": "068a1d6533854851b41a94b1327f4450f6dd8b4b9f236965fc2041c0a4b62519",
+    "attempts": [
+      {
+        "level": 25,
+        "unresolved_example": null
+      }
+    ],
+    "milli": 25
+  },
+  "cpu_s": 8.941394800000001,
+  "wall_s": 13.038414893000663
+}

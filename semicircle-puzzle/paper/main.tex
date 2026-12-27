@@ -35,7 +35,9 @@ previous grid. In the ideal polygon model, integer certificates rule
 out matching the leader's radius within seven relative position steps
 and six angle steps of the accepted grid. On a smaller rejected
 configuration, a minimal pair of conflicting contacts explains why
-a local repair fails. Converting angles to signed
+a local repair fails. A conflict graph certificate over all radial
+axes limits single partial reflections of three strict witnesses
+to two near-neighbor graphs. Converting angles to signed
 principal values before a second rounding reproduced the server's
 overlap decisions on 18 held-out files. We distinguish these empirical
 scores from the certified geometric bounds. Global optimality remains open.
@@ -571,6 +573,7 @@ not explain it: it would be $3.9\times10^{-6}$ lower for the strict file.  Repor
 \input{r40}
 \input{r41}
 \input{r42}
+\input{r43}
 
 \section{Discussion and limitations}\label{sec:discussion}
 
@@ -633,7 +636,7 @@ The ledger \texttt{experiments/results.tsv} lists every run with its seed, budge
 time, official radius, validity, strict status, candidate hash and outcome.  The two round-1
 candidates carry submission identifiers \StrictSubmissionId{} and \OfficialSubmissionId{} in
 \texttt{experiments/submissions/}.  The latest checks and search commands appear in
-Sections~\ref{sec:twelve}--\ref{sec:repair42}.
+Sections~\ref{sec:twelve}--\ref{sec:project43}.
 
 \begingroup\small
 \begin{thebibliography}{9}

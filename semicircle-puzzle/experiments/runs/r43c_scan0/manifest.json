@@ -1,0 +1,17 @@
+{
+  "started": "2026-12-27T17:08:59+00:00",
+  "method": "Rotating simplex projection",
+  "hypothesis": "Fixed offset limits omit low-loss assignments even among the cheapest cores.",
+  "budget_cpu_s": 95,
+  "inputs": {
+    "experiments/r43/enumerate.cpp": "31722eadad0dec3efa4b5b77b39bb212114f837784270da6dee4b8af971fb24c",
+    "experiments/r43/domains43.py": "888f76a6ab2b1b030258bc70a08d6874adf09b0ac5738eb9fb9913df4171e220",
+    "experiments/r43/scan43.py": "d16f759cca112ebc50cc91871e6583fcb5eab49c30718e3306f526e9acbaf1c2",
+    "experiments/runs/r40b_corrected/volume0.npy": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57"
+  },
+  "cap": 0.165,
+  "pad": 0.0015,
+  "branch": 0,
+  "span": 5000,
+  "target": 2.9485269238856113
+}

@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-27T17:08:17+00:00",
+  "seed": "deterministic",
+  "threads": 1,
+  "budget_cpu_s": 10,
+  "method": "Continuous minimum enclosing disk with stored decimal center",
+  "hypothesis": "The conflict graph can be tested at the numerical centers of both printed grids.",
+  "sources": {
+    "src/semipack/geometry.py": "ba0a68086ea721c69f150e92708ff2b4b2d51f19a79f9eefd391089e0d3354de",
+    "experiments/r12_certificate.py": "90f69f7c71bf161746e8638719439ea546d475344671c783bd252c693bc177aa",
+    "experiments/r43b/area43.py": "cf4437fdd478dfaae682a3f118906a710848157e2a663e734bac053cce086dd2",
+    "experiments/r43b/cover43.py": "61b2d92aa747abf158c46a9b59bb8f90baa869a38149115e45ac1345fb1b1e49",
+    "experiments/r43b/proof43.py": "b38c16db37ca9bf6817258102cab07b50aa0805017ffebdad085f56b9dfccfcd",
+    "experiments/r43b/sweep43.py": "d8dfd8efe0915747d0c0f7811871b734be5f742bf769c92d299dd0e3356df900",
+    "solutions/round40_official.json": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+    "experiments/runs/r41d_s4113/rejected.json": "e6fbeda747245e4d09a134321509ce550d390263515def43248128aa4c8a7e69"
+  }
+}
