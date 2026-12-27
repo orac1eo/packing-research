@@ -1,0 +1,12 @@
+{
+  "started": "2026-12-27T16:40:07+00:00",
+  "budget_cpu_s": 20,
+  "method": "Profile previous solver",
+  "hypothesis": "Inner loop accounts for at least half of the cost.",
+  "inputs": {
+    "experiments/runs/r40b_corrected/periodic1.npy": "96d486d3b3a527790409790b9f8ddc40aa8a1914eacc245368a836d4906f3130",
+    "experiments/r38/curved.cpp": "93ec3d7c349c477612c27419b460ece14f45c56e333020d9afa82d22d6dfcd20",
+    "experiments/r41/profile41.py": "e6f4a0c01b5a9c673c2dbe28514f9d077852e3d2ee94763284488b22a24111f2",
+    "experiments/r38/curved.py": "ede5df361b4b61c081558da69cd0cd1b7df055f091f750873272aad40a8b7252"
+  }
+}

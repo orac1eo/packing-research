@@ -1,0 +1,20 @@
+{
+  "started": "2026-12-27T16:45:55+00:00",
+  "targets": [
+    "2.94852693159900",
+    "2.94852693150"
+  ],
+  "budget_cpu_s": 90,
+  "method": "Parametric relative seven support bound",
+  "hypothesis": "The local exclusion persists almost up to the true incumbent radius.",
+  "inputs": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r26a_0/cuts.json": "89d87eeaeebe37ace89260e2815126edaa7828f46df9ea3e7dfaa9746502404d",
+    "experiments/runs/r34a_slopes/result.json": "0dbebe9d7d61c9f8601d5a3859ab7cf01d08bd550d0407ed9bc3a9dab4e4dd8a",
+    "experiments/r41/tight41.py": "b5d8369e8128698ded5ae2f084323f8b411c9026ce37f26dc626bf1f820b8a03",
+    "experiments/r41a/absolute41.py": "4e2c5019e0a703343754bfd56a7ec036b02b1d043c0f9b68651c3014d0659aca",
+    "experiments/r41a/branch41.py": "c7373b4db804c8c6f7a9f5fe2fe90a46cc47d8ecad7414ebc11b38d288830ad2",
+    "experiments/r41a/check41.py": "6269a5cd568c2421575efaefc8c81086609e9ad25ffeda1fc738ea334a8185dd",
+    "experiments/r41a/prove41.py": "8d1fe54ff8aa27b9565ea0b44468ae9ba4f43dc74f24370db255db3f53905b40"
+  }
+}

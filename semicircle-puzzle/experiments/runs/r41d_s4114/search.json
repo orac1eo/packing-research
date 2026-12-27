@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "tasks": 22912,
+    "nodes": 23903009,
+    "leaves": 12,
+    "outside": 90,
+    "caps": 0,
+    "below_leader": 0,
+    "smaller": 0,
+    "area_pass": 12,
+    "checked": 12
+  },
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.9485269315990124,
+  "nearest": null,
+  "by_tilt": [
+    8192,
+    6424,
+    5420,
+    2019,
+    777,
+    80
+  ],
+  "search_wall_s": 178.8726400079995,
+  "search_cpu_s": 93.31541419999999,
+  "basis_count": 3759,
+  "visited_sha256": "3101188a4d624e9900a48d2e3048aa7e4f9b589f16509c480e5d4c2d53065c51"
+}

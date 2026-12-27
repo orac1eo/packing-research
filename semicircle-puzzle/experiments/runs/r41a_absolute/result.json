@@ -1,0 +1,20 @@
+{
+  "cases": [
+    {
+      "width": 7,
+      "label": "absolute7",
+      "status": "timeout",
+      "nodes": 44928,
+      "cumulative_cpu": 96.03171230000001
+    },
+    {
+      "width": 4,
+      "label": "absolute4",
+      "status": "timeout",
+      "nodes": 14208,
+      "cumulative_cpu": 126.0269928
+    }
+  ],
+  "cpu_s": 126.0276094,
+  "wall_s": 216.04077839300044
+}

@@ -1,0 +1,17 @@
+{
+  "started": "2026-12-27T16:40:47+00:00",
+  "budget_cpu_s": 200,
+  "method": "Six separate signed tilt schedules",
+  "hypothesis": "Nonleading tilts account for appreciable conditional shell volume.",
+  "inputs": {
+    "solutions/round40_official.json": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+    "experiments/r41/priority41.py": "35d5cde3908d3d2e3d70cb679749ab6170a4422f316386d71f3ae92c652dd2ce",
+    "experiments/r40/volume40.py": "5656ef2e5f71e2dcdb6808e5ae80695e8f83b0a1d6648de4919cdffe189f384f",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/runs/r40b_corrected/volume0.npy": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "experiments/runs/r40b_corrected/volume1.npy": "49085ca7d10767a0191bd10a40a3d5ebe29b2f1a2333a634c16e4d1c99f7534d"
+  },
+  "target": 2.9485269238856113,
+  "cores": 180000,
+  "window": 3200
+}

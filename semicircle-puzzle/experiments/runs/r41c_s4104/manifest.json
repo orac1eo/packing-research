@@ -1,0 +1,36 @@
+{
+  "run_id": "r41c_s4104",
+  "created_utc": "2026-12-27T16:43:25+00:00",
+  "method": "Batched conditional search",
+  "hypothesis": "Separate tilt priorities yield new complete grids below the incumbent.",
+  "command": ".venv/bin/python experiments/r41/pilot41.py 4104",
+  "source": "solutions/round40_official.json",
+  "source_sha256": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a",
+    "experiments/runs/r37a_corrected/result.json": "598b23f880881a81fc662cc1e2f05e49cfc0ac0e85c954a88346f7e9a24e646c",
+    "experiments/r41/batch41.py": "1536921896851d8902712865d39b6bbcdae409d2ea2ca8951f4f6bb8121a05b9",
+    "experiments/r41/priority41.py": "35d5cde3908d3d2e3d70cb679749ab6170a4422f316386d71f3ae92c652dd2ce",
+    "experiments/r41/pilot41.py": "e3412fb31c946bc9a14c7329b7e30b21a98a8bf1f9129924648224038641e467"
+  },
+  "config": {
+    "seed": 4104,
+    "branch": 1,
+    "part": 0,
+    "workers": 3,
+    "block": 120000,
+    "budget_s": 300,
+    "target": 2.9485269241856114,
+    "radius": 0.065,
+    "spread": 385,
+    "trust": 1150,
+    "limit": 130000,
+    "reuse": 1700,
+    "pad": 0.0035,
+    "bank_sha256": "49085ca7d10767a0191bd10a40a3d5ebe29b2f1a2333a634c16e4d1c99f7534d",
+    "schedule_sha256": "ce31cc754506464075c099c78c2b72c9bcd4fb445ec5b228470643a91e8e87de"
+  },
+  "config_sha256": "8fb109bb1426e45ba39f8978b519bb3f19967a40b3ea3a2da1d2b887db2151b7"
+}

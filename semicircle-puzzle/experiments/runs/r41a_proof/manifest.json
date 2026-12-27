@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-12-27T16:42:12+00:00",
+  "method": "Exhaustive integer splits with exact dual sums",
+  "hypothesis": "Integer branching excludes every shell at the anchored centers and extends to unanchored centers.",
+  "target": "2.9485269238856113",
+  "budget_cpu_s": 163,
+  "sources": {
+    "solutions/round15_official.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "solutions/round40_official.json": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+    "experiments/runs/r26a_0/cuts.json": "89d87eeaeebe37ace89260e2815126edaa7828f46df9ea3e7dfaa9746502404d",
+    "experiments/runs/r34a_slopes/result.json": "0dbebe9d7d61c9f8601d5a3859ab7cf01d08bd550d0407ed9bc3a9dab4e4dd8a",
+    "experiments/r26/bounds26.py": "d9a83763c4cf8bfec8df45fd47dea070c8cb2bc6331a04459ee43b41b6172708",
+    "experiments/r17c/proof.py": "b9b0a0c97a31d79ad01bd8d576bbb409d7c7631508a69f40ca78c7e2dc87a20f",
+    "experiments/r34/run34.py": "fd1ec33053545bd0ddb3d3ff99649d7936ec12650d0fa27ef32085f071c4e8cb",
+    "experiments/r41a/branch41.py": "c7373b4db804c8c6f7a9f5fe2fe90a46cc47d8ecad7414ebc11b38d288830ad2",
+    "experiments/r41a/prove41.py": "8d1fe54ff8aa27b9565ea0b44468ae9ba4f43dc74f24370db255db3f53905b40"
+  },
+  "threads": 1,
+  "window": 7
+}

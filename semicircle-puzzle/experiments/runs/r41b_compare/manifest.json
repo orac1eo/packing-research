@@ -1,0 +1,16 @@
+{
+  "started": "2026-12-27T16:42:24+00:00",
+  "method": "Five alternating warm comparisons",
+  "hypothesis": "Batching more than doubles wall throughput with identical nodes and printed leaves.",
+  "budget_cpu_s": 140,
+  "inputs": {
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a",
+    "experiments/r38/curved.cpp": "93ec3d7c349c477612c27419b460ece14f45c56e333020d9afa82d22d6dfcd20",
+    "experiments/r41/batch41.py": "1536921896851d8902712865d39b6bbcdae409d2ea2ca8951f4f6bb8121a05b9",
+    "experiments/r41/bench41.py": "7b09ac6129f49bbff50b7864447fe86d4379f5a76acdaf4af3620b0ae1f657ae",
+    "experiments/runs/r40b_corrected/volume0.npy": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "experiments/runs/r40b_corrected/volume1.npy": "49085ca7d10767a0191bd10a40a3d5ebe29b2f1a2333a634c16e4d1c99f7534d",
+    "experiments/r40/pilot40.py": "e857ba576e7d8315b745ea49aeb85de5c7ab0cab89568d3da519ec4a99f63d68",
+    "experiments/r38/curved.py": "ede5df361b4b61c081558da69cd0cd1b7df055f091f750873272aad40a8b7252"
+  }
+}

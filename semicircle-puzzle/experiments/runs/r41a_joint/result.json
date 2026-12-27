@@ -1,0 +1,13 @@
+{
+  "individual": [
+    112,
+    112
+  ],
+  "pairs": 12544,
+  "rejected": 12467,
+  "unresolved": 77,
+  "closed": 77,
+  "nodes": 3637,
+  "cpu_s": 17.7407073,
+  "wall_s": 18.646842602000106
+}
