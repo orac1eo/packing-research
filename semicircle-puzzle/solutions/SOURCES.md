@@ -276,7 +276,7 @@ Its SHA-256 is `adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1
 The independent established model, phase ranking and second opposed
 tilt produced this grid. No public seed was used. The pinned scorer and
 [public validation](../experiments/runs/r40c_s4002/server_validation.json)
-agree at 2.9485269315990124. No formal submission was sent. Round 15
-remains the accepted entry. The [exact radius check](../experiments/runs/r40d_equality/result.json)
+agree at 2.9485269315990124. [Submission b696b1a9-cb49-4111-9b2a-47c546be5266](../experiments/submissions/submission_20261227T163721Z_adf79c98faff.json)
+was accepted at the same score and placed [second of 52](../experiments/leaderboard_r40_submitted.json). The [exact radius check](../experiments/runs/r40d_equality/result.json)
 proves equality with the round 15 geometric radius. Both grids have
 true overlap. After common translation, only angles 3 and 7 differ.

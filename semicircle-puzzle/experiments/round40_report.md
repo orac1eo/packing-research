@@ -12,6 +12,10 @@ snapshots. The leader scored 2.9485269238856113. The public control
 by Rory McMeekin scored 2.948526950912552 locally. All starting grids
 and contact models were generated independently.
 
+After the round closed, [one formal submission](submissions/submission_20261227T163721Z_adf79c98faff.json)
+was accepted at 2.9485269315990124. The [updated standings](leaderboard_r40_submitted.json)
+placed it second of 52 at 16:37 UTC, tied with third.
+
 ## What improved?
 
 The [winning file](runs/r40c_s4002/incumbents/0006.json) has SHA-256

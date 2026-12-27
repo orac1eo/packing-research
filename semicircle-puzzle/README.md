@@ -8,16 +8,13 @@ used by [Paradigm Puzzles](https://www.paradigm.xyz/puzzles/packing/about).
 
 ## Results after round 40
 
-**Rank 4 of 52 at 16:24 UTC on December 27, 2026.** The independent
-[round 40 grid](solutions/round40_official.json) scored
-**2.9485269315990124** in [public validation](experiments/runs/r40c_s4002/server_validation.json),
-matching second place. It is queued for submission. A
-[rational certificate](experiments/runs/r40d_equality/result.json) proves
-that the true enclosing radius is unchanged. Paradigm accepted
-the independent [round 15 competition file](solutions/round15_official.json)
-at **2.948526931599013**. The third entry has the same score. The gap
-to the leader is 7.71 × 10⁻⁹. See the [receipt](experiments/submissions/submission_20261220T125546Z_3faebd23c662.json)
-and [standings](experiments/leaderboard_r40_end.json).
+**Rank 2 of 52 at 16:37 UTC on December 27, 2026.** Paradigm accepted
+the independent [round 40 grid](solutions/round40_official.json) at
+**2.9485269315990124**, tied with the third entry and 7.71 × 10⁻⁹
+above the leader. See the [receipt](experiments/submissions/submission_20261227T163721Z_adf79c98faff.json)
+and [official standings](experiments/leaderboard_r40_submitted.json).
+A [rational certificate](experiments/runs/r40d_equality/result.json)
+proves that the true enclosing radius is unchanged from round 15.
 
 The [linear mobility bound](experiments/r14c.md) motivates fixing five
 centers before a [joint integer correction](experiments/r14b/README.md).
@@ -88,11 +85,11 @@ paths at the leading radius.
 | --- | ---: | --- |
 | [Strict A](experiments/runs/r36a_strict/a.json) and [strict B](experiments/runs/r36a_strict/b.json) | ≤ 2.948680774624 | Certified strict upper bound, use the printed decimals verbatim |
 | [Six-decimal construction](solutions/round12_strict.json) | 2.9486813311765308 | Pinned score, strictly separated at certified radius 2.948681331177 |
-| [Publicly validated grid](solutions/round40_official.json) | 2.9485269315990124 | One binary64 step lower, same geometric radius, true overlap |
-| [Accepted competition file](solutions/round15_official.json) | 2.948526931599013 | Same pinned and server score, true overlap |
+| [Accepted round 40 grid](solutions/round40_official.json) | 2.9485269315990124 | One binary64 step lower, same geometric radius, true overlap |
+| [Previous accepted grid](solutions/round15_official.json) | 2.948526931599013 | Same pinned and server score, true overlap |
 | [Rejected round 9 B file](solutions/round9_official.json) | 2.948527007600558 | Pinned score only, five server overlap pairs |
 | [Public control](solutions/published_rorz.json) | 2.948526950912552 | Prior art by R. McMeekin |
-| [Leaderboard minimum](experiments/leaderboard_r40_end.json) | 2.9485269238856113 | Leading score at 16:24 UTC |
+| [Leaderboard minimum](experiments/leaderboard_r40_submitted.json) | 2.9485269238856113 | Leading score at 16:37 UTC |
 
 The [206-circle proof](paper/r17bound.tex) and [strict upper
 certificate](experiments/r36/verify36.py) give **2.834 < R* ≤ 2.948680774624**
@@ -177,7 +174,7 @@ for overlap. The [attempt records](solutions/SOURCES.md#official-submission-on-d
 preserve the reported pairs. Round 12 superseded C with a canonical
 six-decimal search. All four final candidates passed public validation.
 
-The round 40 grid passed public validation and is in the verified queue.
+The server accepted the round 40 grid on December 27, 2026.
 With the private environment variable
 `PARADIGM_PUZZLES_API_KEY` configured, the following command checks the
 verified queue and submits the best server-validated improvement.
