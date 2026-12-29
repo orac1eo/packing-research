@@ -1,0 +1,17 @@
+{
+  "method": "Prescribed integer support pair with twenty-seven variable QR section",
+  "hypothesis": "One of the ranked one-fixed sections yields a new printed record.",
+  "budget_cpu_s": 390,
+  "budget_wall_s": 330,
+  "cpu_s": 233.61288,
+  "wall_s": 323.28173739699923,
+  "tasks": 47200,
+  "by_branch": [
+    24160,
+    23040
+  ],
+  "nodes": 3183292,
+  "leaves": 0,
+  "caps": 0,
+  "sha256": "8161570bc70624d115ae3732716c940af6fe8f9301800ffd300707b36f556e47"
+}

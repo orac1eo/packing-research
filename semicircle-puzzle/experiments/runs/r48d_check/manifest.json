@@ -1,0 +1,43 @@
+{
+  "started": "2026-12-29T12:57:02+00:00",
+  "method": "QR shift identities and equal-radius recovery",
+  "hypothesis": "The union of displaced windows recovers archived layouts lost by a centered ball of the same radius.",
+  "budget_cpu_s": 150,
+  "seeds": [
+    4801,
+    4802
+  ],
+  "inputs": {
+    "experiments/r48/windows48.py": "f1e33a3f7df93968dfd3e3a7b6796fe9a32faa0f82d359a40e07455e96796301",
+    "experiments/r46/pilot46.py": "c98a42680145236e3c54ba397d4f8c4f17a9cac11960bc6b2630c100d020e38e",
+    "experiments/r46/order46.py": "3a530e52b1ede0bd49f90175026b1d3c303bec408e6b4aac9936cbd2ef03a7d7",
+    "experiments/r45b/projected45.py": "6f339d7e4fd6e90ec5ffca1a2adee96eca09bb09b97db5f707fb71d02b6165dc",
+    "experiments/r45/tail45.py": "3dba6fbb5a3d7d91edfb1ee3c779b8b55e3f7e57016eb0239a0a7834505a7e7b",
+    "experiments/runs/r46c_order/result.json": "c5c63a63f5ee717aae0b9e73db8cd5cd2297fb84006eaabc116735baa657384b",
+    "experiments/runs/r45c_normal/result.json": "2e30179f0eadaf6ad0b4e5c708cfe9b8c680c9c66c1e58d736622126e4419530",
+    "experiments/r48/caps48.py": "063a41c89257a1dede2e57c808e6567f145c8dfa733de84aa14f20a3e94f6df3",
+    "experiments/r48/check48.py": "81ea57196ac763ae071e14c68681f36498002b8fcb1d9cd769a071fe9b8e6b00",
+    "experiments/runs/r45b_controls/result.json": "7e5d40926ef356d8ada3a5fc3c6ef8f5b7647f521876b7290f84b837b4a46baa",
+    "experiments/r41/batch.cpp": "e5056e60c22c3da15ebc9e3d779feac4b91c4ca6137c82fb0a84d1d581d23375",
+    "experiments/r41/batch41.py": "f5e4403c33d0ac3244ec4e30c634816ade2a3b378df1f2031522f2b202369aef",
+    "experiments/runs/r15b_s1501/incumbents/0000.json": "3faebd23c6622d197451d67bc3d89936f50b5b1c1283bd00702fc69b5aed6399",
+    "experiments/runs/r15c_s1513/incumbents/0000.json": "a6852ad08597e2e1739a74f75cd8c6b2b7f72da7844fbeabccf1ac33e24a8819",
+    "experiments/runs/r15c_s1511/incumbents/0000.json": "beb40be2321c7fbb2be1bdfef359f0c6286f6e8e085adabc1c2a4eb121c130da",
+    "experiments/runs/r15c_s1511/incumbents/0001.json": "469ea170493107d6ffef59df338c8c3eb3ebf1f19dbbb6d9a18e3e88c303bcdf",
+    "experiments/runs/r15c_s1513/incumbents/0001.json": "b5beb12a10265fa008309df34aa550ebc876763f85dacf5944d27ffc736238e4",
+    "experiments/runs/r36c_s3612/incumbents/0001.json": "72f8882ab44d380263635746b424ec54d39f166986e742d0527cbe91d8f6fc07",
+    "solutions/round40_official.json": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+    "solutions/round12_official.json": "2d9bc4db965490d33d247aceb9d598c01a0a867e3fdd43a84209fe7e03da9c29",
+    "solutions/round14_official.json": "75bb8d05538a22cfe899965c116ca7922b7f58182c709adbf2201ae734231430",
+    "experiments/runs/r39c_complete/relaxed_0.json": "6f628c3c661f31dc0b72912178e0490d69a2e8354ac8ced7d943e4bf92025eae",
+    "experiments/runs/r39c_complete/relaxed_1.json": "21891678958778f233c569ee7103c22263a4a7b5a62e43d80c33bdd55b79bde1",
+    "experiments/runs/r39c_complete/primary_0.json": "dd1d4599ac79c35add269dd1e7c3f514631142a74d4fadf64db6bb4669e15e2e",
+    "experiments/runs/r39c_complete/primary_1.json": "fcedb6c0e1bfcc81470162ee10e3198b86478bfc5293ecba2f68f6422679bc76",
+    "experiments/runs/r39d_witness/control0.json": "306b68f6f60e046c689f3b4196299241612b55f33b8f2978a4b18a272ab579df",
+    "experiments/runs/r39d_witness/control1.json": "c20376ac94b7003d01fd4ad839d13093634160d74448380086206a017b18026d",
+    "experiments/runs/r40b_corrected/volume0.npy": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "experiments/runs/r40b_corrected/volume1.npy": "49085ca7d10767a0191bd10a40a3d5ebe29b2f1a2333a634c16e4d1c99f7534d",
+    "experiments/runs/r41c_priorities/tasks0.npy": "1ba09f4ea5daa6dcd70c03ff58ad15539a0bbd13294ba51884fc8a3fa12e6ce9",
+    "experiments/runs/r41c_priorities/tasks1.npy": "ce31cc754506464075c099c78c2b72c9bcd4fb445ec5b228470643a91e8e87de"
+  }
+}

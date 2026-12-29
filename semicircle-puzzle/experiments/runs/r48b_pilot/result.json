@@ -1,0 +1,14 @@
+{
+  "tasks": 16521,
+  "by_branch": [
+    8321,
+    8200
+  ],
+  "nodes": 18981731,
+  "leaves": 0,
+  "caps": 0,
+  "method": "Twenty-nine variable support sections at prescribed third-center hits",
+  "hypothesis": "A highly ranked third-center grid completes at its supporting radius.",
+  "cpu_s": 90.3750486,
+  "wall_s": 108.62275032599973
+}

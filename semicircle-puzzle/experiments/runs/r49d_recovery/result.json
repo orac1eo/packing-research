@@ -1,0 +1,360 @@
+{
+  "pairs": [
+    {
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          28
+        ]
+      ],
+      "nodes": 24016,
+      "leaves": 50,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          1,
+          16
+        ]
+      ],
+      "nodes": 59254,
+      "leaves": 360,
+      "unique": 111,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          25
+        ]
+      ],
+      "nodes": 47338,
+      "leaves": 234,
+      "unique": 52,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          2,
+          9
+        ]
+      ],
+      "nodes": 55045,
+      "leaves": 3023,
+      "unique": 724,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          24
+        ]
+      ],
+      "nodes": 30378,
+      "leaves": 1179,
+      "unique": 366,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "nodes": 47781,
+      "leaves": 671,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          19
+        ]
+      ],
+      "nodes": 48376,
+      "leaves": 259,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          28
+        ]
+      ],
+      "nodes": 25460,
+      "leaves": 120,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          19
+        ]
+      ],
+      "nodes": 34901,
+      "leaves": 216,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "nodes": 40612,
+      "leaves": 879,
+      "unique": 6,
+      "caps": 0
+    },
+    {
+      "path": "solutions/round40_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          2
+        ]
+      ],
+      "nodes": 48043,
+      "leaves": 1525,
+      "unique": 8,
+      "caps": 0
+    },
+    {
+      "path": "solutions/round12_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          6,
+          22
+        ]
+      ],
+      "nodes": 37729,
+      "leaves": 153,
+      "unique": 12,
+      "caps": 0
+    },
+    {
+      "path": "solutions/round14_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          35
+        ]
+      ],
+      "nodes": 21661,
+      "leaves": 136,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "matched": false,
+      "first_pairs": [],
+      "nodes": 9051,
+      "leaves": 0,
+      "unique": 0,
+      "caps": 0
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "matched": false,
+      "first_pairs": [],
+      "nodes": 16729,
+      "leaves": 2,
+      "unique": 2,
+      "caps": 0
+    }
+  ],
+  "sections": [
+    {
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "outcomes": [
+        {
+          "offset": 8,
+          "matches": true,
+          "nodes": 15920,
+          "leaves": 236,
+          "cap": false
+        },
+        {
+          "offset": 17,
+          "matches": true,
+          "nodes": 20781,
+          "leaves": 236,
+          "cap": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "outcomes": [
+        {
+          "offset": 8,
+          "matches": true,
+          "nodes": 7890,
+          "leaves": 296,
+          "cap": false
+        },
+        {
+          "offset": 17,
+          "matches": true,
+          "nodes": 12221,
+          "leaves": 296,
+          "cap": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "outcomes": [
+        {
+          "offset": 8,
+          "matches": true,
+          "nodes": 4498,
+          "leaves": 4,
+          "cap": false
+        },
+        {
+          "offset": 17,
+          "matches": true,
+          "nodes": 5538,
+          "leaves": 4,
+          "cap": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "outcomes": [
+        {
+          "offset": 8,
+          "matches": true,
+          "nodes": 1302,
+          "leaves": 2,
+          "cap": false
+        },
+        {
+          "offset": 17,
+          "matches": true,
+          "nodes": 2819,
+          "leaves": 2,
+          "cap": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "outcomes": [
+        {
+          "offset": 8,
+          "matches": true,
+          "nodes": 818,
+          "leaves": 6,
+          "cap": false
+        },
+        {
+          "offset": 17,
+          "matches": true,
+          "nodes": 1600,
+          "leaves": 6,
+          "cap": false
+        }
+      ]
+    },
+    {
+      "path": "solutions/round40_official.json",
+      "outcomes": [
+        {
+          "offset": 8,
+          "matches": true,
+          "nodes": 4424,
+          "leaves": 8,
+          "cap": false
+        },
+        {
+          "offset": 17,
+          "matches": true,
+          "nodes": 5399,
+          "leaves": 8,
+          "cap": false
+        }
+      ]
+    },
+    {
+      "path": "solutions/round14_official.json",
+      "outcomes": [
+        {
+          "offset": 8,
+          "matches": true,
+          "nodes": 892,
+          "leaves": 4,
+          "cap": false
+        },
+        {
+          "offset": 17,
+          "matches": true,
+          "nodes": 2198,
+          "leaves": 4,
+          "cap": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "outcomes": [
+        {
+          "offset": 8,
+          "matches": true,
+          "nodes": 1113,
+          "leaves": 15,
+          "cap": false
+        },
+        {
+          "offset": 17,
+          "matches": true,
+          "nodes": 2916,
+          "leaves": 15,
+          "cap": false
+        }
+      ]
+    }
+  ],
+  "cpu_s": 8.510025499999998,
+  "wall_s": 60.7448221980012
+}

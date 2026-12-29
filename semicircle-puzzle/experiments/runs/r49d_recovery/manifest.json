@@ -1,0 +1,27 @@
+{
+  "method": "Paired archived grid replay in 29 dimensions and 435 residual windows",
+  "hypothesis": "The lighter prefix preserves all eight support controls and paired windows recover additional archive cases.",
+  "started": "2026-12-29T13:16:01+00:00",
+  "budget_cpu_s": 135,
+  "inputs": {
+    "experiments/r49/fixed49.py": "30b47f4e913c7afe4f5fabdc6f6637e01f46df326ea1afacd1dde62cbebb0f4e",
+    "experiments/r41/batch.cpp": "e5056e60c22c3da15ebc9e3d779feac4b91c4ca6137c82fb0a84d1d581d23375",
+    "experiments/runs/r48b_corrected/controls.json": "ce6c829b151341496906ab39221202dc0419d554e501af4a0040dbb40b669551",
+    "experiments/runs/r48b_pilot/visited.npy": "05c9c9b7cf1b5552cb78d49961bfb3cd43c676d07217ae420a666490c618debb",
+    "experiments/r48b/control48.py": "ee3b6b851601bcb5db95773553e0487528607cdacd0eb65651561adc10631383",
+    "experiments/r48b/section48.py": "5e8cf94de9701cac064d9a77f3cf4782f47a617f18b9143b011d2f25560291ae",
+    "experiments/r48b/support48.py": "b6b73a842eec4fd59b6e4c5078fc80e85827d8fb746341e23c87ecacf354421d",
+    "experiments/r48/windows48.py": "f1e33a3f7df93968dfd3e3a7b6796fe9a32faa0f82d359a40e07455e96796301",
+    "experiments/r46/pilot46.py": "c98a42680145236e3c54ba397d4f8c4f17a9cac11960bc6b2630c100d020e38e",
+    "experiments/r46/order46.py": "3a530e52b1ede0bd49f90175026b1d3c303bec408e6b4aac9936cbd2ef03a7d7",
+    "experiments/r45b/projected45.py": "6f339d7e4fd6e90ec5ffca1a2adee96eca09bb09b97db5f707fb71d02b6165dc",
+    "experiments/r45/tail45.py": "3dba6fbb5a3d7d91edfb1ee3c779b8b55e3f7e57016eb0239a0a7834505a7e7b",
+    "experiments/runs/r46c_order/result.json": "c5c63a63f5ee717aae0b9e73db8cd5cd2297fb84006eaabc116735baa657384b",
+    "experiments/runs/r45c_normal/result.json": "2e30179f0eadaf6ad0b4e5c708cfe9b8c680c9c66c1e58d736622126e4419530",
+    "experiments/r41/batch41.py": "f5e4403c33d0ac3244ec4e30c634816ade2a3b378df1f2031522f2b202369aef",
+    "experiments/r49/pairs49.py": "da52ad6c392abf1f9f47b0d37c9cc1b12205aba8a49a990977dfe99b20d70e1e",
+    "experiments/r48/caps48.py": "063a41c89257a1dede2e57c808e6567f145c8dfa733de84aa14f20a3e94f6df3",
+    "experiments/r49/check49.py": "e49f8ad8fc3e8643b74e448302944a4af0c7c37cfc0494114cbbe1fa57555b44",
+    "experiments/runs/r45b_controls/result.json": "7e5d40926ef356d8ada3a5fc3c6ef8f5b7647f521876b7290f84b837b4a46baa"
+  }
+}

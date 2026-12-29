@@ -1,0 +1,716 @@
+{
+  "records": [
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          28
+        ]
+      ],
+      "nodes": 36056,
+      "leaves": 52,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          28
+        ]
+      ],
+      "nodes": 42952,
+      "leaves": 54,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          28
+        ]
+      ],
+      "nodes": 68094,
+      "leaves": 56,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          1,
+          22
+        ]
+      ],
+      "nodes": 94806,
+      "leaves": 273,
+      "unique": 95,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          1,
+          16
+        ]
+      ],
+      "nodes": 125771,
+      "leaves": 398,
+      "unique": 111,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          22
+        ]
+      ],
+      "nodes": 272069,
+      "leaves": 795,
+      "unique": 118,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          25
+        ]
+      ],
+      "nodes": 77237,
+      "leaves": 173,
+      "unique": 50,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          25
+        ]
+      ],
+      "nodes": 101471,
+      "leaves": 259,
+      "unique": 52,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          25
+        ]
+      ],
+      "nodes": 213330,
+      "leaves": 508,
+      "unique": 53,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          2,
+          9
+        ]
+      ],
+      "nodes": 85848,
+      "leaves": 2434,
+      "unique": 685,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          2,
+          9
+        ]
+      ],
+      "nodes": 115960,
+      "leaves": 3313,
+      "unique": 785,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          10
+        ]
+      ],
+      "nodes": 246451,
+      "leaves": 7412,
+      "unique": 1033,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          24
+        ]
+      ],
+      "nodes": 47949,
+      "leaves": 964,
+      "unique": 341,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          24
+        ]
+      ],
+      "nodes": 65215,
+      "leaves": 1267,
+      "unique": 420,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          24
+        ]
+      ],
+      "nodes": 135032,
+      "leaves": 2659,
+      "unique": 610,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "nodes": 62918,
+      "leaves": 613,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "nodes": 76206,
+      "leaves": 765,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "nodes": 130459,
+      "leaves": 1223,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          22
+        ]
+      ],
+      "nodes": 69650,
+      "leaves": 244,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          19
+        ]
+      ],
+      "nodes": 87784,
+      "leaves": 338,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "nodes": 174849,
+      "leaves": 614,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          1,
+          28
+        ]
+      ],
+      "nodes": 44076,
+      "leaves": 118,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          28
+        ]
+      ],
+      "nodes": 52117,
+      "leaves": 152,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          13
+        ]
+      ],
+      "nodes": 88464,
+      "leaves": 345,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          19
+        ]
+      ],
+      "nodes": 51369,
+      "leaves": 196,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          19
+        ]
+      ],
+      "nodes": 62471,
+      "leaves": 255,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          9
+        ]
+      ],
+      "nodes": 104663,
+      "leaves": 502,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "nodes": 53511,
+      "leaves": 817,
+      "unique": 6,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "nodes": 66483,
+      "leaves": 1013,
+      "unique": 6,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "nodes": 117761,
+      "leaves": 1647,
+      "unique": 6,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "solutions/round40_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          2
+        ]
+      ],
+      "nodes": 63014,
+      "leaves": 1370,
+      "unique": 8,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "solutions/round40_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          2
+        ]
+      ],
+      "nodes": 76179,
+      "leaves": 1772,
+      "unique": 8,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "solutions/round40_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "nodes": 130236,
+      "leaves": 2780,
+      "unique": 8,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "solutions/round12_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          6,
+          28
+        ]
+      ],
+      "nodes": 57907,
+      "leaves": 110,
+      "unique": 12,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "solutions/round12_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          6,
+          22
+        ]
+      ],
+      "nodes": 77843,
+      "leaves": 157,
+      "unique": 12,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "solutions/round12_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          6,
+          22
+        ]
+      ],
+      "nodes": 172570,
+      "leaves": 409,
+      "unique": 12,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "solutions/round14_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          35
+        ]
+      ],
+      "nodes": 35268,
+      "leaves": 113,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "solutions/round14_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          35
+        ]
+      ],
+      "nodes": 42356,
+      "leaves": 158,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "solutions/round14_official.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          0,
+          11
+        ]
+      ],
+      "nodes": 73142,
+      "leaves": 333,
+      "unique": 4,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          24,
+          40
+        ]
+      ],
+      "nodes": 57375,
+      "leaves": 16,
+      "unique": 15,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          10,
+          24
+        ]
+      ],
+      "nodes": 79673,
+      "leaves": 30,
+      "unique": 15,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          2,
+          24
+        ]
+      ],
+      "nodes": 201684,
+      "leaves": 71,
+      "unique": 15,
+      "caps": 0
+    },
+    {
+      "radius": 0.059,
+      "offset": 8,
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "matched": false,
+      "first_pairs": [],
+      "nodes": 32380,
+      "leaves": 0,
+      "unique": 0,
+      "caps": 0
+    },
+    {
+      "radius": 0.0605,
+      "offset": 8,
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "matched": false,
+      "first_pairs": [],
+      "nodes": 44728,
+      "leaves": 2,
+      "unique": 2,
+      "caps": 0
+    },
+    {
+      "radius": 0.0645,
+      "offset": 8,
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "matched": true,
+      "first_pairs": [
+        [
+          15,
+          22
+        ]
+      ],
+      "nodes": 105069,
+      "leaves": 5,
+      "unique": 5,
+      "caps": 0
+    }
+  ],
+  "cpu_s": 19.750512099999998,
+  "wall_s": 36.462393682000766
+}

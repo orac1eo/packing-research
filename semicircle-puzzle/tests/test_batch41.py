@@ -230,3 +230,23 @@ def test_partial_norm_budget_does_not_persist_to_descendants(batch_module):
         assert stats[:, 1].tolist() == [1, int(offset == 31)]
     with pytest.raises(ValueError):
         kernel.reserves(0.42, -1)
+
+
+def test_contact_residual_recovery(batch_module, monkeypatch):
+    """Each shifted observation has exactly the same physical slacks."""
+    import json
+
+    for folder in ("r44", "r45", "r45b", "r46", "r48"):
+        monkeypatch.syspath_prepend("experiments/" + folder)
+    from caps48 import config, shell
+    from check48 import PRIOR, central, replay
+
+    cfg = config(4801)
+    g = shell(cfg)
+    np.testing.assert_allclose(g.directions.sum(axis=1), 0.0, atol=1e-15)
+    assert len(g.rows) == len(set(g.rows)) == 30
+    assert not set(g.rows).intersection(g.fixed_pairs)
+    case = next(c for c in json.loads(PRIOR.read_bytes())["records"] if c["branch"] == 0)
+    result = replay(case, g, central(cfg), cfg)
+    assert result["error"] < 1e-8
+    assert result["results"][1]["matches"] >= 1

@@ -1,0 +1,29 @@
+--- runner50.py
++++ runner50.py
+@@ -40,13 +40,13 @@
+-    return {
+-        "seed": seed,
+-        "branch": (seed - 5001) % 2,
+-        "arm": "abc"[arm],
+-        "budget_s": (670, 810, 850)[arm],
+-        "width": WIDTH if arm == 2 else None,
+-        "support_target": SUPPORT,
+-        "margin": MARGIN if arm == 2 else None,
+-        "window": (0.094, 0.097, 0.103)[arm],
+-        "offset": (8, 12, 11)[arm],
+-        "limit": (250000, 180000, 350000)[arm],
+-        "reuse": (4500, 6200, 2900)[arm],
+-    }
++    return dict(
++        seed=seed,
++        branch=(seed - 5001) % 2,
++        arm="abc"[arm],
++        budget_s=(670, 810, 850)[arm],
++        width=WIDTH if arm == 2 else None,
++        support_target=SUPPORT,
++        margin=MARGIN if arm == 2 else None,
++        window=(0.094, 0.097, 0.103)[arm],
++        offset=(8, 12, 11)[arm],
++        limit=(250000, 180000, 350000)[arm],
++        reuse=(4500, 6200, 2900)[arm],
++    )

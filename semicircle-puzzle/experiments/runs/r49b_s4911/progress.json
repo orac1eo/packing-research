@@ -1,0 +1,11 @@
+{
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.9485269315990124,
+  "counts": {
+    "tasks": 54973,
+    "nodes": 25721205,
+    "leaves": 0,
+    "caps": 0
+  },
+  "nearest": null
+}

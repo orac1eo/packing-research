@@ -1,0 +1,264 @@
+{
+  "records": [
+    {
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "window": 0.071,
+      "new_norm": 0.058948743636428325,
+      "old_norm": 0.061065549556691315,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        1841,
+        133
+      ],
+      "old_counts": [
+        5402,
+        189
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "window": 0.071,
+      "new_norm": 0.062446121083870536,
+      "old_norm": 0.06416314994728127,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        496,
+        75
+      ],
+      "old_counts": [
+        3320,
+        60
+      ]
+    },
+    {
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "window": 0.071,
+      "new_norm": 0.038908836501741956,
+      "old_norm": 0.04134612751421302,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        700,
+        4
+      ],
+      "old_counts": [
+        2919,
+        4
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "window": 0.071,
+      "new_norm": 0.039975612837071614,
+      "old_norm": 0.04113550035152174,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        406,
+        2
+      ],
+      "old_counts": [
+        2906,
+        2
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "window": 0.071,
+      "new_norm": 0.03512117712185983,
+      "old_norm": 0.03725710300853489,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        246,
+        6
+      ],
+      "old_counts": [
+        1320,
+        6
+      ]
+    },
+    {
+      "path": "solutions/round40_official.json",
+      "window": 0.071,
+      "new_norm": 0.03792780200872065,
+      "old_norm": 0.0404017521990331,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        654,
+        8
+      ],
+      "old_counts": [
+        2811,
+        8
+      ]
+    },
+    {
+      "path": "solutions/round14_official.json",
+      "window": 0.071,
+      "new_norm": 0.05318016221134823,
+      "old_norm": 0.05467704010896901,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        283,
+        4
+      ],
+      "old_counts": [
+        1488,
+        4
+      ]
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "window": 0.071,
+      "new_norm": 0.0645548310561505,
+      "old_norm": 0.06722554464627416,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        412,
+        9
+      ],
+      "old_counts": [
+        3248,
+        9
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "window": 0.085,
+      "new_norm": 0.058948743636428325,
+      "old_norm": 0.061065549556691315,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        8471,
+        236
+      ],
+      "old_counts": [
+        10387,
+        512
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "window": 0.085,
+      "new_norm": 0.062446121083870536,
+      "old_norm": 0.06416314994728127,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        4113,
+        271
+      ],
+      "old_counts": [
+        37671,
+        489
+      ]
+    },
+    {
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "window": 0.085,
+      "new_norm": 0.038908836501741956,
+      "old_norm": 0.04134612751421302,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        2539,
+        4
+      ],
+      "old_counts": [
+        15308,
+        4
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "window": 0.085,
+      "new_norm": 0.039975612837071614,
+      "old_norm": 0.04113550035152174,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        1412,
+        2
+      ],
+      "old_counts": [
+        16221,
+        2
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "window": 0.085,
+      "new_norm": 0.03512117712185983,
+      "old_norm": 0.03725710300853489,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        820,
+        6
+      ],
+      "old_counts": [
+        6009,
+        6
+      ]
+    },
+    {
+      "path": "solutions/round40_official.json",
+      "window": 0.085,
+      "new_norm": 0.03792780200872065,
+      "old_norm": 0.0404017521990331,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        2496,
+        8
+      ],
+      "old_counts": [
+        14784,
+        8
+      ]
+    },
+    {
+      "path": "solutions/round14_official.json",
+      "window": 0.085,
+      "new_norm": 0.05318016221134823,
+      "old_norm": 0.05467704010896901,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        1001,
+        4
+      ],
+      "old_counts": [
+        8694,
+        4
+      ]
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "window": 0.085,
+      "new_norm": 0.0645548310561505,
+      "old_norm": 0.06722554464627416,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        1487,
+        15
+      ],
+      "old_counts": [
+        36306,
+        15
+      ]
+    }
+  ],
+  "method": "Compare the original shell and the 29-variable support slice",
+  "hypothesis": "The slice recovers all eight support grids and contracts the search tree.",
+  "cpu_s": 3.074624700000001,
+  "wall_s": 61.26426991799963
+}

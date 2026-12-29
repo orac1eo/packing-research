@@ -1,0 +1,332 @@
+{
+  "records": [
+    {
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "error": 1.942890293094024e-15,
+      "results": [
+        {
+          "nodes": 92,
+          "leaves": 0,
+          "caps": 0,
+          "matches": 0,
+          "minimum_norm": 0.05566244674102442
+        },
+        {
+          "nodes": 2471,
+          "leaves": 2,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.032743721891403295
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "error": 1.3322676295501878e-15,
+      "results": [
+        {
+          "nodes": 331,
+          "leaves": 0,
+          "caps": 0,
+          "matches": 0,
+          "minimum_norm": 0.0641521658161587
+        },
+        {
+          "nodes": 8050,
+          "leaves": 44,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.05568494722906409
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "error": 1.9984014443252818e-15,
+      "results": [
+        {
+          "nodes": 264,
+          "leaves": 0,
+          "caps": 0,
+          "matches": 0,
+          "minimum_norm": 0.06790982840442186
+        },
+        {
+          "nodes": 6505,
+          "leaves": 42,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.05376886840529108
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "error": 1.7763568394002505e-15,
+      "results": [
+        {
+          "nodes": 225,
+          "leaves": 4,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.0576943746771451
+        },
+        {
+          "nodes": 7089,
+          "leaves": 273,
+          "caps": 0,
+          "matches": 2,
+          "minimum_norm": 0.05659060543691213
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "error": 1.4432899320127035e-15,
+      "results": [
+        {
+          "nodes": 60,
+          "leaves": 0,
+          "caps": 0,
+          "matches": 0,
+          "minimum_norm": 0.06303289762805632
+        },
+        {
+          "nodes": 3626,
+          "leaves": 84,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.045560854793298515
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "error": 1.5543122344752192e-15,
+      "results": [
+        {
+          "nodes": 252,
+          "leaves": 4,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.040828390158044965
+        },
+        {
+          "nodes": 4827,
+          "leaves": 34,
+          "caps": 0,
+          "matches": 8,
+          "minimum_norm": 0.04765637583867957
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "error": 1.6653345369377348e-15,
+      "results": [
+        {
+          "nodes": 315,
+          "leaves": 2,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.04105533300139144
+        },
+        {
+          "nodes": 5185,
+          "leaves": 10,
+          "caps": 0,
+          "matches": 5,
+          "minimum_norm": 0.03531602321251887
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "error": 1.9984014443252818e-15,
+      "results": [
+        {
+          "nodes": 122,
+          "leaves": 4,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.05613585715450325
+        },
+        {
+          "nodes": 3140,
+          "leaves": 11,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.05162297726848414
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "error": 1.7763568394002505e-15,
+      "results": [
+        {
+          "nodes": 167,
+          "leaves": 2,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.04332361171194751
+        },
+        {
+          "nodes": 3869,
+          "leaves": 9,
+          "caps": 0,
+          "matches": 4,
+          "minimum_norm": 0.036739028959395535
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "error": 1.4988010832439613e-15,
+      "results": [
+        {
+          "nodes": 214,
+          "leaves": 6,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.03701097084078679
+        },
+        {
+          "nodes": 4263,
+          "leaves": 41,
+          "caps": 0,
+          "matches": 13,
+          "minimum_norm": 0.04794429510651388
+        }
+      ]
+    },
+    {
+      "path": "solutions/round40_official.json",
+      "error": 1.9984014443252818e-15,
+      "results": [
+        {
+          "nodes": 246,
+          "leaves": 8,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.03990174505022375
+        },
+        {
+          "nodes": 4898,
+          "leaves": 69,
+          "caps": 0,
+          "matches": 8,
+          "minimum_norm": 0.046724828248961826
+        }
+      ]
+    },
+    {
+      "path": "solutions/round12_official.json",
+      "error": 1.887379141862766e-15,
+      "results": [
+        {
+          "nodes": 244,
+          "leaves": 2,
+          "caps": 0,
+          "matches": 0,
+          "minimum_norm": 0.06044929871666785
+        },
+        {
+          "nodes": 4344,
+          "leaves": 13,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.058450690852796555
+        }
+      ]
+    },
+    {
+      "path": "solutions/round14_official.json",
+      "error": 2.4424906541753444e-15,
+      "results": [
+        {
+          "nodes": 103,
+          "leaves": 4,
+          "caps": 0,
+          "matches": 1,
+          "minimum_norm": 0.05279502444440682
+        },
+        {
+          "nodes": 2379,
+          "leaves": 10,
+          "caps": 0,
+          "matches": 3,
+          "minimum_norm": 0.04697283083852827
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "error": 1.2212453270876722e-15,
+      "results": [
+        {
+          "nodes": 164,
+          "leaves": 0,
+          "caps": 0,
+          "matches": 0,
+          "minimum_norm": 0.06687605560384091
+        },
+        {
+          "nodes": 4524,
+          "leaves": 0,
+          "caps": 0,
+          "matches": 0,
+          "minimum_norm": 0.06056673618700795
+        }
+      ]
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "error": 1.887379141862766e-15,
+      "results": [
+        {
+          "nodes": 24,
+          "leaves": 0,
+          "caps": 0,
+          "matches": 0,
+          "minimum_norm": 0.07621399468849523
+        },
+        {
+          "nodes": 2040,
+          "leaves": 0,
+          "caps": 0,
+          "matches": 0,
+          "minimum_norm": 0.07039837053647267
+        }
+      ]
+    }
+  ],
+  "times": [
+    {
+      "branch": 0,
+      "tasks": 192,
+      "single": {
+        "cpu_s": 1.4007408000000012,
+        "nodes": 25345
+      },
+      "bundle": {
+        "cpu_s": 3.1896285000000013,
+        "nodes": 556876
+      }
+    },
+    {
+      "branch": 1,
+      "tasks": 192,
+      "single": {
+        "cpu_s": 2.044907200000001,
+        "nodes": 24274
+      },
+      "bundle": {
+        "cpu_s": 3.0931964999999977,
+        "nodes": 529955
+      }
+    }
+  ],
+  "cpu_s": 15.994186599999999,
+  "wall_s": 22.568426316000114
+}

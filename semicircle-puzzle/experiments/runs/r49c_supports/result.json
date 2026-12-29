@@ -1,0 +1,45 @@
+{
+  "method": "Joint integer wall proposals ranked by conditional tangent covariance",
+  "hypothesis": "All seven controls appear in the first percentile of their own core at their own score.",
+  "budget_cpu_s": 235,
+  "budget_wall_s": 350,
+  "cpu_s": 197.3045203,
+  "wall_s": 345.51965194699915,
+  "records": [
+    {
+      "branch": 0,
+      "cores": 537,
+      "hits": 973724,
+      "saved": 80000,
+      "sha256": "e5b3baf91c3fcfe1241e8393f73290bc8d2135bc99bc553eeafe8056c31e0870",
+      "distinct_in_top_10k": 505,
+      "top_tilts": [
+        4062,
+        3316,
+        2622
+      ]
+    },
+    {
+      "branch": 1,
+      "cores": 537,
+      "hits": 968380,
+      "saved": 80000,
+      "sha256": "9416a70293a498fdac5dbad3fac819361a8af4ae079fdce4942e3be5f7e23fad",
+      "distinct_in_top_10k": 507,
+      "top_tilts": [
+        4017,
+        3259,
+        2724
+      ]
+    }
+  ],
+  "control_ranks": [
+    5,
+    1,
+    22,
+    39,
+    7,
+    1,
+    1
+  ]
+}

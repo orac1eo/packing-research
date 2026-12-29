@@ -1,0 +1,66 @@
+{
+  "controls": 8,
+  "records": [
+    {
+      "branch": 0,
+      "tested": 179200,
+      "hits": 1930736,
+      "kept": 80000,
+      "top_10k_distinct_cores": 1657,
+      "top_10k_by_tilt": [
+        4338,
+        2959,
+        2054,
+        580,
+        67,
+        2
+      ],
+      "top_10k_by_wall": [
+        0,
+        0,
+        1844,
+        0,
+        0,
+        4143,
+        0,
+        2115,
+        0,
+        0,
+        1898
+      ],
+      "sha256": "03646235cd4e8ba0067b72a84b9fe6d710c3285755540e5c6941437adcb303c8"
+    },
+    {
+      "branch": 1,
+      "tested": 180000,
+      "hits": 1942142,
+      "kept": 80000,
+      "top_10k_distinct_cores": 1642,
+      "top_10k_by_tilt": [
+        4299,
+        2944,
+        2153,
+        540,
+        64
+      ],
+      "top_10k_by_wall": [
+        0,
+        0,
+        1889,
+        0,
+        0,
+        1893,
+        0,
+        3812,
+        0,
+        0,
+        2406
+      ],
+      "sha256": "14cad7fa86e1b74f809460a51649c636644580944cb4952a050cde1475aa0eea"
+    }
+  ],
+  "method": "Two fixed walls and an integer third wall over a 2e-9 radius band",
+  "hypothesis": "The recorded arc coordinates recover all eight two-fixed control triples.",
+  "cpu_s": 113.3309359,
+  "wall_s": 154.779927046
+}

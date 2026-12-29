@@ -1,0 +1,136 @@
+{
+  "coverage": [
+    {
+      "branch": 0,
+      "arm": "a",
+      "proposed": 80000,
+      "counts": [
+        8321,
+        56768,
+        14911
+      ],
+      "remaining": 0
+    },
+    {
+      "branch": 0,
+      "arm": "b",
+      "proposed": 80000,
+      "counts": [
+        24160,
+        55840
+      ],
+      "remaining": 0
+    },
+    {
+      "branch": 0,
+      "arm": "c",
+      "proposed": 11628,
+      "counts": [
+        11628
+      ],
+      "remaining": 0
+    },
+    {
+      "branch": 1,
+      "arm": "a",
+      "proposed": 80000,
+      "counts": [
+        8200,
+        54211,
+        17589
+      ],
+      "remaining": 0
+    },
+    {
+      "branch": 1,
+      "arm": "b",
+      "proposed": 80000,
+      "counts": [
+        23040,
+        56960
+      ],
+      "remaining": 0
+    },
+    {
+      "branch": 1,
+      "arm": "c",
+      "proposed": 12294,
+      "counts": [
+        12294
+      ],
+      "remaining": 0
+    }
+  ],
+  "geometry": [
+    {
+      "branch": 0,
+      "hits": 1938,
+      "cores": 1929,
+      "bank_size": 180000,
+      "physical_radius_below_leader": 1441,
+      "max_support_error_steps": 1.816079020500183e-08,
+      "max_translation_steps": 2.4577177638175036
+    },
+    {
+      "branch": 1,
+      "hits": 2049,
+      "cores": 2040,
+      "bank_size": 180000,
+      "physical_radius_below_leader": 1530,
+      "max_support_error_steps": 1.4901161193847656e-08,
+      "max_translation_steps": 2.779159968716788
+    }
+  ],
+  "controls": [
+    {
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "branch": 0,
+      "delta": 2.220446049250313e-13,
+      "hits": 1
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "branch": 0,
+      "delta": 1.971756091734278e-13,
+      "hits": 1
+    },
+    {
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "branch": 1,
+      "delta": 1.1812772982011666e-13,
+      "hits": 1
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "branch": 1,
+      "delta": 2.660094367001875e-13,
+      "hits": 1
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "branch": 1,
+      "delta": 3.526068326209497e-13,
+      "hits": 1
+    },
+    {
+      "path": "solutions/round40_official.json",
+      "branch": 1,
+      "delta": 1.1812772982011666e-13,
+      "hits": 1
+    },
+    {
+      "path": "solutions/round14_official.json",
+      "branch": 1,
+      "delta": 3.659295089164516e-13,
+      "hits": 1
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "branch": 1,
+      "delta": 8.397726958264684e-13,
+      "hits": 0
+    }
+  ],
+  "wall_s": 5.037122556001123,
+  "cpu_s": 2.4245874
+}

@@ -1,0 +1,15 @@
+{
+  "started": "2026-12-29T13:25:30+00:00",
+  "budget_cpu_s": 12,
+  "method": "Branch-specific integer proposal complements",
+  "hypothesis": "The two timed 29-variable passes have no duplicates and cover the saved proposals.",
+  "inputs": {
+    "experiments/r49/coverage49.py": "9c7096f1eab122ba6c7a539f90c60026616b971a6e5c27e72cba9756426d57b3",
+    "experiments/r49/fixed49.py": "30b47f4e913c7afe4f5fabdc6f6637e01f46df326ea1afacd1dde62cbebb0f4e",
+    "experiments/runs/r48b_pilot/visited.npy": "05c9c9b7cf1b5552cb78d49961bfb3cd43c676d07217ae420a666490c618debb",
+    "experiments/runs/r49b_s4911/visited.npy": "81cc2b37c8a296562b1d78eca3438acf152f54852b73916141c070b08a5685a8",
+    "experiments/runs/r49b_s4912/visited.npy": "16a4a847f556f5c476ecc193748190bc9394c6525b9634d6e993e1c1b41fbe5b",
+    "experiments/runs/r48b_corrected/tasks0.npy": "03646235cd4e8ba0067b72a84b9fe6d710c3285755540e5c6941437adcb303c8",
+    "experiments/runs/r48b_corrected/tasks1.npy": "14cad7fa86e1b74f809460a51649c636644580944cb4952a050cde1475aa0eea"
+  }
+}

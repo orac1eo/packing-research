@@ -1,0 +1,248 @@
+{
+  "method": "Compare the original shell and the 27-variable support slice",
+  "hypothesis": "The slice recovers all seven support grids and contracts the search tree.",
+  "budget_cpu_s": 55,
+  "budget_wall_s": 120,
+  "cpu_s": 3.320746699999999,
+  "wall_s": 61.782979936999254,
+  "records": [
+    {
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "window": 0.071,
+      "new_norm": 0.051720808087409594,
+      "old_norm": 0.05648442032601657,
+      "required_at_offset15": 0.051720808087409594,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        140,
+        2
+      ],
+      "old_counts": [
+        1376,
+        2
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "window": 0.071,
+      "new_norm": 0.06197092505196026,
+      "old_norm": 0.06525534900224252,
+      "required_at_offset15": 0.06197092505196025,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        442,
+        8
+      ],
+      "old_counts": [
+        5737,
+        26
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "window": 0.071,
+      "new_norm": 0.06397232222748216,
+      "old_norm": 0.06975241524627292,
+      "required_at_offset15": 0.06397232222748216,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        169,
+        25
+      ],
+      "old_counts": [
+        4556,
+        12
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "window": 0.071,
+      "new_norm": 0.0585822564602469,
+      "old_norm": 0.05640607902220502,
+      "required_at_offset15": 0.058582256460246895,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        40,
+        4
+      ],
+      "old_counts": [
+        2274,
+        4
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "window": 0.071,
+      "new_norm": 0.04232990254169537,
+      "old_norm": 0.04464053523781502,
+      "required_at_offset15": 0.04232990254169537,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        94,
+        2
+      ],
+      "old_counts": [
+        1924,
+        2
+      ]
+    },
+    {
+      "path": "solutions/round12_official.json",
+      "window": 0.071,
+      "new_norm": 0.0554227919441515,
+      "old_norm": 0.06052453348352885,
+      "required_at_offset15": 0.055422791944151506,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        816,
+        12
+      ],
+      "old_counts": [
+        3513,
+        12
+      ]
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "window": 0.071,
+      "new_norm": 0.07173132521376677,
+      "old_norm": 0.07633437108540539,
+      "required_at_offset15": 0.07173132521376678,
+      "new_recovery": false,
+      "old_recovery": false,
+      "new_counts": [
+        114,
+        0
+      ],
+      "old_counts": [
+        3029,
+        0
+      ]
+    },
+    {
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "window": 0.085,
+      "new_norm": 0.051720808087409594,
+      "old_norm": 0.05648442032601657,
+      "required_at_offset15": 0.051720808087409594,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        390,
+        2
+      ],
+      "old_counts": [
+        7046,
+        2
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "window": 0.085,
+      "new_norm": 0.06197092505196026,
+      "old_norm": 0.06525534900224252,
+      "required_at_offset15": 0.06197092505196025,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        1880,
+        10
+      ],
+      "old_counts": [
+        53515,
+        104
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "window": 0.085,
+      "new_norm": 0.06397232222748216,
+      "old_norm": 0.06975241524627292,
+      "required_at_offset15": 0.06397232222748216,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        384,
+        41
+      ],
+      "old_counts": [
+        40801,
+        52
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "window": 0.085,
+      "new_norm": 0.0585822564602469,
+      "old_norm": 0.05640607902220502,
+      "required_at_offset15": 0.058582256460246895,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        62,
+        4
+      ],
+      "old_counts": [
+        13305,
+        4
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "window": 0.085,
+      "new_norm": 0.04232990254169537,
+      "old_norm": 0.04464053523781502,
+      "required_at_offset15": 0.04232990254169537,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        251,
+        2
+      ],
+      "old_counts": [
+        10470,
+        2
+      ]
+    },
+    {
+      "path": "solutions/round12_official.json",
+      "window": 0.085,
+      "new_norm": 0.0554227919441515,
+      "old_norm": 0.06052453348352885,
+      "required_at_offset15": 0.055422791944151506,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        3284,
+        12
+      ],
+      "old_counts": [
+        25086,
+        12
+      ]
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "window": 0.085,
+      "new_norm": 0.07173132521376677,
+      "old_norm": 0.07633437108540539,
+      "required_at_offset15": 0.07173132521376678,
+      "new_recovery": true,
+      "old_recovery": true,
+      "new_counts": [
+        341,
+        1
+      ],
+      "old_counts": [
+        44602,
+        3
+      ]
+    }
+  ]
+}

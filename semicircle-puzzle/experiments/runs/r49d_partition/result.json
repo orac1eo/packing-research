@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "branch": 0,
+      "size": 80000,
+      "round48": 8321,
+      "round49": 56768,
+      "unvisited": 14911,
+      "sha256": "baa4b9c190824b3e897afbf1c2759a635c4f46b5289589111dc21c8e1a52e16d"
+    },
+    {
+      "branch": 1,
+      "size": 80000,
+      "round48": 8200,
+      "round49": 54211,
+      "unvisited": 17589,
+      "sha256": "cbb42eaa35316297cc34323b7a332703fca42ab84fcc5ee9ea6f97bead89168f"
+    }
+  ],
+  "wall_s": 2.406751403999806,
+  "cpu_s": 2.2386839
+}

@@ -1,0 +1,20 @@
+{
+  "started": "2026-12-29T13:00:01+00:00",
+  "budget_cpu_s": 42,
+  "method": "Reconstruction of all 435 pairwise displacements in each control basis",
+  "hypothesis": "Distributing excess across two contacts restores at least one missed control.",
+  "inputs": {
+    "experiments/r48/windows48.py": "f1e33a3f7df93968dfd3e3a7b6796fe9a32faa0f82d359a40e07455e96796301",
+    "experiments/r46/pilot46.py": "c98a42680145236e3c54ba397d4f8c4f17a9cac11960bc6b2630c100d020e38e",
+    "experiments/r46/order46.py": "3a530e52b1ede0bd49f90175026b1d3c303bec408e6b4aac9936cbd2ef03a7d7",
+    "experiments/r45b/projected45.py": "6f339d7e4fd6e90ec5ffca1a2adee96eca09bb09b97db5f707fb71d02b6165dc",
+    "experiments/r45/tail45.py": "3dba6fbb5a3d7d91edfb1ee3c779b8b55e3f7e57016eb0239a0a7834505a7e7b",
+    "experiments/runs/r46c_order/result.json": "c5c63a63f5ee717aae0b9e73db8cd5cd2297fb84006eaabc116735baa657384b",
+    "experiments/runs/r45c_normal/result.json": "2e30179f0eadaf6ad0b4e5c708cfe9b8c680c9c66c1e58d736622126e4419530",
+    "experiments/runs/r45b_controls/result.json": "7e5d40926ef356d8ada3a5fc3c6ef8f5b7647f521876b7290f84b837b4a46baa",
+    "experiments/r48/two48.py": "fa88cf55385ac4260b71151d0c8bdcaba1eb8de8ad7dea2770731edea6f9215b",
+    "experiments/r48/check48.py": "81ea57196ac763ae071e14c68681f36498002b8fcb1d9cd769a071fe9b8e6b00",
+    "experiments/r48/caps48.py": "063a41c89257a1dede2e57c808e6567f145c8dfa733de84aa14f20a3e94f6df3",
+    "experiments/runs/r48d_check/result.json": "5ca0d7321a8b6b7df940c607187d87710ac378c3ee19f6804d816c7662dc4818"
+  }
+}

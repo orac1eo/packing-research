@@ -1,0 +1,33 @@
+{
+  "run_id": "r49b_s4912",
+  "created_utc": "2026-12-29T13:13:09+00:00",
+  "method": "Complete the R48 list of prescribed integer support centers",
+  "hypothesis": "A smaller depth offset completes the saved priority list and finds a smaller grid.",
+  "command": ".venv/bin/python experiments/r49/fixed49.py 4912",
+  "source": "solutions/round40_official.json",
+  "source_sha256": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "scripts": {
+    "experiments/r49/fixed49.py": "30b47f4e913c7afe4f5fabdc6f6637e01f46df326ea1afacd1dde62cbebb0f4e",
+    "experiments/r41/batch.cpp": "e5056e60c22c3da15ebc9e3d779feac4b91c4ca6137c82fb0a84d1d581d23375",
+    "experiments/runs/r48b_corrected/controls.json": "ce6c829b151341496906ab39221202dc0419d554e501af4a0040dbb40b669551",
+    "experiments/runs/r48b_pilot/visited.npy": "05c9c9b7cf1b5552cb78d49961bfb3cd43c676d07217ae420a666490c618debb",
+    "experiments/r48b/control48.py": "ee3b6b851601bcb5db95773553e0487528607cdacd0eb65651561adc10631383",
+    "experiments/r48b/section48.py": "5e8cf94de9701cac064d9a77f3cf4782f47a617f18b9143b011d2f25560291ae",
+    "experiments/r48b/support48.py": "b6b73a842eec4fd59b6e4c5078fc80e85827d8fb746341e23c87ecacf354421d",
+    "experiments/runs/r48b_corrected/tasks1.npy": "14cad7fa86e1b74f809460a51649c636644580944cb4952a050cde1475aa0eea",
+    "experiments/runs/r40b_corrected/volume1.npy": "49085ca7d10767a0191bd10a40a3d5ebe29b2f1a2333a634c16e4d1c99f7534d"
+  },
+  "config": {
+    "seed": 4912,
+    "branch": 1,
+    "window": 0.094,
+    "offset": 8,
+    "limit": 250000,
+    "trust": 1450,
+    "budget_s": 720,
+    "reuse": 4500
+  },
+  "config_sha256": "a45c1aef1bf45bfea8d317edd41be5b6aae92a4a73b774791a681969dca24bf6"
+}

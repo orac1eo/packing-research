@@ -1,0 +1,306 @@
+{
+  "records": [
+    {
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "one": {
+        "index": 22,
+        "required": 0.03311197535814215,
+        "count": 1,
+        "row": 28
+      },
+      "two": {
+        "index": 127,
+        "required": 0.04237017383174234,
+        "count": 26,
+        "rows": [
+          8,
+          28
+        ]
+      },
+      "mode_norm": 0.018528771953182158,
+      "total_norm": 0.05566244674102442
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "one": {
+        "index": 17,
+        "required": 0.05568494722906409,
+        "count": 1,
+        "row": 22
+      },
+      "two": {
+        "index": 44,
+        "required": 0.04857665486635338,
+        "count": 7,
+        "rows": [
+          1,
+          22
+        ]
+      },
+      "mode_norm": 0.01144892621247537,
+      "total_norm": 0.0641521658161587
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "one": {
+        "index": 19,
+        "required": 0.05376886840529109,
+        "count": 1,
+        "row": 25
+      },
+      "two": {
+        "index": 193,
+        "required": 0.0488390810431449,
+        "count": 5,
+        "rows": [
+          11,
+          25
+        ]
+      },
+      "mode_norm": 0.01954360352596211,
+      "total_norm": 0.06790982840442188
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "one": {
+        "index": 6,
+        "required": 0.05659060543691212,
+        "count": 2,
+        "row": 10
+      },
+      "two": {
+        "index": 60,
+        "required": 0.04818567528338327,
+        "count": 16,
+        "rows": [
+          2,
+          10
+        ]
+      },
+      "mode_norm": 0.01621842728309124,
+      "total_norm": 0.057694374677145104
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "one": {
+        "index": 18,
+        "required": 0.04556085479329851,
+        "count": 1,
+        "row": 24
+      },
+      "two": {
+        "index": 377,
+        "required": 0.047462525125088986,
+        "count": 18,
+        "rows": [
+          24,
+          36
+        ]
+      },
+      "mode_norm": 0.005093768270261016,
+      "total_norm": 0.06303289762805633
+    },
+    {
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "one": {
+        "index": 9,
+        "required": 0.04765637583867957,
+        "count": 8,
+        "row": 13
+      },
+      "two": {
+        "index": 230,
+        "required": 0.04162417548568022,
+        "count": 165,
+        "rows": [
+          13,
+          19
+        ]
+      },
+      "mode_norm": 0.018038173455365056,
+      "total_norm": 0.04082839015804495
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "one": {
+        "index": 17,
+        "required": 0.03531602321251888,
+        "count": 5,
+        "row": 22
+      },
+      "two": {
+        "index": 363,
+        "required": 0.031760831376617706,
+        "count": 123,
+        "rows": [
+          22,
+          32
+        ]
+      },
+      "mode_norm": 0.002687513694342633,
+      "total_norm": 0.04105533300139145
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "one": {
+        "index": 22,
+        "required": 0.052609884352368824,
+        "count": 1,
+        "row": 28
+      },
+      "two": {
+        "index": 409,
+        "required": 0.04613594712184992,
+        "count": 27,
+        "rows": [
+          28,
+          34
+        ]
+      },
+      "mode_norm": 0.015868732826246696,
+      "total_norm": 0.05613585715450324
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "one": {
+        "index": 26,
+        "required": 0.036739028959395535,
+        "count": 4,
+        "row": 35
+      },
+      "two": {
+        "index": 340,
+        "required": 0.031104715734320994,
+        "count": 104,
+        "rows": [
+          19,
+          35
+        ]
+      },
+      "mode_norm": 0.006360247915531737,
+      "total_norm": 0.043323611711947506
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "one": {
+        "index": 24,
+        "required": 0.04794429510651388,
+        "count": 13,
+        "row": 32
+      },
+      "two": {
+        "index": 421,
+        "required": 0.03966711521107555,
+        "count": 237,
+        "rows": [
+          32,
+          35
+        ]
+      },
+      "mode_norm": 0.018738733021672945,
+      "total_norm": 0.03701097084078678
+    },
+    {
+      "path": "solutions/round40_official.json",
+      "one": {
+        "index": 9,
+        "required": 0.04702113455989006,
+        "count": 8,
+        "row": 13
+      },
+      "two": {
+        "index": 230,
+        "required": 0.04049230400235136,
+        "count": 179,
+        "rows": [
+          13,
+          19
+        ]
+      },
+      "mode_norm": 0.01803184736327878,
+      "total_norm": 0.03990174505022374
+    },
+    {
+      "path": "solutions/round12_official.json",
+      "one": {
+        "index": 24,
+        "required": 0.05845069085279655,
+        "count": 1,
+        "row": 32
+      },
+      "two": {
+        "index": 408,
+        "required": 0.05073741208886865,
+        "count": 8,
+        "rows": [
+          28,
+          32
+        ]
+      },
+      "mode_norm": 0.011640658791296509,
+      "total_norm": 0.06044929871666785
+    },
+    {
+      "path": "solutions/round14_official.json",
+      "one": {
+        "index": 26,
+        "required": 0.046972830838528275,
+        "count": 3,
+        "row": 35
+      },
+      "two": {
+        "index": 429,
+        "required": 0.04001506489618854,
+        "count": 40,
+        "rows": [
+          35,
+          36
+        ]
+      },
+      "mode_norm": 0.010767253288036528,
+      "total_norm": 0.05279502444440682
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "one": {
+        "index": 18,
+        "required": 0.06056673618700794,
+        "count": 0,
+        "row": 24
+      },
+      "two": {
+        "index": 379,
+        "required": 0.05671006655974161,
+        "count": 1,
+        "rows": [
+          24,
+          40
+        ]
+      },
+      "mode_norm": 0.029641966036582378,
+      "total_norm": 0.06687605560384093
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "one": {
+        "index": 11,
+        "required": 0.07297974835059369,
+        "count": 0,
+        "row": 15
+      },
+      "two": {
+        "index": 269,
+        "required": 0.06440306538112912,
+        "count": 0,
+        "rows": [
+          15,
+          22
+        ]
+      },
+      "mode_norm": 0.013234737493710857,
+      "total_norm": 0.07621399468849523
+    }
+  ],
+  "cpu_s": 2.4536043000000003,
+  "wall_s": 3.2103077980009402
+}

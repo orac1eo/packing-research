@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "tasks": 4351,
+    "windows": 1892685,
+    "nodes": 87150730,
+    "leaves": 0,
+    "unique_leaves": 0,
+    "caps": 0
+  },
+  "nearest": null,
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.9485269315990124
+}
