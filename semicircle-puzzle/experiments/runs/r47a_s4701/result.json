@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "tasks": 44736,
+    "nodes": 63851441,
+    "leaves": 0,
+    "outside": 239,
+    "caps": 0
+  },
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.9485269315990124,
+  "nearest": null,
+  "by_tilt": [
+    28720,
+    9476,
+    5836,
+    688,
+    12,
+    4
+  ],
+  "search_wall_s": 597.3659207830005,
+  "search_cpu_s": 417.10320370000005,
+  "basis_count": 19013,
+  "visited_sha256": "5f1883cadcd5fe663c445ed57b6b13140713fbf136f1ab3747506b237130641e",
+  "official": {
+    "valid": true,
+    "score": 2.9485269315990124,
+    "mec": [
+      5.374344942261325e-07,
+      3.6843246302951636e-07,
+      2.9485269315990124
+    ],
+    "errors": []
+  },
+  "candidate_sha256": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+  "max_official_area": 9.999051542607028e-07,
+  "strict_shape_status": "overlapping",
+  "improvement_vs_round5": 1.905537009516678e-06,
+  "run_status": "discard"
+}

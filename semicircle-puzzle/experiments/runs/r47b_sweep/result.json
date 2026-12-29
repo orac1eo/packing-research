@@ -1,0 +1,506 @@
+{
+  "records": [
+    {
+      "branch": 0,
+      "name": "volume",
+      "checked": 180000,
+      "source_rows": 180000,
+      "bounds": [
+        [
+          -5.504391495647047,
+          -2.0943604956470474,
+          1.99991735400141,
+          2.094636084220838,
+          0.1469600518748092,
+          22.346410206708356,
+          -3141370.0
+        ],
+        [
+          0.7787953211163687,
+          4.1888260189335185,
+          1.9999198004170067,
+          3.402309484547004,
+          0.1469642753407473,
+          24.346410206987912,
+          3141591.0
+        ]
+      ],
+      "old_shift": 179644,
+      "possible": 179654,
+      "confirmed": 179644,
+      "ambiguous": 10,
+      "beyond": 10,
+      "angle_tests": 179662,
+      "needs_change": 4,
+      "rejected": 346,
+      "radial_failure": 0,
+      "controls": [
+        {
+          "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+          "errors": [
+            -4.0964898140316564e-11,
+            9.064028083649589e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39c_complete/relaxed_0.json",
+          "errors": [
+            -4.007760789903614e-11,
+            8.871657852793646e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39c_complete/relaxed_1.json",
+          "errors": [
+            -4.007760789903614e-11,
+            8.871657852793646e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39c_complete/primary_0.json",
+          "errors": [
+            -4.007760789903614e-11,
+            8.871657852793646e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39c_complete/primary_1.json",
+          "errors": [
+            -4.007760789903614e-11,
+            8.871657852793646e-09
+          ],
+          "found": 0
+        }
+      ],
+      "preselection": [
+        {
+          "pad": 0,
+          "selected": 179150,
+          "false_positive": 272,
+          "false_negative": 25,
+          "unresolved": 10,
+          "new_shift": 10
+        },
+        {
+          "pad": 0.00035,
+          "selected": 180000,
+          "false_positive": 346,
+          "false_negative": 0,
+          "unresolved": 10,
+          "new_shift": 10
+        },
+        {
+          "pad": 0.0015,
+          "selected": 180000,
+          "false_positive": 346,
+          "false_negative": 0,
+          "unresolved": 10,
+          "new_shift": 10
+        }
+      ],
+      "sample_sha256": "cab71444483c18152a2269e3ea5abde054ae27adfc1926d89f88835cb987e788",
+      "sample_size": 60
+    },
+    {
+      "branch": 0,
+      "name": "projected",
+      "checked": 308312,
+      "source_rows": 308312,
+      "bounds": [
+        [
+          -5.504391614726124,
+          -2.0943606147261242,
+          1.9999173421831713,
+          2.087454907625215,
+          0.14695567323347059,
+          22.346410206708356,
+          -3141553.0
+        ],
+        [
+          0.7787956423391764,
+          4.188826642339176,
+          1.9999199136837955,
+          3.439155406143982,
+          0.1469642753407473,
+          24.65358979364396,
+          3141591.0
+        ]
+      ],
+      "old_shift": 260492,
+      "possible": 260505,
+      "confirmed": 260493,
+      "ambiguous": 12,
+      "beyond": 13,
+      "angle_tests": 412659,
+      "needs_change": 10,
+      "rejected": 47807,
+      "radial_failure": 9811,
+      "controls": [
+        {
+          "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+          "errors": [
+            -4.0964898140316564e-11,
+            9.064028083649589e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39c_complete/relaxed_0.json",
+          "errors": [
+            -4.007760789903614e-11,
+            8.871657852793646e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39c_complete/relaxed_1.json",
+          "errors": [
+            -4.007760789903614e-11,
+            8.871657852793646e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39c_complete/primary_0.json",
+          "errors": [
+            -4.007760789903614e-11,
+            8.871657852793646e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39c_complete/primary_1.json",
+          "errors": [
+            -4.007760789903614e-11,
+            8.871657852793646e-09
+          ],
+          "found": 0
+        }
+      ],
+      "preselection": [
+        {
+          "pad": 0,
+          "selected": 190023,
+          "false_positive": 296,
+          "false_negative": 130,
+          "unresolved": 9,
+          "new_shift": 10
+        },
+        {
+          "pad": 0.00035,
+          "selected": 191773,
+          "false_positive": 935,
+          "false_negative": 0,
+          "unresolved": 9,
+          "new_shift": 10
+        },
+        {
+          "pad": 0.0015,
+          "selected": 197335,
+          "false_positive": 3526,
+          "false_negative": 0,
+          "unresolved": 9,
+          "new_shift": 10
+        }
+      ],
+      "sample_sha256": "ed9c12297aa41d9469a6037cbf855491ab23f874b6be221398d5d0f150836cdb",
+      "sample_size": 60
+    },
+    {
+      "branch": 1,
+      "name": "volume",
+      "checked": 180000,
+      "source_rows": 180000,
+      "bounds": [
+        [
+          -5.504391495647047,
+          -2.0943604956470474,
+          1.99991735400141,
+          2.094636084220838,
+          0.1469600518748092,
+          22.346410206708356,
+          -3141370.0
+        ],
+        [
+          0.7787953211163687,
+          4.1888260189335185,
+          1.9999198004170067,
+          3.402309484547004,
+          0.14696466417066523,
+          24.346410206987912,
+          3141570.0
+        ]
+      ],
+      "old_shift": 179641,
+      "possible": 179649,
+      "confirmed": 179641,
+      "ambiguous": 8,
+      "beyond": 8,
+      "angle_tests": 179655,
+      "needs_change": 4,
+      "rejected": 351,
+      "radial_failure": 0,
+      "controls": [
+        {
+          "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+          "errors": [
+            -4.1465497702120047e-11,
+            9.118480637226867e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+          "errors": [
+            -3.26183524634871e-11,
+            8.881496538215572e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+          "errors": [
+            -4.430922295739492e-11,
+            8.635108628141097e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+          "errors": [
+            -3.444144969222407e-11,
+            8.904125214925784e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+          "errors": [
+            -3.633215950316071e-11,
+            9.034065273638703e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "solutions/round40_official.json",
+          "errors": [
+            -4.3827830253917455e-11,
+            9.148628077326748e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "solutions/round12_official.json",
+          "errors": [
+            -3.81984444075556e-11,
+            8.76529682170002e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "solutions/round14_official.json",
+          "errors": [
+            -3.7896907834067406e-11,
+            8.898507264376576e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39d_witness/control0.json",
+          "errors": [
+            -4.097611139286528e-11,
+            8.773411996898517e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39d_witness/control1.json",
+          "errors": [
+            -3.9124259387790516e-11,
+            8.926746453141732e-09
+          ],
+          "found": 0
+        }
+      ],
+      "preselection": [
+        {
+          "pad": 0,
+          "selected": 179199,
+          "false_positive": 288,
+          "false_negative": 30,
+          "unresolved": 8,
+          "new_shift": 8
+        },
+        {
+          "pad": 0.00035,
+          "selected": 180000,
+          "false_positive": 351,
+          "false_negative": 0,
+          "unresolved": 8,
+          "new_shift": 8
+        },
+        {
+          "pad": 0.0015,
+          "selected": 180000,
+          "false_positive": 351,
+          "false_negative": 0,
+          "unresolved": 8,
+          "new_shift": 8
+        }
+      ],
+      "sample_sha256": "65fd10936e7a416a732669cfaba4ae0618cf598ea40f52937cc6feadb6ca5742",
+      "sample_size": 60
+    },
+    {
+      "branch": 1,
+      "name": "projected",
+      "checked": 327223,
+      "source_rows": 327223,
+      "bounds": [
+        [
+          -5.504391614726124,
+          -2.0943606147261242,
+          1.9999173421831713,
+          2.087454907625215,
+          0.14695567323347059,
+          22.346410206708356,
+          -3141553.0
+        ],
+        [
+          0.7787956423391764,
+          4.188826642339176,
+          1.999919965585123,
+          3.439155406143982,
+          0.14696456661132873,
+          24.65358979364396,
+          3141570.0
+        ]
+      ],
+      "old_shift": 276151,
+      "possible": 276164,
+      "confirmed": 276153,
+      "ambiguous": 11,
+      "beyond": 13,
+      "angle_tests": 437494,
+      "needs_change": 13,
+      "rejected": 51059,
+      "radial_failure": 10470,
+      "controls": [
+        {
+          "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+          "errors": [
+            -4.1465497702120047e-11,
+            9.118480637226867e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+          "errors": [
+            -3.26183524634871e-11,
+            8.881496538215572e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+          "errors": [
+            -4.430922295739492e-11,
+            8.635108628141097e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+          "errors": [
+            -3.444144969222407e-11,
+            8.904125214925784e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+          "errors": [
+            -3.633215950316071e-11,
+            9.034065273638703e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "solutions/round40_official.json",
+          "errors": [
+            -4.3827830253917455e-11,
+            9.148628077326748e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "solutions/round12_official.json",
+          "errors": [
+            -3.81984444075556e-11,
+            8.76529682170002e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "solutions/round14_official.json",
+          "errors": [
+            -3.7896907834067406e-11,
+            8.898507264376576e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39d_witness/control0.json",
+          "errors": [
+            -4.097611139286528e-11,
+            8.773411996898517e-09
+          ],
+          "found": 0
+        },
+        {
+          "path": "experiments/runs/r39d_witness/control1.json",
+          "errors": [
+            -3.9124259387790516e-11,
+            8.926746453141732e-09
+          ],
+          "found": 0
+        }
+      ],
+      "preselection": [
+        {
+          "pad": 0,
+          "selected": 200899,
+          "false_positive": 332,
+          "false_negative": 150,
+          "unresolved": 8,
+          "new_shift": 10
+        },
+        {
+          "pad": 0.00035,
+          "selected": 202742,
+          "false_positive": 1006,
+          "false_negative": 0,
+          "unresolved": 8,
+          "new_shift": 10
+        },
+        {
+          "pad": 0.0015,
+          "selected": 208637,
+          "false_positive": 3714,
+          "false_negative": 0,
+          "unresolved": 8,
+          "new_shift": 10
+        }
+      ],
+      "sample_sha256": "776a0d74ab606c811d369e1019d0c89235d9f000296237f10ef8c58fedd552fc",
+      "sample_size": 60
+    }
+  ],
+  "cpu_s": 46.102454200000004,
+  "wall_s": 93.82608512499974
+}

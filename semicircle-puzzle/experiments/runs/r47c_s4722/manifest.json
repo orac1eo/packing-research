@@ -1,0 +1,43 @@
+{
+  "method": "Connected donor exchanges and exact rigid group projection versus free projection",
+  "hypothesis": "Temporary rigid motion gives a distinct topology within 0.0005 of the best numerical radius.",
+  "seed": 4722,
+  "created_utc": "2026-12-29T12:41:20+00:00",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "threads": 1,
+  "machine": "x86_64",
+  "processor": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "sources": {
+    "experiments/r45a/align45.py": "4813afad5db8ed7409cc940b93d5f2b89cbc4bf84a7eee883c93f2a65304143f",
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19",
+    "experiments/runs/r45a_polish/survivors.json": "70f1ab4f168f52e066c69737fe4dc3cd75eac4591287194a8a4d736f04342274",
+    "experiments/runs/r46a_check/survivors.json": "e952a2faa260e0f19efd2ae68627a684aeea90e09d25feff19830c525745b729",
+    "experiments/r47c/groups47.py": "87865fe68199fb35c286f4ee9ff2c37970bc6b2140cf50c57aac8581598b550e",
+    "experiments/r45a/exchange45.py": "b3794b2689ea3b3841038611b20dcaab68a72e873c69caafa068ea196d6a928a",
+    "experiments/r7_strict.py": "e0a1742ace2c55b3502a377e4020debb03318340d61cda0b7acedb5428e1cc2b"
+  },
+  "budget_s": 420,
+  "sizes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "modes": [
+    "free",
+    "rigid"
+  ],
+  "steps": 15,
+  "schedule": [
+    12.0,
+    140.0,
+    1600.0
+  ],
+  "penalty_iterations": 103,
+  "limit": null
+}

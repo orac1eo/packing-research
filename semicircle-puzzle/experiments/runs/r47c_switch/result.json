@@ -1,0 +1,87 @@
+{
+  "control": {
+    "axial_error": 3.0346140222903273e-07,
+    "target_to_source": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      11,
+      13,
+      14
+    ],
+    "reflected_source_labels": [
+      5,
+      12,
+      11
+    ],
+    "turn": 0.01775045273722379,
+    "axis": -0.01881423180346367,
+    "maximum_error": 1.6661987641523606e-07,
+    "match": true
+  },
+  "eligible_pairs": 1,
+  "sources": [
+    {
+      "signature": [
+        "05090da56a95a31c94db",
+        28,
+        10
+      ],
+      "trial": 967,
+      "mode": "rigid",
+      "seed": 4722,
+      "radius": 2.953084519428784
+    },
+    {
+      "signature": [
+        "ea5dfab3c88a124a8a8c",
+        28,
+        10
+      ],
+      "trial": 946,
+      "mode": "free",
+      "seed": 4722,
+      "radius": 2.953084519428787
+    }
+  ],
+  "candidate": {
+    "axial_error": 1.221360196312915e-07,
+    "target_to_source": [
+      0,
+      1,
+      2,
+      8,
+      4,
+      5,
+      6,
+      7,
+      3,
+      9,
+      10,
+      12,
+      11,
+      13,
+      14
+    ],
+    "reflected_source_labels": [
+      5,
+      12,
+      11
+    ],
+    "turn": -0.03807087822378427,
+    "axis": -0.03556027358459965,
+    "maximum_error": 6.318575712696242e-08,
+    "match": true
+  },
+  "cpu_s": 0.14632710000000015,
+  "wall_s": 0.15852339999946707
+}

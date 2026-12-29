@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "branch": 0,
+      "A": 44736,
+      "narrow": 25000,
+      "broad_only": 3720,
+      "later_tilt": 16016,
+      "D": 114720,
+      "outside_earlier": 3443,
+      "outside_previous": 144375
+    },
+    {
+      "branch": 1,
+      "A": 38208,
+      "narrow": 25000,
+      "broad_only": 3763,
+      "later_tilt": 9445,
+      "D": 102096,
+      "outside_earlier": 3275,
+      "outside_previous": 126654
+    }
+  ],
+  "wall_s": 2.2267916580003657,
+  "cpu_s": 1.8969375
+}

@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "tasks": 102096,
+    "nodes": 14767938,
+    "leaves": 0,
+    "outside": 24749,
+    "caps": 0
+  },
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.9485269315990124,
+  "nearest": null,
+  "by_tilt": [
+    28981,
+    23823,
+    20685,
+    15821,
+    9842,
+    2944
+  ],
+  "search_wall_s": 597.2908027789999,
+  "search_cpu_s": 414.7719992,
+  "basis_count": 16853,
+  "visited_sha256": "b5879f0b3651f36117a11f8fae82588864ef0c06edcdaf008d6580a5a99575b7"
+}

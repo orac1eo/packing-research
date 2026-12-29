@@ -1,0 +1,20 @@
+{
+  "pairs": 997,
+  "comparison": {
+    "free": {
+      "median_projection_loss": 0.2272126070094195,
+      "median_proxy": 3.0072562758150108,
+      "far": 919,
+      "best_far_proxy": 2.9530340620574425
+    },
+    "rigid": {
+      "median_projection_loss": 0.4300863830216201,
+      "median_proxy": 3.021336769022424,
+      "far": 941,
+      "best_far_proxy": 2.949993281757425
+    },
+    "rigid_lower_proxy": 286
+  },
+  "cpu_s": 276.2048604,
+  "wall_s": 414.29520064100143
+}

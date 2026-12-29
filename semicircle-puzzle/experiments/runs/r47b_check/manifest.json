@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-12-29T12:48:42+00:00",
+  "hypothesis": "Full polygon intersections confirm the long shifts and resolve every ambiguity.",
+  "budget_cpu_s": 120,
+  "threads": 1,
+  "seed": "deterministic",
+  "target": 2.9485269238856113,
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "command": ".venv/bin/python experiments/r47b/check47.py",
+  "inputs": {
+    "experiments/r47b/angle47.py": "231e36b272df0312eba1da0f6697cc3aba24cad55f17cd0d7e7fd62add33267b",
+    "experiments/runs/r35c_recenter/layout_0.json": "d013fa5984aa79e87927d680a3ccca14a5d8a03ea915bbace78e20fae5dbed41",
+    "experiments/runs/r35a_compare/b.json": "ce559f09551c26ac6f89f38207febf435c03c0c71af76d00192edbb8b8f11084",
+    "experiments/r41/batch41.py": "f5e4403c33d0ac3244ec4e30c634816ade2a3b378df1f2031522f2b202369aef",
+    "experiments/r24/geometric.py": "4e0994cd1e4ac6a3c3771f604c9c67f75ff18b10ed59e1a06fd61527aaf97f38",
+    "experiments/r43/filter43.py": "33ca4f98d01bbd89b3ba0e621f555dc77bba1809c549e23a449354db05c56481",
+    "experiments/r47b/check47.py": "10b62c0c8a42bcf6959bfdaf141396d599fa8967cec3d584c68c4a4cfe5adb4b",
+    "experiments/r47b/sweep47.py": "b88adea50e3ac65d8c9fc01b19f3f89f037bf7008ffb17ed704662792242ead1",
+    "experiments/r47b/arcs.cpp": "57f735da788252e9392fdd945fbbd4f027bf65e950b5be7da437952a1e3f229b",
+    "experiments/runs/r47b_sweep/result.json": "f438529686722a5e986b6db72e3a9a04311e7a8ade876ccb1362da85d5ebdfd6",
+    "experiments/runs/r47b_sweep/projected0.npy": "ed9c12297aa41d9469a6037cbf855491ab23f874b6be221398d5d0f150836cdb",
+    "experiments/runs/r47b_sweep/projected1.npy": "776a0d74ab606c811d369e1019d0c89235d9f000296237f10ef8c58fedd552fc",
+    "experiments/runs/r47b_sweep/volume0.npy": "cab71444483c18152a2269e3ea5abde054ae27adfc1926d89f88835cb987e788",
+    "experiments/runs/r47b_sweep/volume1.npy": "65fd10936e7a416a732669cfaba4ae0618cf598ea40f52937cc6feadb6ca5742",
+    "experiments/runs/r43c_scan0/projected.npy": "2b2616b3129956dc6e316039da939ae5e9360cbe6ced51128c9597941e525d31",
+    "experiments/runs/r43c_scan1/projected.npy": "08a1df882ace9d818b99ae308e8d1fcbfc509f48ee8716641aa2c2dec9cc9b05",
+    "experiments/runs/r40b_corrected/volume0.npy": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "experiments/runs/r40b_corrected/volume1.npy": "49085ca7d10767a0191bd10a40a3d5ebe29b2f1a2333a634c16e4d1c99f7534d"
+  },
+  "wrap_threshold": 540
+}
