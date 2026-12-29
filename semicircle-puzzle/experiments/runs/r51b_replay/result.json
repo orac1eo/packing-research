@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "rank": 1,
+      "proposed": 90,
+      "nodes": 1010,
+      "leaves": 2,
+      "matched": true
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "rank": 1,
+      "proposed": 120,
+      "nodes": 8344,
+      "leaves": 10,
+      "matched": true
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "rank": 1,
+      "proposed": 102,
+      "nodes": 941,
+      "leaves": 58,
+      "matched": true
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "rank": 1,
+      "proposed": 108,
+      "nodes": 114,
+      "leaves": 4,
+      "matched": true
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "rank": 3,
+      "proposed": 102,
+      "nodes": 668,
+      "leaves": 2,
+      "matched": true
+    },
+    {
+      "path": "solutions/round12_official.json",
+      "rank": 1,
+      "proposed": 72,
+      "nodes": 13305,
+      "leaves": 12,
+      "matched": true
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "rank": 1,
+      "proposed": 96,
+      "nodes": 1104,
+      "leaves": 1,
+      "matched": true
+    }
+  ],
+  "sets": [
+    {
+      "branch": 0,
+      "saved": 130000,
+      "overlap_with_round49": 179
+    },
+    {
+      "branch": 1,
+      "saved": 130000,
+      "overlap_with_round49": 161
+    }
+  ],
+  "cpu_s": 5.847839500000001,
+  "wall_s": 35.68339433000074
+}

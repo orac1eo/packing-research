@@ -1,0 +1,14 @@
+{
+  "branch": 1,
+  "parity": 1,
+  "cores": 68608,
+  "unvisited": 21392,
+  "hits": 673601,
+  "cores_with_hits": 66086,
+  "saved": 65000,
+  "represented": 13242,
+  "tasks_sha256": "01836d7dbede0998477d412a92e925a6b485ad0f05da654c3f566f868bb81d3e",
+  "counts_sha256": "0ffd06529faa01a8f03dd44c90c884835ee0b8173c6757c506059443313c57b2",
+  "wall_s": 574.5553619139991,
+  "cpu_s": 476.8026179
+}

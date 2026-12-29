@@ -1,0 +1,563 @@
+{
+  "controls": [
+    {
+      "class": 2,
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "hits": 1
+    },
+    {
+      "class": 2,
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "hits": 1
+    },
+    {
+      "class": 1,
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "hits": 1
+    },
+    {
+      "class": 1,
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "hits": 1
+    },
+    {
+      "class": 1,
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "hits": 1
+    },
+    {
+      "class": 2,
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "hits": 1
+    },
+    {
+      "class": 2,
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "hits": 1
+    },
+    {
+      "class": 2,
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "hits": 1
+    },
+    {
+      "class": 2,
+      "path": "solutions/round40_official.json",
+      "hits": 1
+    },
+    {
+      "class": 2,
+      "path": "solutions/round14_official.json",
+      "hits": 1
+    },
+    {
+      "class": 2,
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "hits": 1
+    },
+    {
+      "class": 1,
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "hits": 1
+    },
+    {
+      "class": 1,
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "hits": 1
+    },
+    {
+      "class": 1,
+      "path": "solutions/round12_official.json",
+      "hits": 1
+    },
+    {
+      "class": 1,
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "hits": 1
+    }
+  ],
+  "comparisons": [
+    {
+      "branch": 0,
+      "index": 0,
+      "width": 2e-06,
+      "fast": 11,
+      "old": 11,
+      "joined_cpu_s": 0.0011637000000002118,
+      "nested_cpu_s": 0.04923180000000027,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 0,
+      "width": 0.00035,
+      "fast": 1872,
+      "old": 1872,
+      "joined_cpu_s": 0.00809770000000043,
+      "nested_cpu_s": 0.04151470000000046,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 1,
+      "width": 2e-06,
+      "fast": 10,
+      "old": 10,
+      "joined_cpu_s": 0.0026406999999997183,
+      "nested_cpu_s": 0.06470920000000024,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 1,
+      "width": 0.00035,
+      "fast": 1495,
+      "old": 1495,
+      "joined_cpu_s": 0.008203500000000474,
+      "nested_cpu_s": 0.0365063000000001,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 2,
+      "width": 2e-06,
+      "fast": 8,
+      "old": 8,
+      "joined_cpu_s": 0.0013705000000001633,
+      "nested_cpu_s": 0.039258900000000096,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 2,
+      "width": 0.00035,
+      "fast": 1311,
+      "old": 1311,
+      "joined_cpu_s": 0.002503200000000483,
+      "nested_cpu_s": 0.058184400000000025,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 5,
+      "width": 2e-06,
+      "fast": 6,
+      "old": 6,
+      "joined_cpu_s": 0.001824599999999954,
+      "nested_cpu_s": 0.034641600000000494,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 5,
+      "width": 0.00035,
+      "fast": 1538,
+      "old": 1538,
+      "joined_cpu_s": 0.002532899999999394,
+      "nested_cpu_s": 0.04350260000000006,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 44,
+      "width": 2e-06,
+      "fast": 9,
+      "old": 9,
+      "joined_cpu_s": 0.0013500999999997987,
+      "nested_cpu_s": 0.056173399999999596,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 44,
+      "width": 0.00035,
+      "fast": 1722,
+      "old": 1722,
+      "joined_cpu_s": 0.0035762000000003624,
+      "nested_cpu_s": 0.04254909999999956,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 305,
+      "width": 2e-06,
+      "fast": 13,
+      "old": 13,
+      "joined_cpu_s": 0.0014099999999999113,
+      "nested_cpu_s": 0.03898679999999999,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 305,
+      "width": 0.00035,
+      "fast": 2229,
+      "old": 2229,
+      "joined_cpu_s": 0.003376900000000127,
+      "nested_cpu_s": 0.0385806999999998,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 1922,
+      "width": 2e-06,
+      "fast": 12,
+      "old": 12,
+      "joined_cpu_s": 0.0010729999999998796,
+      "nested_cpu_s": 0.031262400000000135,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 1922,
+      "width": 0.00035,
+      "fast": 2346,
+      "old": 2346,
+      "joined_cpu_s": 0.004013099999999881,
+      "nested_cpu_s": 0.03676450000000031,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 5300,
+      "width": 2e-06,
+      "fast": 9,
+      "old": 9,
+      "joined_cpu_s": 0.002038500000000276,
+      "nested_cpu_s": 0.029557600000000406,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 5300,
+      "width": 0.00035,
+      "fast": 1213,
+      "old": 1213,
+      "joined_cpu_s": 0.00271739999999987,
+      "nested_cpu_s": 0.028778500000000484,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 18500,
+      "width": 2e-06,
+      "fast": 7,
+      "old": 7,
+      "joined_cpu_s": 0.0008486000000003102,
+      "nested_cpu_s": 0.029082500000000344,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 18500,
+      "width": 0.00035,
+      "fast": 1307,
+      "old": 1307,
+      "joined_cpu_s": 0.0028213000000008037,
+      "nested_cpu_s": 0.039200100000000404,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 54900,
+      "width": 2e-06,
+      "fast": 13,
+      "old": 13,
+      "joined_cpu_s": 0.0007277999999999452,
+      "nested_cpu_s": 0.025919899999999885,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 54900,
+      "width": 0.00035,
+      "fast": 1050,
+      "old": 1050,
+      "joined_cpu_s": 0.0028983999999994126,
+      "nested_cpu_s": 0.034724799999999334,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 127019,
+      "width": 2e-06,
+      "fast": 12,
+      "old": 12,
+      "joined_cpu_s": 0.0012321000000001803,
+      "nested_cpu_s": 0.04587730000000079,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 127019,
+      "width": 0.00035,
+      "fast": 2709,
+      "old": 2709,
+      "joined_cpu_s": 0.004161699999999158,
+      "nested_cpu_s": 0.048272399999999216,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 179999,
+      "width": 2e-06,
+      "fast": 2,
+      "old": 2,
+      "joined_cpu_s": 0.0007114000000001397,
+      "nested_cpu_s": 0.01683630000000047,
+      "matched": true
+    },
+    {
+      "branch": 0,
+      "index": 179999,
+      "width": 0.00035,
+      "fast": 490,
+      "old": 490,
+      "joined_cpu_s": 0.0019537000000005023,
+      "nested_cpu_s": 0.030840299999999488,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 0,
+      "width": 2e-06,
+      "fast": 6,
+      "old": 6,
+      "joined_cpu_s": 0.0012220000000002784,
+      "nested_cpu_s": 0.04751610000000017,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 0,
+      "width": 0.00035,
+      "fast": 1418,
+      "old": 1418,
+      "joined_cpu_s": 0.0025929000000006752,
+      "nested_cpu_s": 0.04358510000000049,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 1,
+      "width": 2e-06,
+      "fast": 8,
+      "old": 8,
+      "joined_cpu_s": 0.0015023999999996818,
+      "nested_cpu_s": 0.04219639999999991,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 1,
+      "width": 0.00035,
+      "fast": 1810,
+      "old": 1810,
+      "joined_cpu_s": 0.005017299999999558,
+      "nested_cpu_s": 0.04187639999999959,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 2,
+      "width": 2e-06,
+      "fast": 4,
+      "old": 4,
+      "joined_cpu_s": 0.0008493000000004969,
+      "nested_cpu_s": 0.0283957000000008,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 2,
+      "width": 0.00035,
+      "fast": 1462,
+      "old": 1462,
+      "joined_cpu_s": 0.00338240000000134,
+      "nested_cpu_s": 0.0269130999999998,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 5,
+      "width": 2e-06,
+      "fast": 6,
+      "old": 6,
+      "joined_cpu_s": 0.0009248999999993401,
+      "nested_cpu_s": 0.03791179999999983,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 5,
+      "width": 0.00035,
+      "fast": 1597,
+      "old": 1597,
+      "joined_cpu_s": 0.0028196999999998695,
+      "nested_cpu_s": 0.02938889999999894,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 44,
+      "width": 2e-06,
+      "fast": 7,
+      "old": 7,
+      "joined_cpu_s": 0.0013234000000004187,
+      "nested_cpu_s": 0.04115110000000044,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 44,
+      "width": 0.00035,
+      "fast": 1997,
+      "old": 1997,
+      "joined_cpu_s": 0.0044816000000000855,
+      "nested_cpu_s": 0.03408210000000089,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 305,
+      "width": 2e-06,
+      "fast": 10,
+      "old": 10,
+      "joined_cpu_s": 0.0015452000000006905,
+      "nested_cpu_s": 0.038451200000000796,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 305,
+      "width": 0.00035,
+      "fast": 2056,
+      "old": 2056,
+      "joined_cpu_s": 0.0033290000000008035,
+      "nested_cpu_s": 0.041424599999999145,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 1922,
+      "width": 2e-06,
+      "fast": 17,
+      "old": 17,
+      "joined_cpu_s": 0.0012803000000012332,
+      "nested_cpu_s": 0.038837299999999075,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 1922,
+      "width": 0.00035,
+      "fast": 1587,
+      "old": 1587,
+      "joined_cpu_s": 0.005587100000001399,
+      "nested_cpu_s": 0.03809239999999825,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 5300,
+      "width": 2e-06,
+      "fast": 7,
+      "old": 7,
+      "joined_cpu_s": 0.001068300000000022,
+      "nested_cpu_s": 0.03397999999999968,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 5300,
+      "width": 0.00035,
+      "fast": 1281,
+      "old": 1281,
+      "joined_cpu_s": 0.0038482000000001904,
+      "nested_cpu_s": 0.02847389999999983,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 18500,
+      "width": 2e-06,
+      "fast": 9,
+      "old": 9,
+      "joined_cpu_s": 0.0010012000000010346,
+      "nested_cpu_s": 0.033160300000000476,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 18500,
+      "width": 0.00035,
+      "fast": 1975,
+      "old": 1975,
+      "joined_cpu_s": 0.0030055999999998306,
+      "nested_cpu_s": 0.03482209999999952,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 54900,
+      "width": 2e-06,
+      "fast": 18,
+      "old": 18,
+      "joined_cpu_s": 0.0016361000000006953,
+      "nested_cpu_s": 0.037706800000000484,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 54900,
+      "width": 0.00035,
+      "fast": 2461,
+      "old": 2461,
+      "joined_cpu_s": 0.0047511999999994,
+      "nested_cpu_s": 0.0381140000000002,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 127019,
+      "width": 2e-06,
+      "fast": 9,
+      "old": 9,
+      "joined_cpu_s": 0.0014166000000006562,
+      "nested_cpu_s": 0.032400599999999,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 127019,
+      "width": 0.00035,
+      "fast": 1195,
+      "old": 1195,
+      "joined_cpu_s": 0.0029102999999999213,
+      "nested_cpu_s": 0.035820300000001026,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 179999,
+      "width": 2e-06,
+      "fast": 13,
+      "old": 13,
+      "joined_cpu_s": 0.0012296999999996672,
+      "nested_cpu_s": 0.040657399999998844,
+      "matched": true
+    },
+    {
+      "branch": 1,
+      "index": 179999,
+      "width": 0.00035,
+      "fast": 1471,
+      "old": 1471,
+      "joined_cpu_s": 0.00264489999999995,
+      "nested_cpu_s": 0.029434199999998967,
+      "matched": true
+    }
+  ],
+  "cpu_s": 3.0095551999999994,
+  "wall_s": 13.626632690000406
+}

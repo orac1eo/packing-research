@@ -1,0 +1,17 @@
+{
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.9485269315990124,
+  "counts": {
+    "tasks": 15400,
+    "nodes": 518447,
+    "leaves": 0,
+    "caps": 0
+  },
+  "proposed": 65000,
+  "nearest": null,
+  "search_cpu_s": 54.7458563,
+  "search_wall_s": 73.38490960999843,
+  "visited_sha256": "414d0b786ded83f77053aa33055ddcb9e6c377fad66af5f5072660a03bef3c08",
+  "remaining": 49600,
+  "cores_visited": 8635
+}
