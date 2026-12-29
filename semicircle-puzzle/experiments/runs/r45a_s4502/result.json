@@ -1,0 +1,21 @@
+{
+  "pairs": 2747,
+  "comparison": {
+    "free": {
+      "median_shared_rms": 0.09193679560984665,
+      "median_proxy": 2.9906703581060428,
+      "distance_gt_0.1": 2372,
+      "lowest_proxy_distance_gt_0.1": 2.9526777467630883
+    },
+    "fixed": {
+      "median_shared_rms": 0.07035325122712446,
+      "median_proxy": 2.992389496339898,
+      "distance_gt_0.1": 2376,
+      "lowest_proxy_distance_gt_0.1": 2.951438467972114
+    },
+    "fixed_smaller_shared_rms": 1970,
+    "fixed_smaller_proxy": 1210
+  },
+  "cpu_s": 247.0245363,
+  "wall_s": 294.2031905749991
+}

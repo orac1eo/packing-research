@@ -1,0 +1,74 @@
+{
+  "records": [
+    {
+      "branch": 0,
+      "cores": 180000,
+      "tasks": 1080000,
+      "old_order_differences": 0,
+      "min_median_max_factor": [
+        1.1952517409944958,
+        1.853472466601482,
+        15.072955416687002
+      ],
+      "volume": 0.686793429662131,
+      "with_translation": 1.1995581860009452,
+      "phase_mass": 0.7078921723295138,
+      "phase_mass_adjusted": 1.2372447754221099,
+      "ranked": [
+        {
+          "prefix": 5000,
+          "new": 396,
+          "old_mass": 1.0229238943468768,
+          "new_mass": 1.0278095561653786
+        },
+        {
+          "prefix": 30000,
+          "new": 1742,
+          "old_mass": 1.1996404030761891,
+          "new_mass": 1.2010253472965484
+        },
+        {
+          "prefix": 100000,
+          "new": 4391,
+          "old_mass": 1.2324058585662467,
+          "new_mass": 1.2326406878531866
+        }
+      ],
+      "controls": [
+        {
+          "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+          "original": 5647,
+          "weighted": 6235,
+          "factor": 1.5140913410369756
+        },
+        {
+          "path": "experiments/runs/r39c_complete/relaxed_0.json",
+          "original": 35133,
+          "weighted": 42547,
+          "factor": 1.1952517409945036
+        },
+        {
+          "path": "experiments/runs/r39c_complete/relaxed_1.json",
+          "original": 35133,
+          "weighted": 42547,
+          "factor": 1.1952517409945036
+        },
+        {
+          "path": "experiments/runs/r39c_complete/primary_0.json",
+          "original": 4296,
+          "weighted": 5658,
+          "factor": 1.195251740994503
+        },
+        {
+          "path": "experiments/runs/r39c_complete/primary_1.json",
+          "original": 4296,
+          "weighted": 5658,
+          "factor": 1.195251740994503
+        }
+      ],
+      "sha256": "ef1bc124ed2b716c000bb0c97dec0a3298a301b45a80dcd4fe6044188d6b9ef6"
+    }
+  ],
+  "cpu_s": 77.1716356,
+  "wall_s": 104.74704382900018
+}

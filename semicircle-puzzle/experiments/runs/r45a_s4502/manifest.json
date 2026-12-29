@@ -1,0 +1,35 @@
+{
+  "method": "Subset exchange, damped projection with shared equations or free inequalities, free L-BFGS",
+  "hypothesis": "Temporarily enforcing contacts shared by both parents gives an additional graph below the round 44 radius.",
+  "seed": 4502,
+  "created_utc": "2026-12-29T12:01:33+00:00",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "threads": 1,
+  "machine": "x86_64",
+  "processor": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "sources": {
+    "experiments/r45a/align45.py": "4813afad5db8ed7409cc940b93d5f2b89cbc4bf84a7eee883c93f2a65304143f",
+    "experiments/r45a/exchange45.py": "b3794b2689ea3b3841038611b20dcaab68a72e873c69caafa068ea196d6a928a",
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19",
+    "experiments/runs/r44d_distance/result.json": "e9371676d776444429502967cbefdb0950e8cd0e03bdd335473c1ba810701e90",
+    "experiments/runs/r45a_align/alignments.json": "d61e5806846f043ac7b235ad9cd16537d58e622e9962900bd0f535896bf3ab77",
+    "experiments/r7_strict.py": "e0a1742ace2c55b3502a377e4020debb03318340d61cda0b7acedb5428e1cc2b"
+  },
+  "budget_s": 300,
+  "anchor": "b",
+  "schedule": [
+    8.0,
+    85.0,
+    1150.0
+  ],
+  "steps": 12,
+  "fixed_container": 2.948680774624,
+  "maxiter": 112,
+  "limit": null,
+  "treatments": [
+    "free",
+    "fixed"
+  ]
+}

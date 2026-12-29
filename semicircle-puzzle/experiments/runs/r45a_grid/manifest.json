@@ -1,0 +1,42 @@
+{
+  "method": "Polygon SLSQP and interpolated signed-grid projections for each treatment",
+  "hypothesis": "A surviving graph with changed neighbors can close the competition gap after polygon fitting.",
+  "seed": "4501,4502",
+  "created_utc": "2026-12-29T12:08:50+00:00",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "threads": 1,
+  "machine": "x86_64",
+  "processor": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "sources": {
+    "experiments/r45a/align45.py": "4813afad5db8ed7409cc940b93d5f2b89cbc4bf84a7eee883c93f2a65304143f",
+    "experiments/runs/r45a_polish/survivors.json": "70f1ab4f168f52e066c69737fe4dc3cd75eac4591287194a8a4d736f04342274",
+    "experiments/runs/r45a_polish/result.json": "af8d9f97f956707a50a0137f75d25d775548fed3774d39df625ef68862d2eb2f",
+    "experiments/r45a/polish45.py": "aa5802b3d9627cbef8ec1bdac7e7671e46b5c5ab70493fcef0c13f7e7833e767",
+    "experiments/r45a/exchange45.py": "b3794b2689ea3b3841038611b20dcaab68a72e873c69caafa068ea196d6a928a",
+    "experiments/r45a/grid45.py": "80b1c706a8c730388150ba510942f771ff35ca626bc676b007ac8638b801f1ad",
+    "experiments/r35/branch.py": "d5bae73899faecd123589f4374cdabdade56e80075a8d31583d606c64bce2264",
+    "experiments/r35b/control.py": "62a810834f10185b15151d9cae4084370bac565119945f67480784a80d26d08b",
+    "experiments/r7_strict.py": "e0a1742ace2c55b3502a377e4020debb03318340d61cda0b7acedb5428e1cc2b",
+    "experiments/r7_contacts.py": "62f912120124f42e13a50e19c70bcc489b9b13c24de0ffefb02857af5879c04b",
+    "experiments/r6_area.py": "248bba03c0d615b2fa5a70d7f03aee7d7734372778310a9bb89d92bf4290879e",
+    "experiments/r12_search.py": "8429cfd5b77790af9cc1ffaac7cfa08a707e2b9873eb2c20bd94aed732aae2b7"
+  },
+  "budget_cpu_s": 70,
+  "signed_phases": 8192,
+  "fractions": [
+    1.0,
+    0.999,
+    0.997,
+    0.995,
+    0.992,
+    0.989,
+    0.985,
+    0.98,
+    0.97,
+    0.94,
+    0.85,
+    0.0
+  ],
+  "cap": 9.99997e-07
+}

@@ -1,0 +1,14 @@
+--- current
++++ original
+@@ -49 +49 @@
+-    delta = round((grid[3, 2] - grid[0, 2]) * 1e6)
++    delta = int(round((grid[3, 2] - grid[0, 2]) * 1e6))
+@@ -103,5 +103 @@
+-    result = {
+-        "wall_s": time.perf_counter() - start,
+-        "cpu_s": time.process_time() - cpu,
+-        "grids": records,
+-    }
++    result = dict(wall_s=time.perf_counter() - start, cpu_s=time.process_time() - cpu, grids=records)
+@@ -117,0 +114 @@
++

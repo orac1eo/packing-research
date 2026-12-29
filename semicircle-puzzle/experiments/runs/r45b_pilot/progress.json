@@ -1,0 +1,68 @@
+{
+  "counts": {
+    "tasks": 34752,
+    "nodes": 159661147,
+    "leaves": 27,
+    "caps": 0,
+    "below_leader": 15,
+    "smaller": 23,
+    "area_pass": 4,
+    "checked": 4
+  },
+  "branches": [
+    {
+      "tasks": 17472,
+      "nodes": 76521593,
+      "leaves": 23,
+      "caps": 0
+    },
+    {
+      "tasks": 17280,
+      "nodes": 83139554,
+      "leaves": 4,
+      "caps": 0
+    }
+  ],
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.9485269315990124,
+  "nearest": {
+    "priority_index": 778,
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "radius": 2.948526904838364,
+    "max_area": 1.0002602891240122e-06,
+    "angle8": 0,
+    "bad": [
+      [
+        4,
+        10
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        12,
+        14
+      ]
+    ],
+    "sha256": "e6fbeda747245e4d09a134321509ce550d390263515def43248128aa4c8a7e69",
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  }
+}

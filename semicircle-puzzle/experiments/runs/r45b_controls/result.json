@@ -1,0 +1,501 @@
+{
+  "records": [
+    {
+      "tilt": 0,
+      "angle8_adjust": 0,
+      "residual": 0.0416732562542963,
+      "hindsight_residual": 0.0416732562542963,
+      "vertex_mean_residual": 0.0416732562542963,
+      "best_center": [
+        0.22514154748653267,
+        -0.21566500187384277
+      ],
+      "hindsight_center": [
+        0.22514154748653267,
+        -0.21566500187384277
+      ],
+      "mean_center": [
+        0.22514154748653267,
+        -0.21566500187384277
+      ],
+      "min_pair": 0.004216502334288374,
+      "min_wall": 0.001687904913063358,
+      "modes": [
+        -559.6194442220294,
+        -338.4702010236699
+      ],
+      "hits": 4,
+      "nodes": 1097,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "branch": 1,
+      "score": 2.948526931599013
+    },
+    {
+      "tilt": 0,
+      "angle8_adjust": 0,
+      "residual": 0.04114283542569901,
+      "hindsight_residual": 0.04114283542569901,
+      "vertex_mean_residual": 0.053293977025680346,
+      "best_center": [
+        0.21023338573994987,
+        -0.6291747397744398
+      ],
+      "hindsight_center": [
+        0.21023338573994993,
+        -0.6291747397744398
+      ],
+      "mean_center": [
+        0.14260873242350763,
+        -0.8167500816973324
+      ],
+      "min_pair": 0.01693722073792234,
+      "min_wall": 0.0017123118979898502,
+      "modes": [
+        -97.10708076168645,
+        -36.49372560155374
+      ],
+      "hits": 2,
+      "nodes": 1221,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "branch": 1,
+      "score": 2.948526959918556
+    },
+    {
+      "tilt": 0,
+      "angle8_adjust": 0,
+      "residual": 0.056592037409854794,
+      "hindsight_residual": 0.056325334247028847,
+      "vertex_mean_residual": 0.05862213080923349,
+      "best_center": [
+        0.35821226359941255,
+        0.21581411412805146
+      ],
+      "hindsight_center": [
+        0.31792618813862294,
+        0.21525482312847577
+      ],
+      "mean_center": [
+        0.384806459120219,
+        0.1420478902239262
+      ],
+      "min_pair": 0.004678903935157323,
+      "min_wall": 0.0027728635030396243,
+      "modes": [
+        554.7785750525109,
+        237.87249757568358
+      ],
+      "hits": 4,
+      "nodes": 1018,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "branch": 1,
+      "score": 2.9485269589346683
+    },
+    {
+      "tilt": 2,
+      "angle8_adjust": 0,
+      "residual": 0.04467831599421466,
+      "hindsight_residual": 0.041495621495467205,
+      "vertex_mean_residual": 0.043647339055177745,
+      "best_center": [
+        0.23059124734494937,
+        -0.2253345206872305
+      ],
+      "hindsight_center": [
+        0.11531593761707333,
+        -0.20320817902096788
+      ],
+      "mean_center": [
+        0.21350427764371044,
+        -0.2089101764190074
+      ],
+      "min_pair": 0.007433491446931918,
+      "min_wall": 0.0016543337068699107,
+      "modes": [
+        71.63778163381937,
+        175.49573328528223
+      ],
+      "hits": 2,
+      "nodes": 823,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "branch": 1,
+      "score": 2.9485269562045704
+    },
+    {
+      "tilt": 1,
+      "angle8_adjust": 0,
+      "residual": 0.037648302707595734,
+      "hindsight_residual": 0.03762570151369055,
+      "vertex_mean_residual": 0.037648302707595734,
+      "best_center": [
+        0.304867181426404,
+        -0.16644335723598042
+      ],
+      "hindsight_center": [
+        0.29540523151446174,
+        -0.16589383589989415
+      ],
+      "mean_center": [
+        0.304867181426404,
+        -0.16644335723598042
+      ],
+      "min_pair": 0.005706894568815616,
+      "min_wall": 0.002365172648690659,
+      "modes": [
+        -262.10650998404907,
+        505.4992948232781
+      ],
+      "hits": 6,
+      "nodes": 567,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "branch": 1,
+      "score": 2.9485269535041687
+    },
+    {
+      "tilt": 0,
+      "angle8_adjust": 0,
+      "residual": 0.056737497973572526,
+      "hindsight_residual": 0.05673749797357253,
+      "vertex_mean_residual": 0.0579348960954014,
+      "best_center": [
+        0.251211012216454,
+        -0.487135920905161
+      ],
+      "hindsight_center": [
+        0.2512110122164539,
+        -0.487135920905161
+      ],
+      "mean_center": [
+        0.22770777026411015,
+        -0.5416305248102519
+      ],
+      "min_pair": 0.0008788888847309622,
+      "min_wall": 0.0021172751872646917,
+      "modes": [
+        -495.6364902970934,
+        402.9858152759532
+      ],
+      "hits": 2,
+      "nodes": 692,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "branch": 0,
+      "score": 2.948526950268147
+    },
+    {
+      "tilt": 1,
+      "angle8_adjust": 0,
+      "residual": 0.0407362286668251,
+      "hindsight_residual": 0.04073622866682511,
+      "vertex_mean_residual": 0.04073622866682511,
+      "best_center": [
+        0.22514154644579873,
+        -0.21566500225823765
+      ],
+      "hindsight_center": [
+        0.2251415464457987,
+        -0.21566500225823762
+      ],
+      "mean_center": [
+        0.2251415464457987,
+        -0.21566500225823762
+      ],
+      "min_pair": 0.004216502335856848,
+      "min_wall": 0.0016879044689740962,
+      "modes": [
+        -559.3026799474085,
+        -338.4461742809124
+      ],
+      "hits": 8,
+      "nodes": 1080,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "solutions/round40_official.json",
+      "branch": 1,
+      "score": 2.9485269315990124
+    },
+    {
+      "tilt": 0,
+      "angle8_adjust": -2,
+      "residual": 0.060617908913944925,
+      "hindsight_residual": 0.059983434225635686,
+      "vertex_mean_residual": 0.06198411622789372,
+      "best_center": [
+        0.4367194337116351,
+        -0.4540064986113745
+      ],
+      "hindsight_center": [
+        0.3977368298157038,
+        -0.4165356235496528
+      ],
+      "mean_center": [
+        0.3166126875820078,
+        -0.45362915701940326
+      ],
+      "min_pair": 0.0061650889304782725,
+      "min_wall": 0.0016543871051780262,
+      "modes": [
+        -457.3624541434514,
+        -95.59267047627806
+      ],
+      "hits": 7,
+      "nodes": 1413,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "solutions/round12_official.json",
+      "branch": 1,
+      "score": 2.9485271135723607
+    },
+    {
+      "tilt": 1,
+      "angle8_adjust": 0,
+      "residual": 0.05476538031746548,
+      "hindsight_residual": 0.05216270794974474,
+      "vertex_mean_residual": 0.05474253163758527,
+      "best_center": [
+        0.26815801779515386,
+        -0.47936951461693006
+      ],
+      "hindsight_center": [
+        0.14662783153159856,
+        -0.504356632128828
+      ],
+      "mean_center": [
+        0.26778514296479494,
+        -0.4804037842267385
+      ],
+      "min_pair": 0.012951897448869858,
+      "min_wall": 0.0021840084755554573,
+      "modes": [
+        306.84528110404636,
+        222.1165684513331
+      ],
+      "hits": 4,
+      "nodes": 674,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "solutions/round14_official.json",
+      "branch": 1,
+      "score": 2.948526963603269
+    },
+    {
+      "tilt": 0,
+      "angle8_adjust": 0,
+      "residual": 0.06533918923881549,
+      "hindsight_residual": 0.06393389997344533,
+      "vertex_mean_residual": 0.06545786516465976,
+      "best_center": [
+        0.5974406454083745,
+        0.0
+      ],
+      "hindsight_center": [
+        0.5025290203653513,
+        -0.027954432466144843
+      ],
+      "mean_center": [
+        0.5698546461350567,
+        0.04696113940724492
+      ],
+      "min_pair": 0.0020204678441051137,
+      "min_wall": 0.001749784767160839,
+      "modes": [
+        371.2732187938905,
+        201.2924798110848
+      ],
+      "hits": 2,
+      "nodes": 1897,
+      "cap": false,
+      "predicted": false,
+      "recovered": false,
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "branch": 0,
+      "score": 2.9485271107639033
+    },
+    {
+      "tilt": 0,
+      "angle8_adjust": 0,
+      "residual": 0.06998049017601328,
+      "hindsight_residual": 0.06995372499866341,
+      "vertex_mean_residual": 0.07056342785077357,
+      "best_center": [
+        0.5794765222502163,
+        0.0
+      ],
+      "hindsight_center": [
+        0.5756568574462395,
+        0.010594877703502883
+      ],
+      "mean_center": [
+        0.554975496539096,
+        0.044701956455176446
+      ],
+      "min_pair": 0.0020204656279774486,
+      "min_wall": 0.004413592546862341,
+      "modes": [
+        -723.3212106236741,
+        241.13278650312694
+      ],
+      "hits": 0,
+      "nodes": 1534,
+      "cap": false,
+      "predicted": false,
+      "recovered": false,
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "branch": 0,
+      "score": 2.948527093864488
+    },
+    {
+      "tilt": 0,
+      "angle8_adjust": 0,
+      "residual": 0.061244931670591564,
+      "hindsight_residual": 0.06124493167059157,
+      "vertex_mean_residual": 0.06138776277841186,
+      "best_center": [
+        0.5687637024547866,
+        -0.004785088384727
+      ],
+      "hindsight_center": [
+        0.5687637024547865,
+        -0.004785088384726999
+      ],
+      "mean_center": [
+        0.5641894228601745,
+        -0.017473095153301674
+      ],
+      "min_pair": 0.0020204671504117358,
+      "min_wall": 0.001650110152734488,
+      "modes": [
+        -664.4310348082432,
+        13.392058516125873
+      ],
+      "hits": 27,
+      "nodes": 1719,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "branch": 0,
+      "score": 2.9485270854094763
+    },
+    {
+      "tilt": 0,
+      "angle8_adjust": 0,
+      "residual": 0.06418007766132004,
+      "hindsight_residual": 0.06418007766132004,
+      "vertex_mean_residual": 0.06418007766132004,
+      "best_center": [
+        0.514220438585115,
+        -0.03188413586667224
+      ],
+      "hindsight_center": [
+        0.514220438585115,
+        -0.03188413586667225
+      ],
+      "mean_center": [
+        0.514220438585115,
+        -0.03188413586667225
+      ],
+      "min_pair": 0.002020468594234267,
+      "min_wall": 0.0016501959207281397,
+      "modes": [
+        208.71796688573468,
+        -8.329918596874371
+      ],
+      "hits": 4,
+      "nodes": 1066,
+      "cap": false,
+      "predicted": true,
+      "recovered": true,
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "branch": 0,
+      "score": 2.9485270551936367
+    },
+    {
+      "tilt": 1,
+      "angle8_adjust": 0,
+      "residual": 0.06776897786072515,
+      "hindsight_residual": 0.06771841034160384,
+      "vertex_mean_residual": 0.07016943203957994,
+      "best_center": [
+        0.523500786595376,
+        -0.16402284842504705
+      ],
+      "hindsight_center": [
+        0.5180412757751368,
+        -0.17916628441496726
+      ],
+      "mean_center": [
+        0.4288672323278038,
+        -0.1384518770927788
+      ],
+      "min_pair": 0.0034193958554839298,
+      "min_wall": 0.004485133585464089,
+      "modes": [
+        414.0153262559787,
+        -799.9822467144381
+      ],
+      "hits": 0,
+      "nodes": 967,
+      "cap": false,
+      "predicted": false,
+      "recovered": false,
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "branch": 1,
+      "score": 2.9485270968616413
+    },
+    {
+      "tilt": 0,
+      "angle8_adjust": 0,
+      "residual": 0.0764300019150864,
+      "hindsight_residual": 0.07563407095158228,
+      "vertex_mean_residual": 0.07663241648941863,
+      "best_center": [
+        0.5694462519093167,
+        0.04520446733023618
+      ],
+      "hindsight_center": [
+        0.5749363949211835,
+        -0.018534779568656408
+      ],
+      "mean_center": [
+        0.5428952136820985,
+        -0.08871467292834488
+      ],
+      "min_pair": 0.0017593612782580877,
+      "min_wall": 0.0024885484935977253,
+      "modes": [
+        364.10453264921796,
+        281.455718272007
+      ],
+      "hits": 0,
+      "nodes": 777,
+      "cap": false,
+      "predicted": false,
+      "recovered": false,
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "branch": 1,
+      "score": 2.9485270997864403
+    }
+  ],
+  "cpu_s": 9.2770551,
+  "wall_s": 9.99804383600167
+}

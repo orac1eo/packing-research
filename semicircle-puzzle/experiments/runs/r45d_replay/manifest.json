@@ -1,0 +1,13 @@
+{
+  "started": "2026-12-29T12:04:35+00:00",
+  "budget_cpu_s": 180,
+  "hypothesis": "The wider radius restores four archived layouts lost in the R41 window.",
+  "method": "Paired recovery at each pinned score plus 1e-9",
+  "inputs": {
+    "experiments/runs/r45b_controls/result.json": "7e5d40926ef356d8ada3a5fc3c6ef8f5b7647f521876b7290f84b837b4a46baa",
+    "experiments/runs/r45c_normal/result.json": "2e30179f0eadaf6ad0b4e5c708cfe9b8c680c9c66c1e58d736622126e4419530",
+    "experiments/r45/tail45.py": "3dba6fbb5a3d7d91edfb1ee3c779b8b55e3f7e57016eb0239a0a7834505a7e7b",
+    "experiments/r45/replay45.py": "014cd22ea1acfcbc3dce04f34d2b18dc3d02f64530975823600c08fa930f1b70",
+    "experiments/r45b/audit45.py": "3eee0d0f53a74b44f33546b85398ba9e086e36fc9dba5348398e82975975a06c"
+  }
+}

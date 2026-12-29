@@ -1,0 +1,20 @@
+--- current
++++ original
+@@ -20,7 +20 @@
+-    files = [
+-        PRIOR,
+-        NORMALS,
+-        HERE / "tail45.py",
+-        HERE / "replay45.py",
+-        HERE.parent / "r45b/audit45.py",
+-    ]
++    files = [PRIOR, NORMALS, HERE / "tail45.py", HERE / "replay45.py", HERE.parent / "r45b/audit45.py"]
+@@ -53,5 +47 @@
+-        {
+-            "records": records,
+-            "wall_s": time.perf_counter() - start,
+-            "cpu_s": time.process_time() - cpu,
+-        },
++        dict(records=records, wall_s=time.perf_counter() - start, cpu_s=time.process_time() - cpu),
+@@ -62,0 +53 @@
++

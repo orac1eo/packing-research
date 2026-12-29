@@ -1,0 +1,253 @@
+{
+  "pilot_leaves": 27,
+  "visits": [
+    18432,
+    18240
+  ],
+  "archived_matches": 23,
+  "positive_matches": 4,
+  "unexplained": 0,
+  "checked": [
+    {
+      "file": "0000.json",
+      "archive": "0000.json",
+      "sha256": "307bd839516d66c3c152893128d8252a1ba1620aea726f8d7865558896fe1d40",
+      "official": {
+        "valid": true,
+        "score": 2.948526931599013,
+        "mec": [
+          5.374344942930191e-07,
+          3.684324628857427e-07,
+          2.948526931599013
+        ],
+        "errors": []
+      },
+      "strict_shape_status": "overlapping"
+    },
+    {
+      "file": "0001.json",
+      "archive": "0001.json",
+      "sha256": "812aa000368e64174a7ffb215da3765f366b916b15621e6ec6647400e1c4aeb5",
+      "official": {
+        "valid": true,
+        "score": 2.948526931599013,
+        "mec": [
+          5.374344942930191e-07,
+          3.684324628857427e-07,
+          2.948526931599013
+        ],
+        "errors": []
+      },
+      "strict_shape_status": "overlapping"
+    },
+    {
+      "file": "0002.json",
+      "archive": "0002.json",
+      "sha256": "3271669e93f44b006f7f5b1540f67645cc149074879561b79d8a14791c835c99",
+      "official": {
+        "valid": true,
+        "score": 2.948526931599013,
+        "mec": [
+          5.374344942930191e-07,
+          3.684324628857427e-07,
+          2.948526931599013
+        ],
+        "errors": []
+      },
+      "strict_shape_status": "overlapping"
+    },
+    {
+      "file": "0003.json",
+      "archive": "0003.json",
+      "sha256": "f7f09c239e4b8533c5f6ead1eb1fbb3484222434c4aebeddf97b8cfb0e0fbbaf",
+      "official": {
+        "valid": true,
+        "score": 2.948526931599013,
+        "mec": [
+          5.374344942930191e-07,
+          3.684324628857427e-07,
+          2.948526931599013
+        ],
+        "errors": []
+      },
+      "strict_shape_status": "overlapping"
+    }
+  ],
+  "rejected_sha256": "e6fbeda747245e4d09a134321509ce550d390263515def43248128aa4c8a7e69",
+  "official": {
+    "valid": false,
+    "score": null,
+    "mec": null,
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  "strict_shape_status": "overlapping",
+  "records": [
+    {
+      "item": 3708,
+      "sha256": "54ad3fa079c8a06c4c02c6100e3ed8ad5beaa3994e46a3ca1076cdfcedc33af0",
+      "archive": "trial_000.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5411
+    },
+    {
+      "item": 3708,
+      "sha256": "0e9985e33b083280be175a1c90008a98b8679056d48eabb779480d42cbfd157f",
+      "archive": "trial_001.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5411
+    },
+    {
+      "item": 3708,
+      "sha256": "e6fbeda747245e4d09a134321509ce550d390263515def43248128aa4c8a7e69",
+      "archive": "trial_002.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5411
+    },
+    {
+      "item": 3708,
+      "sha256": "72cdd879afc6e8feace4f0371f651c35570f104fc276515815a613e8862a6a97",
+      "archive": "trial_006.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5411
+    },
+    {
+      "item": 3708,
+      "sha256": "3fff3f30425a26c88fcad5054e0398b1452b0ccb5f3124a1bf2dfa7f79b58de5",
+      "archive": "trial_007.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5411
+    },
+    {
+      "item": 3708,
+      "sha256": "681404f584ec60aad7aab9a34fb0c43d5c58268554b8fb16dc6eea5b11ba08a9",
+      "archive": "trial_008.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5411
+    },
+    {
+      "item": 3708,
+      "sha256": "732ef29660bf491e85271adb272ee2af10974969aa1e5a0f6ac03777c33bd786",
+      "archive": "trial_012.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5411
+    },
+    {
+      "item": 3708,
+      "sha256": "d3d1a916ebeada45d37638ae6db3243d32fed7e786f2dc4ba295508c72ff6a34",
+      "archive": "trial_013.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5411
+    },
+    {
+      "item": 3708,
+      "sha256": "f3a35485c28d4281c2a82a858542fe90d3703836d3816d1811cc8ad4c0c3dad7",
+      "archive": "trial_014.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5411
+    },
+    {
+      "item": 3709,
+      "sha256": "76fbfdb8f4da895bf916fa7abd312f3bd8701ab3f661b333836f2737e37737c4",
+      "archive": "trial_018.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5195
+    },
+    {
+      "item": 3709,
+      "sha256": "1b95016c859660c8be9936d4c43abeb36f31f6ab4a5a853ef495f4cae63ca05d",
+      "archive": "trial_019.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5195
+    },
+    {
+      "item": 3709,
+      "sha256": "37baffec6dfe32ad5f42bf1c4e36da514ac0b79c2de8b3cc39aa5ba557129d3a",
+      "archive": "trial_020.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5195
+    },
+    {
+      "item": 3709,
+      "sha256": "6483a011d5ba38e5f88c681774ff8c5fbdd8ffb8ebd1d456d681b890beaf763b",
+      "archive": "trial_024.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5195
+    },
+    {
+      "item": 3709,
+      "sha256": "11bbe080bd73a9d717777699369ded10d7424c3acbc8c739736c77f075d45c13",
+      "archive": "trial_025.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5195
+    },
+    {
+      "item": 3709,
+      "sha256": "cb0b8d9ec9849a8b8517806565af23de67df1dc28b8aa108e7a1d2a716b9ceda",
+      "archive": "trial_026.json",
+      "basis_angle": 2673484,
+      "tree_nodes": 5195
+    },
+    {
+      "item": 10524,
+      "sha256": "acf609fcc4119e7841cd6f48ca97fd461c0ef533f23637490f46ea19c2febf65",
+      "archive": "trial_030.json",
+      "basis_angle": 2842909,
+      "tree_nodes": 4089
+    },
+    {
+      "item": 10524,
+      "sha256": "42c58cb38b12b816d25cee6fcb2e0dcffe58d752292aa4ba5746604553acbeb3",
+      "archive": "trial_031.json",
+      "basis_angle": 2842909,
+      "tree_nodes": 4089
+    },
+    {
+      "item": 10524,
+      "sha256": "de533c55da8e6aca5633fa76e48f0ab5c55f3ccd22c5df99b6b08979cb954f5a",
+      "archive": "trial_032.json",
+      "basis_angle": 2842909,
+      "tree_nodes": 4089
+    },
+    {
+      "item": 10524,
+      "sha256": "bffb3cb5b1059a674dbc1d99dfbc1b4bd2c37cc689648f1ded6e673b9f547d2a",
+      "archive": "trial_033.json",
+      "basis_angle": 2842909,
+      "tree_nodes": 4089
+    },
+    {
+      "item": 10524,
+      "sha256": "0f5382d7644bcd1d8de1e3f83aa0e0d3ece592095a6d007ca802d923467f87b2",
+      "archive": "trial_034.json",
+      "basis_angle": 2842909,
+      "tree_nodes": 4089
+    },
+    {
+      "item": 10524,
+      "sha256": "b5c4f2357fe818367070cee1d1485dc474c6eaca48f9a132233288f87b9d607e",
+      "archive": "trial_035.json",
+      "basis_angle": 2842909,
+      "tree_nodes": 4089
+    },
+    {
+      "item": 10524,
+      "sha256": "483c7f1a30f22c276a7830614a137a69bb5b38960d58b34d4d4417f078976046",
+      "archive": "trial_036.json",
+      "basis_angle": 2842909,
+      "tree_nodes": 4089
+    },
+    {
+      "item": 10524,
+      "sha256": "bc45ee7e69f3887fa7aa4b7ee7593e5c406474e374fe5d2a027ed625e9735f2a",
+      "archive": "trial_037.json",
+      "basis_angle": 2842909,
+      "tree_nodes": 4089
+    }
+  ],
+  "cpu_s": 32.761494799999994,
+  "wall_s": 35.31966471299893
+}

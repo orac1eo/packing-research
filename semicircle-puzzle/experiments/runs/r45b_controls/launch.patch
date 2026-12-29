@@ -1,0 +1,11 @@
+--- experiments/r45b/audit45.py
++++ launch.py
+@@ -13,7 +13,7 @@
+ from control import rel
+ from corner import PAIRS_OF_WALLS
+ from curved import DATA
+-from paired import CORE, FIXED, RUNS, A, B, sha256_file, write_report
++from paired import A, B, CORE, FIXED, RUNS, sha256_file, write_report
+ from pilot41 import BASE, BEST, Shell, parameters
+ from recover40 import controls
+ from volume40 import EMBED

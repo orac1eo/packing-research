@@ -1,0 +1,5 @@
+100 27 2.950524598036163 30.137398599999997
+200 33 2.950524598036163 48.5764286
+300 49 2.950524598036163 65.82864670000001
+400 66 2.950524598036163 83.65644420000001
+{'fits': Counter({'free': 241, 'fixed': 241}), 'different': Counter({'free': 120, 'fixed': 87}), 'distinct_surviving_signatures': 55, 'paired_screens': 241, 'shared_cpu_cutoff': True, 'positive_clearance': 482, 'best_radius': 2.948680959643832, 'best_different': {'free': 2.9555127040095805, 'fixed': 2.950524598036163}, 'cpu_s': 108.04931160000001, 'wall_s': 120.49852733099942}

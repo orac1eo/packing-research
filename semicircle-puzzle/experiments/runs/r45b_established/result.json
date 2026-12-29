@@ -1,0 +1,104 @@
+{
+  "records": [
+    {
+      "branch": 1,
+      "cores": 180000,
+      "tasks": 1080000,
+      "old_order_differences": 0,
+      "min_median_max_factor": [
+        1.1952602711958664,
+        1.765342413175357,
+        12.854809848575742
+      ],
+      "volume": 0.7162610394481598,
+      "with_translation": 1.2452741949465143,
+      "phase_mass": 0.7129941579994186,
+      "phase_mass_adjusted": 1.2401691180242158,
+      "ranked": [
+        {
+          "prefix": 5000,
+          "new": 403,
+          "old_mass": 1.0026181892635,
+          "new_mass": 1.007902822575776
+        },
+        {
+          "prefix": 30000,
+          "new": 1844,
+          "old_mass": 1.1987304077653742,
+          "new_mass": 1.200096558608711
+        },
+        {
+          "prefix": 100000,
+          "new": 4654,
+          "old_mass": 1.234709688455186,
+          "new_mass": 1.2349554118675383
+        }
+      ],
+      "controls": [
+        {
+          "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+          "original": 4871,
+          "weighted": 6382,
+          "factor": 1.1952602711958698
+        },
+        {
+          "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+          "original": 48177,
+          "weighted": 51923,
+          "factor": 1.5055761180157565
+        },
+        {
+          "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+          "original": 5331,
+          "weighted": 3277,
+          "factor": 3.3095766502573367
+        },
+        {
+          "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+          "original": 58769,
+          "weighted": 69308,
+          "factor": 1.2012431326842998
+        },
+        {
+          "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+          "original": 4771,
+          "weighted": 6260,
+          "factor": 1.1952602711958698
+        },
+        {
+          "path": "solutions/round40_official.json",
+          "original": 8844,
+          "weighted": 11137,
+          "factor": 1.1952602711958698
+        },
+        {
+          "path": "solutions/round12_official.json",
+          "original": 203674,
+          "weighted": 189222,
+          "factor": 2.3151177791977
+        },
+        {
+          "path": "solutions/round14_official.json",
+          "original": 219596,
+          "weighted": 243824,
+          "factor": 1.1952602711958698
+        },
+        {
+          "path": "experiments/runs/r39d_witness/control0.json",
+          "original": 7069,
+          "weighted": 6495,
+          "factor": 1.9604433963213994
+        },
+        {
+          "path": "experiments/runs/r39d_witness/control1.json",
+          "original": 1279,
+          "weighted": 1460,
+          "factor": 1.4739305392476467
+        }
+      ],
+      "sha256": "7ad7a9dbb87d9ca5005c5aac802dd88ca700a5b40c3bee15b05cbbee207d8d56"
+    }
+  ],
+  "cpu_s": 79.516322,
+  "wall_s": 88.52861228999973
+}

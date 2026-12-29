@@ -1,0 +1,10 @@
+{
+  "valid": false,
+  "score": null,
+  "mec": null,
+  "errors": [
+    "Semicircles 4 and 10 overlap",
+    "Semicircles 9 and 14 overlap",
+    "Semicircles 12 and 14 overlap"
+  ]
+}

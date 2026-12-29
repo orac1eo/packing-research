@@ -1,0 +1,21 @@
+{
+  "fits": {
+    "free": 241,
+    "fixed": 241
+  },
+  "different": {
+    "fixed": 87,
+    "free": 120
+  },
+  "distinct_surviving_signatures": 55,
+  "paired_screens": 241,
+  "shared_cpu_cutoff": true,
+  "positive_clearance": 482,
+  "best_radius": 2.948680959643832,
+  "best_different": {
+    "free": 2.9555127040095805,
+    "fixed": 2.950524598036163
+  },
+  "cpu_s": 108.04931160000001,
+  "wall_s": 120.49852733099942
+}

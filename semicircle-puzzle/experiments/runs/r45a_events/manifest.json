@@ -1,0 +1,30 @@
+{
+  "method": "Complete first releases and continue the smallest-radius events by tangent slope",
+  "hypothesis": "A second release chosen by initial slope can beat the 28-pair fit.",
+  "seed": "deterministic",
+  "created_utc": "2026-12-29T12:13:04+00:00",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "threads": 1,
+  "machine": "x86_64",
+  "processor": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "sources": {
+    "experiments/r45a/align45.py": "4813afad5db8ed7409cc940b93d5f2b89cbc4bf84a7eee883c93f2a65304143f",
+    "experiments/runs/r45a_flex/result.json": "fb9c916d9ff498423cc87bd42499408433619944d92acc8967747f2ca5149e7f",
+    "experiments/runs/r45a_flex/paths.jsonl": "f05d0ac0a4220fd1013b47cada4e462c249f6127ee6bae99ff0100a705c01dcc",
+    "experiments/runs/r45a_polish/survivors.json": "70f1ab4f168f52e066c69737fe4dc3cd75eac4591287194a8a4d736f04342274",
+    "experiments/runs/r45a_grid/result.json": "89fead0bac20229448bef4fedf117e4f4c09ce90037cd5f01103b25aae5fe03e",
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19",
+    "experiments/runs/r44d_distance/result.json": "e9371676d776444429502967cbefdb0950e8cd0e03bdd335473c1ba810701e90",
+    "experiments/r45a/exchange45.py": "b3794b2689ea3b3841038611b20dcaab68a72e873c69caafa068ea196d6a928a",
+    "experiments/r45a/polish45.py": "aa5802b3d9627cbef8ec1bdac7e7671e46b5c5ab70493fcef0c13f7e7833e767",
+    "experiments/r45a/grid45.py": "80b1c706a8c730388150ba510942f771ff35ca626bc676b007ac8638b801f1ad",
+    "experiments/r45a/flex45.py": "5be0944f3ffec6beb5609a7d44c1e5e184215704ec60a765a2f7005b45749f9f",
+    "experiments/r45a/events45.py": "da45659e1c5a1dc9365a2078d5846f14681cd10b61a264e3ac1b164ef186a786",
+    "experiments/r7_strict.py": "e0a1742ace2c55b3502a377e4020debb03318340d61cda0b7acedb5428e1cc2b"
+  },
+  "budget_cpu_s": 16,
+  "events": 4,
+  "minimum_improvement": 1e-06
+}

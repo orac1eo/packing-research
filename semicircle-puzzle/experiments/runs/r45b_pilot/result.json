@@ -1,0 +1,87 @@
+{
+  "counts": {
+    "tasks": 36672,
+    "nodes": 167547721,
+    "leaves": 27,
+    "caps": 0,
+    "below_leader": 15,
+    "smaller": 23,
+    "area_pass": 4,
+    "checked": 4
+  },
+  "branches": [
+    {
+      "tasks": 18432,
+      "nodes": 80311444,
+      "leaves": 23,
+      "caps": 0
+    },
+    {
+      "tasks": 18240,
+      "nodes": 87236277,
+      "leaves": 4,
+      "caps": 0
+    }
+  ],
+  "best_official_radius": 2.9485269315990124,
+  "source_official_radius": 2.9485269315990124,
+  "nearest": {
+    "priority_index": 778,
+    "row": [
+      2673484,
+      -1496862,
+      2936535,
+      -636493,
+      1895929,
+      -1904170,
+      -611398,
+      -805706,
+      1059843,
+      2941899,
+      0,
+      1
+    ],
+    "radius": 2.948526904838364,
+    "max_area": 1.0002602891240122e-06,
+    "angle8": 0,
+    "bad": [
+      [
+        4,
+        10
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        12,
+        14
+      ]
+    ],
+    "sha256": "e6fbeda747245e4d09a134321509ce550d390263515def43248128aa4c8a7e69",
+    "errors": [
+      "Semicircles 4 and 10 overlap",
+      "Semicircles 9 and 14 overlap",
+      "Semicircles 12 and 14 overlap"
+    ]
+  },
+  "search_wall_s": 291.1743956350001,
+  "search_cpu_s": 246.1218878,
+  "basis_count": 16130,
+  "visited_sha256": "d40411a4ef43cfefafa62aeb41204799adc93019d504939f3dcd0a4b1adb7e63",
+  "official": {
+    "valid": true,
+    "score": 2.9485269315990124,
+    "mec": [
+      5.374344942261325e-07,
+      3.6843246302951636e-07,
+      2.9485269315990124
+    ],
+    "errors": []
+  },
+  "candidate_sha256": "adf79c98faff753ea4619ca67092d3afcc739a2d840040f868ebc24258119fc1",
+  "max_official_area": 9.999051542607028e-07,
+  "strict_shape_status": "overlapping",
+  "improvement_vs_round5": 1.905537009516678e-06,
+  "run_status": "discard"
+}

@@ -1,0 +1,6 @@
+--- events45.py
++++ events45.py
+@@ -5 +4,0 @@
+-import time
+@@ -6,0 +6 @@
++import time
