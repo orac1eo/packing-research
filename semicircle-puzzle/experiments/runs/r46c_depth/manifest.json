@@ -1,0 +1,28 @@
+{
+  "started": "2026-12-29T12:25:34+00:00",
+  "method": "Prefix norm profiles on common factorizations",
+  "hypothesis": "Offset eight reduces node counts at least twice without losing an archived control.",
+  "budget_cpu_s": 135,
+  "starts": [
+    1250,
+    60000
+  ],
+  "offsets": [
+    null,
+    4,
+    8,
+    12
+  ],
+  "inputs": {
+    "experiments/r41/batch.cpp": "e5056e60c22c3da15ebc9e3d779feac4b91c4ca6137c82fb0a84d1d581d23375",
+    "experiments/r41/batch41.py": "f5e4403c33d0ac3244ec4e30c634816ade2a3b378df1f2031522f2b202369aef",
+    "experiments/r46/limit46.py": "174c2dd493ac2264313e4554922c2d8cc85907f65d2aa37ce9cd35119bc7d6f2",
+    "experiments/r46/order46.py": "3a530e52b1ede0bd49f90175026b1d3c303bec408e6b4aac9936cbd2ef03a7d7",
+    "experiments/r46/pilot46.py": "c98a42680145236e3c54ba397d4f8c4f17a9cac11960bc6b2630c100d020e38e",
+    "experiments/runs/r46c_prefix/result.json": "762236a0703be6ccabc4de4ee227f284a261b90f5a99d8f774cd091389d0a7ad",
+    "experiments/runs/r40b_corrected/volume0.npy": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "experiments/runs/r40b_corrected/volume1.npy": "49085ca7d10767a0191bd10a40a3d5ebe29b2f1a2333a634c16e4d1c99f7534d",
+    "experiments/runs/r41c_priorities/tasks0.npy": "1ba09f4ea5daa6dcd70c03ff58ad15539a0bbd13294ba51884fc8a3fa12e6ce9",
+    "experiments/runs/r41c_priorities/tasks1.npy": "ce31cc754506464075c099c78c2b72c9bcd4fb445ec5b228470643a91e8e87de"
+  }
+}

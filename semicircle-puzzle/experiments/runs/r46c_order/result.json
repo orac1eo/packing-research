@@ -1,0 +1,581 @@
+{
+  "records": [
+    {
+      "branch": 0,
+      "sample": 0,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.10841350000000105,
+          "nodes": 7693,
+          "caps": 0,
+          "leaves": 2,
+          "tasks": 1,
+          "hash": "8bc2a99a7623765da03f39ddcfadd6ac2be3a30ebfee5fbb82ff270ea23d6378"
+        },
+        {
+          "cpu_s": 0.08388340000000127,
+          "nodes": 8926,
+          "caps": 0,
+          "leaves": 2,
+          "tasks": 1,
+          "hash": "8bc2a99a7623765da03f39ddcfadd6ac2be3a30ebfee5fbb82ff270ea23d6378"
+        }
+      ]
+    },
+    {
+      "branch": 0,
+      "sample": 1,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.2154789000000008,
+          "nodes": 63420,
+          "caps": 0,
+          "leaves": 103,
+          "tasks": 1,
+          "hash": "a87636cf1c1163d110bb0fc56306d28d8a03d6e5afc743b0d2845c04e767b4eb"
+        },
+        {
+          "cpu_s": 0.25638509999999926,
+          "nodes": 70550,
+          "caps": 0,
+          "leaves": 103,
+          "tasks": 1,
+          "hash": "a87636cf1c1163d110bb0fc56306d28d8a03d6e5afc743b0d2845c04e767b4eb"
+        }
+      ]
+    },
+    {
+      "branch": 0,
+      "sample": 2,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.16187580000000068,
+          "nodes": 48271,
+          "caps": 0,
+          "leaves": 52,
+          "tasks": 1,
+          "hash": "8c91251b6654203584112aa02c5ec39503b6df2172528876929ecd5fb6ce465a"
+        },
+        {
+          "cpu_s": 0.16205320000000256,
+          "nodes": 54675,
+          "caps": 0,
+          "leaves": 52,
+          "tasks": 1,
+          "hash": "8c91251b6654203584112aa02c5ec39503b6df2172528876929ecd5fb6ce465a"
+        }
+      ]
+    },
+    {
+      "branch": 0,
+      "sample": 3,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.09393019999999908,
+          "nodes": 8906,
+          "caps": 1,
+          "leaves": 512,
+          "tasks": 1,
+          "hash": "cf069f6f605bb370f78534c4ead8bd7ce77ca3161159fb7b46654bfe0509049c"
+        },
+        {
+          "cpu_s": 0.1140264000000002,
+          "nodes": 9615,
+          "caps": 1,
+          "leaves": 512,
+          "tasks": 1,
+          "hash": "6d8cdf3b7be968e315238cdedbee80f6b6de91b660bc27504220c26923f4282c"
+        }
+      ]
+    },
+    {
+      "branch": 0,
+      "sample": 4,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.16278170000000003,
+          "nodes": 43528,
+          "caps": 0,
+          "leaves": 483,
+          "tasks": 1,
+          "hash": "7beac8c5d6dc9b382f818e23b34785fd1e5de6cbe49bfa521b6cce5656d00c61"
+        },
+        {
+          "cpu_s": 0.1500856999999982,
+          "nodes": 49714,
+          "caps": 0,
+          "leaves": 483,
+          "tasks": 1,
+          "hash": "7beac8c5d6dc9b382f818e23b34785fd1e5de6cbe49bfa521b6cce5656d00c61"
+        }
+      ]
+    },
+    {
+      "branch": 0,
+      "sample": 5,
+      "group": "bank",
+      "results": [
+        {
+          "cpu_s": 7.614758900000002,
+          "nodes": 1952031,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "cpu_s": 7.2566552999999985,
+          "nodes": 2527912,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 0,
+      "sample": 6,
+      "group": "bank",
+      "results": [
+        {
+          "cpu_s": 5.375427800000004,
+          "nodes": 2056380,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "cpu_s": 5.4712194000000025,
+          "nodes": 2652181,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 0,
+      "sample": 7,
+      "group": "bank",
+      "results": [
+        {
+          "cpu_s": 3.7274425999999963,
+          "nodes": 1796711,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "cpu_s": 6.840864200000006,
+          "nodes": 2702120,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 0,
+      "sample": 8,
+      "group": "bank",
+      "results": [
+        {
+          "cpu_s": 5.359361800000002,
+          "nodes": 1714909,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "cpu_s": 6.515847699999995,
+          "nodes": 2158527,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 0,
+      "sample": 9,
+      "group": "bank",
+      "results": [
+        {
+          "cpu_s": 5.178657700000002,
+          "nodes": 2053696,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "cpu_s": 6.628580900000003,
+          "nodes": 2546051,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 0,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.06588350000001242,
+          "nodes": 16269,
+          "caps": 0,
+          "leaves": 4,
+          "tasks": 1,
+          "hash": "6270d59de494a53010a36c8e1a69358d4a6bc2344627e9f0aa125610467aa900"
+        },
+        {
+          "cpu_s": 0.028628800000007004,
+          "nodes": 8542,
+          "caps": 0,
+          "leaves": 4,
+          "tasks": 1,
+          "hash": "6270d59de494a53010a36c8e1a69358d4a6bc2344627e9f0aa125610467aa900"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 1,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.05189550000000054,
+          "nodes": 20175,
+          "caps": 0,
+          "leaves": 2,
+          "tasks": 1,
+          "hash": "21a5ca55ec06f639dad248672338cc34cfae5ce1dbe1b255939cda0a6304131b"
+        },
+        {
+          "cpu_s": 0.05276430000000687,
+          "nodes": 20175,
+          "caps": 0,
+          "leaves": 2,
+          "tasks": 1,
+          "hash": "21a5ca55ec06f639dad248672338cc34cfae5ce1dbe1b255939cda0a6304131b"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 2,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.04163529999999582,
+          "nodes": 16244,
+          "caps": 0,
+          "leaves": 4,
+          "tasks": 1,
+          "hash": "35059f15728bb05145f9571217481263f8ba3775a71928b5b68d8360696805e4"
+        },
+        {
+          "cpu_s": 0.06404120000000546,
+          "nodes": 13146,
+          "caps": 0,
+          "leaves": 4,
+          "tasks": 1,
+          "hash": "35059f15728bb05145f9571217481263f8ba3775a71928b5b68d8360696805e4"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 3,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.052120299999998565,
+          "nodes": 12202,
+          "caps": 0,
+          "leaves": 2,
+          "tasks": 1,
+          "hash": "7b394d65530c609cf0bb1005466b495d6ee939411a25fc5f5114a265443077c5"
+        },
+        {
+          "cpu_s": 0.0524001999999939,
+          "nodes": 11248,
+          "caps": 0,
+          "leaves": 2,
+          "tasks": 1,
+          "hash": "7b394d65530c609cf0bb1005466b495d6ee939411a25fc5f5114a265443077c5"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 4,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.05515929999999969,
+          "nodes": 6762,
+          "caps": 0,
+          "leaves": 6,
+          "tasks": 1,
+          "hash": "b5810c6e448c7987f6b8043cd93a6719885e29091c2dedecf5cf1b64edb3b7b9"
+        },
+        {
+          "cpu_s": 0.03879080000000101,
+          "nodes": 7566,
+          "caps": 0,
+          "leaves": 6,
+          "tasks": 1,
+          "hash": "b5810c6e448c7987f6b8043cd93a6719885e29091c2dedecf5cf1b64edb3b7b9"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 5,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.061140600000001655,
+          "nodes": 15980,
+          "caps": 0,
+          "leaves": 8,
+          "tasks": 1,
+          "hash": "bf4f6f906d135c64648a6a02b3fd277f219d42015cb6a96249bcbceed20864a4"
+        },
+        {
+          "cpu_s": 0.040850500000004786,
+          "nodes": 8212,
+          "caps": 0,
+          "leaves": 8,
+          "tasks": 1,
+          "hash": "bf4f6f906d135c64648a6a02b3fd277f219d42015cb6a96249bcbceed20864a4"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 6,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.10043009999999697,
+          "nodes": 33398,
+          "caps": 0,
+          "leaves": 12,
+          "tasks": 1,
+          "hash": "20ad19bd719226ffdb311ea39ec99c542a06757ccbe0ca34096339744662d831"
+        },
+        {
+          "cpu_s": 0.058438799999990465,
+          "nodes": 29909,
+          "caps": 0,
+          "leaves": 12,
+          "tasks": 1,
+          "hash": "20ad19bd719226ffdb311ea39ec99c542a06757ccbe0ca34096339744662d831"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 7,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.04944090000000756,
+          "nodes": 10872,
+          "caps": 0,
+          "leaves": 4,
+          "tasks": 1,
+          "hash": "ab9cfcbd0e24b050476d18c18ef0d1e97471b4206d37fe53f475a946d7fbc1b4"
+        },
+        {
+          "cpu_s": 0.03639379999999903,
+          "nodes": 10859,
+          "caps": 0,
+          "leaves": 4,
+          "tasks": 1,
+          "hash": "ab9cfcbd0e24b050476d18c18ef0d1e97471b4206d37fe53f475a946d7fbc1b4"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 8,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.10761829999999861,
+          "nodes": 55330,
+          "caps": 0,
+          "leaves": 15,
+          "tasks": 1,
+          "hash": "e2f26cf92c658ff224fb127c7511e3349889d645b7ca8f4df3fb89ff1d49d5b2"
+        },
+        {
+          "cpu_s": 0.09740740000000869,
+          "nodes": 57009,
+          "caps": 0,
+          "leaves": 15,
+          "tasks": 1,
+          "hash": "e2f26cf92c658ff224fb127c7511e3349889d645b7ca8f4df3fb89ff1d49d5b2"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 9,
+      "group": "control",
+      "results": [
+        {
+          "cpu_s": 0.1164356999999967,
+          "nodes": 61983,
+          "caps": 0,
+          "leaves": 3,
+          "tasks": 1,
+          "hash": "d6d8c37d7af7eef02c8971827b2eb56620d4c806abefc3fb31a848d4b96d311c"
+        },
+        {
+          "cpu_s": 0.13743050000000778,
+          "nodes": 63635,
+          "caps": 0,
+          "leaves": 3,
+          "tasks": 1,
+          "hash": "d6d8c37d7af7eef02c8971827b2eb56620d4c806abefc3fb31a848d4b96d311c"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 10,
+      "group": "bank",
+      "results": [
+        {
+          "cpu_s": 4.762502599999991,
+          "nodes": 1999843,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "cpu_s": 3.7289856999999955,
+          "nodes": 1909883,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 11,
+      "group": "bank",
+      "results": [
+        {
+          "cpu_s": 4.332557300000005,
+          "nodes": 2299946,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "cpu_s": 3.90127489999999,
+          "nodes": 2123712,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 12,
+      "group": "bank",
+      "results": [
+        {
+          "cpu_s": 3.615252400000003,
+          "nodes": 2451846,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "cpu_s": 3.078252000000006,
+          "nodes": 2191505,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 13,
+      "group": "bank",
+      "results": [
+        {
+          "cpu_s": 3.4610873999999967,
+          "nodes": 2319000,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "cpu_s": 2.2668939999999935,
+          "nodes": 2035649,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "sample": 14,
+      "group": "bank",
+      "results": [
+        {
+          "cpu_s": 3.0868918000000036,
+          "nodes": 2188654,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "cpu_s": 2.754348399999998,
+          "nodes": 1837851,
+          "caps": 0,
+          "leaves": 0,
+          "tasks": 192,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  ],
+  "cpu_s": 105.92921949999999,
+  "wall_s": 119.16597259599985
+}

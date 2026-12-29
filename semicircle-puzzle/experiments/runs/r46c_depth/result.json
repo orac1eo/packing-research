@@ -1,0 +1,174 @@
+{
+  "records": [
+    {
+      "branch": 0,
+      "start": 1250,
+      "results": [
+        {
+          "offset": null,
+          "tasks": 192,
+          "cpu_s": 2.7532895999999987,
+          "caps": 0,
+          "nodes": 2190466,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 4,
+          "tasks": 192,
+          "cpu_s": 0.5629318999999988,
+          "caps": 0,
+          "nodes": 351268,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 8,
+          "tasks": 192,
+          "cpu_s": 0.9165503999999984,
+          "caps": 0,
+          "nodes": 904244,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 12,
+          "tasks": 192,
+          "cpu_s": 2.0114191000000012,
+          "caps": 0,
+          "nodes": 1533732,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 0,
+      "start": 60000,
+      "results": [
+        {
+          "offset": null,
+          "tasks": 192,
+          "cpu_s": 3.295165100000002,
+          "caps": 0,
+          "nodes": 1218568,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 4,
+          "tasks": 192,
+          "cpu_s": 0.19142300000000034,
+          "caps": 0,
+          "nodes": 178619,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 8,
+          "tasks": 192,
+          "cpu_s": 0.5507782999999975,
+          "caps": 0,
+          "nodes": 460997,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 12,
+          "tasks": 192,
+          "cpu_s": 1.2917528000000011,
+          "caps": 0,
+          "nodes": 801642,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "start": 1250,
+      "results": [
+        {
+          "offset": null,
+          "tasks": 192,
+          "cpu_s": 5.955045399999996,
+          "caps": 0,
+          "nodes": 2245494,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 4,
+          "tasks": 192,
+          "cpu_s": 1.176417800000003,
+          "caps": 0,
+          "nodes": 424853,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 8,
+          "tasks": 192,
+          "cpu_s": 2.292236199999998,
+          "caps": 0,
+          "nodes": 1008979,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 12,
+          "tasks": 192,
+          "cpu_s": 4.252576900000001,
+          "caps": 0,
+          "nodes": 1631598,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "branch": 1,
+      "start": 60000,
+      "results": [
+        {
+          "offset": null,
+          "tasks": 192,
+          "cpu_s": 1.8903092999999984,
+          "caps": 0,
+          "nodes": 1323363,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 4,
+          "tasks": 192,
+          "cpu_s": 0.30594189999999344,
+          "caps": 0,
+          "nodes": 198969,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 8,
+          "tasks": 192,
+          "cpu_s": 0.6961292000000014,
+          "caps": 0,
+          "nodes": 518341,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "offset": 12,
+          "tasks": 192,
+          "cpu_s": 1.3555365999999935,
+          "caps": 0,
+          "nodes": 895450,
+          "leaves": 0,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  ],
+  "cpu_s": 46.6253842,
+  "wall_s": 87.08626772299976
+}

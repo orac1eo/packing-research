@@ -1,0 +1,21 @@
+--- current
++++ original
+@@ -47 +46,0 @@
+-            ptr,
+@@ -54,10 +53 @@
+-def reserves(radius: float, prefix_offset: int | None) -> np.ndarray:
+-    """Unspent norm squared required at each level, indexed from the last decision."""
+-    if prefix_offset is None:
+-        return np.zeros(N)
+-    if not isinstance(prefix_offset, int) or prefix_offset < 0:
+-        raise ValueError("Expected a nonnegative integer offset")
+-    return radius**2 * np.maximum(0, np.arange(N) - min(prefix_offset, N)) / N
+-
+-
+-def solve(args, limit, radius, trust, prefix_offset=None):
++def solve(args, limit, radius, trust):
+@@ -81 +70,0 @@
+-        reserves(radius, prefix_offset),
+@@ -182 +171 @@
+-    stats, hits = solve(args, cfg["limit"], cfg["radius"], cfg["trust"], cfg.get("prefix_offset"))
++    stats, hits = solve(args, cfg["limit"], cfg["radius"], cfg["trust"])

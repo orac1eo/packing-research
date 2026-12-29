@@ -1,6 +1,6 @@
 # MiniMax M4 AutoResearch Program
 
-This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. Rounds 1 through 45 are archived. Read the [latest report](experiments/round45_report.md) before declaring a new round.
+This file is the active research contract for the local MiniMax Code agent. The user starts `mcode` in this repository. Rounds 1 through 46 are archived. Read the [latest report](experiments/round46_report.md) before declaring a new round.
 
 The user has prioritized reaching first place on the official leaderboard.
 Defer writing, editing and rebuilding the paper until first place is

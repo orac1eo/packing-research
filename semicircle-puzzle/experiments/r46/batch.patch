@@ -1,0 +1,22 @@
+--- current
++++ original
+@@ -18 +18 @@
+-    const double *r, *goal, *grad, *mode, *quad, *reserve;
++    const double *r, *goal, *grad, *mode, *quad;
+@@ -102,3 +102 @@
+-            // A depth cap affects this prefix only. Descendants still have
+-            // the full remaining budget, including the reserved amount.
+-            if(left<reserve[k]) return;
++            if(left<0) return;
+@@ -115,3 +113,2 @@
+-                      int limit,int capacity,double radius,double trust,double* out,int* visits,
+-                      const double* reserve) {
+-    Search tree{r,goal,grad,mode,quad,reserve,limit,capacity,trust*trust,out};
++                      int limit,int capacity,double radius,double trust,double* out,int* visits) {
++    Search tree{r,goal,grad,mode,quad,limit,capacity,trust*trust,out};
+@@ -146 +143 @@
+-                     double trust,double *out,int *counters,const double *reserve) {
++                     double trust,double *out,int *counters) {
+@@ -151 +148 @@
+-                           out+size*Dim,counters+2*i,reserve);
++                           out+size*Dim,counters+2*i);

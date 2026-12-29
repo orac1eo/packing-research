@@ -15,7 +15,7 @@ struct Node {
 };
 
 struct Search {
-    const double *r, *goal, *grad, *mode, *quad;
+    const double *r, *goal, *grad, *mode, *quad, *reserve;
     int limit, capacity;
     double radius2, *out;
     int count=0, nodes=0;
@@ -99,7 +99,9 @@ struct Search {
             if(i) direction=-direction;
             const double delta=r[k*Dim+k]*values[k]-t;
             const double left=remaining-delta*delta;
-            if(left<0) return;
+            // A depth cap affects this prefix only. Descendants still have
+            // the full remaining budget, including the reserved amount.
+            if(left<reserve[k]) return;
             if(!possible(k,delta,left)) continue;
             if(k) walk(k-1,left);
             else std::copy_n(values,Dim,out+Dim*count++);
@@ -110,8 +112,9 @@ struct Search {
 
 static int curved(const double* r,const double* goal,const double* grad,
                       const double* bias,const double* mode,const double* quad,
-                      int limit,int capacity,double radius,double trust,double* out,int* visits) {
-    Search tree{r,goal,grad,mode,quad,limit,capacity,trust*trust,out};
+                      int limit,int capacity,double radius,double trust,double* out,int* visits,
+                      const double* reserve) {
+    Search tree{r,goal,grad,mode,quad,reserve,limit,capacity,trust*trust,out};
     auto &root=tree.state[Dim];
     root.x=mode[2*Dim];
     root.y=mode[2*Dim+1];
@@ -140,12 +143,12 @@ static int curved(const double* r,const double* goal,const double* grad,
 extern "C" int batch(int count, const double *r, const double *goal,
                      const double *grad, const double *bias, const double *mode,
                      const double *quad,int limit,int capacity,double radius,
-                     double trust,double *out,int *counters) {
+                     double trust,double *out,int *counters,const double *reserve) {
     int size=0;
     for(int i=0;i<count;++i) {
         const int n=curved(r+i*Dim*Dim,goal+i*Dim,grad+i*Rows*Dim,bias+i*Rows,
                            mode+i*(Dim+1)*2,quad,limit,capacity,radius,trust,
-                           out+size*Dim,counters+2*i);
+                           out+size*Dim,counters+2*i,reserve);
         counters[2*i+1]=n;
         size+=n;
     }

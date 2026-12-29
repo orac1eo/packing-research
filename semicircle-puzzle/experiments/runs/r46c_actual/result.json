@@ -1,0 +1,1536 @@
+{
+  "records": [
+    {
+      "seed": 4631,
+      "file": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.05566244674102442,
+          "nodes": 11266,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.02166900000000105
+        },
+        {
+          "offset": 8,
+          "threshold": 0.06382233903267527,
+          "nodes": 4203,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.005361300000000568
+        },
+        {
+          "offset": 4,
+          "threshold": 0.07227902123335049,
+          "nodes": 1582,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.002662299999999007
+        },
+        {
+          "offset": 2,
+          "threshold": 0.07990746454838486,
+          "nodes": 749,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0036193999999998283
+        },
+        {
+          "offset": 0,
+          "threshold": 0.09236632400928506,
+          "nodes": 215,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0009147000000009342
+        }
+      ]
+    },
+    {
+      "seed": 4631,
+      "file": "experiments/runs/r39c_complete/relaxed_0.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.0641521658161587,
+          "nodes": 87359,
+          "hits": 105,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.09616489999999978
+        },
+        {
+          "offset": 8,
+          "threshold": 0.0641521658161587,
+          "nodes": 36610,
+          "hits": 105,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.05246260000000014
+        },
+        {
+          "offset": 4,
+          "threshold": 0.06811884179895393,
+          "nodes": 12442,
+          "hits": 105,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.03191990000000011
+        },
+        {
+          "offset": 2,
+          "threshold": 0.07114780984067347,
+          "nodes": 6526,
+          "hits": 56,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.013790500000000705
+        },
+        {
+          "offset": 0,
+          "threshold": 0.07462045248882572,
+          "nodes": 3459,
+          "hits": 56,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.00932959999999916
+        }
+      ]
+    },
+    {
+      "seed": 4631,
+      "file": "experiments/runs/r39c_complete/relaxed_1.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.06790982840442185,
+          "nodes": 67939,
+          "hits": 52,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.10721249999999927
+        },
+        {
+          "offset": 8,
+          "threshold": 0.06790982840442185,
+          "nodes": 26797,
+          "hits": 52,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.028264599999999973
+        },
+        {
+          "offset": 4,
+          "threshold": 0.07222175099684128,
+          "nodes": 8601,
+          "hits": 52,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.021217400000001163
+        },
+        {
+          "offset": 2,
+          "threshold": 0.07558267951378182,
+          "nodes": 4464,
+          "hits": 46,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.013479799999998932
+        },
+        {
+          "offset": 0,
+          "threshold": 0.07946120214894156,
+          "nodes": 2289,
+          "hits": 46,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.002462700000000595
+        }
+      ]
+    },
+    {
+      "seed": 4631,
+      "file": "experiments/runs/r39c_complete/primary_0.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.05769437467714509,
+          "nodes": 15080,
+          "hits": 512,
+          "cap": true,
+          "match": true,
+          "cpu_s": 0.02239630000000048
+        },
+        {
+          "offset": 8,
+          "threshold": 0.05769437467714509,
+          "nodes": 10874,
+          "hits": 512,
+          "cap": true,
+          "match": true,
+          "cpu_s": 0.016938200000000236
+        },
+        {
+          "offset": 4,
+          "threshold": 0.05896466574657339,
+          "nodes": 6379,
+          "hits": 512,
+          "cap": true,
+          "match": true,
+          "cpu_s": 0.008121000000000933
+        },
+        {
+          "offset": 2,
+          "threshold": 0.061109532017441355,
+          "nodes": 4476,
+          "hits": 512,
+          "cap": true,
+          "match": true,
+          "cpu_s": 0.02576939999999972
+        },
+        {
+          "offset": 0,
+          "threshold": 0.0757349770020271,
+          "nodes": 2709,
+          "hits": 342,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.003116300000000294
+        }
+      ]
+    },
+    {
+      "seed": 4631,
+      "file": "experiments/runs/r39c_complete/primary_1.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.06303289762805633,
+          "nodes": 9996,
+          "hits": 512,
+          "cap": true,
+          "match": true,
+          "cpu_s": 0.008342799999999428
+        },
+        {
+          "offset": 8,
+          "threshold": 0.06317279798894927,
+          "nodes": 4898,
+          "hits": 512,
+          "cap": true,
+          "match": true,
+          "cpu_s": 0.011107000000000866
+        },
+        {
+          "offset": 4,
+          "threshold": 0.07062933531607629,
+          "nodes": 5291,
+          "hits": 505,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.009559000000001205
+        },
+        {
+          "offset": 2,
+          "threshold": 0.07550593548809442,
+          "nodes": 1961,
+          "hits": 313,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0021566000000010632
+        },
+        {
+          "offset": 0,
+          "threshold": 0.0892602805321953,
+          "nodes": 1,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.001998799999999079
+        }
+      ]
+    },
+    {
+      "seed": 4632,
+      "file": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.04082839015804496,
+          "nodes": 11392,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.012783100000000047
+        },
+        {
+          "offset": 8,
+          "threshold": 0.04082839015804496,
+          "nodes": 6288,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.00860430000000001
+        },
+        {
+          "offset": 4,
+          "threshold": 0.04082839015804496,
+          "nodes": 3758,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.01621730000000099
+        },
+        {
+          "offset": 2,
+          "threshold": 0.041335010147821066,
+          "nodes": 2822,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0027524999999997135
+        },
+        {
+          "offset": 0,
+          "threshold": 0.045798744531749876,
+          "nodes": 1863,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.002083799999999414
+        }
+      ]
+    },
+    {
+      "seed": 4632,
+      "file": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.04105533300139144,
+          "nodes": 22582,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.020037699999999603
+        },
+        {
+          "offset": 8,
+          "threshold": 0.04191934867550361,
+          "nodes": 13309,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.018977800000000045
+        },
+        {
+          "offset": 4,
+          "threshold": 0.048951253025727434,
+          "nodes": 6925,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.008157799999999327
+        },
+        {
+          "offset": 2,
+          "threshold": 0.0541176464346958,
+          "nodes": 4749,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.003336100000000286
+        },
+        {
+          "offset": 0,
+          "threshold": 0.06136364314556845,
+          "nodes": 2551,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0018358999999996684
+        }
+      ]
+    },
+    {
+      "seed": 4632,
+      "file": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.05613585715450325,
+          "nodes": 15789,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.017491700000000776
+        },
+        {
+          "offset": 8,
+          "threshold": 0.05613585715450325,
+          "nodes": 5444,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.005271399999999815
+        },
+        {
+          "offset": 4,
+          "threshold": 0.06030083521265552,
+          "nodes": 2007,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.012588299999999109
+        },
+        {
+          "offset": 2,
+          "threshold": 0.06286796660759543,
+          "nodes": 1081,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0013931000000013682
+        },
+        {
+          "offset": 0,
+          "threshold": 0.0688719069691562,
+          "nodes": 503,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0008778000000013719
+        }
+      ]
+    },
+    {
+      "seed": 4632,
+      "file": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.04332361171194751,
+          "nodes": 14268,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.045977399999999946
+        },
+        {
+          "offset": 8,
+          "threshold": 0.04332361171194751,
+          "nodes": 5784,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.025317900000001003
+        },
+        {
+          "offset": 4,
+          "threshold": 0.04436470645035835,
+          "nodes": 2398,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0026418999999986426
+        },
+        {
+          "offset": 2,
+          "threshold": 0.04625340385155298,
+          "nodes": 1512,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0016730000000002576
+        },
+        {
+          "offset": 0,
+          "threshold": 0.05328752025999204,
+          "nodes": 650,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0009521000000010105
+        }
+      ]
+    },
+    {
+      "seed": 4632,
+      "file": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.0370109708407868,
+          "nodes": 10183,
+          "hits": 6,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.009177799999999792
+        },
+        {
+          "offset": 8,
+          "threshold": 0.0370109708407868,
+          "nodes": 6722,
+          "hits": 6,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.010136700000000332
+        },
+        {
+          "offset": 4,
+          "threshold": 0.04149344379741118,
+          "nodes": 3906,
+          "hits": 6,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0036819000000001267
+        },
+        {
+          "offset": 2,
+          "threshold": 0.05081888248725448,
+          "nodes": 2779,
+          "hits": 6,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.004562999999999207
+        },
+        {
+          "offset": 0,
+          "threshold": 0.07186875283811986,
+          "nodes": 1538,
+          "hits": 6,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.001775500000000818
+        }
+      ]
+    },
+    {
+      "seed": 4632,
+      "file": "solutions/round40_official.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.03990174505022375,
+          "nodes": 10907,
+          "hits": 8,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.022419399999998646
+        },
+        {
+          "offset": 8,
+          "threshold": 0.03990174505022375,
+          "nodes": 6114,
+          "hits": 8,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.01607800000000026
+        },
+        {
+          "offset": 4,
+          "threshold": 0.03990174505022375,
+          "nodes": 3795,
+          "hits": 8,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.003664800000001023
+        },
+        {
+          "offset": 2,
+          "threshold": 0.040913824083391157,
+          "nodes": 2737,
+          "hits": 8,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.010825900000000388
+        },
+        {
+          "offset": 0,
+          "threshold": 0.04587023142922472,
+          "nodes": 1839,
+          "hits": 8,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0026378000000004675
+        }
+      ]
+    },
+    {
+      "seed": 4632,
+      "file": "solutions/round12_official.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.060449298716667856,
+          "nodes": 40282,
+          "hits": 12,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.051803599999999506
+        },
+        {
+          "offset": 8,
+          "threshold": 0.060449298716667856,
+          "nodes": 19985,
+          "hits": 12,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.017219500000001275
+        },
+        {
+          "offset": 4,
+          "threshold": 0.060449298716667856,
+          "nodes": 8176,
+          "hits": 12,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.013201399999999808
+        },
+        {
+          "offset": 2,
+          "threshold": 0.06134872247430118,
+          "nodes": 4205,
+          "hits": 12,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0033868000000012444
+        },
+        {
+          "offset": 0,
+          "threshold": 0.0664636324753639,
+          "nodes": 1445,
+          "hits": 12,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0016546999999995649
+        }
+      ]
+    },
+    {
+      "seed": 4632,
+      "file": "solutions/round14_official.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.05279502444440681,
+          "nodes": 13270,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.031009799999999643
+        },
+        {
+          "offset": 8,
+          "threshold": 0.05279502444440681,
+          "nodes": 5821,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.005219399999999652
+        },
+        {
+          "offset": 4,
+          "threshold": 0.055388370939564266,
+          "nodes": 2208,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.015786499999999037
+        },
+        {
+          "offset": 2,
+          "threshold": 0.0587482390353627,
+          "nodes": 964,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.001334100000001115
+        },
+        {
+          "offset": 0,
+          "threshold": 0.06771797163162008,
+          "nodes": 346,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0009151000000002796
+        }
+      ]
+    },
+    {
+      "seed": 4632,
+      "file": "experiments/runs/r39d_witness/control0.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.06687605560384091,
+          "nodes": 75389,
+          "hits": 15,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.09703490000000059
+        },
+        {
+          "offset": 8,
+          "threshold": 0.06687605560384091,
+          "nodes": 41108,
+          "hits": 15,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.09118630000000039
+        },
+        {
+          "offset": 4,
+          "threshold": 0.07095054959971497,
+          "nodes": 16146,
+          "hits": 15,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.051613100000000856
+        },
+        {
+          "offset": 2,
+          "threshold": 0.08394982241733605,
+          "nodes": 7051,
+          "hits": 15,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.01988850000000042
+        },
+        {
+          "offset": 0,
+          "threshold": 0.12244475560210663,
+          "nodes": 1,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.001010199999999628
+        }
+      ]
+    },
+    {
+      "seed": 4632,
+      "file": "experiments/runs/r39d_witness/control1.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.07621399468849523,
+          "nodes": 89064,
+          "hits": 3,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.17361190000000093
+        },
+        {
+          "offset": 8,
+          "threshold": 0.07883567369750608,
+          "nodes": 42460,
+          "hits": 3,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.06014039999999987
+        },
+        {
+          "offset": 4,
+          "threshold": 0.09103159486200126,
+          "nodes": 8016,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.00816199999999867
+        },
+        {
+          "offset": 2,
+          "threshold": 0.09972011590317893,
+          "nodes": 1621,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0035977999999996513
+        },
+        {
+          "offset": 0,
+          "threshold": 0.11149047894183296,
+          "nodes": 4,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0006623000000001156
+        }
+      ]
+    },
+    {
+      "seed": 4633,
+      "file": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.05598589598774449,
+          "nodes": 2763,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.002633200000000002
+        },
+        {
+          "offset": 8,
+          "threshold": 0.0685577427120602,
+          "nodes": 855,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0011046999999990703
+        },
+        {
+          "offset": 4,
+          "threshold": 0.07773717328459807,
+          "nodes": 230,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0006280000000007391
+        },
+        {
+          "offset": 2,
+          "threshold": 0.08396574378077983,
+          "nodes": 157,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0004723000000002031
+        },
+        {
+          "offset": 0,
+          "threshold": 0.0923998425608037,
+          "nodes": 10,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0009814999999999685
+        }
+      ]
+    },
+    {
+      "seed": 4633,
+      "file": "experiments/runs/r39c_complete/relaxed_0.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.06425963784717131,
+          "nodes": 15770,
+          "hits": 42,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.01329510000000056
+        },
+        {
+          "offset": 8,
+          "threshold": 0.06425963784717131,
+          "nodes": 5192,
+          "hits": 42,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.004918700000001053
+        },
+        {
+          "offset": 4,
+          "threshold": 0.06824923110967382,
+          "nodes": 1971,
+          "hits": 40,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.006423099999999238
+        },
+        {
+          "offset": 2,
+          "threshold": 0.07128399703410426,
+          "nodes": 1167,
+          "hits": 21,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0019254999999986921
+        },
+        {
+          "offset": 0,
+          "threshold": 0.07476328682230338,
+          "nodes": 604,
+          "hits": 21,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0011711999999999279
+        }
+      ]
+    },
+    {
+      "seed": 4633,
+      "file": "experiments/runs/r39c_complete/relaxed_1.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.06820491946289203,
+          "nodes": 12574,
+          "hits": 31,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.015569700000000353
+        },
+        {
+          "offset": 8,
+          "threshold": 0.06820491946289203,
+          "nodes": 3788,
+          "hits": 31,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0029423000000008415
+        },
+        {
+          "offset": 4,
+          "threshold": 0.07260286463330762,
+          "nodes": 1425,
+          "hits": 31,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.004303100000001336
+        },
+        {
+          "offset": 2,
+          "threshold": 0.07598152874473756,
+          "nodes": 876,
+          "hits": 12,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.004657399999999257
+        },
+        {
+          "offset": 0,
+          "threshold": 0.0798805183146531,
+          "nodes": 430,
+          "hits": 12,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0008439000000013408
+        }
+      ]
+    },
+    {
+      "seed": 4633,
+      "file": "experiments/runs/r39c_complete/primary_0.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.057933497039420835,
+          "nodes": 15842,
+          "hits": 379,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.020648999999998807
+        },
+        {
+          "offset": 8,
+          "threshold": 0.057933497039420835,
+          "nodes": 5206,
+          "hits": 379,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.016678399999999982
+        },
+        {
+          "offset": 4,
+          "threshold": 0.05921467840557782,
+          "nodes": 1860,
+          "hits": 260,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0031274999999997277
+        },
+        {
+          "offset": 2,
+          "threshold": 0.06136863899950857,
+          "nodes": 1192,
+          "hits": 180,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.002172399999999186
+        },
+        {
+          "offset": 0,
+          "threshold": 0.07576106851285501,
+          "nodes": 1,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0007753000000008115
+        }
+      ]
+    },
+    {
+      "seed": 4633,
+      "file": "experiments/runs/r39c_complete/primary_1.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.0630545886325027,
+          "nodes": 10541,
+          "hits": 168,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.014357900000000257
+        },
+        {
+          "offset": 8,
+          "threshold": 0.06322266201103413,
+          "nodes": 2536,
+          "hits": 168,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0031847000000002623
+        },
+        {
+          "offset": 4,
+          "threshold": 0.07068508498758293,
+          "nodes": 415,
+          "hits": 81,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0011700999999995076
+        },
+        {
+          "offset": 2,
+          "threshold": 0.07556553439386672,
+          "nodes": 61,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.001066100000000958
+        },
+        {
+          "offset": 0,
+          "threshold": 0.08929099677463734,
+          "nodes": 1,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0012052000000011276
+        }
+      ]
+    },
+    {
+      "seed": 4634,
+      "file": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.04124543726631308,
+          "nodes": 3078,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.017441399999999163
+        },
+        {
+          "offset": 8,
+          "threshold": 0.04124543726631308,
+          "nodes": 1801,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0029268999999985112
+        },
+        {
+          "offset": 4,
+          "threshold": 0.04124543726631308,
+          "nodes": 1160,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.013841900000002738
+        },
+        {
+          "offset": 2,
+          "threshold": 0.04176068509479283,
+          "nodes": 778,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0018454000000005522
+        },
+        {
+          "offset": 0,
+          "threshold": 0.04654347321703638,
+          "nodes": 426,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.01399319999999804
+        }
+      ]
+    },
+    {
+      "seed": 4634,
+      "file": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.04106458998419233,
+          "nodes": 5572,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.01678929999999923
+        },
+        {
+          "offset": 8,
+          "threshold": 0.04192335423561907,
+          "nodes": 3170,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.014265000000001749
+        },
+        {
+          "offset": 4,
+          "threshold": 0.04895593051220844,
+          "nodes": 1757,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.001861699999999189
+        },
+        {
+          "offset": 2,
+          "threshold": 0.05412281759056894,
+          "nodes": 1007,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0018536000000004549
+        },
+        {
+          "offset": 0,
+          "threshold": 0.06136950668518177,
+          "nodes": 498,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.00457450000000037
+        }
+      ]
+    },
+    {
+      "seed": 4634,
+      "file": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.056371278334739885,
+          "nodes": 4152,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0034519999999993445
+        },
+        {
+          "offset": 8,
+          "threshold": 0.056371278334739885,
+          "nodes": 1128,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0013988000000004774
+        },
+        {
+          "offset": 4,
+          "threshold": 0.0605699460517886,
+          "nodes": 453,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0008070999999993944
+        },
+        {
+          "offset": 2,
+          "threshold": 0.06314853405228664,
+          "nodes": 224,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.010364299999999105
+        },
+        {
+          "offset": 0,
+          "threshold": 0.08025474894147906,
+          "nodes": 19,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.000974400000000486
+        }
+      ]
+    },
+    {
+      "seed": 4634,
+      "file": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.04337268505274725,
+          "nodes": 3641,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0054467999999978645
+        },
+        {
+          "offset": 8,
+          "threshold": 0.04337268505274725,
+          "nodes": 1286,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0045530000000013615
+        },
+        {
+          "offset": 4,
+          "threshold": 0.044425149592015996,
+          "nodes": 610,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0038477999999990686
+        },
+        {
+          "offset": 2,
+          "threshold": 0.046316420182885544,
+          "nodes": 320,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0006640999999980579
+        },
+        {
+          "offset": 0,
+          "threshold": 0.05343566506577774,
+          "nodes": 174,
+          "hits": 2,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0005635000000019375
+        }
+      ]
+    },
+    {
+      "seed": 4634,
+      "file": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.03750659816986725,
+          "nodes": 2940,
+          "hits": 6,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.006203400000000414
+        },
+        {
+          "offset": 8,
+          "threshold": 0.03750659816986725,
+          "nodes": 1819,
+          "hits": 6,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.001742100000001301
+        },
+        {
+          "offset": 4,
+          "threshold": 0.04247839412664437,
+          "nodes": 1009,
+          "hits": 6,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0011143000000011227
+        },
+        {
+          "offset": 2,
+          "threshold": 0.0520251953515583,
+          "nodes": 591,
+          "hits": 6,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0007152000000019143
+        },
+        {
+          "offset": 0,
+          "threshold": 0.07357473685128345,
+          "nodes": 351,
+          "hits": 6,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.001544800000001345
+        }
+      ]
+    },
+    {
+      "seed": 4634,
+      "file": "solutions/round40_official.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.04032807525135358,
+          "nodes": 2954,
+          "hits": 8,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.012557399999998609
+        },
+        {
+          "offset": 8,
+          "threshold": 0.04032807525135358,
+          "nodes": 1745,
+          "hits": 8,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0019992999999978167
+        },
+        {
+          "offset": 4,
+          "threshold": 0.04032807525135358,
+          "nodes": 1109,
+          "hits": 8,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.001148399999998162
+        },
+        {
+          "offset": 2,
+          "threshold": 0.04148879550813901,
+          "nodes": 759,
+          "hits": 8,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0009257999999974231
+        },
+        {
+          "offset": 0,
+          "threshold": 0.04661286132834497,
+          "nodes": 502,
+          "hits": 8,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.001098700000000008
+        }
+      ]
+    },
+    {
+      "seed": 4634,
+      "file": "solutions/round12_official.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.0605671103929015,
+          "nodes": 8496,
+          "hits": 12,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.010035800000000705
+        },
+        {
+          "offset": 8,
+          "threshold": 0.0605671103929015,
+          "nodes": 4038,
+          "hits": 12,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0034191999999997336
+        },
+        {
+          "offset": 4,
+          "threshold": 0.0605671103929015,
+          "nodes": 1447,
+          "hits": 12,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0017212999999998146
+        },
+        {
+          "offset": 2,
+          "threshold": 0.06149296433932365,
+          "nodes": 660,
+          "hits": 12,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.002653399999999806
+        },
+        {
+          "offset": 0,
+          "threshold": 0.06655438405458253,
+          "nodes": 424,
+          "hits": 12,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0008831000000029121
+        }
+      ]
+    },
+    {
+      "seed": 4634,
+      "file": "solutions/round14_official.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.05291037040460567,
+          "nodes": 3241,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0030365999999979465
+        },
+        {
+          "offset": 8,
+          "threshold": 0.05291037040460567,
+          "nodes": 980,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0025291999999979
+        },
+        {
+          "offset": 4,
+          "threshold": 0.055995296650187876,
+          "nodes": 272,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0007459999999994693
+        },
+        {
+          "offset": 2,
+          "threshold": 0.0595790085369136,
+          "nodes": 146,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0005129999999979873
+        },
+        {
+          "offset": 0,
+          "threshold": 0.06879591323367615,
+          "nodes": 95,
+          "hits": 4,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.0013089999999991164
+        }
+      ]
+    },
+    {
+      "seed": 4634,
+      "file": "experiments/runs/r39d_witness/control0.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.06756378038408788,
+          "nodes": 11126,
+          "hits": 11,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.008128899999999106
+        },
+        {
+          "offset": 8,
+          "threshold": 0.06756378038408788,
+          "nodes": 4834,
+          "hits": 11,
+          "cap": false,
+          "match": true,
+          "cpu_s": 0.004199599999999748
+        },
+        {
+          "offset": 4,
+          "threshold": 0.07796553309598944,
+          "nodes": 648,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.008728800000000092
+        },
+        {
+          "offset": 2,
+          "threshold": 0.09548788680462426,
+          "nodes": 3,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0004942000000021096
+        },
+        {
+          "offset": 0,
+          "threshold": 0.13504026456144652,
+          "nodes": 1,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.00042639999999849465
+        }
+      ]
+    },
+    {
+      "seed": 4634,
+      "file": "experiments/runs/r39d_witness/control1.json",
+      "records": [
+        {
+          "offset": 31,
+          "threshold": 0.07633469721518127,
+          "nodes": 11024,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.018179100000001114
+        },
+        {
+          "offset": 8,
+          "threshold": 0.07893492998995616,
+          "nodes": 2665,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.01531179999999921
+        },
+        {
+          "offset": 4,
+          "threshold": 0.09114620615633091,
+          "nodes": 282,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.0007587999999998374
+        },
+        {
+          "offset": 2,
+          "threshold": 0.09984566628567737,
+          "nodes": 6,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.00046659999999931756
+        },
+        {
+          "offset": 0,
+          "threshold": 0.11163084853676676,
+          "nodes": 2,
+          "hits": 0,
+          "cap": false,
+          "match": false,
+          "cpu_s": 0.00044180000000082487
+        }
+      ]
+    }
+  ],
+  "cpu_s": 6.276451000000002,
+  "wall_s": 8.930006258000503
+}

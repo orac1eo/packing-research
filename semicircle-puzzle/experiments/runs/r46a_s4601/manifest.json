@@ -1,0 +1,40 @@
+{
+  "method": "Exchange one or several opposed pairs and constrain relative angles during projection",
+  "hypothesis": "Collective exchange reaches a third numerical family within 0.0005 of the strict record.",
+  "seed": 4601,
+  "created_utc": "2026-12-29T12:17:09+00:00",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "threads": 1,
+  "machine": "x86_64",
+  "processor": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "sources": {
+    "experiments/r45a/align45.py": "4813afad5db8ed7409cc940b93d5f2b89cbc4bf84a7eee883c93f2a65304143f",
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19",
+    "experiments/runs/r44d_distance/result.json": "e9371676d776444429502967cbefdb0950e8cd0e03bdd335473c1ba810701e90",
+    "experiments/runs/r45a_polish/survivors.json": "70f1ab4f168f52e066c69737fe4dc3cd75eac4591287194a8a4d736f04342274",
+    "experiments/runs/r45a_grid/result.json": "89fead0bac20229448bef4fedf117e4f4c09ce90037cd5f01103b25aae5fe03e",
+    "experiments/runs/r46a_align/alignments.json": "02328ed799770b31418f0ed491080495ab2d45a0f270c54d7b212d0c38b70db0",
+    "experiments/r46a/align46.py": "d50f7b17956e320db1e181241961cec3fc7cbd335bb0ff3e073ef27773906ae1",
+    "experiments/r46a/exchange46.py": "51adb7d952cf7e2eb7a3fe11532b77d3b4f7f9b999ed1bbf674a72538dcf31d0",
+    "experiments/r45a/exchange45.py": "b3794b2689ea3b3841038611b20dcaab68a72e873c69caafa068ea196d6a928a",
+    "experiments/r7_strict.py": "e0a1742ace2c55b3502a377e4020debb03318340d61cda0b7acedb5428e1cc2b"
+  },
+  "budget_s": 480,
+  "modes": [
+    "single",
+    "collective"
+  ],
+  "donors": 30,
+  "minimum_shared_pairs": 20,
+  "min_nonparallel_radians": 0.08,
+  "projection_steps": 12,
+  "maxiter": 105,
+  "schedule": [
+    6.0,
+    70.0,
+    1200.0
+  ],
+  "limit": null
+}

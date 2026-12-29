@@ -1,0 +1,107 @@
+[
+  {
+    "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+    "fixed": 1,
+    "recovered": true,
+    "primary": 588,
+    "pairs": 6
+  },
+  {
+    "path": "experiments/runs/r39c_complete/relaxed_0.json",
+    "fixed": 1,
+    "recovered": true,
+    "primary": 107,
+    "pairs": 2
+  },
+  {
+    "path": "experiments/runs/r39c_complete/relaxed_1.json",
+    "fixed": 1,
+    "recovered": true,
+    "primary": 88,
+    "pairs": 1
+  },
+  {
+    "path": "experiments/runs/r39c_complete/primary_0.json",
+    "fixed": 2,
+    "recovered": true,
+    "primary": 1,
+    "pairs": 1
+  },
+  {
+    "path": "experiments/runs/r39c_complete/primary_1.json",
+    "fixed": 2,
+    "recovered": true,
+    "primary": 1,
+    "pairs": 1
+  },
+  {
+    "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+    "fixed": 2,
+    "recovered": true,
+    "primary": 1,
+    "pairs": 1
+  },
+  {
+    "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+    "fixed": 2,
+    "recovered": true,
+    "primary": 1,
+    "pairs": 1
+  },
+  {
+    "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+    "fixed": 1,
+    "recovered": true,
+    "primary": 39,
+    "pairs": 1
+  },
+  {
+    "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+    "fixed": 1,
+    "recovered": true,
+    "primary": 137,
+    "pairs": 6
+  },
+  {
+    "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+    "fixed": 2,
+    "recovered": true,
+    "primary": 1,
+    "pairs": 1
+  },
+  {
+    "path": "solutions/round40_official.json",
+    "fixed": 2,
+    "recovered": true,
+    "primary": 1,
+    "pairs": 1
+  },
+  {
+    "path": "solutions/round12_official.json",
+    "fixed": 1,
+    "recovered": true,
+    "primary": 239,
+    "pairs": 2
+  },
+  {
+    "path": "solutions/round14_official.json",
+    "fixed": 2,
+    "recovered": true,
+    "primary": 1,
+    "pairs": 1
+  },
+  {
+    "path": "experiments/runs/r39d_witness/control0.json",
+    "fixed": 2,
+    "recovered": true,
+    "primary": 1,
+    "pairs": 1
+  },
+  {
+    "path": "experiments/runs/r39d_witness/control1.json",
+    "fixed": 1,
+    "recovered": true,
+    "primary": 25,
+    "pairs": 1
+  }
+]

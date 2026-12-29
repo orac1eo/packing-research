@@ -1,0 +1,870 @@
+{
+  "records": [
+    {
+      "branch": 0,
+      "row": 0,
+      "closest": 0.32462191242707406,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 2500,
+      "closest": 0.06279956744805612,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 1,
+      "closest": 0.28223734492234775,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 7400,
+      "closest": 0.44893167967790654,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 2,
+      "closest": 0.4158088933652181,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 12300,
+      "closest": 0.15305181327628123,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 3,
+      "closest": 0.3274545555124047,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 17200,
+      "closest": 0.134474194241962,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 4,
+      "closest": 0.28572495094619405,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 22100,
+      "closest": 0.721576328610556,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 5,
+      "closest": 0.3962104016177972,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 27000,
+      "closest": 0.04920234440287621,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 6,
+      "closest": 0.30043188627114276,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 31900,
+      "closest": 0.10568362750101554,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 7,
+      "closest": 0.45052726353454103,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 36800,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 8,
+      "closest": 0.08291170362704055,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 41700,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 9,
+      "closest": 0.2661001478836704,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 46600,
+      "closest": 0.19033401283272022,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 10,
+      "closest": 0.19319788980879665,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 51500,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 11,
+      "closest": 0.19238964443036857,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 56400,
+      "closest": 0.5453175774775912,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 12,
+      "closest": 0.17001326048296975,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 61300,
+      "closest": 0.05501348717869101,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 13,
+      "closest": 0.27173125020729355,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 66200,
+      "closest": 0.09537774049906267,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 14,
+      "closest": 0.09650087792852591,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 71100,
+      "closest": 0.541671455928266,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 15,
+      "closest": 0.3591001683934946,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 76000,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 16,
+      "closest": 0.22594744758634083,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 80900,
+      "closest": 0.18691473941608552,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 17,
+      "closest": 0.19819704767195717,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 85800,
+      "closest": 0.3483616798781719,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 18,
+      "closest": 0.2641676311802559,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 90700,
+      "closest": 0.59021985469493,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 19,
+      "closest": 0.07230838659431509,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 95600,
+      "closest": 0.6541927312596427,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 20,
+      "closest": 0.2704294173635164,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 100500,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 21,
+      "closest": 0.34092535344831626,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 105400,
+      "closest": 0.8842113111843898,
+      "absent": true
+    },
+    {
+      "branch": 0,
+      "row": 22,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 110300,
+      "closest": 0.4145794354096446,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 23,
+      "closest": 0.04917694575521254,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 115200,
+      "closest": 0.8550920698147633,
+      "absent": true
+    },
+    {
+      "branch": 0,
+      "row": 24,
+      "closest": 0.12104673880241883,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 120100,
+      "closest": 0.6032635280976533,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 25,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 125000,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 26,
+      "closest": 0.1134410334556529,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 129900,
+      "closest": 0.3247462777307643,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 27,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 134800,
+      "closest": 0.6592888454410972,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 28,
+      "closest": 0.3247462777307643,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 139700,
+      "closest": 0.5084954562857249,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 29,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 144600,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 30,
+      "closest": 0.36941740223476044,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 149500,
+      "closest": 0.015340785090506699,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 31,
+      "closest": 0.2107463360856575,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 154400,
+      "closest": 0.22351207771610349,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 32,
+      "closest": 0.2525139089531474,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 159300,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 33,
+      "closest": 0.14332296898772973,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 164200,
+      "closest": 0.8674020659403354,
+      "absent": true
+    },
+    {
+      "branch": 0,
+      "row": 34,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 169100,
+      "closest": 0.02988160562721742,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 35,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 0,
+      "row": 174000,
+      "closest": 0.12143522189229254,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 0,
+      "closest": 0.32745619029741524,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 2500,
+      "closest": 0.0077544337734972,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 1,
+      "closest": 0.32462354775346297,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 7400,
+      "closest": 0.47470306927041284,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 2,
+      "closest": 0.45052889850422906,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 12300,
+      "closest": 0.46752534484366254,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 3,
+      "closest": 0.3962120372298621,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 17200,
+      "closest": 0.18028252458626104,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 4,
+      "closest": 0.30043352093396897,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 22100,
+      "closest": 0.289141641572237,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 5,
+      "closest": 0.28572658627393177,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 27000,
+      "closest": 0.3638451212658723,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 6,
+      "closest": 0.1700148952207716,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 31900,
+      "closest": 0.07009118195452664,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 7,
+      "closest": 0.26416926620770154,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 36800,
+      "closest": 0.1470633167002794,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 8,
+      "closest": 0.4158105281671769,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 41700,
+      "closest": 0.37660038220810144,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 9,
+      "closest": 0.08291333838297443,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 46600,
+      "closest": 0.8074148872192841,
+      "absent": true
+    },
+    {
+      "branch": 1,
+      "row": 10,
+      "closest": 0.3591018030747363,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 51500,
+      "closest": 0.435915770414817,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 11,
+      "closest": 0.2822389797065115,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 56400,
+      "closest": 0.2042245445341831,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 12,
+      "closest": 0.1923912789966566,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 61300,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 13,
+      "closest": 0.3694190369955447,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 66200,
+      "closest": 0.5634135159329469,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 14,
+      "closest": 0.3630338970805364,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 71100,
+      "closest": 0.004140679477830665,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 15,
+      "closest": 0.34092698844752933,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 76000,
+      "closest": 0.05211896680684388,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 16,
+      "closest": 0.26610178314083976,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 80900,
+      "closest": 0.17970134329659782,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 17,
+      "closest": 0.271732885194004,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 85800,
+      "closest": 0.08702827355485648,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 18,
+      "closest": 0.04917858049512955,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 90700,
+      "closest": 0.28979860564762694,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 19,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 95600,
+      "closest": 0.24488986048162956,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 20,
+      "closest": 0.19319952514341274,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 100500,
+      "closest": 0.33293117884344015,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 21,
+      "closest": 0.12104837385477986,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 105400,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 22,
+      "closest": 0.09650251282080692,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 110300,
+      "closest": 0.5871718242815872,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 23,
+      "closest": 0.22594908229007216,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 115200,
+      "closest": 0.6862976053522035,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 24,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 120100,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 25,
+      "closest": 0.26945812532894503,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 125000,
+      "closest": 0.36016551170053795,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 26,
+      "closest": 0.4703785532512817,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 129900,
+      "closest": 0.14007071293440504,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 27,
+      "closest": 0.11345346710981259,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 134800,
+      "closest": 0.0290874689324139,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 28,
+      "closest": 0.0723100223479474,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 139700,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 29,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 144600,
+      "closest": 0.5152043232928093,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 30,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 149500,
+      "closest": 0.07511301875136894,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 31,
+      "closest": 0.2702040205581694,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 154400,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 32,
+      "closest": 0.26595074828019244,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 159300,
+      "closest": 0.060518405024094786,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 33,
+      "closest": 0.3237749866171821,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 164200,
+      "closest": 0.5233426475732715,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 34,
+      "closest": 0.31008653380619255,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 169100,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 35,
+      "closest": 0.0,
+      "absent": false
+    },
+    {
+      "branch": 1,
+      "row": 174000,
+      "closest": 0.0,
+      "absent": false
+    }
+  ],
+  "cpu_s": 2.6139560999999993,
+  "wall_s": 4.24744369399923
+}

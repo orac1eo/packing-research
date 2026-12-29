@@ -193,3 +193,40 @@ def test_translation_metric_leaves_every_other_direction_unchanged(batch_module,
     np.testing.assert_allclose(m @ free_motion, 0.5 * free_motion, atol=1e-12)
     unchanged = list(range(30)) + FIXED
     np.testing.assert_allclose(m[unchanged], np.eye(41)[unchanged], atol=1e-12)
+
+
+def test_qr_order_keeps_the_integer_lattice(batch_module, monkeypatch):
+    monkeypatch.syspath_prepend("experiments/r46")
+    from order46 import reverse_dual
+
+    basis = np.random.default_rng(4600).normal(size=(14, 9))
+    transform = reverse_dual(basis)
+    np.testing.assert_array_equal(transform, np.rint(transform))
+    inverse = np.rint(np.linalg.inv(transform))
+    np.testing.assert_array_equal(transform @ inverse, np.eye(9))
+    np.testing.assert_allclose((basis @ transform) @ inverse, basis, atol=1e-11)
+
+
+def test_partial_norm_budget_does_not_persist_to_descendants(batch_module):
+    # Same full distance. The two searches encounter the large coordinate at opposite ends.
+    kernel = batch_module
+    n = kernel.N
+    r = np.tile(np.eye(n), (2, 1, 1))
+    target = np.zeros((2, n))
+    target[0, 0] = target[1, -1] = 0.3
+    arrays = (
+        r,
+        target,
+        np.zeros((2, n, 85)),
+        np.ones((2, 85)),
+        np.zeros((2, n + 1, 2)),
+        np.zeros((30, 5)),
+    )
+    stats, hits = kernel.solve(arrays, 2000, 0.42, 1000)
+    assert stats[:, 1].tolist() == [1, 1]
+    np.testing.assert_array_equal(hits, 0)
+    for offset in (8, 31):
+        stats, _ = kernel.solve(arrays, 2000, 0.42, 1000, offset)
+        assert stats[:, 1].tolist() == [1, int(offset == 31)]
+    with pytest.raises(ValueError):
+        kernel.reserves(0.42, -1)

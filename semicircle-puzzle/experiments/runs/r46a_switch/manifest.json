@@ -1,0 +1,26 @@
+{
+  "method": "Test radial reflection and rigid alignment of the nearest-radius non-parent fits",
+  "hypothesis": "The closest distinct exchanges preserve the radial data of the 28-pair source under a partial reflection.",
+  "seed": "deterministic",
+  "created_utc": "2026-12-29T12:29:36+00:00",
+  "scorer_commit": "78a78626f098cd236f3a09bb2cb242f72951599d",
+  "solver_revision": "3cb64ab20ffcda1bf30c5e23004e59f95c78a2c6fec79f32fcda18ce5b473589",
+  "threads": 1,
+  "machine": "x86_64",
+  "processor": "Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz",
+  "sources": {
+    "experiments/r45a/align45.py": "4813afad5db8ed7409cc940b93d5f2b89cbc4bf84a7eee883c93f2a65304143f",
+    "experiments/runs/r36a_strict/a.json": "1ce2cf3bf2aa00138e5e9083f01e4d4d1b3a7da4e8b99452c1897a0f18e6d9f4",
+    "experiments/runs/r36a_strict/b.json": "07f65591c7881978620d9b4de7e7e472b0a6f9c6a10a0c5b6afb210618b61a19",
+    "experiments/runs/r44d_distance/result.json": "e9371676d776444429502967cbefdb0950e8cd0e03bdd335473c1ba810701e90",
+    "experiments/runs/r45a_polish/survivors.json": "70f1ab4f168f52e066c69737fe4dc3cd75eac4591287194a8a4d736f04342274",
+    "experiments/runs/r45a_grid/result.json": "89fead0bac20229448bef4fedf117e4f4c09ce90037cd5f01103b25aae5fe03e",
+    "experiments/runs/r46a_check/survivors.json": "e952a2faa260e0f19efd2ae68627a684aeea90e09d25feff19830c525745b729",
+    "experiments/r46a/align46.py": "d50f7b17956e320db1e181241961cec3fc7cbd335bb0ff3e073ef27773906ae1",
+    "experiments/r46a/switch46.py": "da8c899741f755c505a51f1ea5656388a69f357aaa57af42feed17b720dcfd27",
+    "experiments/r46a/refit46.py": "c7841de6e0379e68a797dbd7d131412690e0fd1f177b0a1ee215391451dd5931"
+  },
+  "budget_cpu_s": 15,
+  "axial_tolerance": 0.002,
+  "pose_tolerance": 0.0001
+}

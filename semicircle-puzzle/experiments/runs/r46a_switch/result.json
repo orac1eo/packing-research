@@ -1,0 +1,278 @@
+{
+  "control": {
+    "axial_error": 1.966921638896224e-07,
+    "target_to_source": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "reflected_source_labels": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "turn": 1.6927341395811942e-16,
+    "axis": 0.6601070074320264,
+    "maximum_error": 1.2780933617119894e-07,
+    "match": true
+  },
+  "matches": 1,
+  "checks": [
+    {
+      "mode": "single",
+      "seed": 4602,
+      "trial": 732,
+      "signature": [
+        "2bbd2a5250206c1e799d",
+        28,
+        10
+      ],
+      "radius": 2.950524598036359,
+      "axial_error": 3.0346140222903273e-07,
+      "target_to_source": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        11,
+        13,
+        14
+      ],
+      "reflected_source_labels": [
+        5,
+        12,
+        11
+      ],
+      "turn": 0.01775045273722379,
+      "axis": -0.01881423180346367,
+      "maximum_error": 1.6661987641523606e-07,
+      "match": true
+    },
+    {
+      "mode": "single",
+      "seed": 4602,
+      "trial": 202,
+      "signature": [
+        "05090da56a95a31c94db",
+        28,
+        10
+      ],
+      "radius": 2.9530845194287307,
+      "axial_error": 0.18650821702656062,
+      "match": false
+    },
+    {
+      "mode": "single",
+      "seed": 4601,
+      "trial": 1178,
+      "signature": [
+        "44699e75e4a03e6ce70c",
+        28,
+        10
+      ],
+      "radius": 2.9535210954230173,
+      "axial_error": 0.06170776658766908,
+      "match": false
+    },
+    {
+      "mode": "collective",
+      "seed": 4602,
+      "trial": 932,
+      "signature": [
+        "eac410230112933fdaea",
+        30,
+        10
+      ],
+      "radius": 2.954406977209017,
+      "axial_error": 1.9645411233521166,
+      "match": false
+    },
+    {
+      "mode": "single",
+      "seed": 4602,
+      "trial": 422,
+      "signature": [
+        "dbfa3d492f217705de18",
+        28,
+        10
+      ],
+      "radius": 2.9554366696137455,
+      "axial_error": 0.590079767735123,
+      "match": false
+    },
+    {
+      "mode": "single",
+      "seed": 4601,
+      "trial": 1164,
+      "signature": [
+        "88d5e4182df714bcf275",
+        28,
+        10
+      ],
+      "radius": 2.955447981130493,
+      "axial_error": 0.5742211153544179,
+      "match": false
+    },
+    {
+      "mode": "collective",
+      "seed": 4602,
+      "trial": 860,
+      "signature": [
+        "56e2dc3a208145552da3",
+        30,
+        10
+      ],
+      "radius": 2.9555127040096907,
+      "axial_error": 1.7446333628293829,
+      "match": false
+    },
+    {
+      "mode": "single",
+      "seed": 4601,
+      "trial": 633,
+      "signature": [
+        "70d1357b07b75448e42b",
+        27,
+        10
+      ],
+      "radius": 2.9562585777018806,
+      "axial_error": 0.6253198952099502,
+      "match": false
+    },
+    {
+      "mode": "collective",
+      "seed": 4601,
+      "trial": 1009,
+      "signature": [
+        "07dca2d45ad88292fdc1",
+        29,
+        10
+      ],
+      "radius": 2.957732357855246,
+      "axial_error": 1.409238625801137,
+      "match": false
+    },
+    {
+      "mode": "collective",
+      "seed": 4602,
+      "trial": 189,
+      "signature": [
+        "2bca1bb75a031ed4259a",
+        29,
+        10
+      ],
+      "radius": 2.9588133110983335,
+      "axial_error": 1.3845397196199651,
+      "match": false
+    },
+    {
+      "mode": "collective",
+      "seed": 4602,
+      "trial": 252,
+      "signature": [
+        "b98cf749544d301988be",
+        29,
+        10
+      ],
+      "radius": 2.9588133110985506,
+      "axial_error": 1.8172697670975606,
+      "match": false
+    },
+    {
+      "mode": "collective",
+      "seed": 4602,
+      "trial": 422,
+      "signature": [
+        "33b7c3c13944238094a5",
+        29,
+        10
+      ],
+      "radius": 2.959423924314692,
+      "axial_error": 0.9731123899565661,
+      "match": false
+    },
+    {
+      "mode": "collective",
+      "seed": 4601,
+      "trial": 248,
+      "signature": [
+        "f0ae3341d30020c54dc3",
+        29,
+        10
+      ],
+      "radius": 2.9597863335064627,
+      "axial_error": 1.843618379819409,
+      "match": false
+    },
+    {
+      "mode": "single",
+      "seed": 4602,
+      "trial": 1535,
+      "signature": [
+        "736953c4f6926858bce6",
+        29,
+        9
+      ],
+      "radius": 2.9601360260312797,
+      "axial_error": 0.9785309819175899,
+      "match": false
+    },
+    {
+      "mode": "collective",
+      "seed": 4601,
+      "trial": 1400,
+      "signature": [
+        "736953c4f6926858bce6",
+        29,
+        9
+      ],
+      "radius": 2.960136026031292,
+      "axial_error": 0.9785314075809088,
+      "match": false
+    },
+    {
+      "mode": "single",
+      "seed": 4601,
+      "trial": 657,
+      "signature": [
+        "dafa3039b4d34abfd901",
+        30,
+        9
+      ],
+      "radius": 2.960670491912808,
+      "axial_error": 0.9710761872038062,
+      "match": false
+    }
+  ],
+  "cpu_s": 0.13342230000000033,
+  "wall_s": 0.13465035399894987
+}

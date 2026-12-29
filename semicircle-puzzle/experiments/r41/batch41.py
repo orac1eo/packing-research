@@ -44,13 +44,23 @@ def native():
             ctypes.c_double,
             ptr,
             np.ctypeslib.ndpointer(np.int32, flags="C_CONTIGUOUS"),
+            ptr,
         ]
     )
     lib.restype = num
     return lib
 
 
-def solve(args, limit, radius, trust):
+def reserves(radius: float, prefix_offset: int | None) -> np.ndarray:
+    """Unspent norm squared required at each level, indexed from the last decision."""
+    if prefix_offset is None:
+        return np.zeros(N)
+    if not isinstance(prefix_offset, int) or prefix_offset < 0:
+        raise ValueError("Expected a nonnegative integer offset")
+    return radius**2 * np.maximum(0, np.arange(N) - min(prefix_offset, N)) / N
+
+
+def solve(args, limit, radius, trust, prefix_offset=None):
     count = len(args[0])
     shapes = ((count, N, N), (count, N), (count, N, 85), (count, 85), (count, N + 1, 2), (30, 5))
     if not 0 < count <= 2048 or any(
@@ -68,6 +78,7 @@ def solve(args, limit, radius, trust):
         trust / SCALE,
         hits,
         stats,
+        reserves(radius, prefix_offset),
     )
     if size != stats[:, 1].sum() or (stats[:, 1] > CAP).any():
         raise RuntimeError("Invalid leaf accounting")
@@ -99,7 +110,7 @@ def reductions(g, angles, b, reuse):
     for i, angle in enumerate(angles):
         if g.last is None or abs(int(angle) - int(g.last[0])) > reuse:
             g.last = (angle,)
-            g.transform = unimodular(b[i])
+            g.transform = getattr(g, "reduce_basis", unimodular)(b[i])
             g.reductions += 1
         transform[i] = g.transform
     return transform
@@ -168,5 +179,5 @@ def decode(metadata, stats, hits):
 
 def complete(g, tasks, cfg):
     args, meta = prepare(g, tasks, cfg["target"], cfg["reuse"])
-    stats, hits = solve(args, cfg["limit"], cfg["radius"], cfg["trust"])
+    stats, hits = solve(args, cfg["limit"], cfg["radius"], cfg["trust"], cfg.get("prefix_offset"))
     return stats, decode(meta, stats, hits)

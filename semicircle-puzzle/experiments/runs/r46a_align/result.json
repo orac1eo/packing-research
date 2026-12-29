@@ -1,0 +1,52 @@
+{
+  "anchors": {
+    "a": {
+      "fits": 80,
+      "closest": 0.6379092623816341,
+      "closest_pairs": 23,
+      "max_pairs": 27,
+      "max_pairs_changing_two": 22
+    },
+    "b": {
+      "fits": 80,
+      "closest": 0.6343560640394235,
+      "closest_pairs": 25,
+      "max_pairs": 26,
+      "max_pairs_changing_two": 22
+    },
+    "dd151cab3dd34f6725d7": {
+      "fits": 77,
+      "closest": 0.5744928430465222,
+      "closest_pairs": 24,
+      "max_pairs": 26,
+      "max_pairs_changing_two": 21
+    },
+    "b47f4358812c807b3200": {
+      "fits": 72,
+      "closest": 0.6615056662487703,
+      "closest_pairs": 26,
+      "max_pairs": 27,
+      "max_pairs_changing_two": 20
+    }
+  },
+  "opposed": [
+    [
+      4,
+      7
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "cpu_s": 1.0703637,
+  "wall_s": 1.1377599049992568
+}

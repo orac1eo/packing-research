@@ -1,0 +1,22 @@
+{
+  "started": "2026-12-29T12:18:20+00:00",
+  "method": "Primal and reversed dual QR traversal",
+  "hypothesis": "The reversed dual basis visits at least 1.5 times as many tasks per second.",
+  "budget_cpu_s": 180,
+  "batches_per_branch": 5,
+  "radius": 0.084,
+  "limit": 500000,
+  "inputs": {
+    "experiments/r46/bench46.py": "15ad9f8e615d875ebe1fda15f2a0f8a51c10ab53f52c9dd6109252a4f66a6ff2",
+    "experiments/r46/order46.py": "3a530e52b1ede0bd49f90175026b1d3c303bec408e6b4aac9936cbd2ef03a7d7",
+    "experiments/r41/batch.cpp": "3fdf7f9b2d0f9183324da3d69090592e7f1400c19eff73917b6433c7b148963a",
+    "experiments/r41/batch41.py": "39aad70dc9e04168458e054a72bbba877553290daedafed03434792483dbd7af",
+    "experiments/runs/r45b_controls/result.json": "7e5d40926ef356d8ada3a5fc3c6ef8f5b7647f521876b7290f84b837b4a46baa",
+    "experiments/r45/tail45.py": "3dba6fbb5a3d7d91edfb1ee3c779b8b55e3f7e57016eb0239a0a7834505a7e7b",
+    "experiments/r45b/audit45.py": "3eee0d0f53a74b44f33546b85398ba9e086e36fc9dba5348398e82975975a06c",
+    "experiments/runs/r40b_corrected/volume0.npy": "9fddcc0034acc07d5c5955e09f4e4dca32e9328723ede28e0c45faeec5321c57",
+    "experiments/runs/r40b_corrected/volume1.npy": "49085ca7d10767a0191bd10a40a3d5ebe29b2f1a2333a634c16e4d1c99f7534d",
+    "experiments/runs/r41c_priorities/tasks0.npy": "1ba09f4ea5daa6dcd70c03ff58ad15539a0bbd13294ba51884fc8a3fa12e6ce9",
+    "experiments/runs/r41c_priorities/tasks1.npy": "ce31cc754506464075c099c78c2b72c9bcd4fb445ec5b228470643a91e8e87de"
+  }
+}

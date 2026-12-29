@@ -1,0 +1,21 @@
+{
+  "pairs": 1551,
+  "comparison": {
+    "single": {
+      "median_proxy": 3.018921142153268,
+      "distance_gt_0.08": 1549,
+      "lowest_proxy_distance_gt_0.08": 2.9507310295269127,
+      "median_pairs_over_0.08_radians": 2.0
+    },
+    "collective": {
+      "median_proxy": 3.0163396540985525,
+      "distance_gt_0.08": 1496,
+      "lowest_proxy_distance_gt_0.08": 2.952964175610612,
+      "median_pairs_over_0.08_radians": 3.0
+    },
+    "collective_lower_proxy": 783,
+    "collective_more_nonparallel": 1130
+  },
+  "cpu_s": 357.3628732,
+  "wall_s": 473.0423797929998
+}

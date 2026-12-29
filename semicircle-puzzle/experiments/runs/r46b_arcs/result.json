@@ -1,0 +1,111 @@
+{
+  "records": [
+    {
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "fixed": 1,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.7978696382013814e-06
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "fixed": 1,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.948226315414544e-06
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "fixed": 1,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.8946220292097275e-06
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "fixed": 2,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.7778059281454966e-06
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "fixed": 2,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.802623212372801e-06
+    },
+    {
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "fixed": 2,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.8813461528572994e-06
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "fixed": 2,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.7344949811535107e-06
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "fixed": 1,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.789675588988838e-06
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "fixed": 1,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.8993825584222834e-06
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "fixed": 2,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.6473416980436044e-06
+    },
+    {
+      "path": "solutions/round40_official.json",
+      "fixed": 2,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.8813461528572994e-06
+    },
+    {
+      "path": "solutions/round12_official.json",
+      "fixed": 1,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.9926640852436427e-06
+    },
+    {
+      "path": "solutions/round14_official.json",
+      "fixed": 2,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.6335824326034135e-06
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "fixed": 2,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.1036087159849749e-06
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "fixed": 1,
+      "hits": 1,
+      "recovered": true,
+      "offset_steps": 1.954216992903896e-06
+    }
+  ],
+  "wall_s": 9.098560903999896,
+  "cpu_s": 1.8629422000000009
+}

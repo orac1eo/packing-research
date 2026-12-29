@@ -1,0 +1,216 @@
+{
+  "records": [
+    {
+      "path": "experiments/runs/r36c_s3612/incumbents/0001.json",
+      "branch": 0,
+      "fixed": 1,
+      "ranks": [
+        97,
+        93,
+        36
+      ],
+      "hits": [
+        24,
+        2
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_0.json",
+      "branch": 0,
+      "fixed": 1,
+      "ranks": [
+        639,
+        651,
+        707
+      ],
+      "hits": [
+        20,
+        0
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/relaxed_1.json",
+      "branch": 0,
+      "fixed": 1,
+      "ranks": [
+        597,
+        527,
+        676
+      ],
+      "hits": [
+        27,
+        0
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_0.json",
+      "branch": 0,
+      "fixed": 2,
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "hits": [
+        23,
+        2
+      ]
+    },
+    {
+      "path": "experiments/runs/r39c_complete/primary_1.json",
+      "branch": 0,
+      "fixed": 2,
+      "ranks": [
+        2,
+        2,
+        1
+      ],
+      "hits": [
+        29,
+        4
+      ]
+    },
+    {
+      "path": "experiments/runs/r15b_s1501/incumbents/0000.json",
+      "branch": 1,
+      "fixed": 2,
+      "ranks": [
+        1586,
+        1620,
+        688
+      ],
+      "hits": [
+        36,
+        1
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0000.json",
+      "branch": 1,
+      "fixed": 2,
+      "ranks": [
+        840,
+        862,
+        536
+      ],
+      "hits": [
+        27,
+        1
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0000.json",
+      "branch": 1,
+      "fixed": 1,
+      "ranks": [
+        215,
+        200,
+        239
+      ],
+      "hits": [
+        26,
+        0
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1511/incumbents/0001.json",
+      "branch": 1,
+      "fixed": 1,
+      "ranks": [
+        2554,
+        2897,
+        2907
+      ],
+      "hits": [
+        19,
+        2
+      ]
+    },
+    {
+      "path": "experiments/runs/r15c_s1513/incumbents/0001.json",
+      "branch": 1,
+      "fixed": 2,
+      "ranks": [
+        698,
+        771,
+        550
+      ],
+      "hits": [
+        35,
+        3
+      ]
+    },
+    {
+      "path": "solutions/round40_official.json",
+      "branch": 1,
+      "fixed": 2,
+      "ranks": [
+        1590,
+        1622,
+        703
+      ],
+      "hits": [
+        36,
+        1
+      ]
+    },
+    {
+      "path": "solutions/round12_official.json",
+      "branch": 1,
+      "fixed": 1,
+      "ranks": [
+        7490,
+        7368,
+        6711
+      ],
+      "hits": [
+        24,
+        2
+      ]
+    },
+    {
+      "path": "solutions/round14_official.json",
+      "branch": 1,
+      "fixed": 2,
+      "ranks": [
+        487,
+        859,
+        289
+      ],
+      "hits": [
+        42,
+        3
+      ]
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control0.json",
+      "branch": 1,
+      "fixed": 2,
+      "ranks": [
+        1089,
+        1117,
+        836
+      ],
+      "hits": [
+        22,
+        1
+      ]
+    },
+    {
+      "path": "experiments/runs/r39d_witness/control1.json",
+      "branch": 1,
+      "fixed": 1,
+      "ranks": [
+        89,
+        100,
+        150
+      ],
+      "hits": [
+        18,
+        1
+      ]
+    }
+  ],
+  "cpu_s": 24.544238,
+  "wall_s": 41.020841342000494
+}
